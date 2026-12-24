@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "openlisan",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // Cloudflare creates this database on the first deploy. The Worker creates its own tables.
+  "d1_databases": [{ "binding": "DB", "database_name": "openlisan" }],
+  "vars": {
+    // Paste the Google client ID here (it is public, not a secret). See README.md, step 3.
+    "GOOGLE_CLIENT_ID": ""
+  },
+  "observability": { "enabled": true }
+}
