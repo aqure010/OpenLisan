@@ -43,7 +43,7 @@ const LATER = [['mean', 3], ['incontext', 3], ['phrase', 2]], GRAMMAR = { 4: ['p
   16: ['sister', 'part', 'why', 'kase'], 17: ['mood', 'mood', 'sign', 'part'], 18: ['part', 'part', 'part', 'mood'], 19: ['mutlaq', 'mutlaq', 'zarf', 'why'], 20: ['why', 'sign', 'kase', 'part'], 21: ['why', 'why', 'part', 'concept'], 22: ['part', 'ptype', 'why', 'concept'], 23: ['sign', 'sign', 'part', 'concept'] };
 for (let c = 24; c <= Math.min(31, LAST_WRITTEN); c++) GRAMMAR[c] = ['phrase2', 'pword', 'concept', 'concept']; // reading whole surahs
 for (let c = GATE_CATEGORY + 1; c <= LAST_WRITTEN; c++) GRAMMAR[c] ??= Array(4).fill('concept'); // later stages are tested on what their lessons teach
-for (let c = GATE_CATEGORY + 1; c <= LAST_WRITTEN; c++) PLACE[c] = [...(c <= 8 ? LATER : [['mean', 3], ['phrase', 1]]), ...[...new Set(GRAMMAR[c])].map(f => [f, GRAMMAR[c].filter(x => x === f).length])];
+for (let c = GATE_CATEGORY + 1; c <= LAST_WRITTEN; c++) PLACE[c] = [...(c <= 8 ? LATER : c <= 31 ? [['mean', 3], ['phrase', 1]] : [['line', 2], ['term', 2]]), ...[...new Set(GRAMMAR[c])].map(f => [f, GRAMMAR[c].filter(x => x === f).length])];
 const LATER_MAX = Array.from({ length: LAST_WRITTEN - GATE_CATEGORY }, (_, i) => PLACE[GATE_CATEGORY + 1 + i]).flat().reduce((n, x) => n + x[1], 0);
 async function placementPart(c, getCat, asked = []) { const { pool } = await getCat(c), all = Object.entries(pool).flatMap(([l, qs]) => tag(qs, l)); const seen = new Set(asked.map(q => q.i)); return PLACE[c].flatMap(([f, n]) => shuffle(all.filter(q => q.f === f)).filter(q => !seen.has(q.i) && seen.add(q.i)).slice(0, n)); }
 

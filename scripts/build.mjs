@@ -10,6 +10,8 @@ import { makeSarf } from './sarf.mjs';
 import { makeNahw } from './nahw.mjs';
 import { makeGrammar, vocabFor, vocabItem, coverage, words as allWords, W, has, per, assign, glossOf, segs } from './grammar.mjs';
 import { makeReading } from './reading.mjs';
+import { makeBooks } from './books.mjs';
+import { sources } from '../content/sources.mjs';
 const OUT = new URL('../public/courses/quranic-arabic/', import.meta.url);
 const V = { a: Q.F, i: Q.K, u: Q.D };
 const md5 = s => createHash('md5').update(s).digest('hex');
@@ -172,7 +174,8 @@ const passage = (s, a, b = a) => { const out = []; for (let i = a; i <= b; i++) 
 function block(b) {
   if (b.t === 'hear') { const used = new Set(), items = []; for (const [re, n, o = {}] of b.specs) { const { stopOnly, ...rest } = o; let f; if (stopOnly) { const s = new Set(); f = Q.words.filter(x => x.last && re.test(x.w) && x.sk.length >= o.len[0] && x.sk.length <= o.len[1] && x.y.s >= 70 && !s.has(x.sk) && s.add(x.sk)).slice(-n * 3).filter((_, i) => i % 3 === 0).slice(0, n); } else f = Q.find(re, n, { len: [3, 6], ...rest, used }); f.forEach(x => used.add(x.sk)); items.push(...f.map(Q.wordItem)); } return { t: 'hear', title: b.title, x: items }; }
   if (b.t === 'pairs') return { t: 'hear', title: b.title, x: pick(b.rule, b.n).map(Q.pairItem) };
-  if (b.t === 'ayah') return { t: 'ayah', name: Q.surahNames[b.s], x: passage(b.s, b.a, b.b) };
+  if (b.t === 'ayah') return { t: 'ayah', name: Q.surahNames[b.s], x: b.info ? RD.passage(b.s, b.a, b.b) : passage(b.s, b.a, b.b) };
+  if (b.t === 'source') { if (!sources[b.s]) throw new Error('No source ' + b.s); return { ...b, s: sources[b.s] }; }
   if (b.t === 'aloud') return typeof b.what === 'string' ? { t: 'aloud', letters: b.what, checks: b.checks } : { t: 'aloud', name: Q.surahNames[b.what[0]], x: passage(...b.what), checks: b.checks };
   if (b.t === 'stops') { const c = [...Q.ayahs].filter(y => y.raw.length < 130 && !y.raw.includes('\u065e')).sort((a, z) => a.raw.length - z.raw.length); return { t: 'stops', x: ['ۘ', 'ۗ', 'ۚ', 'ۖ', 'ۛ'].map(s => { const y = c.find(y => y.raw.includes(s) && y.raw.trim().slice(-2).indexOf(s) < 0) || Q.ayahs.find(y => y.raw.includes(s) && !y.raw.includes('\u065e')); return { s, w: y.raw, r: Q.ref(y), g: y.g }; }) }; }
   return b;
@@ -181,6 +184,7 @@ function block(b) {
 // ---- assemble ----
 const M = makeGrammar({ shuffle, ar, uniq }); Object.assign(G, Object.fromEntries(['pos', 'def', 'gender', 'number', 'kase', 'pron', 'obj', 'perf', 'impf', 'tense', 'pass', 'root', 'idafa', 'negp'].map(k => [k, M[k]])));
 Object.assign(G, makeSarf({ shuffle, ar, uniq, W, has, per }), makeNahw({ shuffle, ar, uniq, has, per }));
+const BK = makeBooks({ shuffle, ar, uniq }), stageSkill = { 6: 'nahw', 7: 'nahw', 8: 'balagha', 9: 'vocabulary', 10: 'tafsir', 11: 'tafsir' };
 const RD = makeReading({ shuffle, ar, uniq, segs, glossOf, G });
 const cats = []; for (let n = 1; existsSync(new URL(`../content/cat${n}.mjs`, import.meta.url)); n++) cats.push((await import(`../content/cat${n}.mjs`)).default); let total = 0; const credits = {};
 const meta = { id: 'quranic-arabic', language: 'Quranic Arabic', dir: 'rtl', pass: 80, skills, stages, categories: [] };
@@ -189,8 +193,9 @@ for (const c of cats) {
   const rows = []; c.lessons.forEach((l, i) => { if (!l.read) return; l.rows = l.read.rows.map(RD.find); rows.push(...l.rows); assign(c.id, i, RD.inside(l.read.ranges)); });
   const lessons = c.lessons.map((l, i) => {
     const id = `${c.id}-${i + 1}`, qs = [];
-    for (const [q, ok, ...r0] of l.qs) { const r = [...r0], s = c.stage > 1 && !skills[r[r.length - 1]] ? c.stage === 3 ? 'sarf' : 'nahw' : r.pop(), why = r.pop(); qs.push({ f: 'concept', s, q, o: [ok, ...r], why, oa: [ok, ...r].every(x => /^\{[^}]*\}$/.test(x)) ? 1 : 0 }); }
+    for (const [q, ok, ...r0] of l.qs) { const r = [...r0], s = c.stage > 1 && !skills[r[r.length - 1]] ? c.stage === 3 ? 'sarf' : stageSkill[c.stage] ?? 'nahw' : r.pop(), why = r.pop(); qs.push({ f: 'concept', s, q, o: [ok, ...r], why, oa: [ok, ...r].every(x => /^\{[^}]*\}$/.test(x)) ? 1 : 0 }); }
     for (const [g, ...a] of l.gen) qs.push(...G[g](...a));
+    if (l.book) qs.push(...BK(l.book, c.lessons.map(z => z.book), stageSkill[c.stage]), ...(l.book.drills.length ? RD.drills(l.book.drills) : []));
     const intro = [], outro = [];
     if (c.stage > 1) {
       qs.push(...M.vocab(c.id, i), ...(l.read ? [...RD.lines(l.rows, rows), ...RD.drills(l.read.ranges), ...RD.follow(l.read.ranges)] : M.phrase(c.id, i)));

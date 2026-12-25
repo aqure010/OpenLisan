@@ -1,0 +1,355 @@
+= Verbal nouns and participles at work | Read three rules of governing.
+@alfiyya بفعله المصدر ألحق في العمل … مضافا أو مجردا أو مع أل | Join the verbal noun to its verb in work, whether in iḍāfah, bare, or with “al”
+@alfiyya كفعله اسم فاعل في العمل … إن كان عن مضيه بمعزل | Like its verb is an active participle in work, if it stands apart from the past
+@alfiyya فعال أو مفعال أو فعول … في كثرة عن فاعل بديل | “Faʿʿāl”, “mifʿāl” and “faʿūl”, for muchness, are substitutes for “fāʿil”
+# Verbal noun | Ayah
+- in iḍāfah to its doer | {وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ} (2:251)
+- bare, with tanwīn | {أَوْ إِطْعَٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ يَتِيمًا} (90:14–15)
+- with {ٱلـ} | rare, found in verse
+> {بِمَعْزِلٍ عَنْ مُضِيِّهِ}: “standing apart from its past”, that is, for present or future. {وَكَلْبُهُم بَٰسِطٌ} you know by now.
+* ألحق | join, attach
+* بمعزل | standing apart
+* بديل | a substitute
+* العمل | governing the endings of other words
+? When does a bare active participle govern an object? | When it means present or future | When it means the past only | When it has a feminine ending | When it is at the end of a line | {بِمَعْزِل}.
+? What is {يَتِيمًا} the object of in 90:15? | The verbal noun {إِطْعَٰمٌ} | The noun {مَسْغَبَةٍ} | The verb {ٱقْتَحَمَ} | A verb that is hidden | Bare, with tanwīn.
+? What do {فَعَّال} and {فَعُول} add to {فَاعِل}? | Muchness | Smallness | Past time | Passivity | {فِى كَثْرَةٍ}.
+! ptype 6
+! wazn part 6
+
+= The passive participle and the lasting adjective | Read two more words that govern.
+@alfiyya وكل ما قرر لاسم فاعل … يعطى اسم مفعول بلا تفاضل | All that was settled for the active participle is given to the passive participle, with no difference
+@alfiyya صفة استحسن جر فاعل … معنى بها المشبهة اسم الفاعل | An adjective with which it is good to put in jarr a noun that is its doer in meaning: that is the one like the active participle
+@alfiyya وصوغها من لازم لحاضر … كطاهر القلب جميل الظاهر | It is formed from an intransitive verb, for what is present, as in “pure of heart, fair of appearance”
+# | Active participle | Lasting adjective
+- Formed from | any verb | an intransitive one
+- Time | past, present or future | now, and lasting
+- Iḍāfah to its doer | not good | good: {شَدِيدُ ٱلْعِقَابِ}
+> {غَافِرِ ٱلذَّنۢبِ وَقَابِلِ ٱلتَّوْبِ شَدِيدِ ٱلْعِقَابِ} (40:3). The first two are participles in iḍāfah to their **objects**. The third is a lasting adjective in iḍāfah to its **doer**: His punishment is severe.
+> {ذَٰلِكَ يَوْمٌ مَّجْمُوعٌ لَّهُ ٱلنَّاسُ} (11:103): “a day for which **the people are gathered**”. {ٱلنَّاسُ} is the deputy doer of a passive participle.
+* الصفة المشبهة | the lasting adjective
+* لحاضر | for what is present now
+* قرر | was settled, established
+* بلا تفاضل | with no difference
+? In 40:3, which word is in iḍāfah to its doer? | {شَدِيدِ} | {غَافِرِ} | {قَابِلِ} | {ذِى} | His punishment is severe.
+? What is {ٱلنَّاسُ} in 11:103? | The deputy doer of {مَّجْمُوعٌ} | The subject placed at the end | A substitute for {يَوْمٌ} | The doer of a verb left out | A passive participle governs.
+? From what kind of verb is the lasting adjective formed? | An intransitive one | A transitive one | A passive one | Any kind of verb | {مِنْ لَازِمٍ}.
+! ptype 8
+! idafa 4
+
+= Wonder, praise and blame | Read frozen verbs.
+@alfiyya بأفعل انطق بعد ما تعجبا … أو جئ بأفعل قبل مجرور ببا | Say “afʿala” after “mā” in wonder, or bring “afʿil” before a noun in jarr with bāʾ
+@alfiyya فعلان غير متصرفين … نعم وبئس رافعان اسمين | Two verbs that do not conjugate are “niʿma” and “biʾsa”, giving rafʿ to two nouns
+@alfiyya ويذكر المخصوص بعد مبتدا … أو خبر اسم ليس يبدو أبدا | The one singled out is mentioned after, as a subject, or as predicate of a noun that never appears
+> **Two parsings of {نِعْمَ ٱلرَّجُلُ زَيْدٌ}.** Zayd is a delayed subject: “Zayd: how good a man”. Or he is a predicate: “how good a man! [**he is**] Zayd”.
+> Often the one singled out is dropped: {نِعْمَ ٱلْعَبْدُ إِنَّهُۥٓ أَوَّابٌ} (38:30, 38:44). “How good a servant” — Solomon, then Job. The passage has just named them.
+* التعجب | wonder
+* المخصوص | the one singled out for praise or blame
+* غير متصرف | that does not conjugate
+* انطق | say, utter
+? Who is singled out in {نِعْمَ ٱلْعَبْدُ} of 38:44? | Job, from the context | Solomon, by his name | The angel who spoke | The servant of Moses | Dropped, since known.
+? What are the two parsings of the one singled out? | A subject, or a predicate | A doer, or an object | A state, or a substitute | A follower, or an adverb | Third line.
+? What are the two patterns of wonder? | {مَآ أَفْعَلَهُ} and {أَفْعِلْ بِهِ} | {فَعَّال} and {مِفْعَال} | {نِعْمَ} and {بِئْسَ} | {أَفْعَلُ مِنْ} and {ٱلْأَفْعَل} | First line.
+! kase NOM;ACC 6
+! part ما/INTG;ما/NEG 4
+
+= The comparative | Read agreement of {أَفْعَل}.
+@alfiyya وأفعل التفضيل صله أبدا … تقديرا أو لفظا بمن إن جردا | Join the comparative always, in estimation or in wording, to “min”, if it is bare
+@alfiyya وإن لمنكور يضف أو جردا … ألزم تذكيرا وأن يوحدا | If it is in iḍāfah to an indefinite, or bare, it must be masculine and singular
+@alfiyya وتلو أل طبق وما لمعرفه … أضيف ذو وجهين عن ذي معرفه | After “al” it agrees; and what is in iḍāfah to a definite has two ways, by one who knows
+# Form | Agreement | Ayah
+- bare, with {مِن} | none | {لَيُوسُفُ وَأَخُوهُ أَحَبُّ} (12:8)
+- iḍāfah to an indefinite | none | {أَوَّلَ كَافِرٍۭ بِهِۦ} (2:41)
+- with {ٱلـ} | full | {ٱلْحُسْنَىٰ}, {ٱلْأَعْلَوْنَ}
+- iḍāfah to a definite | either | {أَحْرَصَ ٱلنَّاسِ} (2:96), {أَكَٰبِرَ مُجْرِمِيهَا} (6:123)
+> **“In estimation”:** {وَٱلْءَاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ} (87:17): better **than this life**. The {مِن} is understood.
+> The last row gives you both ways in the Quran: {أَحْرَصَ} singular for many, and {أَكَٰبِرَ} plural.
+* أفعل التفضيل | the comparative and superlative pattern
+* يوحد | is kept singular
+* طبق | agreeing
+* المفضل عليه | the one something is better than
+? Why is {أَحَبُّ} singular for two in 12:8? | The bare comparative never changes | It agrees with Joseph and not both | It is a verb and not a noun there | It is in iḍāfah to “our father” | {جُرِّدَ}.
+? What do 2:96 and 6:123 show together? | That two ways are allowed | That one of them is irregular | That the plural is always better | That {أَفْعَل} has no plural form | {ذُو وَجْهَيْنِ}.
+? What is understood after {خَيْرٌ وَأَبْقَىٰٓ}? | “than this life” | “for the people” | “in the end” | “if they knew” | {مِن} estimated.
+! kase NOM;ACC;GEN 6
+! number 4
+
+= The adjective | Read followers, line one.
+@alfiyya يتبع في الإعراب الأسماء الأول … نعت وتوكيد وعطف وبدل | In iʿrāb the first nouns are followed by adjective, emphasis, joining and substitute
+@alfiyya فالنعت تابع متم ما سبق … بوسمه أو وسم ما به اعتلق | The adjective is a follower that completes what came before, by marking it, or marking what is linked with it
+@alfiyya ونعتوا بجملة منكرا … فأعطيت ما أعطيته خبرا | They described an indefinite noun with a sentence, and it was given what it is given as a predicate
+@alfiyya وامنع هنا إيقاع ذات الطلب … وإن أتت فالقول أضمر تصب | Forbid here one that makes a request; and if it comes, supply “saying”, and you will be right
+> **“Or marking what is linked with it”**: {أَخْرِجْنَا مِنْ هَٰذِهِ ٱلْقَرْيَةِ ٱلظَّالِمِ أَهْلُهَا} (4:75): “this town **whose people** are unjust”. The town is not unjust. {ٱلظَّالِمِ} agrees with {ٱلْقَرْيَة} in case, and with {أَهْل} in gender. This is the {نَعْت سَبَبِىّ}.
+> **After an indefinite, a sentence is an adjective. After a definite, it is a ḥāl.** {وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌ يَسْعَىٰ} (36:20): adjective.
+* وسم | a mark, marking
+* النعت السببي | an adjective of what is linked to the noun
+* النعت الحقيقي | an adjective of the noun itself
+* ذات الطلب | a sentence that makes a request
+? Why is {ٱلظَّالِمِ} masculine in 4:75? | It agrees with {أَهْلُهَا}, whom it describes in sense | It agrees with {ٱلْقَرْيَة}, which is masculine | It is a noun and does not change for gender | It is a verb with a hidden doer inside it | {نَعْت سَبَبِىّ}.
+? What is {يَسْعَىٰ} in 36:20? | An adjective of the indefinite {رَجُلٌ} | A state of the definite {ٱلْمَدِينَة} | The predicate of the verb “came” | An object of the verb “came” | Sentences after indefinites.
+? What should you supply when a request describes a noun? | “of which it is said” | “if you please” | “in the past” | “without doubt” | {فَٱلْقَوْلَ أَضْمِرْ}.
+! why adj 8
+! idafa 4
+
+= Emphasis and explaining apposition | Read two followers.
+@alfiyya بالنفس أو بالعين الاسم أكدا … مع ضمير طابق المؤكدا | With “self” or “eye” the noun is emphasized, with a pronoun that agrees with what is emphasized
+@alfiyya وكلا اذكر في الشمول وكلا … كلتا جميعا بالضمير موصلا | Mention “all”, for taking in everything, and “both”, and “altogether”, joined to the pronoun
+@alfiyya فذو البيان تابع شبه الصفه … حقيقة القصد به منكشفه | The one that explains is a follower like an adjective, by which the truth of what is meant is uncovered
+> {فَسَجَدَ ٱلْمَلَٰٓئِكَةُ كُلُّهُمْ أَجْمَعُونَ} (15:30): two emphases. {كُلُّهُمْ}: not one stayed back. {أَجْمَعُونَ}: all **at once**, said al-Mubarrad. Sībawayh saw only more emphasis.
+> **{عَطْف ٱلْبَيَان}** is like a substitute, but its aim is to explain the first word, not to replace it: {جَعَلَ ٱللَّهُ ٱلْكَعْبَةَ ٱلْبَيْتَ ٱلْحَرَامَ} (5:97). Almost every one of them may also be parsed as a substitute.
+* الشمول | taking in every member
+* عطف البيان | an explaining follower
+* منكشفة | uncovered, made clear
+* طابق | agreed with
+? What does {كُلُّهُمْ} rule out in 15:30? | That some angels did not prostrate | That the angels prostrated twice | That others prostrated with them | That the angels were ordered to | {ٱلشُّمُول}.
+? How does {عَطْف ٱلْبَيَان} differ from a substitute? | It explains the first word, not replaces it | It is always a proper name of a person | It has a joining particle before it | It never agrees with the first in case | The aim differs.
+? What did al-Mubarrad see in {أَجْمَعُونَ}? | That they did it at the same time | That they did it with great care | That it is a word for their number | That it is an adverb of place | A finer sense.
+! why adj;idafa 6
+! pron noun 5
+
+= Joining | Read what each particle means.
+@alfiyya فاعطف بواو سابقا أو لاحقا … في الحكم أو مصاحبا موافقا | With wāw join what is earlier, or later in the ruling, or together with it
+@alfiyya والفاء للترتيب باتصال … وثم للترتيب بانفصال | Fāʾ is for order with closeness, and “thumma” for order with a gap
+@alfiyya خير أبح قسم بأو وأبهم … واشكك وإضراب بها أيضا نمي | Give choice, allow, divide with “aw”, be vague, doubt; and turning away with it is also reported
+@alfiyya وليس عندي لازما إذ قد أتى … في النظم والنثر الصحيح مثبتا | and for me it is not a must, since it has come, established, in verse and in sound prose
+> **The last line is a scholar at work.** Basrans hold: you may not join a noun to a pronoun in jarr without repeating the preposition. Yet Ḥamzah reads {وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِى تَسَآءَلُونَ بِهِۦ وَٱلْأَرْحَامِ} (4:1), with jarr. Ibn Mālik accepts it, since it is **established in sound prose**. By that he means the Quran. The canonical reading is evidence for grammar, not the other way around.
+> {وَإِنَّآ أَوْ إِيَّاكُمْ لَعَلَىٰ هُدًى أَوْ فِى ضَلَٰلٍ مُّبِينٍ} (34:24): “aw” of deliberate vagueness: a gentle way to argue.
+* مطلق الجمع | joining with no order implied
+* الترتيب | order
+* التخيير | giving a choice
+* الإبهام | being vague on purpose
+? What does wāw say about order? | Nothing | The first came first | The second came first | Both came together | {مُطْلَق ٱلْجَمْعِ}.
+? What is Ibn Mālik’s argument in the last line? | It is found in sound prose and verse, so it is allowed | It is forbidden by Basrans, so it must be a mistake | It is rare in the speech of today, so it is weak | It is easier for the tongue, so it is preferred | The reading of Ḥamzah in 4:1.
+? What is “or” in 34:24? | Deliberate vagueness | Real doubt | A choice for the listener | A division into kinds | {إِبْهَام}.
+! part و/CONJ;ف/CONJ;ف/RSLT 6
+! why prep;adj 4
+
+= The substitute | Read its four kinds.
+@alfiyya التابع المقصود بالحكم بلا … واسطة هو المسمى بدلا | The follower that is itself meant by the statement, with nothing between, is what is called a substitute
+@alfiyya مطابقا أو بعضا أو ما يشتمل … عليه يلفى أو كمعطوف ببل | It is found to match, or as a part, or as what is included in it, or like what is joined by “rather”
+@alfiyya كزره خالدا وقبله اليدا … واعرفه حقه وخذ نبلا مدى | as in “Visit him, Khālid”, “kiss him, the hand”, “know him, his right”, and “take arrows, knives”
+@alfiyya ويبدل الفعل من الفعل كمن … يصل إلينا يستعن بنا يعن | A verb is substituted for a verb, as in “Whoever reaches us, seeks our help, is helped”
+# Kind | Ayah
+- matching | {ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ صِرَٰطَ ٱلَّذِينَ} (1:6–7)
+- part | {وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ} (3:97)
+- inclusion | {يَسْـَٔلُونَكَ عَنِ ٱلشَّهْرِ ٱلْحَرَامِ قِتَالٍ فِيهِ} (2:217)
+> 3:97 is worth pausing on. First **all people** owe the pilgrimage, then only **whoever is able**. The duty is stated twice: once in general, once in particular. That makes it heavier.
+* مطابق | matching: whole for whole
+* يلفى | is found
+* بلا واسطة | with nothing between
+* نبل | arrows
+? What kind of substitute is {مَنِ ٱسْتَطَاعَ} in 3:97? | Part for whole | Whole for whole | Inclusion | A corrected slip | Some of “the people”.
+? What effect does the substitute have in 3:97? | The duty is stated twice, general then particular | The duty is taken off most of the people | The ayah turns from a command to a report | The time of the pilgrimage is made clear | General, then exact.
+? Which example shows inclusion in the third line? | “Know him, his right” | “Visit him, Khālid” | “Kiss him, the hand” | “Take arrows, knives” | {ٱعْرِفْهُ حَقَّهُ}.
+! why adj;idafa 6
+! kase GEN;ACC 5
+
+= The vocative and its helpers | Read calling, and the lament.
+@alfiyya وللمنادى الناء أو كالناء يا … وأي وآ كذا أيا ثم هيا | For one called who is far, or as if far: “yā”, “ay”, “ā”, and likewise “ayā”, then “hayā”
+@alfiyya والهمز للداني ووا لمن ندب … أو يا وغير وا لدى اللبس اجتنب | The hamzah is for the near, and “wā” for one lamented, or “yā”; avoid other than “wā” where there is confusion
+@alfiyya وأيها مصحوب ال بعد صفه … يلزم بالرفع لدى ذي المعرفه | “Ayyuhā”: what has “al” after it is an adjective, required in rafʿ, for one who knows
+@alfiyya والأكثر اللهم بالتعويض … وشذ يا اللهم في قريض | Most common is “Allāhumma”, with a replacement; and “yā Allāhumma” is irregular, in a verse
+> **“Or as if far”**: why call Allah with {يَا} for the far, when He is near? The servant puts **himself** far, out of humility. In the Quran, {يَا} is nearly always **dropped** when prophets pray: {رَبِّ}, {رَبَّنَآ}. So close is He.
+> In {يَٰٓأَيُّهَا ٱلنَّاسُ}, the one called in grammar is {أَىُّ}. {ٱلنَّاس} is its adjective: a bridge, since {يَا} and {ٱلـ} do not meet.
+* الناء | the far one
+* الداني | the near one
+* الندبة | lamenting
+* التعويض | replacing something dropped
+? What is {ٱلنَّاسُ} in {يَٰٓأَيُّهَا ٱلنَّاسُ}, for most? | An adjective of {أَىُّ} | The one called itself | A subject of a sentence | A substitute for {يَا} | {مَصْحُوبُ أَلْ بَعْدُ صِفَهْ}.
+? Why is {أَىّ} used there? | {يَا} and {ٱلـ} do not come together | {يَا} cannot call more than one | {ٱلنَّاس} has no singular form | {يَا} is only for what is far | A bridge.
+? What is often noted about {رَبِّ} in the prophets’ prayers? | The word of calling is dropped, for nearness | The word of calling is repeated, for need | The word of calling is always the hamzah | The word of calling comes at the end | {يَا} is left out.
+! part لا/PRO;لا/NEG 4
+! idafa 6
+
+= Warning, urging, verb-nouns | Read words that do a verb’s work.
+@alfiyya إياك والشر ونحوه نصب … محذر بما استتاره وجب | “Beware of evil” and the like: the one who warns gives naṣb by what must be hidden
+@alfiyya وكمحذر بلا إيا اجعلا … مغرى به في كل ما قد فصلا | And like what is warned of, without “iyyā”, treat what is urged, in all that has been laid out
+@alfiyya ما ناب عن فعل كشتان وصه … هو اسم فعل وكذا أوه ومه | What stands for a verb, like “how different!” and “hush!”, is a verb-noun, and so are “alas” and “stop!”
+@alfiyya والفعل من أسمائه عليكا … وهكذا دونك مع إليكا | and among the verb’s names is “upon you”, and likewise “take” with “away with you”
+> {نَاقَةَ ٱللَّهِ وَسُقْيَٰهَا} (91:13): warning, by joining. {عَلَيْكُمْ أَنفُسَكُمْ} (5:105): “**hold to** yourselves”: {عَلَيْكُمْ} is a verb-noun, and {أَنفُسَكُمْ} its object.
+> {هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ} (23:36): “far, far is it”. {أُفٍّ لَّكُمْ} (21:67): disgust. {هَآؤُمُ ٱقْرَءُوا۟} (69:19): “here, take”.
+* التحذير | warning
+* الإغراء | urging toward something
+* شتان | how far apart!
+* استتار | being hidden
+? What is {عَلَيْكُمْ} in {عَلَيْكُمْ أَنفُسَكُمْ}? | A verb-noun: “hold to” | A preposition with its noun | A predicate placed first | A plural of an old noun | 5:105.
+? What governs {نَاقَةَ} in 91:13? | A hidden verb of warning | The verb “he said to them” | The noun “messenger” | The wāw that joins | Must stay hidden.
+? What is the opposite of {ٱلتَّحْذِير}? | {ٱلْإِغْرَآء} | {ٱلنِّدَآء} | {ٱلنُّدْبَة} | {ٱلْإِبْهَام} | Urging.
+! mood 4
+! obj 5
+
+= Emphatic nūn, and diptotes | Read two well-known chapters.
+@alfiyya للفعل توكيد بنونين هما … كنوني اذهبن واقصدنهما | The verb has emphasis by two nūns, like those of “do go!” and “do aim at them!”
+@alfiyya الصرف تنوين أتى مبينا … معنى به يكون الاسم أمكنا | “Ṣarf” is a tanwīn that comes to show a meaning by which the noun is most firmly a noun
+@alfiyya فألف التأنيث مطلقا منع … صرف الذي حواه كيفما وقع | The alif of the feminine prevents, in all cases, the ṣarf of what contains it, however it occurs
+@alfiyya ولاضطرار أو تناسب صرف … ذو المنع والمصروف قد لا ينصرف | For need of verse, or for harmony, one that is barred may take it; and one that takes it may at times not
+> **What is tanwīn for?** It is the sign that a noun is far from both verb and particle: {أَمْكَن}, “most firmly rooted” in being a noun.
+> **“For harmony”**: {سَلَٰسِلَا۟ وَأَغْلَٰلًا وَسَعِيرًا} (76:4). Nāfiʿ, al-Kisāʾī and others read {سَلَٰسِلًا} with tanwīn, to match its neighbors. Ḥafṣ reads it without.
+> 12:32 has both nūns side by side: {لَيُسْجَنَنَّ وَلَيَكُونًا مِّنَ ٱلصَّٰغِرِينَ}. The heavy one for prison, the light one for humiliation: she was surer of the first, and wanted it more.
+* الصرف | the tanwīn of a fully inflected noun
+* أمكن | most firmly rooted as a noun
+* تناسب | harmony with neighboring words
+* مطلقا | in all cases
+? What is {ٱلصَّرْف} in this chapter? | A kind of tanwīn | The science of verb forms | The passing of an oath | A plural pattern | It shows firmness.
+? Why do some read {سَلَٰسِلًا} with tanwīn in 76:4? | For harmony with the next words | Because it is a singular noun | Because the scribes had erred | Because it is in iḍāfah | {تَنَاسُب}.
+? What did scholars see in {لَيُسْجَنَنَّ وَلَيَكُونًا}? | A stronger nūn for what she wanted more | A nūn for a man, and one for a woman | A nūn for the past, and one for the future | A sign that two people were speaking | Heavy and light.
+! sign Fatḥah instead of kasrah;Ḍammah;Kasrah 8
+
+= The present verb: naṣb | Read moods in verse.
+@alfiyya ارفع مضارعا إذا يجرد … من ناصب وجازم كتسعد | Give rafʿ to a present verb when it is bare of what causes naṣb and jazm, as in “you are happy”
+@alfiyya وبلن انصبه وكي كذا بأن … لا بعد علم والتي من بعد ظن | Put it in naṣb with “lan” and “kay”, and so with “an”, not after knowing; and the one after supposing
+@alfiyya فانصب بها والرفع صحح واعتقد … تخفيفها من أن فهو مطرد | give naṣb with it, and hold rafʿ to be sound, believing it lightened from “anna”: that is regular
+@alfiyya وتلو حتى حالا أو مؤولا … به ارفعن وانصب المستقبلا | What follows “ḥattā”, if present in time or explained so, give rafʿ; and give naṣb to the future
+> {وَزُلْزِلُوا۟ حَتَّىٰ يَقُولَ ٱلرَّسُولُ} (2:214): naṣb looks at the saying as **future** to the shaking. Nāfiʿ’s rafʿ, {يَقُولُ}, retells it as if it were **now**. The last line covers both.
+> You read all this in Qaṭr. The aim now is to hold it in memory. Try: cover the English, and explain each line aloud.
+* يجرد | is stripped, made bare
+* مطرد | regular, holding everywhere
+* مؤول | explained as
+* اعتقد | believe, take it to be
+? How does Nāfiʿ’s {حَتَّىٰ يَقُولُ} present the scene? | As if it is happening before you | As if it will happen one day | As if it never took place | As if it is a command | {حِكَايَة ٱلْحَال}.
+? What is allowed after a verb of supposing? | Both naṣb and rafʿ | Only naṣb | Only rafʿ | Only jazm | Lines two and three.
+? What sentence runs across lines two and three? | “and the one after supposing, give naṣb with it” | “not after knowing, and give naṣb with it only” | “with lan and kay, and hold rafʿ to be sound” | “so with an, and what follows ḥattā is present” | {تَضْمِين}.
+! mood 8
+! part أَن/SUB;حَتَّى/P 5
+
+= Hidden {أَن} | Read the most detailed lines on naṣb.
+@alfiyya وبين لا ولام جر التزم … إظهار أن ناصبة وإن عدم | Between “lā” and a lām of jarr, showing “an” is required, as it gives naṣb; and if there is no
+@alfiyya وبعد فا جواب نفي أو طلب … محضين أن وسترها حتم نصب | After a fāʾ that answers a denial or request, both pure, “an” gives naṣb, and to hide it is a must
+@alfiyya والواو كالفا إن تفد مفهوم مع … كلا تكن جلدا وتظهر الجزع | Wāw is like fāʾ if it gives the sense of “with”, as in “Do not be tough, while showing fear”
+@alfiyya وشرط جزم بعد نهي أن تضع … إن قبل لا دون تخالف يقع | The condition for jazm after a prohibition is that you put “if” before “lā” with no clash
+> **“Both pure.”** A denial broken by {إِلَّا} is not pure. A request by a verb-noun ({صَهْ}) is not pure.
+> The requests are gathered in a famous verse: command, prohibition, prayer, question, urging, wish. The Quran has fāʾ after each: {وَلَا تَطْغَوْا۟ فِيهِ فَيَحِلَّ} (20:81), {فَهَل لَّنَا مِن شُفَعَآءَ فَيَشْفَعُوا۟ لَنَا} (7:53), {يَٰلَيْتَنِى كُنتُ مَعَهُمْ فَأَفُوزَ} (4:73).
+* محض | pure, unmixed
+* ستر | hiding
+* جلد | tough, enduring
+* تخالف | a clash of meaning
+? Why is {فَأَفُوزَ} in naṣb in 4:73? | A fāʾ answering a wish | A wāw that means “with” | A verb after an oath | A lām of purpose | Hidden {أَن}.
+? Which denial is not “pure”? | One broken by {إِلَّا} | One made with {لَا} | One in a long sentence | One in the past tense | {مَحْض}.
+? What do you test in the last line? | Whether “if not” gives a sound meaning | Whether the verb has a weak last letter | Whether the prohibition is to one or many | Whether the doer is the same in both verbs | The lion again.
+! part ف/CAUS;ف/RSLT;ل/PRP 9
+
+= Jazm and conditions | Read the tools and their answer.
+@alfiyya بلا ولام طالبا ضع جزما … في الفعل هكذا بلم ولما | With “lā” and lām, when requesting, give jazm to the verb; and so with “lam” and “lammā”
+@alfiyya واجزم بإن ومن وما ومهما … أي متى أيان أين إذ ما | Give jazm with: if, whoever, whatever, no matter what, whichever, when, at whatever time, where, whenever
+@alfiyya وماضيين أو مضارعين … تلفيهما أو متخالفين | You find the two both past, both present, or different
+@alfiyya واقرن بفا حتما جوابا لو جعل … شرطا لإن أو غيرها لم ينجعل | Join with fāʾ, as a must, an answer which, if made a condition for “in” or another, would not do
+# The two verbs | Ayah
+- both present | {وَإِن تَعُودُوا۟ نَعُدْ} (8:19)
+- both past | {إِنْ أَحْسَنتُمْ أَحْسَنتُمْ لِأَنفُسِكُمْ} (17:7)
+- past, then present | {مَن كَانَ يُرِيدُ حَرْثَ ٱلْءَاخِرَةِ نَزِدْ لَهُۥ} (42:20)
+> **“When requesting”** ({طَالِبًا}) covers command, prohibition and prayer: {لِيَقْضِ عَلَيْنَا رَبُّكَ} (43:77) is a prayer. A servant does not command his Lord.
+* طالب | one who requests
+* متخالف | different from each other
+* ينجعل | can be made
+* أدوات الشرط | the tools of condition
+? Why “when requesting” instead of “when commanding”? | To include prayer and pleading | To exclude the prohibition | To exclude the past verb | To include only polite speech | {ٱلدُّعَآء}.
+? Which pair of verbs is in 42:20? | Past, then present | Present, then past | Both past | Both present | {كَانَ … نَزِدْ}.
+? What is the single rule of the fāʾ? | The answer could not itself be a condition | The answer is longer than the condition is | The condition contains a verb in the past | The condition begins with the word {مَن} | Fourth line.
+! part إِن/COND;إِن/NEG;ف/RSLT 6
+! mood 5
+
+= {لَوْ}, {أَمَّا} and {لَوْلَا} | Read three particles of two-part sentences.
+@alfiyya لو حرف شرط في مضي ويقل … إيلاؤه مستقبلا لكن قبل | “Law” is a particle of condition in the past; seldom does a future follow it, but it is accepted
+@alfiyya أما كمهما يك من شيء وفا … لتلو تلوها وجوبا ألفا | “Ammā” is like “whatever thing there be”; and a fāʾ, as a must, goes with what follows its follower
+@alfiyya لولا ولوما يلزمان الابتدا … إذا امتناعا بوجود عقدا | “Lawlā” and “lawmā” go only with a subject, when they tie an impossibility to an existence
+> The future with {لَوْ}: {وَلْيَخْشَ ٱلَّذِينَ لَوْ تَرَكُوا۟ مِنْ خَلْفِهِمْ ذُرِّيَّةً ضِعَٰفًا} (4:9): “if they **were to** leave”.
+> **{أَمَّا}** stands for two things at once: a condition particle and its verb. {فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ} = “whatever happens, the orphan do not oppress”. Exactly one item stands between {أَمَّا} and its fāʾ.
+> **“An impossibility tied to an existence”**: {لَوْلَا دَفْعُ ٱللَّهِ … لَفَسَدَتِ ٱلْأَرْضُ}. Since His repelling exists, the ruin does not.
+* امتناع لوجود | impossibility because something exists
+* امتناع لامتناع | impossibility because of impossibility: {لَوْ}
+* التفصيل | laying out in parts, the work of {أَمَّا}
+* تلو | that which follows
+? What is the difference between {لَوْ} and {لَوْلَا}? | {لَوْ}: no, since the first is not; {لَوْلَا}: no, since the first is | {لَوْ}: yes, since the first is; {لَوْلَا}: yes, since the first is not | {لَوْ}: about places and things; {لَوْلَا}: about times and people | {لَوْ}: with a noun after it; {لَوْلَا}: with a verb after it | Impossibility.
+? What does {أَمَّا} stand for? | “Whatever thing there be” | “If not for this” | “When it happens” | “How many a thing” | {مَهْمَا يَكُ مِنْ شَىْءٍ}.
+? Where does the fāʾ go after {أَمَّا}? | On what follows its follower | On the word right after it | At the end of the sentence | On the verb before it | One item between.
+! part لَوْلا/COND;لَوْلا/EXH;ف/RSLT 6
+! mood 4
+
+= Ṣarf 1: number and plural | Move from naḥw to word science.
+@alfiyya ثلاثة بالتاء قل للعشره … في عد ما آحاده مذكره | “Three”, with tāʾ, say, up to ten, in counting that whose single is masculine
+@alfiyya أفعلة أفعل ثم فعله … ثمت أفعال جموع قله | “Afʿilah”, “afʿul”, then “fiʿlah”, and then “afʿāl” are plurals of few
+@alfiyya فعيلا اجعل الثلاثي إذا … صغرته نحو قذي في قذى | Make the three-letter word “fuʿayl” when you make it small, as in “a little speck”
+> **“Whose single is masculine”**: look at the singular, not the plural. {سَبْعَ لَيَالٍ} ({لَيْلَة}), {ثَمَٰنِيَةَ أَيَّامٍ} ({يَوْم}).
+> Few and many: {سَبْعَ سَنَابِلَ} in 2:261 (a pattern of many) and {سَبْعَ سُنۢبُلَٰتٍ} in 12:43 (few). In 2:261 the talk is of vast increase, so the plural of many suits it, though the number is seven. So say several commentators.
+* جمع القلة | plural of few: three to ten
+* جمع الكثرة | plural of many
+* آحاد | singles
+* التصغير | the diminutive
+? Why might 2:261 use {سَنَابِلَ} and 12:43 {سُنۢبُلَٰتٍ}? | The first speaks of increase, the second of a plain count | The first is about wheat, the second is about barley | The first is in Medina, where the word was changed | The first is a singular noun, the second is a plural | Few and many.
+? What decides the tāʾ on a number from three to ten? | The gender of the singular | The gender of the plural | The case of the number | The place of the noun | {آحَادُهُ}.
+? Which are plurals of few? | {أَفْعَال} and {أَفْعُل} | {فُعُول} and {فِعَال} | {مَفَاعِل} and {فُعَّال} | {فُعَلَآء} and {أَفْعِلَآء} | Four patterns.
+! sing 8
+! number 4
+
+= Ṣarf 2: patterns of the verb and noun | Read the frame of all words.
+@alfiyya حرف وشبهه من الصرف بري … وما سواهما بتصريف حري | A particle and its like are free of ṣarf; what is other than these is worthy of it
+@alfiyya وليس أدنى من ثلاثي يرى … قابل تصريف سوى ما غيرا | Nothing less than three letters is seen to accept ṣarf, except what has been changed
+@alfiyya بضمن فعل قابل الأصول في … وزن وزائد بلفظه اكتفي | Set the root letters against those of “faʿala” in the measure; and for an extra letter its own sound is enough
+> **“Except what has been changed”**: {يَد}, {دَم}, {قُلْ}, {قِ}: they look shorter, but a letter has been lost.
+> The third line **is** the method you learned in Stage 3: root letters become ف ع ل, and extra letters stay as they are. {ٱسْتَغْفَرَ} → {ٱسْتَفْعَلَ}.
+> And when a letter has been dropped, drop it from the measure too: {قُلْ} is {فُلْ}, {قِ} is {عِ}, {عِدَة} is {عِلَة}.
+* الميزان الصرفي | the measuring pattern
+* الأصول | the root letters
+* الزائد | an added letter
+* بري | free of
+? What is the measure of {قُلْ}? | {فُلْ} | {فُعْ} | {عُلْ} | {فَعَلَ} | The middle letter is lost.
+? What is the measure of {قِ}, “protect!”? | {عِ} | {فِ} | {لِ} | {فِلْ} | First and last are lost.
+? What is the measure of {سِنَة} (drowsiness), from {و س ن}? | {عِلَة} | {فِعَة} | {فِلَة} | {فِعْلَة} | The first is lost.
+! wazn noun 8
+! wazn perf 5
+
+= Ṣarf 3: verbal nouns and participles | Read regular and heard forms.
+@alfiyya فعل قياس مصدر المعدى … من ذي ثلاثة كرد ردا | “Faʿl” is the regular verbal noun of the transitive with three letters, as in “he returned (it), a returning”
+@alfiyya وفعل اللازم مثل قعدا … له فعول باطراد كغدا | and the intransitive “faʿala”, like “he sat”, has “fuʿūl” regularly, as in “he went early”
+@alfiyya وفعلة لمرة كجلسه … وفعلة لهيئة كجلسه | “Faʿlah” is for one time, as “one sitting”, and “fiʿlah” is for manner, as “a way of sitting”
+@alfiyya وزنة المضارع اسم فاعل … من غير ذي الثلاث كالمواصل | The measure of the present verb is the active participle of what has more than three, as in “one who keeps ties”
+> The third line repeats its rhyme word with one vowel changed: {كَجَلْسَهْ … كَجِلْسَهْ}. The whole rule is in that vowel. {نَفْخَةٌ وَٰحِدَةٌ} (69:13) is one time. {عِيشَةٍ رَّاضِيَةٍ} (69:21) is a manner of living.
+> Regular ({قِيَاسِىّ}) and heard ({سَمَاعِىّ}): for three-letter verbs these patterns are only the most common. The dictionary decides.
+* قياسي | regular, following a rule
+* سماعي | known only by hearing it from the Arabs
+* اسم المرة | the noun of one time
+* اسم الهيئة | the noun of manner
+? How do {نَفْخَة} and {عِيشَة} differ in pattern? | One time, and manner | Manner, and one time | Plural, and singular | Place, and time | One vowel.
+? How is the participle of a longer verb made? | From the present, with {مُـ} and kasrah | From the past, with {مُـ} and fatḥah | From the command, with an added alif | From the verbal noun, with an added tāʾ | {مُوَاصِل}.
+? What does {سَمَاعِىّ} mean? | It must be learned from usage | It can be built by a rule | It is found only in verse | It was heard only once | Not predictable.
+! ptype 8
+! wazn vn 6
+
+= Ṣarf 4: the letters of change | Read {ٱلْإِبْدَال}.
+@alfiyya أحرف الإبدال هدأت موطيا … فأبدل الهمزة من واو ويا | The letters of substitution are in “hadaʾta mūṭiyā”; so substitute a hamzah for wāw and yāʾ
+@alfiyya آخرا إثر ألف زيد وفي … فاعل ما أعل عينا ذا اقتفي | at the end, after an added alif; and in the participle of a verb weak in its middle this is followed
+@alfiyya إن يسكن السابق من واو ويا … واتصلا ومن عروض عريا | If the first of a wāw and a yāʾ is silent, and they touch, and are free of being accidental
+@alfiyya فياء الواو اقلبن مدغما … وشذ معطى غير ما قد رسما | then turn the wāw into yāʾ, merging; and what is given other than what has been laid down is irregular
+# Rule | Origin | Result
+- at the end after added alif | {سَمَاو} | {سَمَآء}
+- participle, weak middle | {قَاوِل} | {قَآئِل}
+- wāw and yāʾ meet, first silent | {سَيْوِد} | {سَيِّد}
+- the same | {مَرْمُوى} | {مَرْمِىّ}
+> {مَرْضِيًّا} (19:55), {نَسِيًّا} (19:64), {عِتِيًّا} (19:8): run each through the last two lines.
+* الإبدال | putting one letter in place of another
+* إثر | right after
+* الإعلال | changing a weak letter
+* عروض | being accidental, not original
+? What is the origin of {سَيِّد}? | {سَيْوِد} | {سَدِيد} | {سَاوِد} | {سَوْدِد} | Wāw and yāʾ met.
+? Why does {قَآئِل} have a hamzah? | Its verb is weak in the middle | Its root has a hamzah in it | Its verb is Form IV | Its alif is a root letter | From {قَاوِل}.
+? What two conditions are in the third line? | The first is silent, and they touch | The first is voweled, and they are apart | The word is a plural, and it is long | The word is a verb, and it is in the past | {سَيْوِد}.
+! wroot ajwaf;naqis 8
+! rkind ajwaf;naqis;mithal 5
+
+= Ṣarf 5: assimilation, and the farewell | Finish the Alfiyyah.
+@alfiyya طا تا افتعال رد إثر مطبق … في ادان وازدد وادكر دالا بقي | Turn the tāʾ of Form VIII to ṭāʾ after an emphatic letter; in “was indebted”, “increase” and “remember” it remains dāl
+@alfiyya أول مثلين محركين في … كلمة ادغم لا كمثل صفف | The first of two like letters, both voweled in one word, merge, but not in the like of “benches”
+@alfiyya وما بجمعه عنيت قد كمل … نظما على جل المهمات اشتمل | What I took care to gather is complete, as verse that holds most of what matters
+@alfiyya أحصى من الكافية الخلاصه … كما اقتضى غنى بلا خصاصه | It has taken from “al-Kāfiyah” its essence, as it called for riches without want
+> {ٱدَّكَرَ}, the poet’s own example, is 12:45. {ٱصْطَبِرْ}, {ٱضْطُرَّ}, {ٱزْدُجِرَ}: all from the first line.
+> {ٱلْخُلَاصَة}, “the essence”, is the poem’s real name. Everyone calls it {ٱلْأَلْفِيَّة}.
+> **You have now read three classical grammars in Arabic.** From here on, grammar is a tool. Stage 7 uses it to take the Quran apart, word by word.
+* مطبق | emphatic: ص ض ط ظ
+* الإدغام | merging two letters
+* جل | most of
+* خصاصة | want, poverty
+? What is the poem’s own title? | {ٱلْخُلَاصَة} | {ٱلْكَافِيَة} | {ٱلشَّافِيَة} | {ٱلْأَجُرُّومِيَّة} | The essence of a longer poem.
+? Why {ٱصْطَبَرَ} and not {ٱصْتَبَرَ}? | The tāʾ becomes ṭāʾ after ṣād | The ṣād becomes ṭāʾ before bāʾ | The root has a ṭāʾ in it | The verb is Form VI, not VIII | {مُطْبَق}.
+? Which word in Yūsuf is an example of the first line? | {وَٱدَّكَرَ} | {حَصْحَصَ} | {ٱسْتَيْـَٔسُوا۟} | {نَكْتَلْ} | 12:45.
+! vform 8;7;10;5 8
+! rkind doubled;sound;hamza 4

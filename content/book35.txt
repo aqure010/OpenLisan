@@ -1,0 +1,344 @@
+= A thousand lines | Meet the poem and learn to read rajaz.
+> Ibn Mālik of Jaén (d. 672 AH) put all of naḥw and ṣarf into about a thousand lines of verse. Generations have memorized it. Ibn ʿAqīl’s commentary (d. 769 AH) is the one most read with it, and you will use both.
+> The meter is **rajaz**: {مُسْتَفْعِلُن مُسْتَفْعِلُن مُسْتَفْعِلُن}, three times in each half. Two halves rhyme with each other, so each line has its own rhyme. Say it aloud, with a beat. The meter will correct your vowels.
+> For the meter he bends words: {ٱلنِّدَا} for {ٱلنِّدَآء}, {ٱلْبِنَا} for {ٱلْبِنَآء}. Dropping a final hamzah is the commonest.
+@alfiyya قال محمد هو ابن مالك … أحمد ربي الله خير مالك | Muhammad, who is the son of Mālik, said: I praise my Lord Allah, the best owner
+@alfiyya وأستعين الله في ألفيه … مقاصد النحو بها محويه | and I ask Allah’s help with a poem of a thousand, in which the aims of grammar are contained
+@alfiyya تقرب الأقصى بلفظ موجز … وتبسط البذل بوعد منجز | It brings the farthest near in brief words, and gives freely with a promise kept
+* ألفية | a poem of a thousand lines
+* رجز | the light meter used for teaching poems
+* شطر | half of a line of verse
+* ضرورة الشعر | what verse forces a poet to do
+? What play is there in {ٱبْنُ مَالِك} and {خَيْر مَالِك}? | A family name, and “owner” | Two different grammarians | A teacher, and his student | A city, and its king | {جِنَاس}.
+? What do the two halves of each line share? | Their rhyme | Their verb | Their first word | Their number of nouns | Each line rhymes with itself.
+? Why does he write {ٱلنِّدَا} without its hamzah? | For the meter | By mistake | It is a plural | It is a verb | {ضَرُورَة}.
+! why idafa;prep 5
+
+= Speech in one line | Unpack the first line of the first chapter.
+@alfiyya كلامنا لفظ مفيد كاستقم … واسم وفعل ثم حرف الكلم | Our speech is a meaningful utterance, like “Be upright”; and noun, verb, then particle are words
+@alfiyya واحده كلمة والقول عم … وكلمة بها كلام قد يؤم | Its single is “a word”, and “saying” is general; and by “a word” speech may be meant
+@ibnaqil الكلام المصطلح عليه عند النحاة عبارة عن اللفظ المفيد فائدة يحسن السكوت عليها | Speech, as agreed on by grammarians, is an utterance that gives a meaning after which silence is good
+> **How much is in {كَٱسْتَقِمْ}?** It is an example. It also completes the definition: the example has a verb and a hidden doer, so it shows “composed”. And it is taken from the Quran: {فَٱسْتَقِمْ كَمَآ أُمِرْتَ}.
+> “**Our** speech”: that of us grammarians. For a linguist, any sound is {كَلَام}.
+> {كَلِم} is a collective: three words or more. {إِنْ قَامَ زَيْدٌ} is {كَلِم} but not {كَلَام}. {زَيْدٌ قَآئِمٌ} is {كَلَام} but not {كَلِم}.
+> “By a word speech may be meant”: {كَلَّآ إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَا} (23:100), where “a word” is a whole plea.
+* الكلم | a collection of three or more words
+* القول | saying: covers word, phrase and speech
+* يؤم | is meant, is aimed at
+* عم | is general
+? Is {زَيْدٌ قَآئِمٌ} a {كَلِم}? | No, it has fewer than three words | Yes, because it has complete meaning | No, because it has no verb in it | Yes, because it has two nouns in it | It is {كَلَام}.
+? What does “our” in {كَلَامُنَا} do? | It limits the term to grammarians | It shows that he is a proud Arab | It includes the reader’s own speech | It fills out the meter and no more | A technical sense.
+? What does {كَلِمَةٌ} mean in 23:100? | A whole plea | A single noun | A particle | A promise | As the second line says.
+! pos 6
+
+= Signs of noun and verb | Read two lines that hold ten signs.
+@alfiyya بالجر والتنوين والندا وأل … ومسند للاسم تمييز حصل | By jarr, tanwīn, calling, “al”, and a statement made of it, the noun is set apart
+@alfiyya بتا فعلت وأتت ويا افعلي … ونون أقبلن فعل ينجلي | By the tāʾ of “you did” and “she came”, the yāʾ of “do!” (to a woman), and the nūn of “do come forward!”, the verb becomes clear
+@alfiyya سواهما الحرف كهل وفي ولم … فعل مضارع يلي لم كيشم | Other than these is the particle, like hal, fī and lam. The present verb follows lam, like “he smells”
+> Order the first line as prose: {حَصَلَ لِلِٱسْمِ تَمْيِيزٌ بِٱلْجَرِّ وَٱلتَّنْوِينِ …}. **Always do this first**: find the verb, find its doer, put the line back in order. Commentators call it {تَقْدِير ٱلْبَيْت}.
+> Three particles, chosen with care: {هَلْ} goes with nouns and verbs, {فِى} with nouns only, {لَمْ} with verbs only. An example can also be a classification.
+* مسند إليه | that about which something is said
+* ينجلي | becomes clear
+* يلي | comes right after
+* المختص | a particle special to nouns, or to verbs
+? What should you do first with a line of the Alfiyyah? | Put it back into prose order | Count the number of its words | Look for a rhyme in the Quran | Learn it by heart without a meaning | {تَقْدِير}.
+? Why were {هَلْ}, {فِى} and {لَمْ} chosen? | Each stands for a class of particle | Each has the same number of letters | Each is found in the first surah | Each of them governs the state of jazm | Shared, for nouns, for verbs.
+? Which two tāʾs mark a verb? | That of “you did” and “she came” | That of “trees” and “believers” | That of “sister” and “daughter” | That of an oath and the feminine | {فَعَلْتَ}, {أَتَتْ}.
+! tense 6
+! def 4
+
+= Why some nouns are fixed | Read the theory of resemblance.
+@alfiyya والاسم منه معرب ومبني … لشبه من الحروف مدني | Of nouns some are inflected, and some fixed, because of a resemblance that brings them near to particles
+@alfiyya كالشبه الوضعي في اسمي جئتنا … والمعنوي في متى وفي هنا | like the resemblance of make in the two nouns of “you came to us”, and of meaning in “when?” and “here”
+@alfiyya وكنيابة عن الفعل بلا … تأثر وكافتقار أصلا | and like standing in for the verb without being affected, and like a need that is rooted in it
+# Resemblance | Of what | Example
+- of make | it has one or two letters, like a particle | {تَ} and {نَا} in {جِئْتَنَا}
+- of meaning | it carries a particle’s meaning | {مَتَىٰ} (question, condition)
+- of use | it works like a verb and nothing works on it | {هَيْهَاتَ}
+- of need | it always needs a sentence after it | {ٱلَّذِى}
+> {هُنَا} is a puzzle: which particle does it resemble? “Pointing” is a meaning that **deserved** a particle, but the Arabs never made one.
+* الشبه الوضعي | resemblance in make
+* الشبه المعنوي | resemblance in meaning
+* افتقار | need of something to complete it
+* مدني | bringing near
+? What, for Ibn Mālik, makes a noun fixed? | Its resemblance to a particle | Its having more than five letters | Its coming from another language | Its being used in questions only | {لِشَبَهٍ مِنَ ٱلْحُرُوفِ}.
+? Why is {ٱلَّذِى} fixed? | It always needs a clause, as a particle needs a noun | It has only two letters in its original form in use | It carries the meaning of a question or condition | It stands in the place of a verb without its doer | {ٱفْتِقَار}.
+? Which two nouns are in {جِئْتَنَا}? | {تَ} and {نَا} | {جِئْ} and {تَ} | {جِئْتَ} and {نَ} | {جِ} and {نَا} | One and two letters.
+! part ما/INTG;ما/REL 5
+! pron prep 5
+
+= Verbs, and the first vowels | Read the rule for verbs and the four states.
+@alfiyya وفعل أمر ومضي بنيا … وأعربوا مضارعا إن عريا | The command and the past are fixed. They inflected the present if it is bare
+@alfiyya من نون توكيد مباشر ومن … نون إناث كيرعن من فتن | of a direct nūn of emphasis, and of the nūn of women, as in “they (women) startle whoever is charmed”
+@alfiyya وكل حرف مستحق للبنا … والأصل في المبني أن يسكنا | Every particle deserves to be fixed, and the origin in the fixed is to have sukūn
+@alfiyya والرفع والنصب اجعلن إعرابا … لاسم وفعل نحو لن أهابا | Make rafʿ and naṣb an iʿrāb for noun and verb, as in “I will not fear”
+> The sentence runs over the line: {إِنْ عَرِيَا مِنْ نُونِ تَوْكِيدٍ}. Teachers call this {تَضْمِين}. When a line makes no sense, read on into the next.
+> {ٱجْعَلَنْ} has the light nūn of emphasis. It is there mostly for the meter. You will meet dozens.
+* عري | is bare of, free of
+* مستحق | deserving
+* الأصل | the origin, the default
+* التضمين | a sense that runs into the next line of verse
+? What does {إِنْ عَرِيَا} need to be complete? | The beginning of the next line | The end of the line before | A noun that was left out | An example from the Quran | {مِنْ نُونِ تَوْكِيدٍ}.
+? Which verbs are always fixed, for him? | Past and command | Past and present | Present and command | None of them at all | The Basran view of the command.
+? What is the nūn in {ٱجْعَلَنْ}? | A light nūn of emphasis | A nūn of women | A nūn of the five verbs | A nūn of protection | For the meter.
+! mood 6
+! sign v:Ḍammah;v:Fatḥah 4
+
+= The six nouns in verse | Read conditions packed into a line.
+@alfiyya وارفع بواو وانصبن بالألف … واجرر بياء ما من الأسماء أصف | Give rafʿ with wāw, naṣb with alif, and jarr with yāʾ to the nouns I describe
+@alfiyya من ذاك ذو إن صحبة أبانا … والفم حيث الميم منه بانا | Of these is “dhū” if it shows ownership, and “mouth” where the mīm has left it
+@alfiyya وشرط ذا الإعراب أن يضفن لا … لليا كجا أخو أبيك ذا اعتلا | The condition of this iʿrāb is that they be in iḍāfah, not to “my”, as in “your father’s brother came, a man of rank”
+> **“If it shows ownership”**: to keep out the {ذُو} of the tribe of Ṭayyiʾ, which means {ٱلَّذِى}.
+> **“Where the mīm has left it”**: {فَم} with mīm has ordinary vowels. {فُو} without it is one of the six.
+> The example holds three of them, each in another state: {أَخُو} rafʿ, {أَبِيكَ} jarr, {ذَا} naṣb.
+* أبان | made clear, showed
+* بان | left, was separated
+* الصحبة | company, ownership
+* ذو الطائية | “dhū” meaning “who” in the dialect of Ṭayyiʾ
+? What does “if it shows ownership” keep out? | The {ذُو} that means “who” | The {ذَا} that means “this” | The plural {أُولُوا۟} | The feminine {ذَات} | Of Ṭayyiʾ.
+? What does the example {جَا أَخُو أَبِيكَ ذَا ٱعْتِلَا} show? | Three of the nouns in three states | Three plurals with one single sign | A mistake that students often make | A noun that has lost its first letter | Rafʿ, jarr, naṣb.
+? When does {فَم} use letters for its case? | When it has no mīm | When it has a mīm | When it is a plural | When it is a name | {فُوكَ}.
+! sign Wāw;Alif;Yāʾ 9
+
+= Weak endings | Read three lines on {مَقْصُور} and {مَنقُوص}.
+@alfiyya وسم معتلا من الأسماء ما … كالمصطفى والمرتقي مكارما | Call “weak”, among nouns, what is like “the chosen” and “the one who climbs in noble deeds”
+@alfiyya فالأول الإعراب فيه قدرا … جميعه وهو الذي قد قصرا | In the first, iʿrāb is estimated, all of it, and it is the one called maqṣūr
+@alfiyya والثان منقوص ونصبه ظهر … ورفعه ينوى كذا أيضا يجر | The second is manqūṣ: its naṣb appears, its rafʿ is intended, and so is its jarr
+@alfiyya والرفع فيهما انو واحذف جازما … ثلاثهن تقض حكما لازما | Intend the rafʿ in those two, and for jazm drop all three: you will have judged by a binding rule
+> The examples again teach by themselves: {ٱلْمُصْطَفَىٰ} ends in alif, {ٱلْمُرْتَقِى} in yāʾ.
+> {قُدِّرَ}, {يُنوَىٰ}: “is estimated”, “is intended”. Two words for one idea.
+> The last line is about verbs: {يَدْعُو}, {يَرْمِى}, {يَخْشَىٰ}. In jazm each loses its last letter.
+* ينوى | is intended, not heard
+* قصر | was made maqṣūr
+* ثلاثهن | the three of them
+* حكم لازم | a binding ruling
+? Which noun shows only its naṣb? | {ٱلْمُرْتَقِى} | {ٱلْمُصْطَفَىٰ} | {ٱلْمُؤْمِن} | {ٱلْمَسْجِد} | {مَنقُوص}.
+? What are “all three” in {ثَلَاثَهُنَّ}? | Final alif, wāw and yāʾ | Rafʿ, naṣb and jarr | Past, present, command | One, two and many | Weak verb endings.
+? What is another word here for “estimated”? | {يُنوَىٰ} | {ظَهَرَ} | {يُجَرّ} | {سَمِّ} | Intended.
+! sign An estimated vowel;v:An estimated vowel;v:The weak last letter has fallen 9
+
+= Definite, indefinite, pronoun | Read the start of the chapter on definiteness.
+@alfiyya نكرة قابل أل مؤثرا … أو واقع موقع ما قد ذكرا | Indefinite is that which accepts an effective “al”, or stands in the place of what has been mentioned
+@alfiyya وغيره معرفة كهم وذي … وهند وابني والغلام والذي | Other than it is definite, like “they”, “this”, “Hind”, “my son”, “the boy” and “who”
+@alfiyya وفي اختيار لا يجيء المنفصل … إذا تأتى أن يجيء المتصل | When there is choice, the separate pronoun does not come if the attached one can come
+> **“Effective”** ({مُؤَثِّرًا}): {ٱلْعَبَّاس} takes {ٱلـ}, yet it was already definite, so there {ٱلـ} has no effect. **“In the place of”**: {ذُو مَال} never takes {ٱلـ}, but {صَاحِب} stands in its place and does.
+> The second line lists all six kinds, each by one example. Match them: pronoun, demonstrative, name, iḍāfah, {ٱلـ}, relative.
+> The third explains {إِيَّاكَ نَعْبُدُ}: the object comes first, so an attached pronoun is not possible.
+* مؤثر | having an effect
+* واقع موقع | standing in the place of
+* المنفصل | the separate pronoun
+* المتصل | the attached pronoun
+? Why does he say “effective” of {ٱلـ}? | In some names it adds no definiteness | In some words it cannot be heard well | In some dialects it is said with a mīm | In some verses it is dropped for meter | {ٱلْعَبَّاس}.
+? Why is it {إِيَّاكَ} in {إِيَّاكَ نَعْبُدُ}? | An attached pronoun cannot come first | A separate pronoun is always better | The verb there has two objects | The verb there has no doer | Nothing to attach to.
+? Which example stands for iḍāfah in the second line? | {ٱبْنِى} | {هِنْد} | {ذِى} | {ٱلَّذِى} | “my son”.
+! def 5
+! pron noun 6
+
+= The guarding nūn, names and pointing | Read three small chapters.
+@alfiyya وقبل يا النفس مع الفعل التزم … نون وقاية وليسي قد نظم | Before the yāʾ of “me” with a verb, a guarding nūn is required; “laysī” has been used in verse
+@alfiyya اسم يعين المسمى مطلقا … علمه كجعفر وخرنقا | A noun that marks out the one it names, with no condition, is its proper name, like Jaʿfar and Khirniq
+@alfiyya بذا لمفرد مذكر أشر … بذي وذه تي تا على الأنثى اقتصر | With “dhā” point to one masculine; keep “dhī”, “dhih”, “tī”, “tā” for the feminine
+> **“With no condition”** ({مُطْلَقًا}): “this” marks out its object only with a pointing hand, “he” only with someone mentioned before. A name needs nothing.
+> The nūn “guards” the verb’s ending from the kasrah that “my” demands: {أَكْرَمَنِى}, not {أَكْرَمِى}. You have seen that nūn stay when “me” is dropped: {فَٱرْهَبُونِ}.
+* نون الوقاية | the guarding nūn before “me”
+* يعين | marks out
+* مطلقا | with no condition
+* اقتصر | keep to, restrict yourself to
+? What does the guarding nūn guard? | The verb’s ending from a kasrah | The noun’s ending from tanwīn | The pronoun from being dropped | The meaning from being unclear | {نُون ٱلْوِقَايَة}.
+? How does a name differ from “this”, by the second line? | It needs nothing else to mark its object | It has a plural, while “this” has none | It may be placed at the end of a line | It can only be given to human beings | {مُطْلَقًا}.
+? What does {وَلَيْسِى قَدْ نُظِمْ} report? | A rare form without the nūn, found in verse | A rule that has no exceptions of any kind | A name that was given to a poet’s daughter | A mistake made by those who copied the poem | “Has been used in verse.”
+! obj 5
+! gender 5
+
+= Relative nouns and the article | Read their clause and returner.
+@alfiyya وكلها يلزم بعده صله … على ضمير لائق مشتمله | After all of them a clause is required, which contains a fitting pronoun
+@alfiyya وجملة أو شبهها الذي وصل … به كمن عندي الذي ابنه كفل | What it is joined to is a sentence or the like of one, as in “the one with me is he whose son was cared for”
+@alfiyya أل حرف تعريف أو اللام فقط … فنمط عرفت قل فيه النمط | “Al” is the particle of making definite, or the lām alone; so for “a carpet” that you know, say “the carpet”
+> **“Or the lām alone”**: two views in two words. For al-Khalīl, {ٱلـ} is one particle of two letters. For Sībawayh, in the better-known report, only the lām makes definite, and the hamzah was brought in to let you begin.
+> A “like of a sentence” ({شِبْه جُمْلَة}) is an adverb or prepositional phrase: {مَنْ عِندِى}.
+* الصلة | the clause after a relative noun
+* لائق | fitting, agreeing
+* شبه الجملة | an adverb or prepositional phrase
+* نمط | a carpet; a way or type
+? What must a relative clause contain? | A pronoun that agrees with the relative | A verb that is in the past tense | A noun that has the article {ٱلـ} | A particle of joining like {وَ} | {ضَمِيرٍ لَآئِقٍ}.
+? What are the two views on the article? | {ٱلـ} as a whole, or the lām alone | {ٱلـ} as a noun, or as a verb | {ٱلـ} as Arabic, or as borrowed | {ٱلـ} as fixed, or as inflected | Al-Khalīl and Sībawayh.
+? What is a {شِبْه جُمْلَة}? | {عِندِى} or {فِى ٱلْبَيْتِ} | {قَامَ زَيْدٌ} | {زَيْدٌ قَآئِمٌ} | {كِتَابُ زَيْدٍ} | Phrase of place or preposition.
+! part ما/REL;ما/SUB;ما/NEG 6
+! def 4
+
+= The subject | Read who governs whom.
+@alfiyya مبتدأ زيد وعاذر خبر … إن قلت زيد عاذر من اعتذر | “Zayd” is subject and “excuses” predicate, if you say: “Zayd excuses whoever makes an excuse”
+@alfiyya وأول مبتدأ والثاني … فاعل اغنى في أسار ذان | The first is subject, and the second a doer that suffices, in “Do these two travel by night?”
+@alfiyya ورفعوا مبتدأ بالابتدا … كذاك رفع خبر بالمبتدا | They gave rafʿ to the subject by beginning, and so the rafʿ of the predicate is by the subject
+@alfiyya والخبر الجزء المتم الفائدة … كالله بر والأيادي شاهده | The predicate is the part that completes the meaning, as in “Allah is kind, and His favors are witness”
+> **What puts the predicate in rafʿ?** Four answers in the books: the subject (Sībawayh and Ibn Mālik), beginning itself, both together, or each the other (Kufans). Does it matter? Not for how you speak. It matters for the coherence of the theory.
+> In {أَسَارٍ ذَانِ}, the participle is singular though “these two” is dual. So {ذَانِ} is its doer, not a predicate.
+* عاذر | one who accepts an excuse
+* أغنى | sufficed: made a predicate unnecessary
+* المتم الفائدة | completing the meaning
+* الأيادي | favors (literally: hands)
+? What gives the predicate its rafʿ, for Ibn Mālik? | The subject | Beginning | A hidden verb | The doer | {بِٱلْمُبْتَدَا}.
+? How do we know {ذَانِ} is a doer in {أَسَارٍ ذَانِ}? | The participle is singular, it is dual | The participle is definite, it is not | It comes after a question of place | It has no ending that can be heard | They do not agree.
+? Which verb-like word has a doer in 19:46, {أَرَاغِبٌ أَنتَ}? | {رَاغِبٌ} | {أَنتَ} | {ءَالِهَتِى} | {إِبْرَٰهِيمُ} | The same structure.
+! kase NOM 6
+! ptype 4
+
+= Order of subject and predicate | Read when it is fixed.
+@alfiyya ولا يجوز الابتدا بالنكره … ما لم تفد كعند زيد نمره | Beginning with an indefinite is not allowed, so long as it gives no sense, as in “With Zayd is a striped cloak”
+@alfiyya والأصل في الأخبار أن تؤخرا … وجوزوا التقديم إذ لا ضررا | The origin in predicates is to come after, and they allowed putting them first when there is no harm
+@alfiyya ونحو عندي درهم ولي وطر … ملتزم فيه تقدم الخبر | and in the likes of “I have a dirham” and “I have a need”, the predicate coming first is required
+@alfiyya كذا إذا عاد عليه مضمر … مما به عنه مبينا يخبر | So too when a pronoun returns to it from that of which it tells
+> **“When there is no harm”** ({إِذْ لَا ضَرَرَ}). What harm? Confusion. In {زَيْدٌ أَخُوكَ}, “Zayd is your brother” and “your brother is Zayd” are different news, so order alone decides.
+> The last line covers {أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَآ} (47:24): “or upon hearts are **their** locks?” The pronoun in the subject returns to the predicate, so the predicate must come first.
+* نمرة | a striped woolen cloak
+* وطر | a need, a wish
+* ملتزم | required
+* ضرر | harm: here, confusion
+? Why must the predicate come first in 47:24? | The subject has a pronoun returning to it | The subject is a noun in the plural form | The predicate is a word used for a question | The predicate is a verb with its doer | {أَقْفَالُهَآ}.
+? What is the “harm” that forbids changing the order? | Not knowing which is the subject | Losing the rhyme of the sentence | Making the sentence too short | Having two nouns in a row | {لَبْس}.
+? What is the “sense” rule for indefinite subjects? | They are allowed if they give meaning | They are allowed only in the Quran | They are allowed only after a verb | They are never allowed at all | {مَا لَمْ تُفِدْ}.
+! kase NOM;GEN 6
+! why prep 4
+
+= Dropping, and more than one predicate | Read elegant omissions.
+@alfiyya وحذف ما يعلم جائز كما … تقول زيد بعد من عندكما | Dropping what is known is allowed, as you say “Zayd” after “Who is with you two?”
+@alfiyya وفي جواب كيف زيد قل دنف … فزيد استغني عنه إذ عرف | and in answer to “How is Zayd?” say “Ill”, for Zayd was done without, since he was known
+@alfiyya وبعد لولا غالبا حذف الخبر … حتم وفي نص يمين ذا استقر | After “if not for”, dropping the predicate is mostly a must, and this holds too in an explicit oath
+@alfiyya وأخبروا باثنين أو بأكثرا … عن واحد كهم سراة شعرا | They gave two predicates, or more, to one subject, as in “They are nobles, poets”
+> {وَحَذْفُ مَا يُعْلَمُ جَآئِزٌ}: six words that hold for the whole of Arabic, not this chapter alone. Memorize them. When you ask “why was that left out?”, this is the first answer.
+> The Quran’s string of predicates: {وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ ذُو ٱلْعَرْشِ ٱلْمَجِيدُ فَعَّالٌ لِّمَا يُرِيدُ} (85:14–16).
+* دنف | seriously ill
+* حتم | a must
+* نص يمين | an explicit oath
+* سراة | nobles, leaders
+? What is the general rule on omission? | What is known may be dropped | What is long may be dropped | What is first may be dropped | What is in jarr may be dropped | {وَحَذْفُ مَا يُعْلَمُ جَآئِزٌ}.
+? In the answer “Ill”, what has been dropped? | The subject | The predicate | The verb | The object | {زَيْدٌ دَنِفٌ}.
+? How many predicates has {هُوَ} in 85:14–16? | Five | One | Two | Three | Forgiving, Loving, Owner, Glorious, Doing.
+! kase NOM;ACC 5
+ex 85:13-16
+
+= Kāna and its sisters | Read the conditions in verse.
+@alfiyya ترفع كان المبتدا اسما والخبر … تنصبه ككان سيدا عمر | Kāna gives rafʿ to the subject as its noun, and the predicate it puts in naṣb, as in “ʿUmar was a leader”
+@alfiyya وفي جميعها توسط الخبر … أجز وكل سبقه دام حظر | In all of them, allow the predicate to stand in the middle; and all forbade its coming before “dāma”
+@alfiyya ومن مضارع لكان منجزم … تحذف نون وهو حذف ما التزم | From a present of kāna in jazm a nūn may be dropped, and it is a dropping that is not required
+> His first example already breaks the usual order: {كَانَ سَيِّدًا عُمَرُ}. The Quran: {وَكَانَ حَقًّا عَلَيْنَا نَصْرُ ٱلْمُؤْمِنِينَ} (30:47).
+> {فَتِئَ}, {زَالَ}, {بَرِحَ}, {ٱنفَكَّ} need a denial before them. It may be hidden: {تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ}. You read that in Yūsuf.
+> “A dropping **not required**”: the Quran has both {وَلَمْ أَكُ بَغِيًّا} (19:20) and {وَلَمْ أَكُن بِدُعَآئِكَ} (19:4), in one surah.
+* توسط | standing in the middle
+* حظر | forbade
+* منجزم | in the state of jazm
+* ما التزم | was not made a requirement
+? What is unusual in {كَانَ سَيِّدًا عُمَرُ}? | The predicate comes before the noun | The noun is in the state of naṣb | The verb has a feminine doer | The predicate has been left out | {تَوَسُّط ٱلْخَبَر}.
+? What do 19:4 and 19:20 show together? | Dropping the nūn is a choice | Dropping the nūn is a mistake | The nūn returns before a hamzah | The nūn is dropped only by women | {أَكُن} and {أَكُ}.
+? What do {فَتِئَ} and {زَالَ} need before them? | A denial | An oath | A noun | A question | It may be hidden.
+! kase NOM;ACC 6
+! mood 4
+
+= {مَا} of Hijaz, and nearly | Read two short chapters.
+@alfiyya إعمال ليس أعملت ما دون إن … مع بقا النفي وترتيب زكن | “Mā” was made to work the work of “laysa”, without “in”, while denial remains, and with the known order
+@alfiyya ككان كاد وعسى لكن ندر … غير مضارع لهذين خبر | Like kāna are kāda and ʿasā, but a predicate other than a present verb is rare for these two
+@alfiyya وكونه بدون أن بعد عسى … نزر وكاد الأمر فيه عكسا | For it to be without “an” after ʿasā is seldom, and with kāda the matter is reversed
+> Three conditions in one line: no {إِنْ} after it, the denial not broken by {إِلَّا}, and noun before predicate. Compare Ibn Hishām’s prose from last month.
+> {عَسَىٰ} hopes for the future, so it wants {أَن}: {عَسَىٰ رَبُّكُمْ أَن يَرْحَمَكُمْ}. {كَادَ} says it is on the point of happening, so it does without: {وَمَا كَادُوا۟ يَفْعَلُونَ}. **Meaning explains the grammar.**
+* زكن | was known
+* نزر | seldom, little
+* عكس | was reversed
+* أفعال المقاربة | verbs of nearness
+? Why does {عَسَىٰ} usually take {أَن}? | It looks to the future | It speaks of the past | It is a noun in origin | It governs only names | {أَن} points to the future.
+? What does “while denial remains” refer to? | No {إِلَّا} may break it | No second {مَا} may follow | No question may precede it | No name may be used with it | {بَقَا ٱلنَّفْىِ}.
+? What is usual after {كَادَ}? | A present verb without {أَن} | A past verb without {قَدْ} | A present verb with {أَن} | A noun in the state of naṣb | {كَادُوا۟ يَفْعَلُونَ}.
+! part ما/NEG;ما/PREV 5
+! mood 5
+
+= Inna in verse | Read the principle of kasrah and fatḥah.
+@alfiyya لإن أن ليت لكن لعل … كأن عكس ما لكان من عمل | To inna, anna, layta, lākinna, laʿalla and kaʾanna belongs the reverse of the work of kāna
+@alfiyya وهمز إن افتح لسد مصدر … مسدها وفي سوى ذاك اكسر | Open the hamzah of inna when a verbal noun can fill its place; in all else give it kasrah
+@alfiyya فاكسر في الابتدا وفي بدء صله … وحيث إن ليمين مكمله | So give kasrah at the beginning, at the start of a relative clause, and where inna completes an oath
+@alfiyya وبعد ذات الكسر تصحب الخبر … لام ابتداء نحو إني لوزر | After the one with kasrah, a lām of beginning goes with the predicate, as in “I am indeed a refuge”
+> **Test:** replace the clause by a verbal noun. {بَلَغَنِى أَنَّكَ نَاجِحٌ} = {بَلَغَنِى نَجَاحُكَ}. It works, so {أَنَّ}. {إِنَّكَ نَاجِحٌ} by itself cannot be {نَجَاحُكَ}, so {إِنَّ}.
+> Start of a relative clause: {وَءَاتَيْنَٰهُ مِنَ ٱلْكُنُوزِ مَآ إِنَّ مَفَاتِحَهُۥ لَتَنُوٓأُ بِٱلْعُصْبَةِ} (28:76). “After the one with **kasrah**”: so no lām after {أَنَّ}.
+* سد مسده | filled its place
+* المصدر المؤول | a clause equal to a verbal noun
+* بدء صلة | the start of a relative clause
+* وزر | a refuge
+? When does the hamzah take fatḥah? | When a verbal noun can replace the clause | When the noun after it is an indefinite one | When the clause begins a new subject | When the speaker is certain of his news | {لِسَدِّ مَصْدَرٍ مَسَدَّهَا}.
+? Which ayah has {إِنَّ} at the start of a relative clause? | {مَآ إِنَّ مَفَاتِحَهُۥ لَتَنُوٓأُ} | {قَالَ إِنِّى عَبْدُ ٱللَّهِ} | {إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ} | {وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ} | 28:76.
+? How many sisters are listed in the first line? | Six | Five | Four | Eight | With {إِنَّ} itself.
+! sister 8
+! why inna 4
+
+= When inna grows light | Read {إِنْ} and {أَنْ} with one nūn.
+@alfiyya وخففت إن فقل العمل … وتلزم اللام إذا ما تهمل | Inna was lightened, and then it seldom works; and the lām is required when it is left idle
+@alfiyya وإن تخفف أن فاسمها استكن … والخبر اجعل جملة من بعد أن | If anna is lightened, its noun is hidden; and make the predicate a sentence after “an”
+@alfiyya فالأحسن الفصل بقد أو نفي أو … تنفيس أو لو وقليل ذكر لو | Then it is best to separate with “qad”, a denial, a mark of future, or “law”, though few mention “law”
+> The lām is needed to tell {إِنْ} “indeed” from {إِنْ} “not”: {وَإِن كُنَّا لَخَٰطِـِٔينَ}. It is called {ٱللَّام ٱلْفَارِقَة}, the lām that divides.
+# Separator | Ayah
+- {قَدْ} | {وَنَعْلَمَ أَن قَدْ صَدَقْتَنَا} (5:113)
+- denial | {أَلَّا يَرْجِعُ إِلَيْهِمْ قَوْلًا} (20:89)
+- future | {عَلِمَ أَن سَيَكُونُ} (73:20)
+- {لَوْ} | {وَأَلَّوِ ٱسْتَقَٰمُوا۟} (72:16)
+* خففت | was lightened: lost one nūn
+* اللام الفارقة | the lām that tells “indeed” from “not”
+* استكن | is hidden
+* تنفيس | the mark of the future: {سَـ} or {سَوْفَ}
+? What is the job of the “dividing” lām? | To tell “indeed” from “not” | To divide the subject in two | To mark the end of the ayah | To join a verb to its object | {ٱلْفَارِقَة}.
+? What is the hidden noun of the lightened {أَنْ}? | A pronoun of the matter | The doer of the verb | The word “people” | A name mentioned before | {ضَمِير ٱلشَّأْن}.
+? Which separator is in {أَن سَيَكُونُ}? | The mark of the future | A denial | {قَدْ} | {لَوْ} | {تَنفِيس}.
+! part أَن/SUB;أَن/INT 5
+! sister 4
+
+= {لَا} of the kind, and ẓanna | Read the last chapters of this part.
+@alfiyya عمل إن اجعل للا في نكره … مفردة جاءتك أو مكرره | Give the work of inna to “lā” with an indefinite, whether it comes to you once or repeated
+@alfiyya انصب بفعل القلب جزأي ابتدا … أعني رأى خال علمت وجدا | With the verb of the heart put both parts of a nominal sentence in naṣb: I mean saw, imagined, knew, found
+@alfiyya وخص بالتعليق والإلغاء ما … من قبل هب والأمر هب قد ألزما | Suspension and cancelling are special to what comes before “hab”; and “hab” is only ever a command
+@alfiyya ولا تجز هنا بلا دليل … سقوط مفعولين أو مفعول | And do not allow here, without a clue, the dropping of two objects or of one
+> “**With a clue**” it is allowed: {أَيْنَ شُرَكَآءِىَ ٱلَّذِينَ كُنتُمْ تَزْعُمُونَ} (28:62): “whom you used to claim” [**to be My partners**]. Both objects are dropped.
+> {لِعِلْمِ عِرْفَانٍ} in a later line: when {عَلِمَ} means “to know a person or thing”, it takes one object only: {لَا تَعْلَمُونَهُمُ ٱللَّهُ يَعْلَمُهُمْ} (8:60).
+* جزأي ابتدا | the two parts of a nominal sentence
+* بلا دليل | without a clue
+* علم العرفان | knowing in the sense of being acquainted
+* سقوط | falling away, being dropped
+? How many objects has {يَعْلَمُهُمْ} in 8:60? | One, for it means acquaintance | Two, for it means judgment | None, for it has a question | Three, for it is Form IV | {عِرْفَان}.
+? What is dropped in {ٱلَّذِينَ كُنتُمْ تَزْعُمُونَ}? | Both objects | The doer only | The relative noun | Nothing at all | 28:62.
+? What work does {لَا} of the kind do? | That of {إِنَّ} | That of {كَانَ} | That of {لَمْ} | That of {ظَنَّ} | Noun in naṣb or fixed.
+! part لا/NEG|FAM:إِنّ;لا/NEG 7
+! kase ACC 4
+
+= Three objects | Read {أَعْلَمَ} and {أَرَىٰ}.
+@alfiyya إلى ثلاثة رأى وعلما … عدوا إذا صارا أرى وأعلما | They carried “saw” and “knew” to three objects, when these became “showed” and “informed”
+@alfiyya وما لمفعولي علمت مطلقا … للثان والثالث أيضا حققا | And whatever holds for the two objects of “I knew” holds also for the second and third
+@alfiyya وكأرى السابق نبا أخبرا … حدث أنبأ كذاك خبرا | and like the “showed” above are “told”, “informed”, “related”, “announced”, and likewise “reported”
+> Form IV adds one object. Two become three: {كَذَٰلِكَ يُرِيهِمُ ٱللَّهُ أَعْمَٰلَهُمْ حَسَرَٰتٍ عَلَيْهِمْ} (2:167). Objects: “them”, “their deeds”, “regrets”.
+> Here you can feel ṣarf and naḥw meet: a hamzah added to the root changes the whole sentence.
+> The line before last is a **saving**. Instead of repeating suspension, cancelling and dropping, he says: “the same rules hold.”
+* عدوا | they made transitive, carried over
+* صارا | the two became
+* حقق | was established
+* التعدية | making a verb take an object
+? What are the three objects in 2:167? | Them, their deeds, regrets | Allah, them, their deeds | Them, regrets, the Fire | Their deeds, regrets, Allah | {يُرِيهِمْ}.
+? What gives {أَعْلَمَ} its third object? | The added hamzah of Form IV | The doubled letter of Form II | The preposition that follows it | The tāʾ that comes at its end | {ٱلتَّعْدِيَة}.
+? What device saves words in the second line? | Referring back to rules already given | Dropping the vowels of the verbs | Using names instead of verbs | Leaving the example unfinished | “Whatever holds for … holds also for …”.
+! vform 4;2 5
+! kase ACC 5
+
+= Review: read a page of Ibn ʿAqīl | Follow how a commentator works.
+> A commentary on the Alfiyyah moves in fixed steps. (1) The lines. (2) “He means that …”. (3) Conditions pulled out of single words. (4) Examples and proof verses. (5) Differences among the schools. (6) Which view is strongest.
+> Learn the signposts below, and any page of {شَرْح} opens to you.
+@ibnaqil الكلام المصطلح عليه عند النحاة | speech as agreed on by grammarians
+@ibnaqil مذهب سيبويه وجمهور البصريين | the view of Sībawayh and most Basrans
+@ibnaqil وأشار بقوله | and he pointed, with his words …
+@ibnaqil واحترز بقوله | and he guarded, with his words …
+@ibnaqil وهذا معنى قوله | and this is the meaning of his words …
+# Signpost | What follows
+- {وَأَشَارَ بِقَوْلِهِ} | which rule a phrase in the verse carries
+- {وَٱحْتَرَزَ بِقَوْلِهِ} | what a condition keeps out
+- {مَذْهَب} | the position of a scholar or school
+- {وَٱلصَّحِيحُ} | the view the commentator holds
+* احترز | guarded against, excluded
+* مذهب | a position, a school’s view
+* جمهور | the majority
+* الشاهد | a line of verse quoted as evidence
+? What does {وَٱحْتَرَزَ بِقَوْلِهِ} introduce? | What a word in the definition keeps out | What an earlier scholar has said wrongly | What the poet had to change for the meter | What the student should learn by heart | {ٱحْتِرَاز}.
+? What does {جُمْهُور} mean? | The majority | The minority | The Basrans | The teachers | Of scholars.
+? What is a {شَاهِد}? | A verse quoted as proof | A person who heard the poet | A rule with no exception | A line that rhymes badly | Evidence.
+! why prep;idafa;adj;inna 8

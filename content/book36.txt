@@ -1,0 +1,359 @@
+= The doer in verse | Read a definition made of examples.
+@alfiyya الفاعل الذي كمرفوعي أتى … زيد منيرا وجهه نعم الفتى | The doer is what is like the two nouns in rafʿ in “Zayd came, his face shining: how good a youth!”
+@alfiyya وبعد فعل فاعل فإن ظهر … فهو وإلا فضمير استتر | After a verb comes a doer: if it appears, that is it; if not, it is a pronoun that is hidden
+@alfiyya وجرد الفعل إذا ما أسندا … لاثنين أو جمع كفاز الشهدا | Leave the verb bare when it is given to two or to many, as in “the martyrs have won”
+> **A definition by example.** The first line holds three doers: {زَيْدٌ} of a verb that conjugates, {وَجْهُهُ} of a participle, {ٱلْفَتَىٰ} of a frozen verb. Ibn ʿAqīl asks why Ibn Mālik said “the **two** nouns” when there are three, and answers: he meant the two kinds, that of a verb and that of what resembles one.
+> {مَا} after {إِذَا} in the third line is extra. You know this from the Quran: {إِذَا مَا ٱبْتَلَىٰهُ}.
+* أسند | was given to, ascribed to
+* جرد | leave bare
+* الجامد | a frozen verb, with one form only
+* شبه الفعل | what resembles a verb: participle and the like
+? How many doers are in the example of the first line? | Three | One | Two | Four | Zayd, his face, the youth.
+? Why is the verb singular in {فَازَ ٱلشُّهَدَا}? | A verb before its doer stays bare | The noun is singular in its meaning | The verb has another hidden doer | The noun has no plural form | {جَرِّدِ ٱلْفِعْلَ}.
+? If no doer appears after a verb, what then? | It is a hidden pronoun | The verb has no doer at all | It must be the noun before it | It is the first object | {ضَمِيرٌ ٱسْتَتَرَ}.
+! perf 3MP;3MS;3FS 6
+! pass 4
+
+= The tāʾ of the feminine | Learn when it is required.
+@alfiyya وتاء تأنيث تلي الماضي إذا … كان لأنثى كأبت هند الأذى | A tāʾ of the feminine follows the past verb when it belongs to a female, as in “Hind refused harm”
+@alfiyya وإنما تلزم فعل مضمر … متصل أو مفهم ذات حر | It is required only with a verb of an attached pronoun, or of one that is truly female
+@alfiyya وقد يبيح الفصل ترك التاء في … نحو أتى القاضي بنت الواقف | Separation may allow leaving the tāʾ, as in “Al-Wāqif’s daughter came to the judge”
+# Case | The tāʾ is
+- the doer is a pronoun | required: {ٱلشَّمْسُ طَلَعَتْ}
+- a real female, right after the verb | required: {قَالَتِ ٱمْرَأَتُ ٱلْعَزِيزِ}
+- a real female, separated | preferred
+- grammatical feminine, after the verb | a choice: {طَلَعَ ٱلشَّمْسُ}
+> {إِذَا جَآءَكُمُ ٱلْمُؤْمِنَٰتُ مُهَٰجِرَٰتٍ} (60:10): real females, yet no tāʾ. “You” stands between.
+* الفصل | separation between verb and doer
+* تلزم | is required
+* يبيح | allows
+* حقيقي التأنيث | truly female
+? Why is there no tāʾ in {جَآءَكُمُ ٱلْمُؤْمِنَٰتُ}? | The object separates verb and doer | The doer is only feminine in grammar | The verb is in the present tense | The doer is a masculine noun | {ٱلْفَصْل}.
+? When is the tāʾ required with a word like {ٱلشَّمْس}? | When the noun comes before the verb | When the noun comes after the verb | When the noun is in the state of naṣb | When the noun has the article {ٱلـ} | Then the doer is a pronoun.
+? What does {إِنَّمَا تَلْزَمُ} say about all other cases? | The tāʾ is not required in them | The tāʾ is forbidden in them | The tāʾ is found only in verse | The tāʾ has another meaning | {إِنَّمَا} restricts.
+! gender 6
+! perf 3FS;3MS 6
+
+= Doer and object change places | Read the reasons, and the pronoun rule.
+@alfiyya والأصل في الفاعل أن يتصلا … والأصل في المفعول أن ينفصلا | The norm for the doer is to be next to the verb, and for the object to be apart
+@alfiyya وأخر المفعول إن لبس حذر … أو أضمر الفاعل غير منحصر | Put the object last if confusion is feared, or if the doer is a pronoun and not restricted
+@alfiyya وما بإلا أو بإنما انحصر … أخر وقد يسبق إن قصد ظهر | What is restricted by “illā” or “innamā”, put last; it may come first if the intent is clear
+@alfiyya وشاع نحو خاف ربه عمر … وشذ نحو زان نوره الشجر | “ʿUmar feared his Lord” is widespread, and “its blossom adorned the tree” is irregular
+> **The last line is about pronouns.** In {خَافَ رَبَّهُ عُمَرُ}, “his” points ahead to {عُمَرُ} in wording, but as a doer ʿUmar is first **in rank**. Fine. In {زَانَ نَوْرُهُ ٱلشَّجَرَ}, “its” points ahead to an object: later in wording **and** in rank. Most forbid it.
+> {إِنَّمَا يَخْشَى ٱللَّهَ مِنْ عِبَادِهِ ٱلْعُلَمَٰٓؤُا۟} (35:28): the restricted one, {ٱلْعُلَمَآء}, comes last. Change the order and you change the creed: “the scholars fear only Allah”.
+* انحصر | was restricted
+* لفظا ورتبة | in wording and in rank
+* حذر | was feared, guarded against
+* النور | blossom (with fatḥah)
+? Why is {زَانَ نَوْرُهُ ٱلشَّجَرَ} irregular? | The pronoun points to what is later in wording and rank | The pronoun is feminine but the noun is masculine | The verb needs two objects and has been given one | The doer is a noun that cannot take a pronoun | {لَفْظًا وَرُتْبَةً}.
+? In 35:28, on whom is the fearing restricted? | The scholars | Allah | The servants | The prophets | What comes last after {إِنَّمَا}.
+? What is first in rank, doer or object? | The doer | The object | Neither one | The longer one | {ٱلرُّتْبَة}.
+! kase NOM;ACC 8
+
+= The deputy, and the busy verb | Read the passive and {ٱلِٱشْتِغَال}.
+@alfiyya ينوب مفعول به عن فاعل … فيما له كنيل خير نائل | An object takes the place of a doer, in all that belongs to it, as in “the best gift was obtained”
+@alfiyya فأول الفعل اضممن والمتصل … بالآخر اكسر في مضي كوصل | Give ḍammah to the first letter of the verb, and kasrah to what touches the last, in the past, as in “was reached”
+@alfiyya إن مضمر اسم سابق فعلا شغل … عنه بنصب لفظه أو المحل | If the pronoun of an earlier noun keeps a verb busy, away from it, by naṣb of its wording or its place
+@alfiyya فالسابق انصبه بفعل أضمرا … حتما موافق لما قد أظهرا | then put the earlier noun in naṣb by a verb hidden of necessity, agreeing with the one that is shown
+> **“In all that belongs to it”** ({فِيمَا لَهُ}): two words that give the deputy every right of the doer: rafʿ, coming after the verb, being a pillar, taking a tāʾ on the verb.
+> “Of its wording or its **place**”: {زَيْدًا ضَرَبْتُهُ} (the pronoun is the object itself) and {زَيْدًا مَرَرْتُ بِهِ} (in jarr in wording, but in the place of naṣb).
+* النائل | a gift, what is obtained
+* شغل | kept busy
+* المحل | the place, not the visible ending
+* حتما | of necessity
+? What does {فِيمَا لَهُ} hand over to the deputy? | Every rule of the doer | Only the ḍammah ending | Only its place in order | The meaning of having acted | Two words.
+? What example shows a pronoun in the “place” of naṣb? | {زَيْدًا مَرَرْتُ بِهِ} | {زَيْدًا ضَرَبْتُهُ} | {زَيْدٌ قَآئِمٌ} | {قَامَ زَيْدٌ} | In jarr on the surface.
+? Can the hidden verb of {ٱلِٱشْتِغَال} ever be shown? | No, never | Yes, always | Only in a question | Only in poetry | {حَتْمًا}.
+! pass 6
+! obj 5
+
+= Transitive verbs, and competition | Read two chapters on what verbs demand.
+@alfiyya علامة الفعل المعدى أن تصل … ها غير مصدر به نحو عمل | The sign of the transitive verb is that you can join to it a “hā” that is not of its verbal noun, as in “he did (it)”
+@alfiyya وعد لازما بحرف جر … وإن حذف فالنصب للمنجر | Carry an intransitive verb over with a preposition; if it is dropped, naṣb goes to what was in jarr
+@alfiyya إن عاملان اقتضيا في اسم عمل … قبل فللواحد منهما العمل | If two governors require work on one noun, and come before it, the work belongs to one of the two
+@alfiyya والثان أولى عند أهل البصره … واختار عكسا غيرهم ذا أسره | The second has more right with the people of Basra; others, a strong group, chose the reverse
+> {نَزْع ٱلْخَافِض}, removing the preposition: {وَٱخْتَارَ مُوسَىٰ قَوْمَهُۥ سَبْعِينَ رَجُلًا} (7:155) = {مِن قَوْمِهِ}. “Moses chose **from** his people seventy men.”
+> Notice how fairly Ibn Mālik reports the Kufans: {ذَا أَسْرَهْ}, a **strong** group.
+* المعدى | transitive
+* اللازم | intransitive
+* نزع الخافض | naṣb because a preposition was removed
+* أولى | having more right
+? What is {قَوْمَهُۥ} in {وَٱخْتَارَ مُوسَىٰ قَوْمَهُۥ}? | In naṣb because {مِن} was removed | The first object by its origin | A substitute for Moses | A state of the seventy | {نَزْع ٱلْخَافِض}.
+? How can you test whether a verb is transitive? | Join {ـهُ} to it for a person or thing | Turn it into the passive command | Look for a weak letter in its root | Put {قَدْ} in front of it | {عَمِلَهُ}.
+? Whom does {غَيْرُهُمْ} mean in the last line? | The Kufans | The commentators | The poets | The Hijazis | They prefer the first verb.
+! obj 5
+! kase ACC;GEN 5
+
+= The absolute object | Read what a verb contains.
+@alfiyya المصدر اسم ما سوى الزمان من … مدلولي الفعل كأمن من أمن | The verbal noun is the name of what is other than time, of the two meanings of the verb, as “safety” from “he was safe”
+@alfiyya توكيدا أو نوعا يبين أو عدد … كسرت سيرتين سير ذي رشد | It makes clear emphasis, kind or number, as in “I walked two walks, the walk of a man of good sense”
+@alfiyya وقد ينوب عنه ما عليه دل … كجد كل الجد وافرح الجذل | What points to it may take its place, as in “strive all striving”, and “rejoice with gladness”
+@alfiyya وحذف عامل المؤكد امتنع … وفي سواه لدليل متسع | To drop the governor of the emphasizing one is not possible; in others, given a clue, there is room
+> **A verb says two things:** an event and a time. Take away the time, and the verbal noun remains. Few definitions are so neat.
+> **Why can the verb of the emphasizing kind not be dropped?** Its purpose is to strengthen the verb. You cannot strengthen a thing and drop it.
+> The last example of line two puts number and kind in one: {سَيْرَتَيْنِ} and {سَيْرَ ذِى رَشَدْ}.
+* مدلول | what a word points to
+* المؤكد | what emphasizes
+* المبين للنوع | what shows the kind
+* الجذل | gladness
+? What two things does every verb point to? | An event and a time | A doer and an object | A root and a pattern | A cause and a result | {مَدْلُولَىِ ٱلْفِعْلِ}.
+? Why may the governor of an emphasizing verbal noun not be dropped? | Emphasis and omission oppose each other | The listener would never hear the ending | The verbal noun would then be in rafʿ | The meter of the line would be broken | Reason, not only rule.
+? What does {جَدَّ كُلَّ ٱلْجِدِّ} have in the place of the verbal noun? | {كُلَّ} | {ٱلْجِدِّ} | {جَدَّ} | nothing | A stand-in.
+! mutlaq 10
+
+= Verbal nouns without their verb | Read five cases found in the Quran.
+@alfiyya والحذف حتم مع آت بدلا … من فعله كندلا اللذ كاندلا | Dropping is a must with one that comes in place of its verb, as “snatching!”, which is like “snatch!”
+@alfiyya وما لتفصيل كإما منا … عامله يحذف حيث عنا | The governor of one that lays out choices, like “either as a favor”, is dropped wherever it occurs
+# In place of its verb | Ayah
+- a command | {فَضَرْبَ ٱلرِّقَابِ} (47:4): “strike the necks”
+- choices laid out | {فَإِمَّا مَنًّۢا بَعْدُ وَإِمَّا فِدَآءً} (47:4)
+- a prayer | {فَسُحْقًا لِّأَصْحَٰبِ ٱلسَّعِيرِ} (67:11)
+- confirming a sentence | {وَعْدَ ٱللَّهِ} (30:6), {صُنْعَ ٱللَّهِ} (27:88)
+- glorifying | {سُبْحَٰنَ ٱللَّهِ}
+> 47:4 has two of them in one ayah. Ibn Mālik’s {إِمَّا مَنَّا} is a quotation from it.
+> Whenever a lone noun in naṣb begins a sentence, think of this chapter.
+* بدلا من فعله | in place of its verb
+* تفصيل | laying out choices
+* حتم | a must
+* الدعاء | prayer for or against someone
+? What is {ضَرْبَ} in {فَضَرْبَ ٱلرِّقَابِ}? | A verbal noun in place of a command | An object of a verb of fighting | A noun of {إِنَّ} that was hidden | A state of those who are fighting | {ٱضْرِبُوا۟}.
+? What is {وَعْدَ ٱللَّهِ} in 30:6? | A verbal noun confirming what came before | A second object of the verb “he will help” | A subject whose predicate comes after it | A time during which the help will come | “Allah has promised a promise.”
+? What does a lone noun in naṣb at the head of a sentence suggest? | A verbal noun whose verb is dropped | A doer whose verb comes after it | A mistake that was made in copying | A noun that belongs to a preposition | A strong clue.
+! mutlaq 6
+ex 47:4
+ex 30:4-6
+
+= The object of reason | Read three states of one noun.
+@alfiyya ينصب مفعولا له المصدر إن … أبان تعليلا كجد شكرا ودن | The verbal noun is put in naṣb as an object of reason if it shows a cause, as in “Give generously, out of thanks, and be humble”
+@alfiyya وهو بما يعمل فيه متحد … وقتا وفاعلا وإن شرط فقد | while it is one with what governs it in time and doer; and if a condition is missing
+@alfiyya فاجرره بالحرف وليس يمتنع … مع الشروط كلزهد ذا قنع | then put it in jarr with the preposition; and that is not forbidden with the conditions met, as in “out of restraint this man was content”
+# Form | More common | Example
+- bare | naṣb | {خَشْيَةَ} … {حَذَرَ ٱلْمَوْتِ} (2:19) is in iḍāfah
+- with {ٱلـ} | jarr | {لِلْجُبْنِ}
+- in iḍāfah | both alike | {ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ} (2:207), {مِنْ خَشْيَةِ ٱللَّهِ} (2:74)
+> The last row lets you compare two ayahs of al-Baqarah: {يَهْبِطُ مِنْ خَشْيَةِ ٱللَّهِ} with a preposition, and {يَجْعَلُونَ أَصَٰبِعَهُمْ … حَذَرَ ٱلْمَوْتِ} without.
+* تعليل | giving a reason
+* متحد | united, one with
+* الشرط | the condition
+* الجبن | cowardice
+? Why is {حَذَرَ ٱلْمَوْتِ} in naṣb in 2:19? | It gives the reason for the act | It is the second object of the verb | It is a state of the thunder | It follows a hidden {مِن} | {مَفْعُول لَهُ}.
+? When is a preposition necessary for the reason? | When time or doer differs | When the reason is a long one | When the verb is in the past | When the noun is in iḍāfah | A condition is missing.
+? Which form is equally good with naṣb or jarr? | The one in iḍāfah | The bare one | The one with {ٱلـ} | The plural one | Both are in the Quran.
+! why prep 4
+! kase ACC;GEN 6
+
+= Time, place and company | Read two chapters.
+@alfiyya الظرف وقت أو مكان ضمنا … في باطراد كهنا امكث أزمنا | The adverb is a time or place that regularly holds “in”, as in “Stay here for some times”
+@alfiyya وكل وقت قابل ذاك وما … يقبله المكان إلا مبهما | Every time accepts that; place does not accept it unless it is vague
+@alfiyya ينصب تالي الواو مفعولا معه … في نحو سيري والطريق مسرعه | What follows the wāw is put in naṣb as an object of company, in the likes of “Walk, along the road, quickly”
+@alfiyya والعطف إن يمكن بلا ضعف أحق … والنصب مختار لدى ضعف النسق | Joining, if possible without weakness, has more right; naṣb is chosen where joining is weak
+> **“Vague” place:** “in front”, “above”, “a mile” have no fixed borders. “The house”, “the mosque” do, so they need {فِى}. That is why {دَخَلْتُ ٱلْبَيْتَ} is discussed: a place with borders, yet no {فِى}. Many say: the preposition was dropped from common use.
+> The classic Quran case for company: {فَأَجْمِعُوٓا۟ أَمْرَكُمْ وَشُرَكَآءَكُمْ} (10:71). You “resolve” a matter, but you do not “resolve” partners. So: “**together with** your partners”.
+* المبهم | vague, with no fixed borders
+* المختص | having fixed borders
+* المعية | company, togetherness
+* النسق | joining with a particle
+? Why does {ٱلْبَيْت} normally need {فِى}? | It has fixed borders | It is a masculine noun | It has the article {ٱلـ} | It is a sound noun | {مُخْتَصّ}.
+? Why is {شُرَكَآءَكُمْ} read as company in 10:71? | One does not “resolve” partners | Partners are always in the plural | The verb there has no object | The wāw there is one of oath | Joining would be weak.
+? What does a word need in order to be a {ظَرْف}? | To hold the sense of “in” | To be next to its verb | To be a word of one syllable | To answer the question “who?” | {ضُمِّنَ فِى}.
+! zarf 10
+
+= Adverbs that move, and stand-ins | Read which time and place words can leave their role.
+@alfiyya وما يرى ظرفا وغير ظرف … فذاك ذو تصرف في العرف | What is seen as an adverb and as other than an adverb is called, in usage, one that moves
+@alfiyya وغير ذي التصرف الذي لزم … ظرفية أو شبهها من الكلم | and the one that does not move is that which keeps to being an adverb, or like one
+@alfiyya وقد ينوب عن مكان مصدر … وذاك في ظرف الزمان يكثر | A verbal noun may take the place of a noun of place; and with the adverb of time that is common
+# Word | Moves? | Ayah
+- {يَوْم} | yes | {هَٰذَا يَوْمُ لَا يَنطِقُونَ} (77:35), a predicate; {وَٱتَّقُوا۟ يَوْمًا} (2:48), an object
+- {عِند} | no: adverb, or after {مِن} only | {مِنْ عِندِ ٱللَّهِ} (3:37)
+- {قَبْل}, {بَعْد} | no: the same | {مِن قَبْلُ وَمِنۢ بَعْدُ} (30:4)
+> **Do not call every time word an adverb.** In {وَٱتَّقُوا۟ يَوْمًا} one does not “beware **during** a day”, but “beware **of** a day”. {يَوْمًا} is an object. Ask each time: does it hold “in”?
+> A verbal noun for a time: {وَإِدْبَٰرَ ٱلنُّجُومِ} (52:49): “and at the setting of the stars”: {وَقْتَ إِدْبَارِ}.
+* متصرف | able to leave the role of adverb
+* لازم الظرفية | always an adverb
+* شبه الظرف | in jarr after {مِن}
+* العرف | usage among specialists
+? What is {يَوْمًا} in {وَٱتَّقُوا۟ يَوْمًا}? | A direct object | An adverb of time | A specification | An absolute object | It does not hold “in”.
+? What is {إِدْبَٰرَ ٱلنُّجُومِ} in 52:49? | A verbal noun in the place of a time | A plural noun in the place of an object | A participle in the place of a doer | An adverb of place, meaning “behind” | “At the time of”.
+? What may come before {عِند} besides nothing at all? | Only {مِن} | Only {فِى} | Only {إِلَىٰ} | Any preposition | {شِبْه ٱلظَّرْف}.
+! zarf 8
+! mutlaq 4
+
+= Exception | Read it once more, now in verse.
+@alfiyya ما استثنت إلا مع تمام ينتصب … وبعد نفي أو كنفي انتخب | What “illā” excepts, where the speech is complete, takes naṣb; and after a denial, or what is like it, prefer
+@alfiyya إتباع ما اتصل وانصب ما انقطع … وعن تميم فيه إبدال وقع | making the joined one follow; and give naṣb to the cut-off one, though with Tamīm substitution occurs in it
+@alfiyya وإن يفرغ سابق إلا لما … بعد يكن كما لو إلا عدما | If what is before “illā” is left free for what comes after, it is as if there were no “illā”
+@alfiyya واستثن مجرورا بغير معربا … بما لمستثنى بإلا نسبا | Make exception in jarr with “ghayr”, giving it the iʿrāb that is ascribed to what “illā” excepts
+> **“Or what is like it”**: a prohibition or a question that denies: {وَمَن يَغْفِرُ ٱلذُّنُوبَ إِلَّا ٱللَّهُ} (3:135).
+> “As if there were **no** {إِلَّا}”: cover the word with your finger. {وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ} → {مُحَمَّدٌ رَسُولٌ}. That is the whole method.
+> {غَيْر} takes the ending that the excepted noun would have had: {لَا يَسْتَوِى ٱلْقَٰعِدُونَ … غَيْرُ أُو۟لِى ٱلضَّرَرِ} (4:95), with three canonical-or-reported vowels, and so three parsings.
+* انتخب | prefer, choose
+* إتباع | making a word follow the one before
+* يفرغ | is left free to govern
+* عدم | was lacking, absent
+? What is the trick for “emptied” exception? | Read it as if {إِلَّا} were not there | Read it as if the noun were plural | Read it as if it were a question | Read it as if the verb were past | {كَمَا لَوِ ٱلَّا عُدِمَا}.
+? What ending does {غَيْر} take? | That of the noun after {إِلَّا} | That of the noun before it | Always fatḥah in every case | Always kasrah in every case | Its own noun is in jarr.
+? What counts as “like a denial”? | A prohibition or a denying question | An oath or a promise | A name or a pronoun | A wish or a call for help | 3:135.
+! kase ACC;NOM;GEN 9
+
+= Ḥāl 1: what it is | Read its definition and its two habits.
+@alfiyya الحال وصف فضلة منتصب … مفهم في حال كفردا أذهب | The ḥāl is a describing word, an addition, in naṣb, that conveys “in the state of”, as in “Alone I go”
+@alfiyya وكونه منتقلا مشتقا … يغلب لكن ليس مستحقا | That it should pass away and be derived is mostly so, but it is not a requirement
+@alfiyya والحال إن عرف لفظا فاعتقد … تنكيره معنى كوحدك اجتهد | If the ḥāl is definite in wording, believe it indefinite in meaning, as in “Strive, alone”
+> **{مُنتَقِل}, passing**: “he came **riding**”, but he is not always riding. The Quran has lasting ones too: {وَخُلِقَ ٱلْإِنسَٰنُ ضَعِيفًا} (4:28), {وَهُوَ ٱلْحَقُّ مُصَدِّقًا} (2:91).
+> {وَحْدَهُ} is in iḍāfah to a pronoun, so it looks definite. Its sense is {مُنفَرِدًا}, “alone”: {إِذَا دُعِىَ ٱللَّهُ وَحْدَهُۥ} (40:12).
+> “An **addition**” does not mean “unimportant”: {وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَٰعِبِينَ} (21:16). Drop the ḥāl and the sense collapses. “Addition” means only: not subject, predicate or doer.
+* منتقل | passing, not permanent
+* مشتق | derived from a verb
+* مفهم | conveying
+* وحده | alone, by himself
+? What does 21:16 show about the word “addition”? | A {فَضْلَة} can still be needed for sense | A {فَضْلَة} can always be taken away | A {فَضْلَة} is always at the beginning | A {فَضْلَة} is never found with a denial | {لَٰعِبِينَ}.
+? How is {وَحْدَهُۥ} explained as a ḥāl? | It is definite in form, indefinite in meaning | It is indefinite in form, definite in meaning | It is a verb that has been turned to a noun | It is an object of a verb that was dropped | “Alone”.
+? What does {لَٰكِنْ لَيْسَ مُسْتَحَقًّا} warn you about? | A usual habit is not a condition | A usual habit is always a mistake | A rare form is never allowed | A condition may never be broken | {يَغْلِبُ}.
+! ptype 5
+! kase ACC 5
+
+= Ḥāl 2: its owner | Read whose state it is.
+@alfiyya ومصدر منكر حالا يقع … بكثرة كبغتة زيد طلع | An indefinite verbal noun occurs as a ḥāl often, as in “Suddenly Zayd appeared”
+@alfiyya ولم ينكر غالبا ذو الحال إن … لم يتأخر أو يخصص أو يبن | The owner of the ḥāl is mostly not indefinite, unless it comes after, or is made special, or appears
+@alfiyya ولا تجز حالا من المضاف له … إلا إذا اقتضى المضاف عمله | Do not allow a ḥāl of the second part of an iḍāfah, unless the first part requires its governing
+@alfiyya أو كان جزء ما له أضيفا … أو مثل جزئه فلا تحيفا | or is a part of what it is in iḍāfah to, or like a part of it: so do no wrong
+# The first part is | Ayah with ḥāl of the second part
+- working like a verb | {إِلَيْهِ مَرْجِعُكُمْ جَمِيعًا} (10:4)
+- a real part | {أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا} (49:12)
+- like a part | {مِلَّةَ إِبْرَٰهِـۧمَ حَنِيفًا} (2:135)
+> You have read all three ayahs. The rule was drawn from such ayahs.
+> {ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا} (2:260): a verbal noun as ḥāl: “running”.
+* ذو الحال | the owner of the state
+* المضاف له | the second part of an iḍāfah
+* بغتة | suddenly
+* جزء | a part
+? Whose state is {مَيْتًا} in 49:12? | The brother’s, as flesh is a part of him | The flesh’s, as the brother is alive there | The eater’s, as he is the doer of the verb | No one’s, as it is a specification | {أَخِيهِ}.
+? Why may {حَنِيفًا} be a state of Abraham in 2:135? | A person’s way is like a part of him | A person’s name is always a doer | A way is a word that works like a verb | A prophet’s name is a diptote noun | {مِثْل جُزْئِهِ}.
+? What is {سَعْيًا} in 2:260? | A verbal noun used as ḥāl | A specification of the birds | An object of “call them” | An absolute object of “come” | Some do say absolute object, by meaning.
+! why idafa 4
+! kase ACC;GEN 6
+ex 2:260
+
+= Ḥāl 3: sentences as states | Read when wāw is needed.
+@alfiyya وموضع الحال تجيء جمله … كجاء زيد وهو ناو رحله | In the place of the ḥāl a sentence may come, as in “Zayd came, meaning to travel”
+@alfiyya وذات بدء بمضارع ثبت … حوت ضميرا ومن الواو خلت | One that begins with an affirmative present verb has a pronoun and is free of the wāw
+@alfiyya وجملة الحال سوى ما قدما … بواو أو بمضمر أو بهما | The ḥāl sentence, other than those mentioned, comes with a wāw, a pronoun, or both
+# Tie | Ayah
+- wāw only | {لَئِنْ أَكَلَهُ ٱلذِّئْبُ وَنَحْنُ عُصْبَةٌ} (12:14)
+- pronoun only | {ٱهْبِطُوا۟ بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ} (2:36)
+- both | {خَرَجُوا۟ مِن دِيَٰرِهِمْ وَهُمْ أُلُوفٌ} (2:243)
+- present verb, no wāw | {وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ} (12:16)
+> Compare {وَلَا تَمْنُن تَسْتَكْثِرُ} (74:6): {تَسْتَكْثِرُ} is in rafʿ, with no wāw: “do not give, **seeking** more”. Had it been an answer it would be in jazm.
+* واو الحال | the wāw of state
+* حوت | contained
+* خلت | was free of
+* ناو | intending
+? Why is there no wāw before {يَبْكُونَ} in 12:16? | It begins with an affirmative present verb | It has no pronoun that returns to the brothers | It is a new sentence and not a state | It is separated from its verb by a noun | The rule of the second line.
+? What ties the ḥāl in {وَنَحْنُ عُصْبَةٌ}? | The wāw | The pronoun | The rhyme | The verb | No pronoun returns to {ٱلذِّئْب} or “him”.
+? What is {تَسْتَكْثِرُ} in 74:6? | A sentence in the place of a state | The answer to a prohibition | A second and separate prohibition | An object of {تَمْنُن} | It is in rafʿ.
+! mood 6
+! part و/CIRC;و/CONJ 6
+
+= Tamyīz | Read what it explains.
+@alfiyya اسم بمعنى من مبين نكره … ينصب تمييزا بما قد فسره | A noun with the sense of “of”, making clear, indefinite, is put in naṣb as tamyīz by what it has explained
+@alfiyya كشبر أرضا وقفيز برا … ومنوين عسلا وتمرا | like “a span of land”, “a measure of wheat”, and “two pounds of honey and dates”
+@alfiyya والفاعل المعنى انصبن بأفعلا … مفضلا كأنت أعلى منزلا | What is a doer in meaning, put in naṣb after a comparative, as in “You are higher in rank”
+> **“With the sense of {مِنْ}”** separates it from the ḥāl, which has the sense of {فِى}: “**in** the state of”. One preposition each: a fine way to remember.
+> {فَلَن يُقْبَلَ مِنْ أَحَدِهِم مِّلْءُ ٱلْأَرْضِ ذَهَبًا} (3:91): “the fill of the earth **of gold**”. Ibn Mālik uses this ayah as his example in a later line.
+> {أَنتَ أَعْلَىٰ مَنزِلًا} = “your rank is higher”: {مَنزِل} is a doer in meaning, so naṣb. But {زَيْدٌ أَفْضَلُ رَجُلٍ}, “Zayd is the best man”: not a doer, so jarr.
+* شبر | a span (thumb to little finger)
+* قفيز | a dry measure for grain
+* مبين | making clear
+* فسره | explained it
+? Which preposition is hidden in tamyīz? | {مِنْ} | {فِى} | {عَلَىٰ} | {عَن} | In ḥāl it is {فِى}.
+? When is the noun after a comparative in naṣb? | When it is a doer in meaning | When it is a plural in form | When it is a definite noun | When it is a person’s name | {أَعْلَىٰ مَنزِلًا}.
+? What is {ذَهَبًا} in 3:91? | A tamyīz of “the fill of the earth” | A state of the one who offers it | An object of “will be accepted” | A substitute for “the earth” | “Of gold”.
+! kase ACC;GEN 8
+
+= Prepositions 1: a list to sing | Read the twenty in two lines, and {مِن}.
+@alfiyya هاك حروف الجر وهي من إلى … حتى خلا حاشا عدا في عن على | Here are the particles of jarr: from, to, until, except (three), in, about, on
+@alfiyya مذ منذ رب اللام كي واو وتا … والكاف والبا ولعل ومتى | since (two), many a, for, “kay”, wāw, tāʾ, like, by, “laʿalla” and “matā”
+@alfiyya بعض وبين وابتدئ في الأمكنه … بمن وقد تأتي لبدء الأزمنه | Show a part, make clear, and begin with “min” in places; it may come for the beginning of times
+@alfiyya وزيد في نفي وشبهه فجر … نكرة كما لباغ من مفر | It is added in a denial and its like, and puts an indefinite in jarr, as in “for a transgressor there is no escape”
+# {مِن} for | Ayah
+- a part | {لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ} (3:92)
+- making clear | {فَٱجْتَنِبُوا۟ ٱلرِّجْسَ مِنَ ٱلْأَوْثَٰنِ} (22:30)
+- a starting place | {مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ} (17:1)
+- a starting time | {مِنْ أَوَّلِ يَوْمٍ} (9:108)
+- extra | {هَلْ مِنْ خَٰلِقٍ غَيْرُ ٱللَّهِ} (35:3)
+> 22:30 shows why this matters. “Avoid the filth **which is** idols”, not “**some** of the idols”.
+* هاك | here you are, take
+* التبعيض | showing a part
+* بيان الجنس | making clear what kind
+* ابتداء الغاية | the starting point
+? What does {مِن} do in {ٱلرِّجْسَ مِنَ ٱلْأَوْثَٰنِ}? | It says what the filth is | It says that only some are meant | It says where the filth began | It compares filth with idols | {بَيَان ٱلْجِنْس}.
+? What are the two conditions for extra {مِن} in this line? | A denial or its like, and an indefinite noun | A question, and a noun with the article {ٱلـ} | A command, and a noun of place or of time | A verb in the past, and a name of a person | {نَكِرَة}.
+? Which use of {مِن} is in 9:108? | The beginning of a time | The beginning of a place | A part of the whole | Extra, for emphasis | {مِنْ أَوَّلِ يَوْمٍ}.
+! why prep 6
+! part ما/NEG;إِن/NEG 4
+
+= Prepositions 2: meanings that overlap | Read lām, bāʾ, ʿalā and ʿan.
+@alfiyya للانتها حتى ولام وإلى … ومن وباء يفهمان بدلا | For an end: “ḥattā”, lām and “ilā”; and “min” and bāʾ convey “instead of”
+@alfiyya واللام للملك وشبهه وفي … تعدية أيضا وتعليل قفي | Lām is for owning and its like, and it is also followed in carrying a verb over, and for a reason
+@alfiyya بالبا استعن وعد عوض ألصق … ومثل مع ومن وعن بها انطق | With bāʾ show a tool, carry over, exchange, attach; and use it like “with”, “from” and “about”
+@alfiyya على للاستعلا ومعنى في وعن … بعن تجاوزا عنى من قد فطن | “ʿAlā” is for being above, and for “in” and “about”; by “ʿan” the clever means passing beyond
+> “Instead of”: {أَرَضِيتُم بِٱلْحَيَوٰةِ ٱلدُّنْيَا مِنَ ٱلْءَاخِرَةِ} (9:38). “Like {مِن}”: {عَيْنًا يَشْرَبُ بِهَا عِبَادُ ٱللَّهِ} (76:6). “Like {عَن}”: {فَسْـَٔلْ بِهِۦ خَبِيرًا} (25:59).
+> **Two schools.** Kufans, and Ibn Mālik here, let one preposition stand for another. Basrans keep each to its core sense, and say the **verb** carries a second meaning ({تَضْمِين}). For {يَشْرَبُ بِهَا}: “from it”, or “drink, **quenched** by it”. Commentators like the second for its richness.
+* الاستعلاء | being above
+* الاستعانة | using as a tool
+* الإلصاق | attaching, touching
+* المجاوزة | passing beyond
+? How do the two schools explain {يَشْرَبُ بِهَا}? | One preposition for another, or a richer verb | A mistake of a scribe, or a rare dialect | A dropped object, or an extra pronoun | A poetic licence, or a foreign usage | {تَضْمِين}.
+? What does {مِن} convey in 9:38? | Instead of | Out of | Since | Because of | {بَدَل}.
+? What is the core sense of {عَن}? | Passing beyond | Being above | Touching | Owning | {ٱلْمُجَاوَزَة}.
+! why prep 8
+! zarf 3
+
+= Iḍāfah 1: what it does | Read its effects.
+@alfiyya نونا تلي الإعراب أو تنوينا … مما تضيف احذف كطور سينا | A nūn that follows the iʿrāb, or a tanwīn, drop from what you put in iḍāfah, as in “Mount Sinai”
+@alfiyya والثاني اجرر وانو من أو في إذا … لم يصلح الا ذاك واللام خذا | Put the second in jarr, and intend “of” or “in” when nothing else fits, and take the lām
+@alfiyya لما سوى ذينك واخصص أولا … أو أعطه التعريف بالذي تلا | for what is other than those two; and make the first special, or give it definiteness by what follows
+@alfiyya ولا يضاف اسم لما به اتحد … معنى وأول موهما إذا ورد | A noun is not put in iḍāfah to one that is the same in meaning; explain what seems so when it comes
+> **{وَأَوِّلْ مُوهِمًا}**: “explain what gives that impression”. {وَلَدَارُ ٱلْءَاخِرَةِ} (12:109): is the abode not itself the Hereafter? The Basrans supply: “the abode **of the life** of the Hereafter”. The Kufans see no problem: two words, two wordings.
+> With an indefinite second part, the first becomes only **special**: “a man’s boy”, not a woman’s. With a definite one it becomes definite.
+* التخصيص | making special, narrowing
+* التعريف | making definite
+* موهم | giving a false impression
+* أول | explain by another sense
+? What do Basrans supply in {وَلَدَارُ ٱلْءَاخِرَةِ}? | “the life” before “the Hereafter” | “the door” before “the abode” | “the people” before “the abode” | “the day” after “the Hereafter” | A noun is not in iḍāfah to itself.
+? What does iḍāfah to an indefinite noun give? | Specialness only | Full definiteness | A change of gender | Nothing at all | {تَخْصِيص}.
+? What must a noun lose to become the first part? | Tanwīn, or the nūn of dual and plural | Its first vowel, and its article {ٱلـ} | The tāʾ of the feminine at its end | Its place at the start of a sentence | {ٱحْذِفْ}.
+! idafa 10
+
+= Iḍāfah 2: words that live in it | Read adverbs in iḍāfah to sentences.
+@alfiyya وبعض الأسماء يضاف أبدا … وبعض ذا قد يأت لفظا مفردا | Some nouns are always in iḍāfah, and some of these may come single in wording
+@alfiyya وألزموا إضافة إلى الجمل … حيث وإذ وإن ينون يحتمل | They made iḍāfah to sentences a must for “ḥaythu” and “idh”; and if it has tanwīn, there is room for
+@alfiyya وألزموا إذا إضافة إلى … جمل الافعال كهن إذا اعتلى | And they made “idhā” go always with verbal sentences, as in “Be gentle when he is proud”
+> {إِذْ} looks back, {إِذَا} looks ahead. {إِذْ} takes any sentence: {إِذْ أَنتُمْ قَلِيلٌ} (8:26), {إِذْ كُنتُمْ قَلِيلًا} (7:86). {إِذَا} takes only verbal ones. So {إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ} has a hidden verb, for the Basrans.
+> **“If it has tanwīn”:** {يَوْمَئِذٍ}, {حِينَئِذٍ}. The tanwīn replaces the whole dropped sentence.
+> Always in iḍāfah, though it may look single: {كُلّ}, {بَعْض}: {وَكُلٌّ فِى فَلَكٍ يَسْبَحُونَ}, “each **[of them]**”.
+* تنوين العوض | tanwīn that replaces what was dropped
+* مفردا لفظا | single in wording only
+* حيث | where
+* ألزموا | they made it a must
+? What does the tanwīn of {يَوْمَئِذٍ} replace? | A whole sentence | A single letter | The article {ٱلـ} | A preposition | {تَنوِين ٱلْعِوَض}.
+? Why do Basrans supply a verb in {إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ}? | {إِذَا} goes only with verbal sentences | {ٱلسَّمَآء} can never be a subject | {ٱنشَقَّتْ} has no doer of its own | {إِذَا} always puts nouns in naṣb | The third line.
+? How do {إِذْ} and {إِذَا} differ in time? | {إِذْ} looks back, {إِذَا} ahead | {إِذْ} looks ahead, {إِذَا} back | Both of them look back | Both of them look ahead | As a rule.
+! zarf 8
+! idafa 4
+
+= Iḍāfah 3: dropped parts, and “my” | Finish the chapter.
+@alfiyya واضمم بناء غيرا ان عدمت ما … له أضيف ناويا ما عدما | Fix “ghayr” on ḍammah if you lack what it is in iḍāfah to, while intending what is lacking
+@alfiyya وما يلي المضاف يأتي خلفا … عنه في الاعراب إذا ما حذفا | What follows the first part comes in its place, in iʿrāb, when it is dropped
+@alfiyya آخر ما أضيف لليا اكسر إذا … لم يك معتلا كرام وقذى | Give kasrah to the end of what is in iḍāfah to “my”, when it is not weak like “throwing” and “speck”
+> **“Comes in its place, in iʿrāb”**: {وَسْـَٔلِ ٱلْقَرْيَةَ}: {أَهْل} is dropped, and {ٱلْقَرْيَة} takes its naṣb. {وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ}: {حُبّ} is dropped. {وَجَآءَ رَبُّكَ} (89:22): some commentators apply this rule here: “the command of your Lord”. Others say: there is no clue that anything was dropped, so the words stay as they are. A grammar rule, and behind it a question of creed.
+> {هَٰذَا غُلَٰمِى}, {عَصَاىَ}, {يَٰبُنَىَّ}: three shapes of “my”.
+* خلفا | as a successor, in its place
+* ناويا | intending
+* قذى | a speck in the eye
+* المضاف المحذوف | a dropped first part of an iḍāfah
+? What does the second line explain about {وَسْـَٔلِ ٱلْقَرْيَةَ}? | Why “the town” has naṣb | Why “ask” has no hamzah | Why “the town” is feminine | Why “ask” is a command | It took the place of {أَهْل}.
+? Why do scholars differ on applying this to {وَجَآءَ رَبُّكَ}? | They differ on whether there is a clue to a dropped word | They differ on whether the verb is in the past or present | They differ on whether the ayah is in Meccan or Medinan speech | They differ on whether “your Lord” is a doer or an object | Grammar allows it; is it meant?
+? What is {قَبْلُ} an example of in the first line’s rule? | Fixed on ḍammah, with something intended | Inflected in full, with nothing intended | In iḍāfah to a sentence after it | A noun that is always a subject | {غَيْرُ}, {بَعْدُ} and their sisters.
+! why idafa;prep 6
+! pron noun 5

@@ -1,0 +1,337 @@
+= Subject and predicate | Read when an indefinite noun may be a subject.
+@qatr ويقع المبتدأ نكرة إن عم أو خص، نحو "ما رجل في الدار" و {إله مع الله} | The subject may be indefinite if it is general or made special, as in “no man is in the house” and “Is there a god with Allah?”
+@qatr ولعبد مؤمن خير من مشرك | and “a believing slave is better than an idolater”
+> The normal subject is definite: you talk about what is known. Ibn Hishām reduces the many exceptions to **two words**: {عَمَّ} (it covers all) or {خَصَّ} (it was narrowed). “No man” covers all. “A **believing** slave” is narrowed by an adjective.
+> Longer books list over thirty cases. All of them go back to these two.
+* عم | is general, covers all
+* خص | is made special, narrowed
+* المبتدأ النكرة | an indefinite subject
+* الوصف | description by an adjective
+? Which two things allow an indefinite subject? | Being general, or being made special | Being short, or being very common | Being a name, or being a pronoun | Being in rafʿ, or being in naṣb | {إِنْ عَمَّ أَوْ خَصَّ}.
+? Why is {وَلَعَبْدٌ مُّؤْمِنٌ} allowed as a subject? | The adjective narrows it | The lām makes it definite | It is a proper name | It is really an object | 2:221.
+? What allowed {وُجُوهٌ يَوْمَئِذٍ خَٰشِعَةٌ} in Sūrat al-Ghāshiyah? | Listing kinds, a sort of narrowing | The rhyme at the end of the ayah | The word is a diptote in the plural | It is really an adverb of time | Sorting.
+! kase NOM 6
+! why adj;prep 4
+
+= The predicate as a sentence | Read the four ties.
+@qatr والخبر جملة لها رابط ك "زيد أبوه قائم" و {ولباس التقوى ذلك خير} و {الحاقة ما الحاقة} و "زيد نعم الرجل" | The predicate may be a sentence with a tie, as in “Zayd, his father is standing”, “and the clothing of mindfulness, that is better”, “The Inevitable: what is the Inevitable?”, and “Zayd, how good is the man”
+@qatr إلا في نحو: {قل هو الله أحد} | except in the likes of “Say: He is Allah, One”
+# Tie ({رَابِط}) | Example
+- a pronoun | {زَيْدٌ أَبُوهُ قَآئِمٌ}
+- a demonstrative | {وَلِبَاسُ ٱلتَّقْوَىٰ ذَٰلِكَ خَيْرٌ}
+- the subject repeated | {ٱلْحَآقَّةُ مَا ٱلْحَآقَّةُ}
+- a general word that includes it | {زَيْدٌ نِعْمَ ٱلرَّجُلُ}
+> Why does {هُوَ ٱللَّهُ أَحَدٌ} need no tie? Because the sentence “Allah is One” **is** the subject itself. “The matter” and “Allah is One” are one and the same thing.
+* الرابط | the tie between subject and a sentence-predicate
+* الجملة | the sentence
+* ضمير الشأن | the pronoun of the matter
+* الإشارة | pointing, a demonstrative
+? What is the tie in {ٱلْحَآقَّةُ مَا ٱلْحَآقَّةُ}? | The subject repeated | A pronoun | A demonstrative | A general word | 69:1–2.
+? Why has {قُلْ هُوَ ٱللَّهُ أَحَدٌ} no tie? | The sentence is the same as its subject | The tie was dropped to make it lighter | The subject is not really a pronoun there | The sentence is not a predicate at all | {ضَمِير ٱلشَّأْن}.
+? What is the tie in {وَلِبَاسُ ٱلتَّقْوَىٰ ذَٰلِكَ خَيْرٌ}? | {ذَٰلِكَ} | {خَيْرٌ} | {ٱلتَّقْوَىٰ} | a hidden {هُوَ} | 7:26.
+! pron noun 5
+! kase NOM;GEN 5
+
+= Where phrases hang | Read about {مُتَعَلَّق} and order.
+@qatr وتعلقهما ب"مستقر" أو "استقر" محذوفتين | and the two are attached to “settled” or “has settled”, both dropped
+@qatr ولا يخبر بالزمان عن الذات، والليلة والهلال متأول | Time is not used as predicate of a thing itself; “Tonight is the new moon” is reinterpreted
+@qatr وقد يتعدد الخبر، نحو "وهو الغفور الودود". وقد يتقدم، نحو "في الدار زيد" و "أين زيد" | The predicate may be more than one, as in “He is the Forgiving, the Loving”, and it may come first, as in “In the house is Zayd” and “Where is Zayd?”
+> **{مُتَعَلَّق}, the attachment.** An adverb or preposition phrase must hang on something with the sense of a verb. In {ٱلْحَمْدُ لِلَّهِ} nothing is visible, so we supply “**is settled**, belongs”. In Stage 7 you will do this for every phrase.
+> “Zayd is Friday” makes no sense, so time cannot be a predicate of a person. “Tonight is the new moon” means “tonight is **the rising of** the new moon”: an event.
+* المتعلق | what a phrase hangs on
+* استقر | “has settled”, the verb usually supplied
+* متأول | reinterpreted to fit the rule
+* تعدد الخبر | having more than one predicate
+? What do grammarians supply for {ٱلْحَمْدُ لِلَّهِ}? | “settled” or “has settled” | “he said” or “they said” | “great” or “greater” | “always” or “never” | {مُسْتَقِرّ أَوِ ٱسْتَقَرَّ}.
+? How is “tonight is the new moon” explained? | “tonight is the rising of the new moon” | “tonight is as bright as the new moon” | “the new moon owns this very night” | “the new moon is a kind of night” | An event may have a time.
+? What must a prepositional phrase hang on? | Something with the sense of a verb | The first noun in the sentence | Another prepositional phrase | A noun that is indefinite | {ٱلتَّعَلُّق}.
+! why prep 6
+! zarf 5
+
+= What is dropped | Read when subject or predicate disappears.
+@qatr وقد يحذف كل من المبتدإ والخبر نحو {سلام قوم منكرون} أي عليكم أنتم | Both subject and predicate may be dropped, as in “Peace, a people unknown”, that is: “upon you” and “you are”
+@qatr ويجب حذف الخبر قبل جوابي لولا والقسم الصريح | The predicate must be dropped before the answers of “if not for” and of an explicit oath
+@qatr نحو {لولا أنتم لكنا مؤمنين} و "لعمرك لأفعلن" | as in “If not for you, we would have been believers” and “By your life, I will surely do it”
+> 51:25 holds both at once. {سَلَٰمٌ} is a subject whose predicate is dropped: “peace **be upon you**”. {قَوْمٌ مُّنكَرُونَ} is a predicate whose subject is dropped: “**you are** a people unknown”.
+> {لَوْلَآ أَنتُمْ}: “if not for you **[being there]**”. The predicate is always “existing”, so it is never said. {لَعَمْرُكَ} (15:72): “your life **[is my oath]**”.
+* الحذف الجائز | dropping that is allowed
+* الحذف الواجب | dropping that is required
+* القسم الصريح | an explicit oath
+* قرينة | a clue that shows what is meant
+? In {سَلَٰمٌ قَوْمٌ مُّنكَرُونَ}, what is dropped with {قَوْمٌ}? | The subject, “you are” | The predicate, “upon you” | The verb, “he said” | The object, “food” | 51:25.
+? Why is the predicate after {لَوْلَا} always dropped? | It is always “exists”, so it is known | It is always too long to be said | It is always a word in naṣb | It is always the same as the subject | Known without saying.
+? What must be present for anything to be dropped? | A clue to what is meant | A rhyme that requires it | A word with the same root | A verb in the past tense | {قَرِينَة}.
+! part لَوْلا/COND;لَوْلا/EXH 6
+! kase NOM 4
+ex 51:24-27
+
+= Kāna and its sisters | Read the conditions and the complete {كَانَ}.
+@qatr فيرفعن المبتدأ اسما لهن وينصبن الخبر خبرا لهن نحو {وكان ربك قديرا} | They put the subject in rafʿ as their noun, and the predicate in naṣb as their predicate, as in “and your Lord is ever able”
+@qatr أي الاستغناء عن الخبر نحو {وإن كان ذو عسرة فنظرة إلى ميسرة} | that is, doing without a predicate, as in “and if there is one in difficulty, then a delay until ease”
+@qatr وحذف نون مضارعها المجزوم وصلا إن لم يلقها ساكن ولا ضمير نصب متصل | and dropping the nūn of its present in jazm, when reading on, if no silent letter meets it, nor an attached pronoun of naṣb
+> {كَانَ} alone has four special rights: it may be extra ({مَا كَانَ أَحْسَنَ زَيْدًا}), may be dropped with its noun ({وَلَوْ خَاتَمًا مِنْ حَدِيدٍ}, “even **if it be** a ring of iron”), may be dropped alone, and may lose its nūn ({لَمْ أَكُ بَغِيًّا}).
+> The nūn stays in {لَمْ يَكُنِ ٱلَّذِينَ} (98:1), since a silent letter follows. That is the condition, seen in one ayah.
+* التمام | being complete: needing no predicate
+* النقصان | being incomplete: needing a predicate
+* الزيادة | being extra
+* توسط الخبر | the predicate coming in the middle
+? Why does the nūn stay in {لَمْ يَكُنِ ٱلَّذِينَ}? | A silent letter follows it | The verb is not in jazm | The noun after it is plural | It is at the end of the ayah | 98:1.
+? What is {كَانَ} called when it needs no predicate? | {تَآمَّة} | {نَاقِصَة} | {زَآئِدَة} | {مَحْذُوفَة} | Complete.
+? What is supplied in {وَلَوْ خَاتَمًا مِنْ حَدِيدٍ}? | “if what you seek be” | “if you had only given” | “if he brought to her” | “if there were with you” | {كَانَ} and its noun are dropped.
+! kase NOM;ACC 6
+! mood 4
+
+= {مَا}, {لَا} and {لَاتَ} that act like {لَيْسَ} | Read three small negatives.
+@qatr وما النافية عند الحجازيين كليس إن تقدم الاسم، ولم يسبق ب"إن" ولا بمعمول الخبر إلا ظرفا أو جارا ومجرورا، ولا اقترن الخبر بإلا | “Mā” of denial, with the people of Hijaz, is like “laysa”, if the noun comes first, is not preceded by “in”, nor by something the predicate governs unless it is an adverb or preposition phrase, and the predicate is not joined to “illā”
+@qatr نحو {ما هذا بشرا} | as in “this is not a human being”
+@qatr والغالب حذف المرفوع نحو "ولات حين مناص" | and mostly the one in rafʿ is dropped, as in “and it was no time for escape”
+> The Quran follows Hijaz in 12:31, {مَا هَٰذَا بَشَرًا}, and in 58:2, {مَّا هُنَّ أُمَّهَٰتِهِمْ}. Tamīm leaves both in rafʿ.
+> With {إِلَّا} it stops working: {وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ} (3:144), in rafʿ. The denial is broken by {إِلَّا}, and {مَا} worked only because it denied.
+> {لَاتَ} works on words for time only, and never shows both its parts: {وَّلَاتَ حِينَ مَنَاصٍ} (38:3) = “[**the time**] is not a time of escape”.
+* ما الحجازية | the {مَا} that works like {لَيْسَ}
+* لات | “it is no time for”
+* اقترن بإلا | was joined to {إِلَّا}
+* بطل عملها | its effect was cancelled
+? Why is {رَسُولٌ} in rafʿ in {وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ}? | {إِلَّا} has broken the denial | {مَا} here is a relative noun | The name comes before it | It is the noun of {كَانَ} | 3:144.
+? On what words does {لَاتَ} work? | Words for time | Words for place | Names of people | Verbs in the past | {حِين}.
+? Whose dialect does {مَا هَٰذَا بَشَرًا} follow? | Hijaz | Tamīm | Ṭayyiʾ | Ḥimyar | 12:31.
+! part ما/NEG;ما/PREV;ما/REL 7
+! kase ACC 4
+
+= Inna: when is it {إِنَّ}, when {أَنَّ}? | Read the places of kasrah and of the lām.
+@qatr وتكسر إن في الابتداء نحو {إنا أنزلناه في ليلة القدر} | “Inna” has kasrah at the beginning, as in “Indeed We sent it down on the Night of Decree”
+@qatr والقول نحو {قال إني عبد الله} | and after saying, as in “He said: I am the servant of Allah”
+@qatr وقبل اللام نحو {والله يعلم إنك لرسوله} | and before the lām, as in “and Allah knows that you are indeed His messenger”
+> The one principle: **if a noun could stand there, {أَنَّ}. If a sentence must stand there, {إِنَّ}.** After “he knows” one expects {أَنَّ}. But the lām of {لَرَسُولُهُ} blocks “knows” from governing (63:1), so a new sentence begins.
+> The lām may sit on the predicate ({لَرَسُولُهُ}), on a delayed noun ({إِنَّ فِى ذَٰلِكَ لَعِبْرَةً}), or on the pronoun of separation ({إِنَّ هَٰذَا لَهُوَ ٱلْقَصَصُ ٱلْحَقُّ}). It was at the front once, and “slid” back, so that two emphases do not meet. Hence its nickname, {ٱللَّام ٱلْمُزَحْلَقَة}.
+* كسر إن | kasrah on the hamzah of inna
+* لام الابتداء | the lām of beginning, for emphasis
+* اللام المزحلقة | the “slid” lām, moved to the predicate
+* التخفيف | lightening a doubled letter
+? What is the principle behind {إِنَّ} and {أَنَّ}? | Whether a sentence or a noun must stand there | Whether the verb before it is past or present | Whether the noun after it is known or not | Whether the speaker is certain or in doubt | One question decides all.
+? Why is it {إِنَّكَ} after {يَعْلَمُ} in 63:1? | The lām stops “knows” from governing | “Knows” never governs a clause | The speaker is not the Prophet | The predicate is in the plural | {لَرَسُولُهُ}.
+? Why did the lām move away from the front? | So that two emphases do not meet | So that the rhyme can be kept | So that the noun is in rafʿ | So that the sentence is a question | {ٱلْمُزَحْلَقَة}.
+! sister 8
+! why inna 4
+
+= {لَا} that denies the whole kind | Read {لَا حَوْلَ وَلَا قُوَّةَ}.
+@qatr ومثل إن لا النافية للجنس. لكن عملها خاص بالمنكرات المتصلة بها | Like “inna” is the “lā” that denies the kind. But its effect is limited to indefinite nouns next to it
+@qatr وإن كان اسمها غير مضاف ولا شبهه بني على الفتح في نحو "لا رجل" و "لا رجال" | If its noun is not in iḍāfah nor like it, it is fixed on fatḥah in the likes of “no man” and “no men”
+@qatr ولك في نحو "لا حول ولا قوة" فتح الأول، وفي الثاني الفتح والنصب والرفع | In the likes of “no might and no power” you may give fatḥah to the first, and in the second fatḥah, naṣb or rafʿ
+> With rafʿ on the first there are two more ways, which makes **five** in all for {لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّهِ}. This is the sentence on which every student is tested.
+> The Quran shows two of them. In 2:254 the canonical readers differ: {لَّا بَيْعٌ فِيهِ وَلَا خُلَّةٌ وَلَا شَفَٰعَةٌ} in rafʿ (Ḥafṣ and most), and {لَا بَيْعَ … وَلَا خُلَّةَ وَلَا شَفَٰعَةَ} with fatḥah (Ibn Kathīr and Abū ʿAmr).
+* لا النافية للجنس | the {لَا} that denies a whole kind
+* الشبيه بالمضاف | what resembles an iḍāfah
+* بني على الفتح | was fixed on fatḥah
+* المنكرات | indefinite nouns
+? When is the noun of this {لَا} fixed on fatḥah? | When it is not in iḍāfah, nor like it | When it is definite and a singular noun | When it is far away from the word {لَا} | When it is repeated for the second time | {لَا رَجُلَ}.
+? How do the readings of 2:254 differ? | Some deny with rafʿ, some with fatḥah | Some have {لَا}, some have {لَمْ} there | Some have two nouns, some have three | Some read a verb, some read a noun | Two of the five ways.
+? On which nouns does it work? | Indefinite ones right after it | Definite ones right after it | Any noun in the sentence | Only names of persons | {ٱلْمُنَكَّرَات ٱلْمُتَّصِلَة}.
+! part لا/NEG|FAM:إِنّ;لا/NEG;لا/PRO 8
+
+= Verbs of the heart | Read ẓanna, and when it lets go.
+@qatr الثالث: ظن ورأى وحسب ودرى وخال وزعم ووجد وعلم القلبيات | The third: supposed, saw, reckoned, knew, imagined, claimed, found, and knew: those of the heart
+@qatr ويلغين برجحان إن تأخرن | They are cancelled, by preference, if they come last
+@qatr وإن وليهن ما أو لا أو إن النافيات، أو لام الابتداء أو القسم أو الاستفهام بطل عملهن في اللفظ وجوبا، وسمي ذلك تعليقا | If they are followed by “mā”, “lā” or “in” of denial, or the lām of beginning or of an oath, or a question, their effect in wording must stop, and that is called suspension
+@qatr نحو {لنعلم أي الحزبين أحصى} | as in “that We may know which of the two parties counted better”
+# | {إِلْغَآء}, cancelling | {تَعْلِيق}, suspending
+- Cause | the verb is last or in the middle | something that must stand first follows it
+- Effect gone | in wording and in place | in wording only
+- Is it required? | no, a choice | yes
+> In 18:12 {أَىُّ} is in rafʿ after “know”, because a question word must come first in its clause. Yet the whole clause sits in the place of naṣb, as the two objects.
+* القلبيات | verbs of the heart: thinking, knowing
+* الإلغاء | cancelling the effect in wording and place
+* التعليق | suspending the effect in wording only
+* الصدارة | the right to stand first in a clause
+? What is the difference between {إِلْغَآء} and {تَعْلِيق}? | The second leaves the effect on the place | The second is only used in poetry | The first is always a requirement | The first is caused by a question | In wording only.
+? Why is {أَىُّ} in rafʿ in 18:12? | A question word must stand first | It is the doer of “know” | It is a relative noun fixed on ḍammah | It is preceded by a denial | {تَعْلِيق}.
+? What kind of “seeing” takes two objects? | Seeing with the heart: judging | Seeing with the eye: looking | Seeing in the dark: guessing | Seeing for the first time | {رَأَيْتُ ٱللَّهَ أَكْبَرَ كُلِّ شَىْءٍ}.
+! kase ACC;NOM 5
+! part ما/INTG;ما/NEG 5
+
+= The doer: rules and exceptions | Read agreement of the verb with its doer.
+@qatr ولا يتأخر عامله عنه ولا تلحقه علامة تثنية ولا جمع | Its governor does not come after it, and no sign of dual or plural is attached to it
+@qatr وتلحقه علامة تأنيث إن كان مؤنثا ك "قامت هند" و "طلعت الشمس" | A sign of the feminine is attached to it if the doer is feminine, as in “Hind stood” and “the sun rose”
+@qatr ويجوز الوجهان في مجازي التأنيث الظاهر نحو {قد جاءتكم موعظة من ربكم} | Both ways are allowed when an apparent noun is only grammatically feminine, as in “an exhortation has come to you from your Lord”
+> **Both in the Quran:** {قَدْ جَآءَتْكُم مَّوْعِظَةٌ} (10:57) and {فَمَن جَآءَهُۥ مَوْعِظَةٌ} (2:275). The same noun, once with tāʾ, once without.
+> “No plural sign on the verb”: rare speech breaks this: {يَتَعَاقَبُونَ فِيكُمْ مَلَآئِكَةٌ}. It is nicknamed the dialect of {أَكَلُونِى ٱلْبَرَاغِيثُ}, “they ate me, the fleas”. Some explain {وَأَسَرُّوا۟ ٱلنَّجْوَى ٱلَّذِينَ ظَلَمُوا۟} (21:3) by it. Most take {ٱلَّذِينَ} there as a substitute.
+* حقيقي التأنيث | truly feminine: a female
+* مجازي التأنيث | feminine in grammar only
+* الوجهان | both ways
+* شذ | was irregular, rare
+? Why do both {جَآءَتْكُم مَّوْعِظَةٌ} and {جَآءَهُۥ مَوْعِظَةٌ} occur? | The noun is feminine only in grammar | The noun has two different genders in law | The second one was said by a woman | The first one comes later in time | 10:57 and 2:275.
+? How do most explain {ٱلَّذِينَ} in {وَأَسَرُّوا۟ ٱلنَّجْوَى ٱلَّذِينَ ظَلَمُوا۟}? | As a substitute for the wāw | As a second object of the verb | As the subject of a new sentence only | As a state of the secret talk | 21:3.
+? Must the doer come after its verb, by this text? | Yes, its governor does not follow it | No, it may come before the verb | Only when the doer is a pronoun | Only when the verb is in the past | The Basran view.
+! gender 6
+! perf 3FS;3MS;3MP 6
+
+= Order of doer and object | Read when order is free and when it is forced.
+@qatr والأصل أن يلي عامله. وقد يتأخر جوازا نحو {ولقد جاء آل فرعون النذر} | The norm is that it follows its governor directly. It may be delayed by choice, as in “and warnings came to the people of Pharaoh”
+@qatr ووجوبا نحو {وإذ ابتلى إبراهيم ربه} | and by necessity, as in “and when his Lord tested Abraham”
+@qatr وقد يجب تأخير المفعول ك "ضربت زيدا" و "ما أحسن زيدا" و "ضرب موسى عيسى"، بخلاف "أرضعت الصغرى الكبرى" | The object must sometimes be delayed, as in “I hit Zayd”, “how good Zayd is”, and “Mūsā hit ʿĪsā”, unlike “the younger one was nursed by the older one”
+> {ضَرَبَ مُوسَىٰ عِيسَىٰ}: no ending can be heard. So order alone tells you who hit whom, and it must be kept. In {أَرْضَعَتِ ٱلصُّغْرَى ٱلْكُبْرَىٰ}, sense tells you, so order is free.
+> The object may even come before the verb: by choice in {فَرِيقًا هَدَىٰ} (7:30), by necessity in {أَيًّا مَّا تَدْعُوا۟} (17:110), since a condition word must stand first.
+* الأصل | the norm, the original order
+* جوازا | by choice
+* وجوبا | by necessity
+* اللبس | confusion of meaning
+? Why must the doer come first in {ضَرَبَ مُوسَىٰ عِيسَىٰ}? | No ending shows who is the doer | Moses is the older of the two | The verb is in the past tense | Both are names of prophets | To avoid {ٱللَّبْس}.
+? Why may the order change in “the older nursed the younger”? | The sense makes it clear | The verb is a feminine one | Both of the nouns are short | The sentence is a proverb | Sense is a clue.
+? Why does {أَيًّا} come before its verb in 17:110? | A condition word must stand first | The verb is in the jazm state | It is the doer of the sentence | The rhyme of the surah needs it | {ٱلصَّدَارَة}.
+! kase NOM;ACC 8
+
+= The deputy doer, and two verbs for one noun | Read {نَآئِب ٱلْفَاعِل} and {ٱلتَّنَازُع}.
+@qatr يحذف الفاعل فينوب عنه في أحكامه كلها مفعول به | The doer is dropped, and an object takes its place in all its rules
+@qatr فإن لم يوجد فما اختص وتصرف من ظرف، أو مجرور، أو مصدر | If there is none, then what is specific and usable of an adverb, a preposition phrase or a verbal noun
+@qatr إعمال الأول واختاره الكوفيون فيضمر في الثاني كل ما يحتاجه، أو الثاني واختاره البصريون | making the first govern, which the Kufans preferred, so that the second takes every pronoun it needs, or the second, which the Basrans preferred
+> Deputies other than an object: {فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ وَٰحِدَةٌ} (69:13), a verbal noun. {سُقِطَ فِىٓ أَيْدِيهِمْ} (7:149), a phrase.
+> **{ٱلتَّنَازُع}, competition:** two verbs, one noun: {ءَاتُونِىٓ أُفْرِغْ عَلَيْهِ قِطْرًا} (18:96). “Bring me … let me pour **copper**.” Which verb governs {قِطْرًا}? The second, say Basrans, as it is nearer. Were it the first, we would expect {أُفْرِغْهُ}. The ayah supports them.
+* ينوب عنه | takes its place
+* التنازع | two governors competing for one noun
+* الإعمال | letting a word govern
+* اختص | is made specific
+? What is the deputy doer in {نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ}? | The verbal noun {نَفْخَةٌ} | The phrase {فِى ٱلصُّورِ} | A hidden pronoun “he” | The angel who blows it | 69:13.
+? In {ٱلتَّنَازُع}, which verb do Basrans prefer to govern? | The nearer, second one | The earlier, first one | Whichever is the longer | Neither of the two verbs | For nearness.
+? How does 18:96 support the Basrans? | The second verb has no pronoun for the noun | The first verb is a command in the plural | The noun is indefinite and in the plural | The noun is placed before both of the verbs | Otherwise {أُفْرِغْهُ}.
+! pass 6
+! voice 6
+
+= A noun with its verb busy | Read {ٱلِٱشْتِغَال}.
+@qatr يجوز في نحو "زيدا ضربته" أو "ضربت أخاه". أو "مررت به" رفع زيد بالابتداء فالجملة بعده خبر، ونصبه بإضمار "ضربت" | In the likes of “Zayd, I hit him”, “I hit his brother”, “I passed him”, you may put Zayd in rafʿ as subject, the sentence after it being the predicate, or in naṣb with a hidden “I hit”
+@qatr ويترجح النصب في نحو "زيدا اضربه" للطلب | Naṣb is preferred in the likes of “Zayd, hit him!”, because of the request
+@qatr وفي نحو {والأنعام خلقها لكم} للتناسب | and in the likes of “and the cattle, He created them for you”, for harmony
+# The noun is in | Because | Example
+- naṣb, by preference | a request follows | {زَيْدًا ٱضْرِبْهُ}
+- naṣb, by harmony | verbal sentences come before | {وَٱلْأَنْعَٰمَ خَلَقَهَا} (16:5)
+- naṣb, always | after a word only for verbs | {إِنْ زَيْدًا لَقِيتَهُ}
+- rafʿ, always | after a word only for nouns | {فَإِذَا زَيْدٌ يَضْرِبُهُ}
+> {وَٱلسَّارِقُ وَٱلسَّارِقَةُ فَٱقْطَعُوٓا۟} (5:38) has rafʿ before a request. Sībawayh reads it as two sentences: “[In what is recited to you is **the ruling of**] the thief. Cut …”. Al-Mubarrad: the noun has the sense of a condition, “**whoever** steals”, hence the fāʾ.
+* الاشتغال | a verb busy with a pronoun of the noun before it
+* يترجح | is preferred
+* التناسب | harmony with the sentences around it
+* الإضمار | hiding a word in the mind
+? Why is it {ٱلْأَنْعَٰمَ} in naṣb in 16:5? | To match the verbal sentence before it | Because it comes after a preposition | Because it is the doer of {خَلَقَ} | To match the rhyme of the ayah | {لِلتَّنَاسُب}.
+? How does Sībawayh explain the rafʿ in 5:38? | As a topic, with a new sentence after it | As a mistake that was made by a reader | As the doer of the verb “cut” after it | As an old dialect of some of the tribes | Two sentences.
+? What governs {زَيْدًا} in {زَيْدًا ضَرَبْتُهُ}? | A hidden {ضَرَبْتُ} | The visible {ضَرَبْتُ} | The pronoun {ـهُ} | Beginning | The visible verb is busy.
+! kase ACC;NOM 6
+! obj 4
+
+= The vocative | Read who takes naṣb and who is fixed.
+@qatr وإنما ينصب مضافا ك "يا عبد الله"، أو شبيها بالمضاف ك "يا حسنا وجهه" | It takes naṣb only when in iḍāfah, as in “O servant of Allah”, or like it, as in “O you whose face is fair”
+@qatr والمفرد المعرفة يبنى على ما يرفع به، ك "يا زيد، ويا زيدان، ويا زيدون" و "يا رجل" لمعين | The single definite one is fixed on what it takes for rafʿ, as in “O Zayd”, “O two Zayds”, “O Zayds”, and “O man” for a certain one
+@qatr وهو حذف آخره تخفيفا | and that is dropping its end, for lightness
+> “**Fixed on what it takes for rafʿ**” covers three signs in five words: ḍammah for {زَيْدُ}, alif for {زَيْدَانِ}, wāw for {زَيْدُونَ}.
+> The last line defines {ٱلتَّرْخِيم}: cutting the end of a called name. In 43:77 most read {يَٰمَٰلِكُ}. A reading outside the ten has {يَا مَالِ}, cut short. Commentators say: they were too weak to finish the name.
+> {يَٰٓأَبَتِ}, {يَبْنَؤُمَّ}: this chapter covers these too.
+* المنادى المضاف | one called, in iḍāfah
+* الترخيم | cutting the end of a called name
+* الاستغاثة | calling for help
+* الندبة | crying out over a loss
+? What is {يَا زَيْدُونَ} fixed on? | Wāw | Ḍammah | Yāʾ | Fatḥah | What it takes for rafʿ.
+? What is {ٱلتَّرْخِيم}? | Shortening a name when calling | Calling with a very loud voice | Calling on someone who is absent | Adding a letter to a name | {يَا مَالِ}.
+? Why is {عَبْد} in naṣb in {يَا عَبْدَ ٱللَّهِ}? | It is in iḍāfah | It is a single name | It is a certain man | It has a hidden {ٱلـ} | {مُضَاف}.
+! sign Fatḥah;Ḍammah;Yāʾ 6
+! idafa 5
+
+= The other objects | Read cause, time, place and company.
+@qatr وهو المصدر الفضلة المتسلط عليه عامل من لفظه ك "ضربت ضربا"، أو معناه ك "قعدت جلوسا" | It is the verbal noun, an addition, governed by something of its own wording, as in “I hit a hitting”, or of its meaning, as in “I sat a sitting”
+@qatr وهو المصدر المعلل لحدث شاركه وقتا وفاعلا، ك "قمت إجلالا لك" | It is the verbal noun that gives the reason of an act that shares its time and doer, as in “I stood out of respect for you”
+@qatr وهو ما سلط عليه عامل على معنى في من اسم زمان | It is what a governor governs with the sense of “in”: a noun of time
+> {وَقَدْ يَنُوبُ عَنْهُ غَيْرُهُ}: other words may stand in for the verbal noun: a number ({ثَمَٰنِينَ جَلْدَةً}, 24:4), “all” ({كُلَّ ٱلْمَيْلِ}, 4:129), “some” ({بَعْضَ ٱلْأَقَاوِيلِ}, 69:44).
+> **The reason must share time and doer.** {خَلَقَ لَكُم} (2:29) has {لِـ}: the one who creates and the ones who benefit are different. When a condition is missing, a preposition does the work.
+* الفضلة | an addition, not a pillar of the sentence
+* العمدة | a pillar of the sentence
+* المفعول له | the object of reason
+* المفعول فيه | the object of time or place
+? What two things must reason and act share? | Time and doer | Root and pattern | Number and gender | Place and object | {وَقْتًا وَفَاعِلًا}.
+? What is {ثَمَٰنِينَ} in {فَٱجْلِدُوهُمْ ثَمَٰنِينَ جَلْدَةً}? | A stand-in for the absolute object | The second object of “whip” | A state of those who whip | The specification of a number | 24:4.
+? What is the opposite of {فَضْلَة}? | {عُمْدَة} | {مَصْدَر} | {مَجْرُور} | {نَكِرَة} | A pillar.
+! mutlaq 8
+! zarf 4
+
+= Ḥāl and tamyīz | Read the exact conditions.
+@qatr وهو وصف فضلة في جواب كيف، ك "ضربت اللص مكتوفا" | It is a describing word, an addition, answering “how?”, as in “I hit the thief, tied up”
+@qatr وشرطها التنكير، وصاحبها التعريف أو التخصيص أو التعميم أو التأخير | Its condition is to be indefinite; that of its owner is to be definite, made special, general, or placed after it
+@qatr والتمييز: هو اسم فضلة نكرة جامد مفسر لما انبهم من الذوات | Tamyīz is a noun, an addition, indefinite, not derived, that explains what is unclear about things
+@qatr ويكون التمييز مفسرا للنسبة محولا ك {اشتعل الرأس شيبا} ، {وفجرنا الأرض عيونا} ، و {أنا أكثر منك مالا} | Tamyīz may explain a relation, turned from something else, as in “the head blazed with white”, “and We made the earth burst with springs”, and “I have more wealth than you”
+# Turned from | Ayah | In origin
+- the doer | {وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا} | the white of the head blazed
+- the object | {وَفَجَّرْنَا ٱلْأَرْضَ عُيُونًا} | We made the springs of the earth burst
+- the subject | {أَنَا۠ أَكْثَرُ مِنكَ مَالًا} | my wealth is more than yours
+> {ضَرَبْتُ ٱللِّصَّ مَكْتُوفًا}: whose state? The thief’s, by sense. The ḥāl may belong to doer or object.
+* وصف | a derived describing word
+* جامد | not derived from a verb
+* محول | turned, shifted from another role
+* النسبة | the relation between words, not a single word
+? What question does the ḥāl answer? | How? | Who? | Why? | How many? | {فِى جَوَابِ كَيْفَ}.
+? From what is {عُيُونًا} turned in 54:12? | The object | The doer | The subject | The predicate | “the springs of the earth”.
+? How do ḥāl and tamyīz differ in kind of word? | Ḥāl is derived, tamyīz is not | Ḥāl is definite, tamyīz is not | Ḥāl is a verb, tamyīz a noun | Ḥāl is one word, tamyīz two | {وَصْف} and {جَامِد}.
+! kase ACC 5
+! ptype 6
+
+= Exception | Read the three cases with their ayahs.
+@qatr من كلام تام موجب نحو {فشربوا منه إلا قليلا منهم} | from speech that is complete and affirmative, as in “But they drank from it, except a few of them”
+@qatr فإن فقد الإيجاب ترجح البدل في المتصل نحو ما فعلوه إلا قليل منهم | If it is not affirmative, the substitute is preferred in the joined kind, as in “they would not have done it, except a few of them”
+@qatr والنصب في المنقطع عند بني تميم - ووجب عند الحجازيين - نحو {ما لهم به من علم إلا اتباع الظن} | and naṣb in the cut-off kind with Tamīm, and it is required with Hijaz, as in “they have no knowledge of it, only the following of supposition”
+@qatr فعلى حسب العوامل نحو {وما أمرنا إلا واحدة} ويسمى مفرغا | then it is by its governors, as in “and Our command is only one”, and it is called emptied
+> Set side by side: {إِلَّا قَلِيلًا مِّنْهُمْ} (2:249), naṣb, affirmative. {إِلَّا قَلِيلٌ مِّنْهُمْ} (4:66), rafʿ, denied: a substitute for the wāw. The same words, two endings, one rule. (In 4:66 Ibn ʿĀmir reads naṣb, the other permitted way.)
+* المتصل | joined: the excepted is of the same kind
+* المنقطع | cut off: the excepted is of another kind
+* المفرغ | emptied: the general noun is not mentioned
+* الإيجاب | affirmation, no denial
+? Why {قَلِيلًا} in 2:249 but {قَلِيلٌ} in 4:66? | The first is affirmative, the second denied | The first is a plural noun, the second is not | The first is cut off, the second is joined | The first is a reading, the second is a mistake | One rule.
+? What is “emptied” exception? | The general noun is not mentioned | The excepted noun is not mentioned | There is no particle of exception | There is nothing that is excepted | {وَمَآ أَمْرُنَآ إِلَّا وَٰحِدَةٌ}.
+? Which kind is {إِلَّا ٱتِّبَاعَ ٱلظَّنِّ}? | Cut off | Joined | Emptied | None of these | Supposition is not knowledge.
+! kase ACC;NOM 6
+! part إِن/NEG;إِن/COND 4
+
+= Prepositions and the two iḍāfahs | Read iḍāfah of meaning and of wording.
+@qatr أو بإضافة إلى اسم على معنى اللام ك "غلام زيد" أو من ك"خاتم حديد" أو في ك "مكر الليل" وتسمى معنوية لأنها للتعريف أو التخصيص | or by iḍāfah to a noun, with the sense of “for”, as in “Zayd’s boy”, or “of”, as in “a ring of iron”, or “in”, as in “the plotting of the night”. It is called “of meaning”, since it makes definite or special
+@qatr أو بإضافة الوصف إلى معموله ك"بالغ الكعبة" و "معمور الدار" و "حسن الوجه" وتسمى لفظية لأنها لمجرد التخفيف | or by iḍāfah of a describing word to what it governs, as in “reaching the Kaʿbah”, “whose house is inhabited”, “fair of face”. It is called “of wording”, since it is only for lightness
+> How do we know the second kind does **not** make definite? {هَدْيًۢا بَٰلِغَ ٱلْكَعْبَةِ} (5:95): “an offering reaching the Kaʿbah”. {بَٰلِغَ} describes an **indefinite** noun, so it is indefinite, even next to {ٱلْكَعْبَة}. Its real sense is {بَالِغًا ٱلْكَعْبَةَ}, with lighter speech.
+> {هَٰذَا عَارِضٌ مُّمْطِرُنَا} (46:24) proves the same: “a cloud bringing **us** rain”.
+* الإضافة المعنوية | iḍāfah of meaning: makes definite or special
+* الإضافة اللفظية | iḍāfah of wording: only lightens
+* معموله | what it governs
+* التخفيف | lightness: dropping tanwīn
+? What proves that {بَٰلِغَ ٱلْكَعْبَةِ} is still indefinite? | It describes the indefinite {هَدْيًا} | It has tanwīn at the end of it | It is the first word of the ayah | It has a plural that is broken | 5:95.
+? What does {مَكْرُ ٱلَّيْلِ} mean by its iḍāfah? | Plotting **in** the night | Plotting **by** the night’s own will | Plotting **of** a kind like night | Plotting **for** the sake of night | With the sense of {فِى}.
+? What is gained by iḍāfah of wording? | Lighter speech | A definite noun | A new meaning | A change of root | {لِمُجَرَّدِ ٱلتَّخْفِيف}.
+! idafa 8
+! why idafa;prep 4
+
+= Nouns that work like verbs | Read the seven.
+@qatr يعمل عمل فعله سبعة اسم الفعل ك "هيهات، وصه، ووي" بمعنى بعد واسكت وأعجب | Seven work like their verb: the verb-noun, like “hayhāt”, “ṣah” and “way”, meaning “far is it”, “be silent” and “I wonder”
+@qatr وإعماله مضافا أكثر نحو {ولولا دفع الله الناس} | Its working while in iḍāfah is more common, as in “and if not for Allah’s repelling people”
+@qatr فإن كان بأل عمل مطلقا، أو مجردا فبشرطين | If it has “al”, it works in all cases; if it is bare, with two conditions
+@qatr وهو ما حول للمبالغة من فاعل إلى فعال أو فعول أو مفعال بكثرة، أو فعيل أو فعل بقلة | It is what is turned, for intensity, from “fāʿil” to “faʿʿāl”, “faʿūl” or “mifʿāl” often, or “faʿīl” or “faʿil” seldom
+> The seven: verb-noun, verbal noun, active participle, intensive pattern, passive participle, lasting adjective, and the comparative.
+> {وَكَلْبُهُم بَٰسِطٌ ذِرَاعَيْهِ} is explained, he says, “by retelling a state”, {حِكَايَة ٱلْحَال}, **against al-Kisāʾī**, who allows a past participle to govern. You met this in al-Kahf.
+* اسم الفعل | a verb-noun: a noun with a verb’s meaning
+* اسم الفاعل | the active participle
+* أمثلة المبالغة | the intensive patterns
+* الصفة المشبهة | the lasting adjective
+? Which two conditions has a bare active participle? | Present or future sense, and something to lean on | Past sense, and a definite noun coming after | Being singular, and being masculine in gender | Being at the start, and being without tanwīn | {حَالًا أَوِ ٱسْتِقْبَالًا، وَٱعْتِمَادُهُ}.
+? How does al-Kisāʾī differ on {بَٰسِطٌ ذِرَاعَيْهِ}? | He allows a past participle to govern | He says that {ذِرَاعَيْهِ} is a doer | He reads the word in the plural | He denies that it has any object | Others: the past is painted as present.
+? Which intensive pattern is less common in governing? | {فَعِيل} | {فَعَّال} | {فَعُول} | {مِفْعَال} | {بِقِلَّة}.
+! ptype 6
+! wazn part 6
+
+= Followers, and the nine reasons | Finish with followers and diptotes.
+@qatr ويجوز قطع الصفة المعلوم موصوفها حقيقة أو ادعاء، رفعا بتقدير هو، ونصبا بتقدير أعني أو أمدح أو أذم أو أرحم | You may cut off an adjective whose noun is known, truly or by claim: in rafʿ with “he is” supposed, or in naṣb with “I mean”, “I praise”, “I blame” or “I pity”
+@qatr والبدل، وهو تابع مقصود بالحكم بلا واسطة | The substitute is a follower that is itself what the statement is about, with nothing between
+@qatr وزن المركب عجمة تعريفها ... عدل ووصف الجمع زد تأنيثا | verb-pattern, compound, foreignness, being a name, … turning, description, plural, add, and feminine
+@qatr فألف التأنيث والجمع الذي لا نظير له في الآحاد كل منها يستأثر بالمنع | The alif of the feminine, and the plural that has no match among singulars, each prevents by itself
+> **{قَطْع}** explains {حَمَّالَةَ ٱلْحَطَبِ}: “**I blame** the carrier of firewood”. And {وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ}: “**I praise** the patient”. You read both in Stage 5. Here is the rule.
+> The third line is a verse to memorize: nine reasons a noun refuses tanwīn, in eight words.
+> {دَكًّا دَكًّا} and {صَفًّا صَفًّا}: he notes they are **not** emphasis by repetition, for each adds a new row.
+> The book ends with {تَعَجُّب}, stopping, spelling and the joining hamzah. You know the content. Read those pages yourself: it is the best test of this month.
+* القطع | cutting an adjective off from its noun’s case
+* المقصود بالحكم | what the statement is really about
+* العدل | turning a word from another form
+* يستأثر | does it alone, needs no second reason
+? What does {قَطْع} suppose in {حَمَّالَةَ ٱلْحَطَبِ}? | “I blame” | “she is” | “I call” | “it was” | Naṣb of blame.
+? What sets the substitute apart from other followers? | It is itself what is meant | It is always in jarr | It needs a joining particle | It is always a pronoun | {مَقْصُود بِٱلْحُكْمِ}.
+? Which reasons work alone to stop tanwīn? | The feminine alif and the utmost plural | Being a name and being a foreign word | Being a compound and a verb-pattern | Being an adjective and being turned | {يَسْتَأْثِرُ بِٱلْمَنْعِ}.
+! sign Fatḥah instead of kasrah;Kasrah;Ḍammah 6
+! why adj 4

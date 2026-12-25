@@ -1,0 +1,342 @@
+= How to read a matn | Meet the book and learn how such texts work.
+> For six centuries, students from Fez to Jakarta have begun Arabic grammar with this short text by Ibn Ājurrūm of Fez (d. 723 AH). You already know its grammar from Stage 4. What is new is that you now read it **in Arabic**, as they did.
+> A {مَتْن} is a bare text, packed tight so that it can be memorized. A {شَرْح} opens it up. A {حَاشِيَة} comments on the commentary. Read a matn slowly: every word was weighed.
+> Such books are printed with few vowels. You supply them. That is part of the training.
+@ajurr الكلام: هو اللفظ المركب المفيد بالوضع | Speech is the utterance that is composed, gives a complete meaning, and is set by convention
+@ajurr وأقسامه ثلاثة: اسم، وفعل، وحرف جاء لمعنى | Its parts are three: noun, verb, and particle that comes for a meaning
+* متن | a compact text made to be memorized
+* شرح | a commentary that explains a text
+* حاشية | notes on a commentary
+* الكلام | speech, in the grammarian’s sense
+? Which three things make something {كَلَام}? | Composed, complete in meaning, conventional | Written, spoken aloud, and remembered by all | A noun, a verb and a particle all together | Short, rhymed, and easy to memorize | {ٱلْمُرَكَّب ٱلْمُفِيد بِٱلْوَضْع}.
+? Is {إِنْ قَامَ زَيْدٌ} alone {كَلَام}? | No, its meaning is not complete | Yes, because it has a verb in it | Yes, because it has three words | No, because it has no particle | “If Zayd stands …”: then what?
+? Why say “particle **that comes for a meaning**”? | To leave out letters of the alphabet | To leave out verbs of the past tense | To include every noun with a meaning | To say that nouns have no meaning | {حَرْف} also means “letter”.
+! part لا/NEG;لا/PRO 4
+! pos 6
+
+= Four words, four conditions | Take the definition of speech apart.
+> A commentary explains a definition word by word. Each word lets something in and keeps something out. The Arabic for that is {قَيْد}, a condition.
+# Word | What it means | What it keeps out
+- {ٱللَّفْظ} | a sound made of letters | gestures, writing, signs
+- {ٱلْمُرَكَّب} | of two words or more | a single word
+- {ٱلْمُفِيد} | after it, silence is fine | “if Zayd stood”
+- {بِٱلْوَضْع} | in Arabic usage, or on purpose | other languages, or talk in sleep
+> The two explanations of {بِٱلْوَضْع} show how a commentator works: he records both, then says which he prefers.
+@ibnaqil الكلام المصطلح عليه عند النحاة عبارة عن اللفظ المفيد فائدة يحسن السكوت عليها | Speech, as agreed on by grammarians, is an utterance that gives a meaning after which silence is good
+@qatr والكلام: لفظ مفيد | Speech is an utterance with a complete meaning
+* اللفظ | an utterance, sound made of letters
+* المركب | composed of two words or more
+* المفيد | giving a complete meaning
+* قيد | a condition in a definition
+? What does {ٱللَّفْظ} keep out? | Gestures and writing | Verbs and particles | Long sentences | Words of praise | They are not sounds.
+? What is the test for {ٱلْمُفِيد}? | Silence after it is acceptable | It contains at least four words | It can be written on one line | It begins with a definite noun | {يَحْسُنُ ٱلسُّكُوتُ عَلَيْهَا}.
+? Ibn Hishām’s definition has only two words. What did he drop? | “Composed”, since a complete meaning implies it | “Utterance”, since writing is also speech | “Complete meaning”, since any word will do | Nothing: the definitions are word for word the same | A complete meaning needs at least two words.
+! why prep;idafa;adj 6
+
+= The signs of the noun | Recognize a noun as the text teaches.
+@ajurr فالاسم يعرف: بالخفض، والتنوين، ودخول الألف واللام، وحروف الخفض | The noun is known by khafḍ, tanwīn, the entry of alif-lām, and the particles of khafḍ
+@ajurr وهي: من، وإلى، وعن، وعلى، وفي، ورب، والباء، والكاف، واللام | They are: from, to, about, on, in, many a, by, like, for
+@ajurr وحروف القسم وهي: الواو، والباء، والتاء | and the particles of oath, which are wāw, bāʾ and tāʾ
+> {ٱلْخَفْض} is the Kufan name for {ٱلْجَرّ}. Ibn Ājurrūm often uses Kufan terms: {ٱلْخَفْض}, {ٱلنَّعْت}, and the view that the command is {مَجْزُوم}. Commentators remark on it.
+> **One sign is enough.** {رَبّ} in {بِرَبِّ ٱلنَّاسِ} has jarr and a preposition. {كِتَٰبٌ} has only tanwīn. Both are proven nouns.
+* الخفض | jarr, in Kufan wording
+* التنوين | the extra n-sound at the end of a noun
+* حروف القسم | the particles of oath
+* رب | a particle meaning “many a” or “few a”
+? What is {ٱلْخَفْض} in Basran wording? | {ٱلْجَرّ} | {ٱلْجَزْم} | {ٱلرَّفْع} | {ٱلنَّصْب} | Two names for one state.
+? How many signs must a word have to be proven a noun? | One | Two | Three | All four | Any one suffices.
+? Which particle of oath is used only with the name of Allah in common usage? | {ٱلتَّاء} | {ٱلْوَاو} | {ٱلْبَاء} | {ٱللَّام} | {تَٱللَّهِ}, as in Yūsuf.
+! def 6
+! why prep 4
+
+= The signs of the verb and the particle | Recognize the other two kinds.
+@ajurr والفعل يعرف بقد، والسين، وسوف، وتاء التأنيث الساكنة | The verb is known by qad, sīn, sawfa, and the silent tāʾ of the feminine
+@ajurr والحرف ما لا يصلح معه دليل الاسم ولا دليل الفعل | The particle is that with which neither the sign of the noun nor the sign of the verb is right
+# Sign | Goes with | Example
+- {قَدْ} | past and present | {قَدْ أَفْلَحَ}, {قَدْ يَعْلَمُ}
+- {سَـ} and {سَوْفَ} | present only | {سَيَقُولُ}, {سَوْفَ تَعْلَمُونَ}
+- silent tāʾ | past only | {قَالَتْ}
+> The particle’s sign is that it has **no** sign. Commentators compare the letters {ج ح خ}: the jīm is known by its dot below, the khāʾ by its dot above, and the ḥāʾ by having none.
+* تاء التأنيث الساكنة | the silent tāʾ showing a feminine doer
+* السين وسوف | the two marks of the future
+* دليل | a sign or proof
+* علامة | a mark by which something is known
+? How is a particle recognized? | It accepts no sign of noun or verb | It always has only a single letter | It always comes before a noun | It accepts tanwīn but not {ٱلـ} | Known by the absence of a sign.
+? Which sign belongs only to the past verb? | The silent tāʾ | {قَدْ} | {سَـ} | {سَوْفَ} | {قَالَتْ}.
+? What proves that {لَيْسَ} is a verb, according to most? | It accepts the tāʾ: {لَيْسَتْ} | It accepts {قَدْ}: {قَدْ لَيْسَ} | It accepts tanwīn at its end | It accepts {ٱلـ} at its start | {لَيْسَتْ}.
+! tense 6
+! part ف/CONJ;إِن/COND 4
+
+= What iʿrāb is | Read the definition that opens the science.
+@ajurr الإعراب هو تغيير أواخر الكلم، لاختلاف العوامل الداخلة عليها لفظا أو تقديرا | Iʿrāb is the changing of the ends of words, because of the different governors that enter upon them, in speech or in estimation
+@ajurr وأقسامه أربعة: رفع، ونصب، وخفض، وجزم | Its kinds are four: rafʿ, naṣb, khafḍ and jazm
+@ajurr فللأسماء من ذلك الرفع، والنصب، والخفض، ولا جزم فيها | Of these, nouns have rafʿ, naṣb and khafḍ, and there is no jazm in them
+@ajurr وللأفعال من ذلك: الرفع، والنصب، والجزم، ولا خفض فيها | and verbs have rafʿ, naṣb and jazm, and there is no khafḍ in them
+> **{لَفْظًا أَوْ تَقْدِيرًا}**: heard or estimated. In {جَآءَ زَيْدٌ} you hear the ḍammah. In {جَآءَ مُوسَىٰ} you do not, but you estimate it.
+> The opposite of {إِعْرَاب} is {بِنَآء}, a fixed ending. The whole science turns on asking which of the two a word has.
+* الإعراب | the change of word endings by governors
+* العامل | the governor that causes an ending
+* لفظا | in pronunciation, heard
+* تقديرا | by estimation, not heard
+? What causes the change in iʿrāb? | Different governors | Different meanings of the root | Different dialects of speakers | Different places in the book | {ٱخْتِلَاف ٱلْعَوَامِل}.
+? Which state is special to verbs? | Jazm | Khafḍ | Rafʿ | Naṣb | Nouns never have it.
+? What does {تَقْدِيرًا} cover? | Endings that exist but are not heard | Endings that are different in poetry | Endings that grammarians disagree on | Endings that are written but wrong | {مُوسَىٰ}, {ٱلْقَاضِى}.
+! kase NOM;ACC;GEN 6
+! mood 6
+
+= Signs of rafʿ | Name the four signs and their places.
+@ajurr للرفع أربع علامات: الضمة، والواو، والألف، والنون | Rafʿ has four signs: ḍammah, wāw, alif and nūn
+@ajurr في الاسم المفرد، وجمع التكسير، وجمع المؤنث السالم، والفعل المضارع الذي لم يتصل بآخره شيء | in the singular noun, the broken plural, the sound feminine plural, and the present verb with nothing attached to its end
+@ajurr وأما الألف فتكون علامة للرفع في تثنية الأسماء خاصة | As for alif, it is a sign of rafʿ only in the dual of nouns
+@ajurr وأما النون فتكون علامة للرفع في الفعل المضارع | As for the nūn, it is a sign of rafʿ in the present verb
+> Ḍammah is the origin ({أَصْل}). The other three stand in for it ({نِيَابَة}). The same holds of fatḥah, kasrah and sukūn.
+> **“With nothing attached to its end”** keeps out three things: the five verbs, the nūn of women, and the nūn of emphasis.
+* الأسماء الخمسة | the five nouns: father, brother, in-law, mouth, owner
+* جمع التكسير | the broken plural
+* جمع المؤنث السالم | the sound feminine plural
+* نيابة | one sign standing in for another
+? Where is alif a sign of rafʿ? | Only in the dual | Only in the five nouns | Only in the plural | Only in the verb | {خَاصَّةً}.
+? What does “with nothing attached to its end” keep out? | Verbs with a pronoun or an emphatic nūn | Verbs with a weak last letter in the root | Verbs that come after a particle of jazm | Verbs that have an object after them | {يَكْتُبُونَ}, {يَكْتُبْنَ}, {لَيَكْتُبَنَّ}.
+? Which sign is the original one for rafʿ? | Ḍammah | Wāw | Alif | Nūn | The rest stand in.
+! sign Ḍammah;Wāw;Alif 9
+! sign v:The nūn stays;v:Ḍammah 5
+
+= Signs of naṣb | Name five signs.
+@ajurr وللنصب خمس علامات: الفتحة، والألف، والكسرة، والياء، وحذف النون | Naṣb has five signs: fatḥah, alif, kasrah, yāʾ, and dropping the nūn
+@ajurr وأما الكسرة: فتكون علامة للنصب في جمع المؤنث السالم | As for kasrah, it is a sign of naṣb in the sound feminine plural
+@ajurr وأما الياء: فتكون علامة للنصب في التثنية والجمع | As for yāʾ, it is a sign of naṣb in the dual and the plural
+@ajurr وأما حذف النون فيكون علامة للنصب في الأفعال الخمسة التي رفعها بثبات النون | As for dropping the nūn, it is a sign of naṣb in the five verbs, whose rafʿ is by keeping the nūn
+> When he says {ٱلْجَمْع} beside {ٱلتَّثْنِيَة}, he means the sound masculine plural. A matn relies on you to know.
+* الفتحة | the vowel a, first sign of naṣb
+* حذف النون | dropping the nūn of the five verbs
+* ثبات النون | keeping the nūn of the five verbs
+* التثنية | the dual
+? Which plural takes kasrah for naṣb? | The sound feminine plural | The sound masculine plural | The broken plural | The plural of the plural | {خَلَقَ ٱلسَّمَٰوَٰتِ}.
+? Which plural is meant by {ٱلْجَمْع} in “the dual and the plural”? | The sound masculine | The sound feminine | The broken plural | Every kind of plural | It shares yāʾ with the dual.
+? What shows naṣb in {لَن تَفْعَلُوا۟}? | The fallen nūn | The fatḥah | The alif | The wāw | One of the five verbs.
+! sign Fatḥah;Kasrah instead of fatḥah;Yāʾ;Alif 10
+! sign v:The nūn has fallen;v:Fatḥah 4
+
+= Signs of khafḍ and jazm | Complete the table of signs.
+@ajurr وأما الفتحة: فتكون علامة للخفض في الاسم الذي لا ينصرف | As for fatḥah, it is a sign of khafḍ in the noun that is a diptote
+@ajurr وللجزم علامتان: السكون، والحذف | Jazm has two signs: sukūn and dropping
+@ajurr فأما السكون فيكون علامة للجزم في الفعل المضارع الصحيح الآخر | As for sukūn, it is a sign of jazm in the present verb with a sound last letter
+@ajurr وأما الحذف فيكون علامة للجزم في الفعل المضارع المعتل الآخر | As for dropping, it is a sign of jazm in the present verb with a weak last letter
+> He says {ٱلْمُنصَرِف} for the singular and broken plural that take kasrah: a noun that does take tanwīn. The one that does not is {ٱلِٱسْم ٱلَّذِى لَا يَنصَرِف}.
+# State | Signs
+- rafʿ | ḍammah, wāw, alif, nūn
+- naṣb | fatḥah, alif, kasrah, yāʾ, dropping the nūn
+- khafḍ | kasrah, yāʾ, fatḥah
+- jazm | sukūn, dropping
+* المنصرف | a noun that takes full endings
+* الاسم الذي لا ينصرف | a diptote
+* الصحيح الآخر | having a sound last letter
+* المعتل الآخر | having a weak last letter
+? How does a diptote show khafḍ? | With fatḥah | With kasrah | With yāʾ | With sukūn | {إِلَىٰٓ إِبْرَٰهِيمَ}.
+? What are the two things that “dropping” covers in jazm? | A weak last letter, and the nūn of the five verbs | The first letter of the root, and the last vowel | The tanwīn of the noun, and the lām of the article | The hamzah of joining, and the wāw of the plural | {حَذْف}.
+? How many signs are there in all four states together, as he counts? | Fourteen | Ten | Four | Twelve | 4 + 5 + 3 + 2.
+! sign Kasrah;Fatḥah instead of kasrah;Yāʾ 8
+! sign v:Sukūn;v:The weak last letter has fallen 6
+
+= What takes vowels and what takes letters | Sort every inflected word into two groups.
+@ajurr المعربات قسمان: قسم يعرب بالحركات، وقسم يعرب بالحروف | Inflected words are of two kinds: a kind inflected by vowels, and a kind inflected by letters
+@ajurr وكلها ترفع بالضمة، وتنصب بالفتحة، وتخفض بالكسرة، وتجزم بالسكون | All of them take rafʿ with ḍammah, naṣb with fatḥah, khafḍ with kasrah, and jazm with sukūn
+@ajurr وخرج عن ذلك ثلاثة أشياء | And three things depart from that
+@ajurr فأما التثنية: فترفع بالألف، وتنصب وتخفض بالياء | As for the dual, it takes rafʿ with alif, and naṣb and khafḍ with yāʾ
+> The author now says **the same thing again** from another side. Before: which words use this sign? Now: which signs does this word use? The student hears each rule twice.
+> The three that “depart”: the sound feminine plural in naṣb, the diptote in khafḍ, and the weak verb in jazm.
+* المعربات | words whose endings change
+* يعرب بالحركات | is inflected by vowels
+* يعرب بالحروف | is inflected by letters
+* الأفعال الخمسة | the five verbs
+? How do the two chapters on signs differ? | First by sign, then by kind of word | First for nouns, then only for verbs | First in prose, then again in verse | First by meaning, then by sound | The same facts from two sides.
+? Which three “depart” from the rule of vowels? | Feminine plural, diptote, weak verb | Dual, masculine plural, five nouns | Singular, broken plural, past verb | Pronoun, demonstrative, particle | {وَخَرَجَ عَن ذَٰلِكَ}.
+? What do the dual and sound masculine plural share? | Yāʾ in naṣb and khafḍ | Alif in rafʿ | Wāw in rafʿ | Fatḥah on the nūn | They differ in rafʿ.
+! sign Yāʾ;Alif;Wāw;An estimated vowel 10
+! number 4
+
+= The verbs | Read the chapter on verbs and its governors.
+@ajurr الأفعال ثلاثة: ماض، ومضارع، وأمر، نحو: ضرب، ويضرب، واضرب | Verbs are three: past, present and command, such as “he hit”, “he hits”, “hit!”
+@ajurr فالماضي: مفتوح الآخر أبدا. والأمر: مجزوم أبدا | The past always ends in fatḥah. The command is always in jazm
+@ajurr والمضارع: ما كان في أوله إحدى الزوائد الأربع التي يجمعها قولك: "أنيت" | The present is that which has at its start one of the four extra letters gathered in your word “anaytu”
+@ajurr وهو مرفوع أبدا، حتى يدخل عليه ناصب أو جازم | It is always in rafʿ, until something that causes naṣb or jazm enters upon it
+> **“The command is always {مَجْزُوم}”** is the Kufan view: they hear a hidden {لِـ} in it. Basrans say it is **fixed** on that by which its present shows jazm. Both agree on how you say it.
+> **“The past always ends in fatḥah.”** What of {ضَرَبُوا۟} and {ضَرَبْتُ}? The fatḥah is estimated, say commentators in his defense.
+> Of the ten causes of naṣb, Basrans count only four as real governors: {أَن}, {لَن}, {إِذَن}, {كَىْ}. After the rest there is a hidden {أَن}.
+* الزوائد الأربع | the four letters that begin a present verb
+* النواصب | the words that put a verb into naṣb
+* الجوازم | the words that put a verb into jazm
+* لام الجحود | the lām after a denied “was”
+? What does the word {أَنَيْتُ} gather? | The first letters of the present verb | The letters that cause naṣb | The weak letters of the root | The letters that govern jarr | {أ ن ي ت}.
+? On what do Kufans and Basrans differ here? | Whether the command is in jazm or fixed | Whether the past has any doer at all | Whether the present ever takes rafʿ | Whether verbs number three or five | {مَجْزُوم} or {مَبْنِىّ}.
+? What puts the verb in naṣb after {لِـ} and {حَتَّىٰ}, for the Basrans? | A hidden {أَن} | The {لِـ} itself | A hidden {لَن} | The meaning only | The real governor is {أَن}.
+! mood 8
+! part أَن/SUB;ل/PRP;ل/IMPV 5
+
+= The seven in rafʿ | Preview the nominative nouns.
+@ajurr المرفوعات سبعة، وهي: الفاعل، والمفعول الذي لم يسم فاعله، والمبتدأ وخبره | Those in rafʿ are seven: the doer, the object whose doer is not named, the subject and its predicate
+@ajurr واسم كان وأخواتها، وخبر إن وأخواتها، والتابع للمرفوع | the noun of kāna and its sisters, the predicate of inna and its sisters, and the follower of what is in rafʿ
+@ajurr وهو أربعة أشياء: النعت، والعطف، والتوكيد، والبدل | and that is four things: adjective, joining, emphasis and substitute
+> Notice the plan: **list first, then a chapter for each**. Hold on to the list and you can never get lost.
+> {ٱلْمَفْعُول ٱلَّذِى لَمْ يُسَمَّ فَاعِلُهُ} is the old name. Later books say {نَآئِب ٱلْفَاعِل}, “deputy of the doer”.
+* المرفوعات | the nouns in rafʿ
+* المفعول الذي لم يسم فاعله | the object that takes the doer’s place
+* التابع | a word that copies the case of another
+* البدل | the substitute
+? What later term replaces “the object whose doer is not named”? | {نَآئِب ٱلْفَاعِل} | {ٱلْمَفْعُول بِهِ} | {ٱسْم كَانَ} | {ٱلْمُنَادَىٰ} | Deputy of the doer.
+? How many followers are there? | Four | Three | Five | Seven | {ٱلنَّعْت وَٱلْعَطْف وَٱلتَّوْكِيد وَٱلْبَدَل}.
+? What is the method of the author here? | List, then a chapter for each | Examples, then a rule at the end | Questions, then short answers | Rules, then verses of poetry | It helps memory.
+! kase NOM 6
+! pass 4
+
+= The doer | Read its definition and its two kinds.
+@ajurr الفاعل هو: الاسم المرفوع المذكور قبله فعله | The doer is the noun in rafʿ before which its verb is mentioned
+@ajurr وهو على قسمين: ظاهر، ومضمر | It is of two kinds: apparent, and pronoun
+@ajurr قام زيد، ويقوم زيد، وقام الزيدان، ويقوم الزيدان | Zayd stood, Zayd stands, the two Zayds stood, the two Zayds stand
+> **“Before which its verb is mentioned.”** So in {زَيْدٌ قَامَ}, Zayd is **not** the doer. He is a subject, and the doer is a hidden {هُوَ}. That is the Basran rule in four words. The Kufans allow the doer to come first.
+> The examples are a drill: past and present, one, two and many, broken plural, feminine. The verb stays singular: {قَامَ ٱلزَّيْدَانِ}, not {قَامَا ٱلزَّيْدَانِ}.
+* الفاعل | the doer of a verb
+* ظاهر | an apparent noun, not a pronoun
+* مضمر | a pronoun
+* المذكور قبله فعله | whose verb comes before it
+? In {زَيْدٌ قَامَ}, what is {زَيْدٌ} by this definition? | The subject | The doer | The object | The predicate | Its verb is not before it.
+? What do the examples {قَامَ ٱلزَّيْدَانِ وَقَامَ ٱلزَّيْدُونَ} teach? | The verb stays singular before its doer | The doer stays singular after its verb | The verb must agree in number and gender | The doer must be a name of a person | Before the doer, no dual or plural sign.
+? How many pronoun doers does he list? | Twelve | Seven | Ten | Fourteen | {ٱثْنَا عَشَرَ}.
+! who PERF 5
+! perf 3MS;3MP;1P;2MP 5
+
+= The object that became doer | Read about the passive.
+@ajurr وهو الاسم المرفوع، الذي لم يذكر معه فاعله | It is the noun in rafʿ with which its doer is not mentioned
+@ajurr فإن كان الفعل ماضيا: ضم أوله وكسر ما قبل آخره | If the verb is past, its first letter takes ḍammah and the one before its last takes kasrah
+@ajurr وان كان مضارعا: ضم أوله وفتح ما قبل آخره | and if it is present, its first letter takes ḍammah and the one before its last takes fatḥah
+> The rule is a formula: {ضُمَّ أَوَّلُهُ وَكُسِرَ مَا قَبْلَ آخِرِهِ}. Say it aloud with {خُلِقَ}, {قُتِلَ}, {كُتِبَ}, and then the second with {يُخْلَقُ}, {يُقْتَلُ}, {يُكْتَبُ}.
+> The rule-words are themselves passive: {ضُمَّ}, {كُسِرَ}, {فُتِحَ}. The author teaches the passive in the passive.
+* ضم أوله | its first letter was given ḍammah
+* ما قبل آخره | the letter before its last
+* المبني للمجهول | the passive verb
+* نائب الفاعل | the deputy of the doer
+? What is the vowel pattern of a past passive? | u – i | u – a | a – i | i – a | {كُتِبَ}.
+? What is the vowel pattern of a present passive? | u – a | u – i | a – u | i – u | {يُكْتَبُ}.
+? What is {ٱلْإِنسَٰنُ} in {خُلِقَ ٱلْإِنسَٰنُ مِنْ عَجَلٍ}? | The deputy of the doer | The doer | The subject | The object | Its doer is not named.
+! pass 8
+! voice 6
+
+= Subject and predicate | Read the two definitions and the four kinds of predicate.
+@ajurr المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية | The subject is the noun in rafʿ that is free of spoken governors
+@ajurr والخبر: هو الاسم المرفوع المسند إليه | The predicate is the noun in rafʿ that is ascribed to it
+@ajurr وغير المفرد أربعة أشياء: الجار والمجرور، والظرف، والفعل مع فاعله، والمبتدأ مع خبره | What is not single is four things: preposition with its noun, adverb, verb with its doer, and subject with its predicate
+@ajurr زيد في الدار، وزيد عندك، وزيد قام أبوه، وزيد جاريته ذاهبة | Zayd is in the house, Zayd is with you, Zayd’s father stood, Zayd’s maid is leaving
+> **{ٱلْعَارِى عَنِ ٱلْعَوَامِلِ ٱللَّفْظِيَّة}**: “naked” of spoken governors. What then puts it in rafʿ? A governor you cannot hear: standing first, {ٱلِٱبْتِدَآء}.
+> {مُفْرَد} here does not mean “singular”. It means “not a sentence or a phrase”. {ٱلزَّيْدُونَ قَآئِمُونَ} has a {مُفْرَد} predicate. The word has a third meaning in the chapter on the vocative.
+* المبتدأ | the subject of a nominal sentence
+* العاري عن العوامل اللفظية | free of any spoken governor
+* مفرد | single: not a sentence or phrase (for predicates)
+* الجار والمجرور | a preposition with its noun
+? What puts the subject into rafʿ, by the common Basran view? | Beginning, a governor of meaning | The predicate that follows it | A hidden verb before it | The article {ٱلـ} on it | {ٱلِٱبْتِدَآء}.
+? What does {مُفْرَد} mean about a predicate? | Not a sentence or phrase | Singular in number | Without the article | Standing at the end | {قَآئِمُونَ} is {مُفْرَد} too.
+? In {زَيْدٌ قَامَ أَبُوهُ}, what is the predicate? | The sentence {قَامَ أَبُوهُ} | The word {قَامَ} | The word {أَبُوهُ} | A hidden {هُوَ} | Verb with its doer.
+! kase NOM;ACC 6
+! idafa 5
+
+= What enters subject and predicate | Read kāna, inna and ẓanna.
+@ajurr فأما كان وأخواتها، فإنها ترفع الاسم، وتنصب الخبر | As for kāna and its sisters, they put the noun in rafʿ and the predicate in naṣb
+@ajurr وأما إن وأخواتها فإنها تنصب الاسم وترفع الخبر | As for inna and its sisters, they put the noun in naṣb and the predicate in rafʿ
+@ajurr وأما ظننت وأخواتها فإنها تنصب المبتدأ والخبر على أنهما مفعولان لها | As for ẓanantu and its sisters, they put subject and predicate in naṣb, as two objects of theirs
+@ajurr ومعنى إن وأن للتوكيد، ولكن للاستدراك | The meaning of inna and anna is emphasis, and lākinna is for correction
+> These are the {نَوَاسِخ}, the “cancellers”: they cancel the ruling of subject and predicate and give another.
+> {ٱلتَّمَنِّى} is wishing for what is impossible or far: {لَيْتَ}. {ٱلتَّرَجِّى} is hoping for what is possible: {لَعَلَّ}.
+* النواسخ | the words that change subject and predicate
+* الاستدراك | correcting what one might wrongly think
+* التمني | wishing for the unlikely
+* الترجي | hoping for the possible
+? What does {نَوَاسِخ} literally say they do? | Cancel the earlier ruling | Copy the earlier ending | Join two sentences into one | Explain a word that is hidden | From {نَسَخَ}.
+? How do {ٱلتَّمَنِّى} and {ٱلتَّرَجِّى} differ? | The first is for the unlikely, the second for the possible | The first is for the past, the second for the future only | The first is for people, the second for things and places | The first is with verbs, the second is with nouns only | {لَيْتَ} and {لَعَلَّ}.
+? How many objects does {ظَنَنتُ} take? | Two | One | Three | None | Once subject and predicate.
+! sister 8
+! why inna 4
+
+= Followers 1: the adjective | Read agreement and the five definite nouns.
+@ajurr النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره | The adjective follows the noun it describes in its rafʿ, naṣb and khafḍ, and in being definite or indefinite
+@ajurr والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر | The indefinite is every noun spread over its kind, not special to one rather than another
+@ajurr والمعرفة خمسة أشياء: الاسم المضمر، نحو: أنا، وأنت، والاسم العلم، نحو: زيد ومكة | The definite is five things: the pronoun, such as “I” and “you”, the proper name, such as Zayd and Mecca
+@ajurr وما أضيف إلى واحد من هذه الأربعة | and what is put in iḍāfah to one of these four
+> The count of definite nouns: pronoun, name, {ٱلْمُبْهَم} (demonstratives, and with them the relatives), what has {ٱلـ}, and what is in iḍāfah to one of these.
+> His quick test for the indefinite: any word that could take {ٱلـ}.
+* النعت | the adjective, in Kufan wording
+* المنعوت | the noun described
+* النكرة | the indefinite noun
+* الاسم المبهم | the “vague” noun: this, that, who
+? In what does the adjective follow its noun, by this line? | Case, and being definite or not | Length, and number of letters | Place in the sentence, and rhyme | Meaning, and the kind of root | Gender and number come with it in most cases.
+? What is the quick test of an indefinite noun? | It can take {ٱلـ} | It can take {قَدْ} | It has no plural | It comes first | {كُلُّ مَا صَلَحَ دُخُولُ ٱلْأَلِفِ وَٱللَّامِ عَلَيْهِ}.
+? Why are demonstratives called {مُبْهَم}, vague? | Alone, they do not say what is meant | Their spelling is hard to remember | Their gender cannot be known at all | They were borrowed from elsewhere | “This” needs a pointing hand.
+! def 6
+! why adj;idafa 6
+
+= Followers 2: joining, emphasis, substitute | Read the other three.
+@ajurr وحروف العطف عشرة، وهي: الواو، والفاء، وثم، وأو، وأم، وإما، وبل، ولا، ولكن، وحتى في بعض المواضع | The particles of joining are ten: and, so, then, or, or (in questions), either, rather, not, but, and “even” in some places
+@ajurr ويكون بألفاظ معلومة، وهي: النفس، والعين، وكل، وأجمع | It is by known words: self, very self, all, and altogether
+@ajurr إذا أبدل اسم من اسم أو فعل من فعل تبعه في جميع إعرابه | When a noun is substituted for a noun, or a verb for a verb, it follows it in all its iʿrāb
+@ajurr وأكلت الرغيف ثلثه، ونفعني زيد علمه | I ate the loaf, a third of it; and Zayd benefited me, his knowledge
+> **Four substitutes:** whole for whole ({زَيْدٌ أَخُوكَ}), part for whole ({ٱلرَّغِيفَ ثُلُثَهُ}), inclusion ({زَيْدٌ عِلْمُهُ}), and mistake ({زَيْدًا ٱلْفَرَسَ}). The last is never found in the Quran.
+> “A verb for a verb”: you met one in 25:68–69, {يَلْقَ أَثَامًا يُضَٰعَفْ لَهُ}.
+* العطف | joining one word to another
+* التوكيد | emphasis by repetition or by a word like “self”
+* بدل البعض من الكل | substitute of part for whole
+* بدل الاشتمال | substitute of inclusion
+? Which kind of substitute never occurs in the Quran? | The substitute of mistake | The substitute of inclusion | The substitute of part for whole | The substitute of whole for whole | {بَدَل ٱلْغَلَط}.
+? What kind is {نَفَعَنِى زَيْدٌ عِلْمُهُ}? | Inclusion | Mistake | Whole for whole | Part for whole | Knowledge belongs to him, but is no part of him.
+? Where does the Quran have a verb as substitute for a verb? | {يَلْقَ أَثَامًا يُضَٰعَفْ} | {قُلْ أَعُوذُ بِرَبِّ} | {إِذَا جَآءَ نَصْرُ} | {لَمْ يَلِدْ وَلَمْ يُولَدْ} | 25:68–69.
+! part و/CONJ;ف/CONJ 4
+! why adj;idafa;prep 6
+
+= Those in naṣb: the objects | Read the list of fifteen and its first members.
+@ajurr المنصوبات خمسة عشر، وهي: المفعول به، والمصدر، وظرف الزمان، وظرف المكان، والحال، والتمييز، والمستثنى، واسم لا، والمنادى | Those in naṣb are fifteen: the object, the verbal noun, adverb of time, adverb of place, state, specification, the excepted, the noun of “no”, the one called
+@ajurr الذي يقع به الفعل، نحو: ضربت زيدا، وركبت الفرس | on which the act falls, such as “I hit Zayd” and “I rode the horse”
+@ajurr الذي يجيء ثالثا في تصريف الفعل، نحو: ضرب يضرب ضربا | which comes third in conjugating the verb, as in “he hit, he hits, a hitting”
+@ajurr فإن وافق لفظه لفظ فعله فهو لفظي، نحو: قتلته قتلا | If its wording agrees with that of its verb, it is “of wording”, as in “I killed him a killing”
+> {جَلَسْتُ قُعُودًا}, “I sat a sitting” with a different root, is {مَعْنَوِىّ}: it agrees in meaning only.
+> “**Comes third**”: when children recite {ضَرَبَ يَضْرِبُ ضَرْبًا}, the verbal noun is the third word. A definition taken from the classroom.
+* المنصوبات | the nouns in naṣb
+* المفعول به | the direct object
+* المصدر | the verbal noun, here the absolute object
+* معنوي | agreeing in meaning, not in wording
+? What does “comes third in conjugating the verb” refer to? | The verbal noun in {ضَرَبَ يَضْرِبُ ضَرْبًا} | The third letter of a three-letter root | The third person in the table of verbs | The third object of a verb of giving | A classroom drill.
+? What kind of verbal noun is {قُعُودًا} in {جَلَسْتُ قُعُودًا}? | Of meaning only | Of wording | Of number | Of kind | Different root, same sense.
+? How many are in his list of naṣb? | Fifteen | Seven | Ten | Three | {خَمْسَةَ عَشَرَ}.
+! mutlaq 8
+! kase ACC 4
+
+= State, specification, exception | Read three definitions that look alike.
+@ajurr الحال هو: الاسم المنصوب، المفسر لما انبهم من الهيئات | The ḥāl is the noun in naṣb that explains what is unclear about conditions
+@ajurr التمييز هو: الاسم المنصوب، المفسر لما انبهم من الذوات | The tamyīz is the noun in naṣb that explains what is unclear about things themselves
+@ajurr ولا يكون الحال إلا نكرة، ولا يكون إلا بعد تمام الكلام، ولا يكون صاحبها إلا معرفة | The ḥāl is only indefinite, only after the speech is complete, and its owner is only definite
+@ajurr فالمستثنى بإلا ينصب إذا كان الكلام تاما موجبا | What is excepted with “illā” is in naṣb if the speech is complete and affirmative
+> The two definitions differ by one word: {ٱلْهَيْـَٔات} (how someone was) and {ٱلذَّوَات} (what the thing is). Learn the pair, and you will never mix them.
+> {تَامّ} means the general noun is mentioned. {مُوجَب} means there is no denial. Three cases follow: complete and affirmative (naṣb), complete with denial (two ways), and incomplete (by what governs it).
+* الهيئات | conditions: how someone or something is
+* الذوات | things themselves: what something is
+* تام موجب | complete and affirmative
+* صاحب الحال | the owner of the state
+? Which one word separates the definitions of ḥāl and tamyīz? | Conditions, or things themselves | Nouns, or verbs | Rafʿ, or naṣb | Definite, or indefinite | {ٱلْهَيْـَٔات} and {ٱلذَّوَات}.
+? What makes speech {تَامّ} in the chapter on exception? | The general noun is mentioned | The sentence has a verb in it | The denial comes first | The excepted noun is definite | {قَامَ ٱلْقَوْمُ إِلَّا زَيْدًا}.
+? What is {شَيْبًا} in {وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا}? | Tamyīz | Ḥāl | Excepted | Object | It explains the thing, not the condition.
+! zarf 5
+! kase ACC;GEN 4
+
+= Calling, reason, company, and khafḍ | Finish the book.
+@ajurr المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة، والنكرة غير المقصودة، والمضاف، والشبيه بالمضاف | The one called is of five kinds: the single name, the intended indefinite, the unintended indefinite, the one in iḍāfah, and what resembles iḍāfah
+@ajurr الاسم المنصوب الذي يذكر بيانا لسبب وقوع الفعل | the noun in naṣb that is mentioned to make clear the reason for which the act took place
+@ajurr الاسم المنصوب الذي يذكر لبيان من فعل معه الفعل | the noun in naṣb that is mentioned to make clear with whom the act was done
+@ajurr مخفوض بالحرف، ومخفوض بالإضافة، وتابع للمخفوض | what is in khafḍ by a particle, by iḍāfah, and what follows something in khafḍ
+> {ٱلْمُفْرَد} once more: in the vocative it means “neither in iḍāfah nor like it”. So {يَا زَيْدَانِ} is {مُفْرَد} here, though it is two people.
+> Iḍāfah is estimated with {لِـ} (“the boy **of** Zayd”) or {مِن} (“a ring **of** iron”). Later books add {فِى}: {مَكْرُ ٱلَّيْلِ}.
+> You have read the whole text. Teachers advise reading it once a month until you can recite it. It takes about half an hour.
+* المنادى | the one who is called
+* النكرة المقصودة | an indefinite noun that means someone in particular
+* المفعول من أجله | the object of reason
+* المفعول معه | the object of company
+? What does {مُفْرَد} mean in the chapter of calling? | Not in iḍāfah, nor like it | Only one person | Not a sentence | Without a vowel | The third sense of the word.
+? Which kinds of called nouns are fixed on ḍammah? | The single name and the intended indefinite | The one in iḍāfah and what is like it | The unintended indefinite by itself | All of the five kinds without exception | {فَيُبْنَيَانِ عَلَى ٱلضَّمِّ}.
+? What estimate do later books add to {لِـ} and {مِن} in iḍāfah? | {فِى} | {عَلَىٰ} | {عَن} | {إِلَىٰ} | {مَكْرُ ٱلَّيْلِ}.
+! why prep;idafa 6
+! sign Kasrah;Fatḥah instead of kasrah 5
