@@ -1,5 +1,5 @@
 // Exercises for Stage 2 on. Every answer comes from the tagged grammar data, not from hand-typed keys.
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import * as Q from './quran.mjs';
 const rd = f => readFileSync(new URL(f, import.meta.url), 'utf8');
 const morph = JSON.parse(rd('../data/morphology.json')).ayahs;
@@ -18,20 +18,28 @@ export const per = x => x.main[0].A.find(t => /^[123][MF]?[SDP]$/.test(t));
 // ---- vocabulary ----
 export const gloss = rd('../content/glossary.txt').trim().split('\n').map(l => { return entry(l.split('|')); });
 const extra = ['glossary3.txt', 'glossary4.txt'].map(f => rd('../content/' + f).trim()).join('\n').split('\n').map(l => { const [c, ...r] = l.split('|'); return { ...entry(r), c: +c }; });
+// Words met first in the reading lessons: 'r' may be taught, 'n' is a name. All of them explain a tapped word.
+const met = ['glossary5.txt', 'glossary6.txt'].filter(f => existsSync(new URL('../content/' + f, import.meta.url))).map(f => rd('../content/' + f).trim()).join('\n').split('\n').map(l => { const [c, ...r] = l.split('|'); return { ...entry(r), name: c === 'n' }; });
 function entry([k, d, g]) { const [lem, p] = nfc(k).split('/'); return { id: nfc(k), lem, p, d: d || lem, g, n: 0, ex: [] }; }
-const all = [...gloss, ...extra], byId = Object.fromEntries(all.map(g => [g.id, g]));
+const all = [...gloss, ...extra, ...met], byId = Object.fromEntries(all.map(g => [g.id, g]));
 let total = 0;
 for (const a of morph) for (const w of a ?? []) for (const s of w.split('~')) { const [, p, ...t] = s.split('/'), A = t.join('/').split('|'); if (A.includes('PREF') || A.includes('SUFF')) continue; total++; const g = byId[`${nfc(A.find(z => z.startsWith('LEM:'))?.slice(4) ?? '')}/${p}`]; if (g) g.n++; }
 for (const x of Q.words) for (const s of x.main ?? []) { const g = byId[`${s.lem}/${s.p}`]; if (g) { if (x.main.length === 1 && !x.last && x.pre.length <= 1 && !x.suf.length) g.ex.push(x); } }
-for (const g of all) { if (!g.n) throw new Error('No occurrences: ' + g.id); if (g.ex.length < 2) for (const x of W) if (x.main[0].lem === g.lem && x.main[0].p === g.p) g.ex.push(x); const base = g.d.split(' / ').map(flat), forms = g.d.split(' / ').map(nfc), exact = x => (forms.length > 1 && forms.includes(nfc(x.w)) ? -1 : base.includes(flat(x.w)) ? 0 : base.some(b => flat(x.w).replace(/^ال/, '') === b) ? 1 : 2) + (x.main[0].A.includes('PASS') ? 3 : 0); g.ex.sort((a, b) => exact(a) - exact(b) || (a.y.s < 50) - (b.y.s < 50) || a.sk.length - b.sk.length || a.y.g - b.y.g); }
+for (const g of all) { if (!g.n) throw new Error('No occurrences: ' + g.id); if (g.name !== undefined && g.ex.length > 1) continue; if (g.ex.length < 2) for (const x of W) if (x.main[0].lem === g.lem && x.main[0].p === g.p) g.ex.push(x); const base = g.d.split(' / ').map(flat), forms = g.d.split(' / ').map(nfc), exact = x => (forms.length > 1 && forms.includes(nfc(x.w)) ? -1 : base.includes(flat(x.w)) ? 0 : base.some(b => flat(x.w).replace(/^ال/, '') === b) ? 1 : 2) + (x.main[0].A.includes('PASS') ? 3 : 0); g.ex.sort((a, b) => exact(a) - exact(b) || (a.y.s < 50) - (b.y.s < 50) || a.sk.length - b.sk.length || a.y.g - b.y.g); }
 gloss.sort((a, b) => b.n - a.n);
 // Two glosses that share a main word are never offered against each other.
 const sense = g => g.g.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 2 && !['the', 'one', 'who', 'and', 'all', 'most', 'ever', 'very', 'past', 'verb', 'before', 'future', 'with'].includes(w));
 const twins = [['indeed', 'certainly'], ['mercy', 'compassionate'], ['merciful', 'mercy'], ['forgive', 'forgiving'], ['people', 'nation'], ['which', 'whoever'], ['that', 'which'], ['last', 'lasting']];
 const close = (a, b) => { const A = sense(a), B = sense(b); return A.some(w => B.includes(w)) || twins.some(([x, y]) => (A.includes(x) && B.includes(y)) || (A.includes(y) && B.includes(x))); };
-export const coverage = all.reduce((s, g) => s + g.n, 0) / total;
+const taught = {}, used = new Set(); // reading lessons: "cat-lesson" -> words
+export const coverage = () => [...gloss, ...extra, ...used].reduce((s, g) => s + g.n, 0) / total;
+export const glossOf = s => s.lem === 'عاد' && s.A.includes('PN') ? 'ʿĀd, a people' : byId[`${s.lem}/${s.p}`]?.g;
+export const segs = (y, i) => { const m = morph[y.g - 1]?.[i]; return m && m.split('~').map(s => { const [f, p, ...a] = s.split('/'), A = a.join('/').split('|'); return { f, p, A, lem: nfc(A.find(z => z.startsWith('LEM:'))?.slice(4) ?? ''), root: A.find(z => z.startsWith('ROOT:'))?.slice(5) }; }); };
+// Gives a reading lesson up to n new words from its own passage, the most frequent in the Quran first.
+export function assign(cat, i, inside, n = 4) { const here = new Map(); for (const x of Q.words) if (x.main?.length === 1 && inside(x)) { const g = byId[`${x.main[0].lem}/${x.main[0].p}`]; if (g && !g.name && met.includes(g) && !used.has(g) && !here.has(g)) here.set(g, x); }
+  taught[`${cat}-${i}`] = [...here].sort((a, b) => b[0].n - a[0].n).slice(0, n).map(([g, x]) => { used.add(g); g.ex = [x, ...g.ex.filter(z => z !== x)]; if (g.p === 'V') g.d = x.w; return g; }); }
 const nouns = gloss.filter(g => g.p !== 'V'), verbs = gloss.filter(g => g.p === 'V');
-export const vocabFor = (cat, i) => { if (cat > 8) { const p = extra.filter(g => g.c === cat); return p.slice(Math.round(i * p.length / 20), Math.round((i + 1) * p.length / 20)); } const [pool, first] = cat <= 6 ? [nouns, 4] : [verbs, 7], slots = cat <= 6 ? 60 : 40, k = (cat - first) * 20 + i; return pool.slice(Math.round(k * pool.length / slots), Math.round((k + 1) * pool.length / slots)); };
+export const vocabFor = (cat, i) => { if (taught[`${cat}-${i}`]) return taught[`${cat}-${i}`]; if (cat > 8) { const p = extra.filter(g => g.c === cat); return p.slice(Math.round(i * p.length / 20), Math.round((i + 1) * p.length / 20)); } const [pool, first] = cat <= 6 ? [nouns, 4] : [verbs, 7], slots = cat <= 6 ? 60 : 40, k = (cat - first) * 20 + i; return pool.slice(Math.round(k * pool.length / slots), Math.round((k + 1) * pool.length / slots)); };
 export const known = (cat, i) => { const out = []; for (let c = 4; c <= cat; c++) for (let l = 0; l < 20; l++) if (c < cat || l <= i) out.push(...vocabFor(c, l)); return out; };
 export const vocabItem = g => ({ d: g.d, g: g.g, n: g.n, ex: g.ex[0].w, au: Q.clip(g.ex[0].y, g.ex[0].i), r: Q.ref(g.ex[0].y) });
 
@@ -101,4 +109,4 @@ export function makeGrammar({ shuffle, ar, uniq, addMeaning }) {
   };
 }
 
-export const words = { core: gloss.length, all: all.length };
+export const words = { core: gloss.length, get all() { return gloss.length + extra.length + used.size; } };

@@ -1,0 +1,1446 @@
+r|مالِك/N||owner, master|1:4
+r|مَغْضُوب/N||those who earned anger|1:7
+n|أَم/P||or|2:6
+r|غِشاوَة/N||a covering|2:7
+r|يُخادِعُ/V||to try to deceive|2:9
+r|يَخْدَعُ/V||to deceive|2:9
+n|أَلا/P||surely!|2:12
+r|مُسْتَهْزِء/N||mockers|2:14
+r|رَبِحَت/V||to profit|2:16
+r|اسْتَوْقَدَ/V||to kindle|2:17
+n|لَمّا/N||when|2:17
+r|أَضاءَ/V||to light up|2:17
+r|أَبْكَم/N||dumb|2:18
+r|صَيِّب/N||rainstorm|2:19
+r|رَعْد/N||thunder|2:19
+r|أَصابِع/N||fingers|2:19
+r|حَذَر/N||fear (of)|2:19
+r|خَطِفَ/V||to snatch|2:20
+r|أَظْلَمَ/V||to grow dark|2:20
+r|فِراش/N||resting place, bed|2:22
+r|بِناء/N||canopy, structure|2:22
+r|وَقُود/N||fuel|2:24
+n|أَنّ/P||that|2:25
+r|مُتَشابِه/N||similar|2:25
+r|يَسْتَحْىِۦ/V||to be shy; to let live|2:26
+r|بَعُوضَة/N||gnat|2:26
+n|أَمّا/P||as for|2:26
+r|ماذا/N||what?|2:26
+r|جاعِل/N||one who places, makes|2:30
+r|يَسْفِكُ/V||to shed (blood)|2:30
+r|نُقَدِّسُ/V||to declare holy|2:30
+n|آدَم/N||Adam|2:31
+r|أَنۢبَأَ/V||to tell, inform|2:31
+n|إِبْلِيس/N||Iblīs, Satan|2:34
+r|رَغَد/N||in plenty|2:35
+r|أَزَلَّ/V||to make slip|2:36
+n|إِمّا/P||if ever|2:38
+r|بُنَىّ/N||children, sons of|2:40
+n|إِسْرائِيل/N||Israel (Jacob)|2:40
+r|يَرْهَبُ/V||to be in awe of|2:40
+r|كَبِيرَة/N||great, hard|2:45
+r|مُلاقُوا/N||sure to meet|2:46
+r|راجِع/N||returning|2:46
+n|فِرْعَوْن/N||Pharaoh|2:49
+r|يُذَبِّحُ/V||to slaughter one after another|2:49
+r|فَرَقْ/V||to part, divide|2:50
+r|واعَدْ/V||to appoint for|2:51
+n|مُوسَى/N||Moses|2:51
+r|أَرْبَع/N||four; forty|2:51
+r|اتِّخاذ/N||taking (noun)|2:54
+r|بارِئ/N||Maker|2:54
+r|جَهْرَة/N||openly, plainly|2:55
+r|ظَلَّلْ/V||to shade|2:57
+r|غَمام/N||clouds|2:57
+r|سَلْوَى/N||quails|2:57
+r|حِطَّة/N||“relieve us”, forgiveness|2:58
+r|رِجْز/N||plague, punishment|2:59
+r|اسْتَسْقَى/V||to ask for water|2:60
+r|حَجَر/N||stone|2:60
+r|انفَجَرَتْ/V||to gush out|2:60
+r|اثْنَتَيْن/N||two (feminine)|2:60
+r|عَشْرَة/N||ten|2:60
+r|مَشْرَب/N||drinking place|2:60
+r|بَقْل/N||herbs|2:61
+r|قِثّائ/N||cucumbers|2:61
+r|فُوم/N||garlic (or wheat)|2:61
+r|عَدَس/N||lentils|2:61
+r|بَصَل/N||onions|2:61
+r|مِصْر/N||a town; Egypt|2:61
+r|مَسْكَنَة/N||misery|2:61
+n|نَصْرانِيّ/N||Christian|2:62
+n|صابِئ/N||Sabian|2:62
+n|لَوْلا/P||if it were not for; why not|2:64
+r|قِرَدَة/N||apes|2:65
+r|خاسِئ/N||despised|2:65
+r|نَكال/N||example, deterrent|2:66
+r|فارِض/N||old (cow)|2:68
+r|بِكْر/N||virgin, young|2:68
+r|عَوان/N||middle-aged|2:68
+r|صَفْراء/N||yellow|2:69
+r|فاقِع/N||bright (yellow)|2:69
+r|تَسُرُّ/V||to please|2:69
+r|ناظِر/N||those who look|2:69
+r|بَقَر/N||cattle|2:70
+r|ذَلُول/N||broken to work|2:71
+r|مُسَلَّمَة/N||sound, free of fault|2:71
+r|شِيَة/N||a mark, blemish|2:71
+n|آن/N||now|2:71
+r|ادّارَأَ/V||to dispute, push blame|2:72
+r|مُخْرِج/N||one who brings out|2:72
+r|قَسْوَة/N||hardness|2:74
+r|يَتَفَجَّرُ/V||to gush, burst|2:74
+r|يَشَّقَّقُ/V||to split|2:74
+r|كَلام/N||speech|2:75
+r|يُحَرِّفُ/V||to twist, distort|2:75
+r|تُحَدِّثُ/V||to tell, talk about|2:76
+r|أُمْنِيَّت/N||wishful thinking|2:78
+r|مَعْدُودَة/N||numbered, few|2:80
+r|أَقْرَرْ/V||to acknowledge, affirm|2:84
+r|تَظاهَرُ/V||to support one another|2:85
+r|أَسِير/N||captives|2:85
+r|تُفادُ/V||to ransom|2:85
+r|مُحَرَّم/N||forbidden|2:85
+r|قَفَّيْ/V||to make follow|2:87
+n|عِيسَى/N||Jesus|2:87
+n|مَرْيَم/N||Mary|2:87
+r|قُدُس/N||holiness|2:87
+r|غُلْف/N||wrapped, covered|2:88
+r|اسْتَفْتَحُ/V||to seek victory|2:89
+r|أُشْرِبُ/V||to be made to drink in|2:93
+r|يَتَمَنَّ/V||to wish for|2:94
+r|أَحْرَص/N||most eager|2:96
+r|مُزَحْزِح/N||one who removes|2:96
+n|جِبْرِيل/N||Gabriel|2:97
+n|مِيكال/N||Michael|2:98
+n|سُلَيْمان/N||Solomon|2:102
+n|لٰكِنّ/P||but|2:102
+n|بابِل/N||Babylon|2:102
+n|هارُوت/N||Hārūt|2:102
+n|مارُوت/N||Mārūt|2:102
+r|يَتَعَلَّمُ/V||to learn|2:102
+r|مَرْء/N||man, person|2:102
+r|ضارّ/N||one who harms|2:102
+r|مَثُوبَة/N||reward|2:103
+r|راعِ/V||“attend to us”|2:104
+r|يَخْتَصُّ/V||to single out|2:105
+r|يَنسَخُ/V||to abrogate|2:106
+r|يَتَبَدَّلِ/V||to take in exchange|2:108
+r|حَسَد/N||envy|2:109
+n|هُود/N||Hūd (a prophet); Jews|2:111
+r|هاتُ/V||bring!|2:111
+n|يَهُود/N||Jew|2:113
+r|خَراب/N||ruin|2:114
+r|خائِف/N||fearful|2:114
+r|ثَمّ/N||there|2:115
+r|بَدِيع/N||Originator|2:117
+r|تِلاوَت/N||recitation|2:121
+n|إِبْراهِيم/N||Abraham|2:124
+r|مَثابَة/N||place of return|2:125
+r|مُصَلًّى/N||place of prayer|2:125
+r|عَهِدَ/V||to charge, command|2:125
+n|إِسْماعِيل/N||Ishmael|2:125
+r|طائِف/N||one who goes around|2:125
+r|قَواعِد/N||foundations|2:127
+r|مُسْلِمَة/N||one who submits (feminine)|2:128
+r|مَنسَك/N||rites|2:128
+r|يَرْغَبُ/V||to desire; to turn from|2:130
+r|سَفِهَ/V||to make a fool of|2:130
+n|يَعْقُوب/N||Jacob|2:132
+n|إِسْحاق/N||Isaac|2:133
+r|أَسْباط/N||the Tribes|2:136
+r|صِبْغَة/N||coloring, dye|2:138
+r|وَسَط/N||middle, balanced|2:143
+r|تابِع/N||a follower|2:145
+n|إِذًا/P||in that case|2:145
+r|مُمْتَري/N||doubters|2:147
+r|وِجْهَة/N||direction|2:148
+r|مُوَلِّي/N||one who turns to|2:148
+r|خَيْرَة/N||good deeds|2:148
+r|جُوع/N||hunger|2:155
+r|نَقْص/N||a loss, decrease|2:155
+n|صَفا/N||aṣ-Ṣafā|2:158
+n|مَرْوَة/N||al-Marwah|2:158
+r|شَعائِر/N||symbols, rites|2:158
+r|حَجَّ/V||to make the pilgrimage|2:158
+r|اعْتَمَرَ/V||to make the lesser pilgrimage|2:158
+r|يَطَّوَّفَ/V||to walk around|2:158
+r|تَطَوَّعَ/V||to do good freely|2:158
+r|لاعِن/N||those who curse|2:159
+r|تَصْرِيف/N||changing direction (winds)|2:164
+r|مُسَخَّر/N||made to serve|2:164
+r|تَقَطَّعَ/V||to be cut to pieces|2:166
+r|خارِج/N||those who come out|2:167
+r|خُطُوَة/N||footsteps|2:168
+r|أَلْفَ/V||to find|2:170
+r|يَنْعِقُ/V||to shout (at cattle)|2:171
+r|نِداء/N||a call|2:171
+r|مَيْتَة/N||dead animal|2:173
+r|خِنزِير/N||pig|2:173
+r|أُهِلَّ/V||to be dedicated to|2:173
+r|باغ/N||desiring, rebelling|2:173
+n|عاد/N||transgressing|2:173
+r|قِبَل/N||toward|2:177
+r|مُوفي/N||those who fulfil|2:177
+r|بَأْساء/N||hardship, poverty|2:177
+r|قِصاص/N||just retaliation|2:178
+r|قَتْلَى/N||the slain|2:178
+r|حُرّ/N||free person|2:178
+r|اتِّباع/N||following (noun)|2:178
+r|أَداء/N||paying|2:178
+r|تَخْفِيف/N||an easing|2:178
+r|مُوص/N||one who leaves a will|2:182
+r|جَنَف/N||unfairness|2:182
+r|يُطِيقُ/V||to bear with difficulty|2:184
+r|فِدْيَة/N||ransom|2:184
+r|يَصُمْ/V||to fast|2:184
+n|رَمَضان/N||Ramadan|2:185
+r|عُسْر/N||difficulty|2:185
+r|أَكْمَلْ/V||to complete|2:185
+r|كَبِّرْ/V||to magnify|2:185
+r|داع/N||one who calls|2:186
+r|يَرْشُدُ/V||to be rightly guided|2:186
+r|رَفَث/N||intimate talk|2:187
+r|يَخْتانُ/V||to betray (oneself)|2:187
+r|باشِرُ/V||to have intimate contact|2:187
+r|خَيْط/N||thread|2:187
+r|أَسْوَد/N||black|2:187
+r|أَدْلَى/V||to offer (as a bribe)|2:188
+r|حُكّام/N||judges|2:188
+r|أَهِلَّة/N||new moons|2:189
+r|مُعْتَدي/N||transgressors|2:190
+r|ثُقِفُ/V||to find, overtake|2:191
+r|حُرُمَة/N||sacred things|2:194
+r|تَهْلُكَة/N||destruction|2:195
+r|عُمْرَة/N||lesser pilgrimage|2:196
+r|أُحْصِرُ/V||to be prevented|2:196
+r|اسْتَيْسَرَ/V||to be easy to get|2:196
+r|هَدْي/N||offering animals|2:196
+r|تَحْلِقُ/V||to shave|2:196
+r|مَحِلّ/N||place of sacrifice|2:196
+r|نُسُك/N||act of sacrifice|2:196
+r|سَبْعَة/N||seven|2:196
+r|عَشَرَة/N||ten (days)|2:196
+r|كامِلَة/N||complete|2:196
+r|حاضِرِي/N||those present, residents|2:196
+r|مَعْلُومَة/N||well known (months)|2:197
+r|فُسُوق/N||defiance|2:197
+r|جِدال/N||arguing|2:197
+r|تَزَوَّدُ/V||to take provisions|2:197
+r|زاد/N||provision|2:197
+n|عَرَفات/N||ʿArafāt|2:198
+r|مَشْعَر/N||sacred place|2:198
+r|تَعَجَّلَ/V||to be in a hurry|2:203
+r|تَأَخَّرَ/V||to stay behind|2:203
+r|أَلَدّ/N||fiercest|2:204
+r|خَصِيم/N||opponent, dispute|2:204
+r|نَسْل/N||offspring, livestock|2:205
+r|مَرْضات/N||good pleasure|2:207
+n|سِلْم/N||peace, submission|2:208
+r|كافَّة/N||entirely, all|2:208
+r|زَلَلْ/V||to slip|2:209
+r|ظُلَّة/N||shadows (of cloud)|2:210
+r|كَم/N||how many|2:211
+r|واحِدَة/N||one (feminine)|2:213
+n|لَمّا/P||not yet|2:214
+r|زُلْزِلُ/V||to be shaken|2:214
+r|مَتَى/N||when?|2:214
+r|كُرْه/N||hateful, disliked|2:216
+r|صَدّ/N||a hindering|2:217
+r|خَمْر/N||wine, intoxicant|2:219
+r|مَيْسِر/N||gambling|2:219
+r|عَفْو/N||what is spare|2:219
+r|تُخالِطُ/V||to mix with|2:220
+r|أَعْنَتَ/V||to put in difficulty|2:220
+r|مُشْرِكَة/N||idolatress|2:221
+r|أَمَة/N||slave woman|2:221
+r|مُؤْمِنَة/N||believing woman|2:221
+r|تُنكِحُ/V||to give in marriage|2:221
+r|مَحِيض/N||menstruation|2:222
+r|يَطْهُرْ/V||to become clean|2:222
+r|مُتَطَهِّر/N||those who purify themselves|2:222
+r|أَنَّى/N||how, however|2:223
+r|عُرْضَة/N||an obstacle, excuse|2:224
+r|تَبَرُّ/V||to do good, be dutiful|2:224
+r|يُؤْلُ/V||to swear to abstain|2:226
+r|تَرَبُّص/N||waiting|2:226
+r|فاءُ/V||to go back|2:226
+r|عَزَمَ/V||to resolve|2:227
+r|طَلاق/N||divorce|2:227
+r|مُطَلَّقَة/N||divorced women|2:228
+r|قُرُوء/N||periods (of the cycle)|2:228
+r|رَدّ/N||taking back|2:228
+r|إِمْساك/N||keeping|2:229
+r|تَسْرِيح/N||releasing|2:229
+r|يَتَعَدَّ/V||to go beyond|2:229
+r|يَتَراجَعَ/V||to return to one another|2:230
+r|سَرِّحُ/V||to release|2:231
+r|ضِرار/N||harm (noun)|2:231
+r|تَعْضُلُ/V||to prevent, hinder|2:232
+r|تَراضَ/V||to agree mutually|2:232
+r|أَزْكَى/N||purer|2:232
+r|أَطْهَر/N||cleaner, purer|2:232
+r|والِدَة/N||mothers|2:233
+r|يُرْضِعْ/V||to nurse|2:233
+r|كامِلَيْن/N||two full|2:233
+r|رَضاعَة/N||nursing|2:233
+r|مَوْلُود/N||the child born|2:233
+r|كِسْوَت/N||clothing|2:233
+r|وُسْع/N||capacity|2:233
+r|يُضارَّ/V||to be harmed|2:233
+r|فِصال/N||weaning|2:233
+r|تَراض/N||mutual consent|2:233
+r|تَشاوُر/N||consultation|2:233
+r|تَسْتَرْضِعُ/V||to seek a wet nurse|2:233
+r|عَرَّضْ/V||to hint|2:235
+r|خِطْبَة/N||marriage proposal|2:235
+r|أَكْنَن/V||to keep hidden|2:235
+r|عُقْدَة/N||knot, tie|2:235
+r|نِكاح/N||marriage|2:235
+r|مُوسِع/N||wealthy|2:236
+r|مُقْتِر/N||one of limited means|2:236
+r|يُحافِظُ/V||to keep guard over|2:238
+r|وُسْطَى/N||middle|2:238
+r|رُكْبان/N||riding|2:239
+r|قَرْض/N||loan|2:245
+r|كَثِيرَة/N||many|2:245
+n|طالُوت/N||Saul (Ṭālūt)|2:247
+r|بَصطَة/N||abundance, stature|2:247
+r|جِسْم/N||body|2:247
+r|تابُوت/N||ark, chest|2:248
+r|بَقِيَّت/N||what remains|2:248
+n|هارُون/N||Aaron|2:248
+r|فَصَلَ/V||to set out|2:249
+r|مُبْتَلِي/N||one who tests|2:249
+r|طَعِمُ/V||to taste, eat|2:249
+r|اغْتَرَفَ/V||to scoop|2:249
+r|غُرْفَة/N||a handful|2:249
+r|جاوَزَ/V||to cross|2:249
+r|طاقَة/N||strength, power|2:249
+n|جالُوت/N||Goliath|2:249
+r|قَلِيلَة/N||few|2:249
+r|بَرَزَ/V||to come out to face|2:250
+r|أَفْرِغْ/V||to pour upon|2:250
+r|هَزَمُ/V||to defeat|2:251
+n|داوُد/N||David|2:251
+r|دَفْع/N||repelling|2:251
+r|فَسَدَتِ/V||to be corrupted|2:251
+r|خُلَّة/N||close friendship|2:254
+r|قَيُّوم/N||Sustainer of all|2:255
+r|سِنَة/N||drowsiness|2:255
+r|نَوْم/N||sleep|2:255
+r|كُرْسِيّ/N||seat, footstool|2:255
+r|يَئُودُ/V||to tire|2:255
+r|حِفْظ/N||preserving|2:255
+r|إِكْراه/N||compulsion|2:256
+r|غَيّ/N||error|2:256
+r|عُرْوَة/N||handhold|2:256
+r|وُثْقَى/N||firmest|2:256
+r|انفِصام/N||breaking|2:256
+r|بُهِتَ/V||to be dumbfounded|2:258
+r|خاوِيَة/N||fallen in, empty|2:259
+r|يَتَسَنَّهْ/V||to go bad with age|2:259
+r|حِمار/N||donkey|2:259
+r|نُنشِزُ/V||to raise up, assemble|2:259
+r|صُرْ/V||to train; to cut|2:260
+r|جُزْء/N||a part|2:260
+r|حَبَّة/N||a grain|2:261
+r|سُنبُلَة/N||ear of grain|2:261
+r|يُبْطِلَ/V||to cancel out|2:264
+r|رِئاء/N||showing off|2:264
+r|صَفْوان/N||smooth rock|2:264
+r|وابِل/N||heavy rain|2:264
+r|صَلْد/N||bare|2:264
+r|تَثْبِيت/N||strengthening|2:265
+r|رَبْوَة/N||high ground|2:265
+r|طَلّ/N||light rain, dew|2:265
+r|إِعْصار/N||whirlwind|2:266
+r|احْتَرَقَتْ/V||to be burned|2:266
+r|تَيَمَّمُ/V||to aim for, choose|2:267
+r|آخِذ/N||one who takes|2:267
+r|تُغْمِضُ/V||to close one's eyes|2:267
+r|فَقْر/N||poverty|2:268
+r|نَفَقَة/N||spending|2:270
+r|نَذَرْ/V||to vow|2:270
+r|نَذْر/N||a vow|2:270
+r|ضَرْب/N||traveling|2:273
+r|تَعَفُّف/N||modesty in need|2:273
+r|إِلْحاف/N||pestering|2:273
+r|عَلانِيَة/N||openly|2:274
+r|يَتَخَبَّطُ/V||to strike down|2:275
+r|مَسّ/N||madness, touch|2:275
+r|سَلَفَ/V||to be past|2:275
+r|يَمْحَقُ/V||to wipe out|2:276
+r|أَرْبَى/V||to make grow|2:276
+r|كَفّار/N||very ungrateful|2:276
+r|حَرْب/N||war|2:279
+r|عُسْرَة/N||difficulty, hardship|2:280
+r|نَظِرَة/N||delay, respite|2:280
+r|مَيْسَرَة/N||ease of means|2:280
+r|تَدايَن/V||to contract a debt|2:282
+r|دَيْن/N||debt|2:282
+r|يُمِلَّ/V||to dictate|2:282
+r|يَبْخَسْ/V||to give less|2:282
+r|اسْتَشْهِدُ/V||to call to witness|2:282
+r|صَغِير/N||small|2:282
+r|أَقْسَط/N||more just|2:282
+r|أَقْوَم/N||more upright|2:282
+r|حاضِرَة/N||immediate, present|2:282
+r|تُدِيرُ/V||to carry out among you|2:282
+r|تَبايَعْ/V||to trade together|2:282
+r|رِهان/N||pledges|2:283
+r|مَقْبُوضَة/N||taken in hand|2:283
+r|يُؤَدِّ/V||to hand over|2:283
+r|اؤْتُمِنَ/V||to be trusted|2:283
+r|أَمانَت/N||trust|2:283
+r|آثِم/N||sinful|2:283
+r|حاسَبْ/V||to call to account|2:284
+r|غُفْران/N||forgiveness|2:285
+r|أَخْطَأْ/V||to make a mistake|2:286
+r|إِصْر/N||heavy burden|2:286
+r|حُمِّلَ/V||to lay upon|2:286
+n|يُوسُف/N||Joseph|12:4
+r|عَشَر/N||ten (with one)|12:4
+r|أَبَوان/N||both parents, forefathers|12:6
+r|أَحَبّ/N||dearer|12:8
+r|عُصْبَة/N||a strong group|12:8
+r|اطْرَحُ/V||to throw out|12:9
+r|قائِل/N||speaker|12:10
+r|غَيابَت/N||the depth|12:10
+r|جُبّ/N||well|12:10
+r|الْتَقَطَ/V||to pick up|12:10
+r|سَيّارَة/N||caravan, travelers|12:10
+r|فاعِل/N||doer|12:10
+r|غَد/N||tomorrow|12:12
+r|يَرْتَعْ/V||to eat well, enjoy|12:12
+r|ذِئْب/N||wolf|12:13
+r|أَجْمَعُ/V||to agree on|12:15
+r|عِشاء/N||evening, nightfall|12:16
+r|سَوَّلَ/V||to make seem good|12:18
+r|مُسْتَعان/N||one whose help is sought|12:18
+r|وارِد/N||water-drawer|12:19
+r|دَلْو/N||bucket|12:19
+r|بِضاعَة/N||merchandise|12:19
+r|بَخْس/N||small, too low|12:20
+r|دَراهِم/N||silver coins (dirhams)|12:20
+r|زاهِد/N||having little interest|12:20
+r|أَكْرَمَ/V||to treat with honor|12:21
+r|غَلَّقَتِ/V||to bolt|12:23
+r|هَيْتَ/N||come on!|12:23
+r|مَعاذ/N||refuge|12:23
+r|مُخْلَص/N||chosen, made pure|12:24
+r|قُدَّ/V||to tear|12:25
+r|سَيِّد/N||master, husband|12:25
+r|لَدَى/N||at, near|12:25
+r|يُسْجَنَ/V||to be imprisoned|12:25
+r|قُبُل/N||front|12:26
+r|خاطِئ/N||one at fault|12:29
+r|فَتَى/N||young man, servant|12:30
+r|شَغَفَ/V||to affect deeply|12:30
+r|أَعْتَدَتْ/V||to prepare|12:31
+r|مُتَّكَأ/N||cushioned seat|12:31
+r|سِكِّين/N||knife|12:31
+r|أَكْبَرْ/V||to be awed by|12:31
+r|حاش/N||far be it!|12:31
+r|لُمْ/V||to blame|12:32
+r|اسْتَعْصَمَ/V||to hold back, refuse|12:32
+r|صاغِر/N||humbled, disgraced|12:32
+r|سِجْن/N||prison|12:33
+r|أَصْبُ/V||to incline toward|12:33
+r|فَتَيان/N||two young men|12:36
+r|يَعْصِرُ/V||to press (grapes)|12:36
+r|خُبْز/N||bread|12:36
+r|مُتَفَرِّق/N||different, separate|12:39
+r|قَهّار/N||the All-Subduing|12:39
+r|قَيِّم/N||upright, right|12:40
+r|صَلَبُ/V||to crucify|12:41
+r|ناج/N||one to be saved|12:42
+r|بِضْع/N||a few (3 to 9)|12:42
+r|سَمِين/N||fat|12:43
+r|عِجاف/N||lean|12:43
+r|خُضْر/N||green|12:43
+r|يابِسَة/N||dry|12:43
+r|يُفْتِي/V||to explain, give a ruling|12:43
+r|تَعْبُرُ/V||to interpret (dreams)|12:43
+r|ضِغْث/N||a bundle, confused mix|12:44
+r|ادَّكَرَ/V||to remember|12:45
+r|صِدِّيق/N||man of truth|12:46
+r|تَزْرَعُ/V||to sow|12:47
+r|دَأَب/N||as usual, steadily|12:47
+r|حَصَد/V||to harvest|12:47
+r|سُنبُل/N||ears of grain|12:47
+r|أَحْصَنَتْ/V||to store up safely|12:48
+r|يُغاثُ/V||to be given rain, relief|12:49
+r|بال/N||state, matter|12:50
+r|خَطْب/N||matter, affair|12:51
+r|حَصْحَصَ/V||to come to light|12:51
+r|خائِن/N||a betrayer|12:52
+r|بَرَّأَ/V||to clear, absolve|12:53
+r|أَمّارَة/N||ever commanding|12:53
+r|أَسْتَخْلِصْ/V||to choose for oneself|12:54
+r|مَكِين/N||firmly established|12:54
+r|يَتَبَوَّأُ/V||to settle, dwell|12:56
+r|مُنكِر/N||not recognizing|12:58
+r|جَهَّزَ/V||to provide with supplies|12:59
+r|جَهاز/N||supplies|12:59
+r|مُنزِل/N||host, one who receives|12:59
+r|فِتْيَة/N||young servants|12:62
+r|رَحْل/N||saddlebag|12:62
+r|اكْتالُ/V||to receive by measure|12:63
+r|أَرْحَم/N||most merciful|12:64
+r|راحِم/N||those who show mercy|12:64
+r|نَمِيرُ/V||to bring food for|12:65
+r|بَعِير/N||camel|12:65
+r|مَوْثِق/N||a pledge|12:66
+r|مُتَفَرِّقَة/N||separate (feminine)|12:67
+r|مُتَوَكِّل/N||those who rely|12:67
+r|حاجَة/N||a need|12:68
+r|تَبْتَئِسْ/V||to be distressed|12:69
+r|سِقايَة/N||drinking cup|12:70
+r|أَذَّنَ/V||to announce|12:70
+r|مُؤَذِّن/N||an announcer|12:70
+r|عِير/N||caravan|12:70
+r|سارِق/N||thief|12:70
+r|تَفْقِدُ/V||to miss, lose|12:71
+r|صُواع/N||measuring cup|12:72
+r|حِمْل/N||a load|12:72
+r|زَعِيم/N||guarantor, leader|12:72
+r|وِعاء/N||bag, sack|12:76
+r|سَرَقَ/V||to steal|12:77
+r|شَيْخ/N||old man, elder|12:78
+r|اسْتَيْأَسَ/V||to despair|12:80
+r|خَلَصُ/V||to withdraw|12:80
+r|نَجِيّ/N||in private counsel|12:80
+r|فَرَّط/V||to neglect, fail|12:80
+r|أَبْرَحَ/V||to leave (a place)|12:80
+r|حاكِم/N||judge|12:80
+r|أَسَف/N||sorrow, alas|12:84
+r|حُزْن/N||grief|12:84
+r|كَظِيم/N||suppressing grief|12:84
+r|تَفْتَؤُا۟/V||to cease (not)|12:85
+r|حَرَض/N||near to ruin|12:85
+r|هالِك/N||perishing|12:85
+r|أَشْكُوا۟/V||to complain|12:86
+r|بَثّ/N||anguish|12:86
+r|تَحَسَّسُ/V||to search out|12:87
+r|رَوْح/N||relief, mercy|12:87
+r|ضُرّ/N||hardship|12:88
+r|مُزْجاة/N||of little value|12:88
+r|مُتَصَدِّق/N||charitable|12:88
+r|آثَرَ/V||to prefer|12:91
+r|تَثْرِيب/N||blame, reproach|12:92
+r|تُفَنِّدُ/V||to think senile|12:94
+r|قَدِيم/N||old, long-standing|12:95
+r|بَدْو/N||desert|12:100
+r|نَزَغَ/V||to sow discord|12:100
+r|أَلْحَقْ/V||to join with|12:101
+r|حَرَصْ/V||to desire eagerly|12:103
+r|كَأَيِّن/N||how many a|12:105
+r|غاشِيَة/N||overwhelming|12:107
+r|بَصِيرَة/N||insight, clear proof|12:108
+r|تَصْدِيق/N||confirmation|12:111
+r|تَفْصِيل/N||detailed explanation|12:111
+r|ماكِث/N||remaining, staying|18:3
+r|باخِع/N||one who grieves to death|18:6
+r|صَعِيد/N||soil, surface|18:8
+r|جُرُز/N||barren|18:8
+r|رَقِيم/N||inscription|18:9
+r|عَجَب/N||a wonder|18:9
+r|يُهَيِّئْ/V||to prepare, provide|18:10
+r|رَشَد/N||right guidance|18:10
+r|أَحْصَى/N||better at counting|18:12
+r|أَمَد/N||a period of time|18:12
+r|رَبَطْ/V||to strengthen, tie|18:14
+r|شَطَط/N||an outrageous lie|18:14
+r|بَيِّن/N||clear, plain|18:15
+r|نُشِرَتْ/V||to be spread out|18:16
+r|مِرْفَق/N||ease, comfort|18:16
+r|طَلَعَت/V||to rise|18:17
+r|تَزاوَرُ/V||to incline|18:17
+r|غَرَبَت/V||to set|18:17
+r|تَقْرِضُ/V||to pass by, turn from|18:17
+r|فَجْوَة/N||open space|18:17
+r|مُهْتَد/N||rightly guided|18:17
+r|مُرْشِد/N||guide|18:17
+r|أَيْقاظ/N||awake|18:18
+r|رُقُود/N||asleep|18:18
+r|كَلْب/N||dog|18:18
+r|باسِط/N||stretching out|18:18
+r|ذِراع/N||forearm, foreleg|18:18
+r|وَصِيد/N||threshold|18:18
+r|طَلَعَ/V||to look upon|18:18
+r|فِرار/N||flight, fleeing|18:18
+r|رُعْب/N||terror|18:18
+r|وَرِق/N||silver coins|18:19
+r|يَتَلَطَّفْ/V||to be careful, gentle|18:19
+r|يُشْعِرُ/V||to make aware|18:19
+r|رَجَمْ/V||to stone|18:20
+r|أَعْثَرْ/V||to make known|18:21
+r|رابِع/N||fourth|18:22
+r|خَمْسَة/N||five|18:22
+r|سادِس/N||sixth|18:22
+r|رَجْم/N||a guess, throwing|18:22
+r|ثامِن/N||eighth|18:22
+r|تُمارِ/V||to argue|18:22
+r|مِراء/N||an argument|18:22
+r|ثَلاث/N||three|18:25
+r|تِسْع/N||nine|18:25
+r|مُبَدِّل/N||one who changes|18:27
+r|مُلْتَحَد/N||refuge|18:27
+r|غَداة/N||morning|18:28
+r|أَغْفَلْ/V||to make heedless|18:28
+r|هَواء/N||desire, whim|18:28
+r|فُرُط/N||beyond bounds|18:28
+r|سُرادِق/N||walls of a tent|18:29
+r|مُهْل/N||molten metal|18:29
+r|يَشْوِي/V||to roast, scald|18:29
+r|مُرْتَفَق/N||resting place|18:29
+n|عَدْن/N||Eden, lasting stay|18:31
+r|حُلُّ/V||to be adorned|18:31
+r|أَساوِر/N||bracelets|18:31
+r|سُندُس/N||fine silk|18:31
+r|إِسْتَبْرَق/N||brocade|18:31
+r|أَرائِك/N||couches|18:31
+r|حَسُنَ/V||to be good|18:31
+r|حَفَفْ/V||to surround|18:32
+r|كِلْتا/N||both|18:33
+r|ثَمَر/N||fruit, wealth|18:34
+r|يُحاوِرُ/V||to converse with|18:34
+r|أَعَزّ/N||mightier|18:34
+r|نَفَر/N||men, following|18:34
+r|تَبِيدَ/V||to perish|18:35
+r|قائِمَة/N||coming, established|18:36
+r|مُنقَلَب/N||place of return|18:36
+r|أَقَلّ/N||less, fewer|18:39
+r|حُسْبان/N||a reckoning, thunderbolt|18:40
+r|زَلَق/N||slippery, bare|18:40
+r|غَوْر/N||sunk into the ground|18:41
+r|طَلَب/N||seeking (noun)|18:41
+r|كَفَّي/N||his two palms|18:42
+n|لَيْت/P||if only|18:42
+r|مُنتَصِر/N||able to defend|18:43
+r|هُنالِك/N||there and then|18:44
+r|وَلايَت/N||protection, authority|18:44
+r|عُقْب/N||outcome|18:44
+r|اخْتَلَطَ/V||to mingle|18:45
+r|هَشِيم/N||dry stubble|18:45
+r|تَذْرُو/V||to scatter|18:45
+r|مُقْتَدِر/N||fully able|18:45
+r|باقِيَة/N||lasting|18:46
+r|أَمَل/N||hope|18:46
+r|سُيِّرَتْ/V||to be set moving|18:47
+r|بارِزَة/N||standing out, bare|18:47
+r|يُغادِرُ/V||to leave out|18:47
+r|صَغِيرَة/N||small|18:49
+r|حاضِر/N||present|18:49
+r|بَدَل/N||an exchange|18:50
+r|مُتَّخِذ/N||one who takes|18:51
+r|مُضِلّ/N||one who misleads|18:51
+r|عَضُد/N||arm, support|18:51
+r|مَوْبِق/N||place of destruction|18:52
+r|مُواقِعُو/N||about to fall into|18:53
+r|مَصْرِف/N||way of escape|18:53
+r|جَدَل/N||arguing|18:54
+r|يُدْحِضُ/V||to refute, defeat|18:56
+r|أَكِنَّة/N||coverings|18:57
+r|عَجَّلَ/V||to bring forward soon|18:58
+r|مَوْئِل/N||refuge, escape|18:58
+r|مَهْلِك/N||destruction|18:59
+r|مَجْمَع/N||meeting place|18:60
+r|حُقُب/N||ages|18:60
+r|حُوت/N||fish|18:61
+r|سَرَب/N||a way, tunnel|18:61
+r|غَداء/N||morning meal|18:62
+r|نَصَب/N||fatigue|18:62
+r|صَخْرَة/N||rock|18:63
+r|خُبْر/N||knowledge, experience|18:68
+r|يُحْدِثُ/V||to bring up, mention|18:70
+r|سَفِينَة/N||boat|18:71
+r|خَرَقَ/V||to make a hole|18:71
+r|إِمْر/N||a terrible thing|18:71
+r|يُرْهِقَ/V||to burden|18:73
+r|زَكِيَّة/N||innocent|18:74
+r|نُكْر/N||dreadful|18:74
+r|تُصاحِبْ/V||to keep company with|18:76
+r|عُذْر/N||excuse|18:76
+r|اسْتَطْعَمَ/V||to ask for food|18:77
+r|يُضَيِّفُ/V||to give hospitality|18:77
+r|يَنقَضَّ/V||to collapse|18:77
+r|فِراق/N||parting|18:78
+r|أَعِيبَ/V||to damage|18:79
+r|غَصْب/N||by force|18:79
+r|يُبْدِلَ/V||to give in exchange|18:81
+r|رُحْم/N||mercy, tenderness|18:81
+r|حَمِئَة/N||muddy|18:86
+r|مَطْلِع/N||place of sunrise|18:90
+r|سِتْر/N||covering, shelter|18:90
+r|سَدّ/N||barrier|18:93
+n|يَأْجُوج/N||Gog|18:94
+n|مَأْجُوج/N||Magog|18:94
+r|خَرْج/N||tribute|18:94
+r|أَعانَ/V||to help|18:95
+r|رَدْم/N||strong wall|18:95
+r|زُبَر/N||blocks|18:96
+r|ساوَى/V||to make level|18:96
+r|صَدَفَيْن/N||two cliffsides|18:96
+r|قِطْر/N||molten copper|18:96
+r|نَقْب/N||piercing|18:97
+r|دَكّاء/N||leveled, crushed|18:98
+r|يَمُوجُ/V||to surge|18:99
+r|عَرْض/N||display|18:100
+r|غِطاء/N||cover|18:101
+r|أَخْسَر/N||greatest losers|18:103
+r|صُنْع/N||work, deeds|18:104
+r|وَزْن/N||weight|18:105
+n|فِرْدَوْس/N||Paradise (Firdaws)|18:107
+r|حِوَل/N||change, removal|18:108
+r|مِداد/N||ink|18:109
+r|نَفِدَ/V||to run out|18:109
+r|مَدَد/N||supply, addition|18:109
+n|زَكَرِيّا/N||Zachariah|19:2
+r|خَفِيّ/N||hidden, quiet|19:3
+r|عَظْم/N||bone|19:4
+r|اشْتَعَلَ/V||to blaze|19:4
+r|شَيْب/N||white hair|19:4
+r|شَقِيّ/N||unblessed, wretched|19:4
+r|مَوالِي/N||heirs, relatives|19:5
+r|عاقِر/N||barren|19:5
+r|رَضِيّ/N||well-pleasing|19:6
+n|يَحْيَى/N||John (Yaḥyā)|19:7
+r|سَمِيّ/N||namesake, equal|19:7
+r|عِتِيّ/N||extreme old age|19:8
+r|هَيِّن/N||easy|19:9
+r|سَوِيّ/N||sound, complete|19:10
+r|مِحْراب/N||sanctuary|19:11
+r|صَبِيّ/N||a child, in childhood|19:12
+r|حَنان/N||tenderness|19:13
+r|تَقِيّ/N||mindful|19:13
+r|والِدَي/N||both parents|19:14
+r|عَصِيّ/N||disobedient|19:14
+r|انتَبَذَتْ/V||to withdraw|19:16
+r|شَرْقِيّ/N||eastern|19:16
+r|تَمَثَّلَ/V||to take the form of|19:17
+r|زَكِيّ/N||pure|19:19
+r|بَغِيّ/N||unchaste|19:20
+r|مَقْضِيّ/N||decreed|19:21
+r|قَصِيّ/N||remote|19:22
+r|مَخاض/N||pains of childbirth|19:23
+r|جِذْع/N||trunk|19:23
+r|نَخْلَة/N||palm tree|19:23
+r|نَسْي/N||a thing forgotten|19:23
+r|مَنسِيّ/N||forgotten|19:23
+r|سَرِيّ/N||small stream|19:24
+r|هُزِّ/V||to shake|19:25
+r|تُساقِطْ/V||to let fall|19:25
+r|رُطَب/N||fresh dates|19:25
+r|جَنِيّ/N||ripe|19:25
+r|صَوْم/N||a fast|19:26
+r|إِنسِيّ/N||human being|19:26
+r|فَرِيّ/N||an amazing, grave thing|19:27
+r|امْرَأ/N||man, woman (person)|19:28
+r|سَوْء/N||evil (noun)|19:28
+r|أَشارَتْ/V||to point|19:29
+r|مَهْد/N||cradle|19:29
+r|أَوْصا/V||to charge, enjoin|19:31
+r|مَشْهَد/N||scene, witnessing|19:37
+r|غَفْلَة/N||heedlessness|19:39
+r|راغِب/N||one turning away|19:46
+r|اهْجُرْ/V||to leave, avoid|19:46
+r|مَلِيّ/N||a long time|19:46
+r|حَفِيّ/N||gracious|19:47
+r|أَيْمَن/N||right-hand; blessed|19:52
+r|قَرَّبَ/V||to bring near|19:52
+r|مَرْضِيّ/N||found pleasing|19:55
+n|إِدْرِيس/N||Idrīs|19:56
+n|نُوح/N||Noah|19:58
+r|بُكِيّ/N||weeping (people)|19:58
+r|خَلَفَ/V||to succeed, come after|19:59
+r|شَهَوَة/N||desires|19:59
+r|مَأْتِيّ/N||sure to come|19:61
+r|نَسِيّ/N||forgetful|19:64
+r|اصْطَبِرْ/V||to be patient, persevere|19:65
+r|أَحْضَرَتْ/V||to bring forward|19:68
+r|جِثِيّ/N||on their knees|19:68
+r|صِلِيّ/N||burning in|19:70
+r|حَتْم/N||decreed necessity|19:71
+r|نَدِيّ/N||assembly|19:73
+r|أَثاث/N||furnishings|19:74
+r|رِءْي/N||outward show|19:74
+r|مَدّ/N||extension|19:75
+r|أَضْعَف/N||weaker|19:75
+r|فَرْد/N||single, alone|19:80
+r|عِزّ/N||strength, glory|19:81
+r|ضِدّ/N||opponent|19:82
+r|تَؤُزُّ/V||to incite|19:83
+r|أَزّ/N||incitement|19:83
+r|عَجِلَ/V||to hurry|19:84
+r|عَدّ/N||a counting|19:84
+r|وَفْد/N||honored delegation|19:85
+r|وِرْد/N||a thirsty herd|19:86
+r|إِدّ/N||a monstrous thing|19:89
+r|هَدّ/N||crashing down|19:90
+r|آتِي/N||coming|19:93
+r|وُدّ/N||love, affection|19:96
+r|لُدّ/N||stubbornly hostile|19:97
+r|أَحَسَّ/V||to perceive|19:98
+r|رِكْز/N||a faint sound|19:98
+r|طَبَق/N||in layers|67:3
+r|تَفاوُت/N||flaw, inconsistency|67:3
+r|فُطُور/N||cracks|67:3
+r|حَسِير/N||weary, failing|67:4
+r|مِصْباح/N||lamps|67:5
+r|رُجُوم/N||missiles for stoning|67:5
+r|شَهِيق/N||roaring, sobbing|67:7
+r|تَمَيَّزُ/V||to burst apart|67:8
+r|فَوْج/N||troop, crowd|67:8
+r|خَزَنَت/N||keepers|67:8
+r|اعْتَرَفُ/V||to confess|67:11
+r|سُحْق/N||far removed, away with|67:11
+r|جَهَرَ/V||to speak aloud|67:13
+r|مَناكِب/N||shoulders, slopes|67:15
+r|نُشُور/N||resurrection|67:15
+n|إِذا/P||suddenly|67:16
+r|تَمُورُ/V||to sway|67:16
+r|حاصِب/N||storm of stones|67:17
+r|نَكِير/N||My disapproval|67:18
+r|صافَّة/N||with wings outspread|67:19
+r|لَجُّ/V||to persist stubbornly|67:21
+r|عُتُوّ/N||insolence|67:21
+r|نُفُور/N||aversion|67:21
+r|مُكِبّ/N||fallen on one's face|67:22
+r|زُلْفَة/N||near|67:27
+r|يَدَّعُ/V||to claim, call for|67:27
+r|مَعِين/N||flowing (water)|67:30
+r|قَلَم/N||pen|68:1
+r|يَسْطُرُ/V||to write in lines|68:1
+r|مَمْنُون/N||cut off, reckoned as a favor|68:3
+r|خُلُق/N||character|68:4
+r|مَفْتُون/N||afflicted, tempted|68:6
+r|يُدْهِنُ/V||to compromise|68:9
+r|حَلّاف/N||great swearer|68:10
+r|مَهِين/N||contemptible|68:10
+r|هَمّاز/N||fault-finder|68:11
+r|مَشّاء/N||one who goes about|68:11
+r|نَمِيم/N||slander|68:11
+r|مَنّاع/N||one who hinders|68:12
+r|مُعْتَد/N||transgressor|68:12
+r|عُتُلّ/N||coarse, cruel|68:13
+r|زَنِيم/N||of false descent|68:13
+r|نَسِمُ/V||to brand|68:16
+r|خُرْطُوم/N||snout|68:16
+r|يَصْرِمُ/V||to harvest, cut fruit|68:17
+r|مُصْبِح/N||in the morning|68:17
+r|يَسْتَثْنُ/V||to make exception|68:18
+r|نائِم/N||asleep|68:19
+r|صَرِيم/N||harvested, black as night|68:20
+r|تَنادَ/V||to call one another|68:21
+r|صارِم/N||harvesters|68:22
+r|يَتَخافَتُ/V||to whisper together|68:23
+r|حَرْد/N||firm resolve|68:25
+r|مَحْرُوم/N||deprived|68:27
+r|أَوْسَط/N||most moderate|68:28
+r|يَتَلاوَمُ/V||to blame one another|68:30
+r|طاغي/N||rebels, transgressors|68:31
+r|دَرَسُ/V||to study|68:37
+r|يَتَخَيَّرُ/V||to choose freely|68:38
+r|بالِغَة/N||reaching, binding|68:39
+r|ساق/N||shin, leg|68:42
+r|يَرْهَقُ/V||to cover, overtake|68:43
+r|سالِم/N||safe and sound|68:43
+r|نَسْتَدْرِجُ/V||to lead on by degrees|68:44
+r|أَمْلَى/V||to give respite, dictate|68:45
+r|مَتِين/N||strong, firm|68:45
+r|مَغْرَم/N||debt|68:46
+r|مُثْقَل/N||burdened|68:46
+r|مَكْظُوم/N||choked with grief|68:48
+r|ادّارَكَ/V||to reach, catch up|68:49
+r|عَراء/N||bare shore|68:49
+r|مَذْمُوم/N||blamed|68:49
+r|يُزْلِقُ/V||to make slip|68:51
+r|حاقَّة/N||the Inevitable Truth|69:1
+n|ثَمُود/N||Thamūd|69:4
+r|قارِعَة/N||the Striking Calamity|69:4
+r|طاغِيَة/N||overpowering blast|69:5
+r|صَرْصَر/N||howling, freezing|69:6
+r|عاتِيَة/N||raging|69:6
+r|ثَمانِيَة/N||eight|69:7
+r|حُسُوم/N||unbroken, ruinous|69:7
+r|صَرْعَى/N||struck down|69:7
+r|أَعْجاز/N||trunks, stumps|69:7
+r|مُؤْتَفِكَة/N||overturned cities|69:9
+r|خاطِئَة/N||sinful, error|69:9
+r|رابِيَة/N||surpassing|69:10
+r|جارِيَة/N||sailing ship|69:11
+r|تَعِيَ/V||to retain, grasp|69:12
+r|واعِيَة/N||retentive|69:12
+r|نَفْخَة/N||one blow|69:13
+r|دُكَّتِ/V||to be crushed|69:14
+r|دَكَّة/N||one crushing|69:14
+r|واقِعَة/N||the Inevitable Event|69:15
+r|واهِيَة/N||frail|69:16
+r|أَرْجائ/N||edges, sides|69:17
+r|خافِيَة/N||secret thing|69:18
+r|هاؤُم/N||here, take!|69:19
+r|مُلاق/N||about to meet|69:20
+r|عِيشَة/N||life, living|69:21
+r|راضِيَة/N||pleasing, content|69:21
+r|عالِيَة/N||lofty|69:22
+r|قُطُوف/N||clusters|69:23
+r|دانِيَة/N||hanging near|69:23
+r|هَنِيئ/N||wholesome, with relish|69:24
+r|أَسْلَفَتْ/V||to do beforehand|69:24
+r|خالِيَة/N||past, gone by|69:24
+r|قاضِيَة/N||decisive end|69:27
+r|أَغْنَى/V||to be of avail|69:28
+r|صَلُّ/V||to make burn in|69:31
+r|سِلْسِلَة/N||chain|69:32
+r|ذَرْع/N||length, cubits|69:32
+r|يَحُضُّ/V||to urge|69:34
+r|هُنا/N||here|69:35
+r|غِسْلِين/N||filth, discharge|69:36
+r|شاعِر/N||poet|69:41
+r|كاهِن/N||soothsayer|69:42
+r|تَقَوَّلَ/V||to invent words|69:44
+r|أَقاوِيل/N||sayings|69:44
+r|وَتِين/N||artery of life|69:46
+r|حاجِز/N||one who prevents|69:47
+r|دافِع/N||one who averts|70:2
+r|مَعارِج/N||ways of ascent|70:3
+r|يَعْرُجُ/V||to ascend|70:4
+r|مِقْدار/N||measure, extent|70:4
+r|خَمْسِين/N||fifty|70:4
+r|عِهْن/N||wool|70:9
+r|يُبَصَّرُ/V||to be made to see|70:11
+r|صاحِبَة/N||wife|70:12
+r|فَصِيلَت/N||kindred|70:13
+n|لَظَى/N||blazing flame|70:15
+r|نَزّاعَة/N||stripping away|70:16
+r|شَوَى/N||scalp, limbs|70:16
+r|أَدْبَرَ/V||to turn one's back|70:17
+r|أَوْعَى/V||to hoard|70:18
+r|هَلُوع/N||anxious, restless|70:19
+r|جَزُوع/N||fretful|70:20
+r|مَنُوع/N||withholding|70:21
+r|مُصَلّي/N||those who pray|70:22
+r|دائِم/N||constant|70:23
+r|مَأْمُون/N||felt secure from|70:28
+r|فَرْج/N||private parts|70:29
+r|مَلُوم/N||blameworthy|70:30
+r|أَمانَة/N||trusts|70:32
+r|راعي/N||keepers, shepherds|70:32
+r|مُكْرَم/N||honored guest|70:35
+r|مُهْطِع/N||rushing, neck stretched|70:36
+r|عِزِين/N||in groups|70:37
+r|امْرِئ/N||person, man|70:38
+r|مَسْبُوق/N||outrun|70:41
+r|يُلاقُ/V||to meet|70:42
+r|أَجْداث/N||graves|70:43
+r|سِراع/N||swiftly|70:43
+r|نُصُب/N||set-up stone, goal|70:43
+r|يُوفِضُ/V||to hurry, race|70:43
+r|اسْتَغْشَ/V||to cover oneself|71:7
+r|أَصَرُّ/V||to persist|71:7
+r|اسْتِكْبار/N||arrogance|71:7
+r|جِهار/N||openly|71:8
+r|إِسْرار/N||in secret|71:9
+r|غَفّار/N||ever forgiving|71:10
+r|مِدْرار/N||pouring abundantly|71:11
+r|وَقار/N||dignity, majesty|71:13
+r|أَطْوار/N||stages|71:14
+r|سِراج/N||lamp|71:16
+r|بِساط/N||a spread carpet|71:19
+r|فَجّ/N||wide passes|71:20
+r|خَسار/N||loss, ruin|71:21
+r|كُبّار/N||very great|71:22
+n|وَدّ/N||Wadd, an idol|71:23
+n|سُواع/N||Suwāʿ, an idol|71:23
+n|يَغُوث/N||Yaghūth, an idol|71:23
+n|يَعُوق/N||Yaʿūq, an idol|71:23
+n|نَسْر/N||Nasr, an idol|71:23
+r|دَيّار/N||inhabitant|71:26
+r|فاجِر/N||wicked|71:27
+r|تَبار/N||destruction, ruin|71:28
+r|جَدّ/N||majesty|72:3
+r|رَهَق/N||burden, wickedness|72:6
+r|لَمَسُ/V||to touch, reach|72:8
+r|حَرَس/N||guards|72:8
+r|شُهُب/N||flames|72:8
+r|مَقْعَد/N||sitting places|72:9
+r|شِهاب/N||shooting flame|72:9
+r|رَصَد/N||lying in wait|72:9
+r|طَرِيقَة/N||way, path|72:11
+r|قِدَد/N||divided|72:11
+r|يُعْجِزَ/V||to escape, frustrate|72:12
+r|هَرَب/N||flight|72:12
+r|قاسِط/N||unjust|72:14
+r|تَحَرَّ/V||to seek, aim at|72:14
+r|حَطَب/N||firewood|72:15
+r|غَدَق/N||abundant|72:16
+r|صَعَد/N||severe, rising|72:17
+r|لِبَد/N||crowding in layers|72:19
+r|ضَرّ/N||harm|72:21
+r|ارْتَضَى/V||to be pleased with|72:27
+r|أَبْلَغُ/V||to deliver|72:28
+r|مُزَّمِّل/N||one wrapped up|73:1
+r|رَتَّلْ/V||to recite slowly|73:4
+r|تَرْتِيل/N||measured recitation|73:4
+r|ثَقِيل/N||heavy|73:5
+r|ناشِئَة/N||rising, first hours|73:6
+r|وَطْء/N||impact, firmness|73:6
+r|قِيل/N||speech|73:6
+r|سَبْح/N||occupation, movement|73:7
+r|طَوِيل/N||long|73:7
+r|تَبَتَّلْ/V||to devote oneself|73:8
+r|تَبْتِيل/N||devotion|73:8
+r|هَجْر/N||avoidance|73:10
+r|نَعْمَة/N||comfort, ease|73:11
+r|مَهِّلِ/V||to allow time|73:11
+r|أَنكال/N||fetters|73:12
+r|غُصَّة/N||choking|73:13
+r|تَرْجُفُ/V||to tremble|73:14
+r|كَثِيب/N||heap of sand|73:14
+r|مَهِيل/N||pouring, loose|73:14
+r|وَبِيل/N||crushing, dreadful|73:16
+r|وَلِيد/N||child|73:17
+r|شِيب/N||gray-haired|73:17
+r|مُنفَطِر/N||split open|73:18
+r|تَيَسَّرَ/V||to be easy|73:20
+r|أَعْظَم/N||greater|73:20
+r|مُدَّثِّر/N||one wrapped in a cloak|74:1
+r|رُجْز/N||impurity, idols|74:5
+r|اسْتَكْثَرْ/V||to seek more|74:6
+r|نُقِرَ/V||to be sounded|74:8
+r|ناقُور/N||trumpet|74:8
+r|عَسِير/N||difficult|74:9
+r|وَحِيد/N||alone|74:11
+r|مَمْدُود/N||extended, vast|74:12
+r|مَهَّد/V||to smooth the way|74:14
+r|تَمْهِيد/N||a smoothing|74:14
+r|عَنِيد/N||stubborn|74:16
+r|صَعُود/N||a hard climb|74:17
+r|فَكَّرَ/V||to think|74:18
+r|عَبَسَ/V||to frown|74:22
+r|بَسَرَ/V||to scowl|74:22
+r|يُؤْثَرُ/V||to be handed down|74:24
+r|أُصْلِي/V||to burn (someone)|74:26
+n|سَقَر/N||Saqar, Hell|74:26
+r|تُبْقِي/V||to spare, leave|74:28
+r|لَوّاحَة/N||scorching|74:29
+r|تِسْعَة/N||nine|74:30
+r|اسْتَيْقَنَتْ/V||to become certain|74:31
+r|صُبْح/N||morning|74:34
+r|أَسْفَرَ/V||to shine|74:34
+r|تَقَدَّمَ/V||to go forward|74:37
+r|رَهِينَة/N||held in pledge|74:38
+r|خائِض/N||one who indulges in vain talk|74:45
+r|شافِع/N||intercessors|74:48
+r|مُسْتَنفِرَة/N||startled|74:50
+r|قَسْوَرَة/N||lion|74:51
+r|مُنَشَّرَة/N||unrolled|74:52
+r|لَوّامَة/N||self-blaming|75:2
+r|بَنان/N||fingertips|75:4
+r|يَفْجُرَ/V||to sin openly|75:5
+r|أَمام/N||in front, ahead|75:5
+r|أَيّان/N||when (will it be)?|75:6
+r|بَرِقَ/V||to be dazzled|75:7
+r|مَفَرّ/N||place of escape|75:10
+r|وَزَر/N||refuge|75:11
+r|مَعاذِير/N||excuses|75:15
+r|تُحَرِّكْ/V||to move|75:16
+r|بَيان/N||clear explanation|75:19
+r|عاجِلَة/N||what passes quickly|75:20
+r|ناضِرَة/N||radiant|75:22
+r|ناظِرَة/N||looking|75:23
+r|باسِرَة/N||scowling|75:24
+r|فاقِرَة/N||back-breaking disaster|75:25
+r|تَراقِي/N||collarbones|75:26
+r|راق/N||healer|75:27
+r|الْتَفَّتِ/V||to be wound together|75:29
+r|مَساق/N||a driving|75:30
+r|يَتَمَطَّى/V||to swagger|75:33
+r|سُدًى/N||unchecked, for nothing|75:36
+r|مَنِيّ/N||sperm fluid|75:37
+r|يُمْنَى/V||to be emitted|75:37
+r|عَلَقَة/N||clinging clot|75:38
+r|دَهْر/N||endless time|76:1
+r|مَذْكُور/N||mentioned|76:1
+r|أَمْشاج/N||mixed|76:2
+r|مِزاج/N||a mixture|76:5
+r|كافُور/N||camphor|76:5
+r|تَفْجِير/N||a gushing forth|76:6
+r|مُسْتَطِير/N||spreading far|76:7
+r|شُكُور/N||thanks|76:9
+r|عَبُوس/N||frowning, grim|76:10
+r|قَمْطَرِير/N||distressful|76:10
+r|نَضْرَة/N||radiance|76:11
+r|سُرُور/N||joy|76:11
+r|حَرِير/N||silk|76:12
+r|زَمْهَرِير/N||bitter cold|76:13
+r|ذُلِّلَتْ/V||to be made low|76:14
+r|تَذْلِيل/N||a making low|76:14
+r|آنِيَة/N||vessels|76:15
+r|أَكْواب/N||goblets|76:15
+r|قَوارِيرا/N||crystal (vessels)|76:15
+r|تَقْدِير/N||measuring|76:16
+r|زَنجَبِيل/N||ginger|76:17
+n|سَلْسَبِيل/N||Salsabīl, a spring|76:18
+r|مُخَلَّد/N||made everlasting|76:19
+r|مَنثُور/N||scattered (pearls)|76:19
+r|عالِي/N||upon them, above|76:21
+r|طَهُور/N||purifying|76:21
+r|مَشْكُور/N||appreciated|76:22
+r|أَصِيل/N||late afternoon|76:25
+r|أَسْر/N||build, joints|76:28
+r|مُرْسَلَة/N||those sent forth|77:1
+r|عُرْف/N||in succession; what is good|77:1
+r|عاصِفَة/N||storm winds|77:2
+r|عَصْف/N||a violent blowing|77:2
+r|ناشِرَة/N||those that spread|77:3
+r|نَشْر/N||spreading (noun)|77:3
+r|فارِقَة/N||those that separate|77:4
+r|فَرْق/N||separating|77:4
+r|مُلْقِيَة/N||those that deliver|77:5
+r|نُذْر/N||warning|77:6
+r|طُمِسَتْ/V||to be wiped out|77:8
+r|فُرِجَتْ/V||to be split open|77:9
+r|نُسِفَتْ/V||to be blown to dust|77:10
+r|أُقِّتَتْ/V||to be given a set time|77:11
+r|أَجَّلَ/V||to set a term|77:12
+r|كِفات/N||a gathering place|77:25
+r|شامِخَة/N||lofty|77:27
+r|فُرات/N||sweet (water)|77:27
+r|شُعَب/N||branches|77:30
+r|ظَلِيل/N||giving shade|77:31
+r|لَهَب/N||flame|77:31
+r|شَرَر/N||sparks|77:32
+r|قَصْر/N||castle|77:32
+r|جِمالَت/N||camels (many)|77:33
+r|صُفْر/N||yellow, tawny|77:33
+r|فَواكِه/N||fruits|77:42
+r|أَوْتاد/N||pegs|78:7
+r|سُبات/N||rest|78:9
+r|مَعاش/N||livelihood, time to earn|78:11
+r|وَهّاج/N||blazing|78:13
+r|مُعْصِرَة/N||rain clouds|78:14
+r|ثَجّاج/N||pouring down|78:14
+r|أَلْفاف/N||thickly grown|78:16
+r|سَراب/N||a mirage|78:20
+r|مِرْصاد/N||a place of ambush|78:21
+r|لابِث/N||remaining|78:23
+r|أَحْقاب/N||ages|78:23
+r|بَرْد/N||coolness|78:24
+r|غَسّاق/N||dark, foul fluid|78:25
+r|وِفاق/N||fitting, matching|78:26
+r|كِذّاب/N||utter denial|78:28
+r|مَفاز/N||place of triumph|78:31
+r|حَدائِق/N||gardens (enclosed)|78:32
+r|كَواعِب/N||full-breasted, in youth|78:33
+r|أَتْراب/N||equal in age|78:33
+r|دِهاق/N||brimming|78:34
+r|عَطاء/N||a gift|78:36
+r|خِطاب/N||address, speech|78:37
+r|صَواب/N||what is right|78:38
+r|نازِعَة/N||those that pull out|79:1
+r|غَرْق/N||violently, drowning|79:1
+r|ناشِطَة/N||those that draw gently|79:2
+r|نَشْط/N||gentle drawing|79:2
+r|سابِحَة/N||those that glide|79:3
+r|سابِقَة/N||those that race|79:4
+r|سَبْق/N||racing (noun)|79:4
+r|مُدَبِّرَة/N||those that arrange|79:5
+r|راجِفَة/N||the quaking|79:6
+r|رادِفَة/N||that which follows|79:7
+r|واجِفَة/N||pounding|79:8
+r|مَرْدُود/N||returned, restored|79:10
+r|حافِرَة/N||former state|79:10
+r|نَخِرَة/N||hollow, decayed|79:11
+r|خاسِرَة/N||losing|79:12
+r|زَجْرَة/N||a single shout|79:13
+r|ساهِرَة/N||the open surface, awake|79:14
+r|مُقَدَّس/N||made holy|79:16
+r|طُوًى/N||Ṭuwā, a valley|79:16
+r|سَمْك/N||height, ceiling|79:28
+r|أَغْطَشَ/V||to make dark|79:29
+r|دَحَى/V||to spread, smooth out|79:30
+r|مَرْعَى/N||pasture land|79:31
+r|أَرْسَى/V||to fix firmly|79:32
+r|طامَّة/N||the Overwhelming Calamity|79:34
+r|بُرِّزَتِ/V||to be shown plainly|79:36
+r|مُرْسَى/N||its coming to rest, arrival|79:42
+r|مُنتَهَى/N||the final end|79:44
+r|عَشِيَّة/N||an evening|79:46
+r|تَصَدَّى/V||to give attention to|80:6
+r|تَلَهَّى/V||to be distracted from|80:10
+r|مُكَرَّمَة/N||honored|80:13
+r|مَرْفُوعَة/N||raised high|80:14
+r|سَفَرَة/N||scribes|80:15
+r|أَكْفَرَ/V||to make ungrateful|80:17
+r|أَقْبَرَ/V||to put in a grave|80:21
+r|أَنشَرَ/V||to raise to life|80:22
+r|صَبّ/N||pouring|80:25
+r|شَقَقْ/V||to split open|80:26
+r|شَقّ/N||splitting (noun)|80:26
+r|قَضْب/N||green fodder|80:28
+r|زَيْتُون/N||olives|80:29
+r|غُلْب/N||dense, luxuriant|80:30
+r|أَبّ/N||pasture|80:31
+r|صاخَّة/N||Deafening Blast|80:33
+r|شَأْن/N||matter, concern|80:37
+r|مُسْفِرَة/N||bright, beaming|80:38
+r|ضاحِكَة/N||laughing|80:39
+r|مُسْتَبْشِرَة/N||rejoicing at news|80:39
+r|غَبَرَة/N||dust|80:40
+r|قَتَرَة/N||blackness, gloom|80:41
+r|فُجّار/N||the wicked|80:42
+r|كُوِّرَتْ/V||to be wound up|81:1
+r|انكَدَرَتْ/V||to lose light, fall|81:2
+r|عِشار/N||ten-month pregnant camels|81:4
+r|عُطِّلَتْ/V||to be abandoned|81:4
+r|وُحُوش/N||wild beasts|81:5
+r|سُجِّرَتْ/V||to be set boiling|81:6
+r|زُوِّجَتْ/V||to be paired|81:7
+r|مَوْءُدَة/N||girl buried alive|81:8
+r|كُشِطَتْ/V||to be stripped away|81:11
+r|سُعِّرَتْ/V||to be made to blaze|81:12
+r|أُزْلِفَتْ/V||to be brought near|81:13
+r|خُنَّس/N||stars that recede|81:15
+r|جَوار/N||those that run|81:16
+r|كُنَّس/N||those that hide|81:16
+r|عَسْعَسَ/V||to close in; to depart|81:17
+r|تَنَفَّسَ/V||to breathe|81:18
+r|مُطاع/N||obeyed|81:21
+r|أُفُق/N||horizon|81:23
+r|ضَنِين/N||grudging|81:24
+r|انفَطَرَتْ/V||to break apart|82:1
+r|انتَثَرَتْ/V||to be scattered|82:2
+r|بُعْثِرَ/V||to be overturned|82:4
+r|صُورَة/N||form, shape|82:8
+r|رَكَّبَ/V||to put together|82:8
+r|غائِب/N||absent|82:16
+r|مُطَفِّف/N||one who gives short measure|83:1
+r|يَسْتَوْفُ/V||to take in full|83:2
+r|كالُ/V||to measure out to|83:3
+r|يُخْسِرُ/V||to give less|83:3
+r|سِجِّين/N||Sijjīn, a record of the wicked|83:7
+r|مَرْقُوم/N||inscribed|83:9
+r|رانَ/V||to rust, cover|83:14
+r|مَحْجُوب/N||screened off|83:15
+r|صالُوا/N||those who will burn|83:16
+r|عِلِّيّ/N||ʿIlliyyūn, a record of the righteous|83:18
+r|رَحِيق/N||pure drink|83:25
+r|مَخْتُوم/N||sealed|83:25
+r|خِتام/N||its seal|83:26
+r|مِسْك/N||musk|83:26
+r|يَتَنافَسِ/V||to compete|83:26
+r|مُتَنافِس/N||competitor|83:26
+r|تَسْنِيم/N||Tasnīm, a high spring|83:27
+r|أَجْرَمُ/V||to commit crime|83:29
+r|يَتَغامَزُ/V||to wink at one another|83:30
+r|فَكِه/N||amused, jesting|83:31
+r|ثُوِّبَ/V||to be repaid|83:36
+r|تَخَلَّتْ/V||to empty itself|84:4
+r|كادِح/N||laboring, striving|84:6
+r|كَدْح/N||labor, effort|84:6
+r|مُلاقِي/N||one who will meet|84:6
+r|مَسْرُور/N||joyful|84:9
+r|ثُبُور/N||destruction|84:11
+r|يَحُورَ/V||to return|84:14
+r|شَفَق/N||twilight glow|84:16
+r|وَسَقَ/V||to gather, enfold|84:17
+r|اتَّسَقَ/V||to become full|84:18
+r|بُرُوج/N||constellations|85:1
+r|مَوْعُود/N||promised|85:2
+r|مَشْهُود/N||witnessed|85:3
+r|أُخْدُود/N||trench|85:4
+r|قُعُود/N||sitting|85:6
+r|نَقَمُ/V||to resent|85:8
+r|حَرِيق/N||burning|85:10
+r|بَطْش/N||grip, assault|85:12
+r|يُبْدِئُ/V||to originate|85:13
+r|وَدُود/N||most loving|85:14
+r|مَجِيد/N||glorious|85:15
+r|فَعّال/N||ever doing|85:16
+r|تَكْذِيب/N||denial|85:19
+r|لَوْح/N||tablet|85:22
+r|مَحْفُوظ/N||preserved|85:22
+r|طارِق/N||night-comer|86:1
+r|ثاقِب/N||piercing|86:3
+r|دافِق/N||gushing|86:6
+r|صُلْب/N||backbone, loins|86:7
+r|تَرائِب/N||ribs, breastbone|86:7
+r|رَجْع/N||return; returning rain|86:8
+r|سَرائِر/N||secrets|86:9
+r|صَدْع/N||splitting|86:12
+r|هَزْل/N||a joke|86:14
+r|أَمْهِلْ/V||to give time|86:17
+r|رُوَيْد/N||a little while|86:17
+r|غُثاء/N||debris, dry stubble|87:5
+r|أَحْوَى/N||dark|87:5
+r|نُقْرِئُ/V||to make recite|87:6
+r|يُسْرَى/N||the easy way|87:8
+r|يَتَجَنَّبُ/V||to avoid|87:11
+r|أَشْقَى/N||most wretched|87:11
+r|عامِلَة/N||laboring|88:3
+r|ناصِبَة/N||weary|88:3
+r|حامِيَة/N||scorching|88:4
+r|ضَرِيع/N||bitter thorn|88:6
+r|يُسْمِنُ/V||to nourish, fatten|88:7
+r|ناعِمَة/N||soft, delighted|88:8
+r|لاغِيَة/N||vain talk|88:11
+r|مَوْضُوعَة/N||set in place|88:14
+r|نَمارِق/N||cushions|88:15
+r|مَصْفُوفَة/N||set in rows|88:15
+r|زَرابِيّ/N||rich carpets|88:16
+r|مَبْثُوثَة/N||spread about|88:16
+r|إِبِل/N||camels|88:17
+r|نُصِبَتْ/V||to be set up|88:19
+r|سُطِحَتْ/V||to be spread flat|88:20
+r|مُذَكِّر/N||a reminder-giver|88:21
+r|مُصَيْطِر/N||controller|88:22
+r|إِياب/N||return (noun)|88:25
+r|شَفْع/N||the even|89:3
+r|وَتْر/N||the odd|89:3
+r|يَسْرِ/V||to pass, travel by night|89:4
+r|قَسَم/N||an oath|89:5
+r|حِجْر/N||intelligence|89:5
+n|إِرَم/N||Iram|89:7
+r|عِماد/N||pillars|89:7
+r|جابُ/V||to cut out|89:9
+r|صَخْر/N||rock|89:9
+r|أَكْثَرُ/V||to do much of|89:12
+r|سَوْط/N||whip|89:13
+r|نَعَّمَ/V||to give ease|89:15
+r|أَهانَ/V||to humiliate|89:16
+r|تَحاضُّ/V||to urge one another|89:18
+r|تُراث/N||inheritance|89:19
+r|أَكْل/N||eating|89:19
+r|لَمّ/N||greedily, all|89:19
+r|جَمّ/N||abundant|89:20
+r|دَكّ/N||crushing|89:21
+r|يُوثِقُ/V||to bind|89:26
+r|وَثاق/N||binding|89:26
+r|مُطْمَئِنَّة/N||at rest, content|89:27
+r|مَرْضِيَّة/N||pleasing|89:28
+r|حِلّ/N||free to dwell; lawful|90:2
+r|كَبَد/N||toil, struggle|90:4
+r|لُبَد/N||heaps (of wealth)|90:6
+r|شَفَتَيْن/N||two lips|90:9
+r|نَجْدَيْن/N||the two highways|90:10
+r|اقْتَحَمَ/V||to storm, attempt|90:11
+r|عَقَبَة/N||steep path|90:11
+r|فَكّ/N||freeing|90:13
+r|إِطْعام/N||feeding (noun)|90:14
+r|مَسْغَبَة/N||severe hunger|90:14
+r|مَقْرَبَة/N||nearness of kin|90:15
+r|مَتْرَبَة/N||dust, dire poverty|90:16
+r|مَرْحَمَة/N||compassion (noun)|90:17
+r|مَيْمَنَة/N||the right side|90:18
+r|مَشْأَمَة/N||the left side|90:19
+r|مُؤْصَدَة/N||closed over|90:20
+r|جَلَّى/V||to show clearly|91:3
+r|طَحَى/V||to spread out|91:6
+r|أَلْهَمَ/V||to inspire|91:8
+r|فُجُور/N||wickedness|91:8
+r|دَسَّى/V||to bury, corrupt|91:10
+r|طَغْوَى/N||transgression|91:11
+r|انۢبَعَثَ/V||to rise up, set out|91:12
+r|سُقْيا/N||watering, drink|91:13
+r|عَقَرَ/V||to hamstring|91:14
+r|دَمْدَمَ/V||to crush for|91:14
+r|شَتَّى/N||diverse|92:4
+r|عُسْرَى/N||hardship, the hard way|92:10
+r|تَرَدَّى/V||to fall to ruin|92:11
+r|تَلَظَّى/V||to blaze|92:14
+r|يُجَنَّبُ/V||to be kept away from|92:17
+r|أَتْقَى/N||most mindful|92:17
+r|سَجَى/V||to be still|93:2
+r|وَدَّعَ/V||to take leave of, forsake|93:3
+r|قَلَى/V||to hate, dislike|93:3
+r|عائِل/N||in need|93:8
+r|تَقْهَرْ/V||to oppress|93:9
+r|تَنْهَرْ/V||to drive away|93:10
+r|أَنقَضَ/V||to weigh down (the back)|94:3
+r|فَرَغْ/V||to be free, finish|94:7
+r|تِين/N||fig|95:1
+n|سِينِين/N||Sinai|95:2
+r|تَقْوِيم/N||form, proportion|95:4
+r|سافِل/N||low|95:5
+r|أَحْكَم/N||wisest in judgment|95:8
+r|عَلَق/N||a clinging clot|96:2
+r|أَكْرَم/N||most generous|96:3
+r|رُجْعَى/N||the return|96:8
+r|نَسْفَعًۢ/V||to drag|96:15
+r|ناصِيَة/N||forelock|96:15
+r|نادِي/N||circle, assembly|96:17
+r|زَبانِيَة/N||guards of Hell|96:18
+r|قَدْر/N||decree, power; true measure|97:1
+r|مَطْلَع/N||the rising|97:5
+r|مُنفَكّ/N||departing, giving up|98:1
+r|قَيِّمَة/N||upright|98:3
+r|بَرِيَّة/N||created beings|98:6
+r|زِلْزال/N||a shaking|99:1
+r|ثَقَل/N||a heavy load|99:2
+r|أَخْبار/N||news|99:4
+r|يَصْدُرُ/V||to come forth|99:6
+r|أَشْتات/N||in scattered groups|99:6
+r|عادِيَة/N||runners (horses)|100:1
+r|ضَبْح/N||panting|100:1
+r|مُورِيَة/N||strikers of sparks|100:2
+r|قَدْح/N||striking of sparks|100:2
+r|مُغِيرَة/N||raiders|100:3
+r|نَقْع/N||cloud of dust|100:4
+r|وَسَطْ/V||to penetrate the middle|100:5
+r|كَنُود/N||very ungrateful|100:6
+r|حُصِّلَ/V||to be brought out, sorted|100:10
+r|فَراش/N||moths|101:4
+r|مَبْثُوث/N||scattered about|101:4
+r|مَنفُوش/N||teased out, fluffed|101:5
+r|ثَقُلَتْ/V||to be heavy|101:6
+r|هاوِيَة/N||the Abyss|101:9
+r|أَلْهَى/V||to distract|102:1
+r|تَكاثُر/N||rivalry for more|102:1
+r|زُرْ/V||to visit|102:2
+r|مَقابِر/N||graves|102:2
+r|عَصْر/N||time, the passing age|103:1
+r|خُسْر/N||loss|103:2
+r|هُمَزَة/N||slanderer|104:1
+r|لُمَزَة/N||backbiter|104:1
+r|عَدَّدَ/V||to count again and again|104:2
+r|أَخْلَدَ/V||to make live forever|104:3
+r|حُطَمَة/N||the Crusher|104:4
+r|مُوقَدَة/N||kindled|104:6
+r|عَمَد/N||columns|104:9
+r|مُمَدَّدَة/N||stretched out|104:9
+r|فِيل/N||elephant|105:1
+r|تَضْلِيل/N||ruin, a going wrong|105:2
+r|أَبابِيل/N||in flocks|105:3
+r|سِجِّيل/N||baked clay|105:4
+r|مَأْكُول/N||eaten up|105:5
+r|إِلاف/N||the accustomed security|106:1
+n|قُرَيْش/N||Quraysh|106:1
+r|رِحْلَة/N||a journey (seasonal)|106:2
+r|شِتاء/N||winter|106:2
+r|صَيْف/N||summer|106:2
+r|يَدُعُّ/V||to push away harshly|107:2
+r|ساهي/N||neglectful|107:5
+r|يُراءُ/V||to show off|107:6
+r|ماعُون/N||small kindnesses|107:7
+r|كَوْثَر/N||abundance; a river in Paradise|108:1
+r|انْحَرْ/V||to slaughter in sacrifice|108:2
+r|شانِئ/N||one who hates|108:3
+r|أَبْتَر/N||cut off|108:3
+r|تَبَّ/V||to perish|111:1
+r|حَمّالَة/N||carrier|111:4
+r|جِيد/N||neck|111:5
+r|مَسَد/N||palm fiber|111:5
+r|صَمَد/N||the One all turn to in need|112:2
+r|كُفُو/N||an equal|112:4
+r|فَلَق/N||daybreak|113:1
+r|غاسِق/N||darkness of night|113:3
+r|وَقَبَ/V||to settle, spread over|113:3
+r|نَفّاثَة/N||those who blow (on knots)|113:4
+r|حاسِد/N||an envier|113:5
+r|حَسَدَ/V||to envy|113:5
+r|وَسْواس/N||whisperer|114:4
+r|خَنّاس/N||one who slips away|114:4
+r|وَسْوَسَ/V||to whisper|114:5

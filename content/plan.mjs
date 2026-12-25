@@ -34,9 +34,9 @@ export const planned = [
     ['Hidden and fixed endings', 'Diptotes, indeclinables, estimated endings and whole sentences with a case.', 'Diptotes', 'Indeclinable words', 'Estimated endings', 'Sentences that hold a place'],
   ]),
   ...P(5, [
-    ['Juz ʿAmma 1', 'From an-Nās back to al-Fajr, word by word.', 'Surahs 114–104', 'Surahs 103–96', 'Surahs 95–91', 'Surahs 90–89'],
+    ['Juz ʿAmma 1', 'From an-Nās back to al-Fajr, word by word.', 'Surahs 114–104', 'Surahs 103–98', 'Surahs 97–93', 'Surahs 92–89'],
     ['Juz ʿAmma 2', 'From al-Ghāshiyah back to an-Nabaʾ.', 'Surahs 88–86', 'Surahs 85–83', 'Surahs 82–80', 'Surahs 79–78'],
-    ['Juz Tabārak', 'The twenty-ninth part.', 'Surahs 67–69', 'Surahs 70–72', 'Surahs 73–75', 'Surahs 76–77'],
+    ['Juz Tabārak', 'The twenty-ninth part.', 'Surahs 67–68', 'Surahs 69–71', 'Surahs 71–74', 'Surahs 74–77'],
     ['Yūsuf', 'One long story, read as a story.', 'Ayahs 1–29', 'Ayahs 30–57', 'Ayahs 58–87', 'Ayahs 88–111'],
     ['Al-Kahf and Maryam', 'Narrative and dialogue.', 'Al-Kahf 1–44', 'Al-Kahf 45–110', 'Maryam 1–50', 'Maryam 51–98'],
     ['Al-Baqarah 1', 'Address, story and argument.', 'Ayahs 1–39', 'Ayahs 40–82', 'Ayahs 83–123', 'Ayahs 124–157'],

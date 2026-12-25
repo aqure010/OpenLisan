@@ -1,0 +1,338 @@
+= Signs on every side: 158–167 | Read one ayah that holds eight signs. | 2:158-167
+2:158 [إن الصفا والمروة من شعائر الله] Ṣafā and Marwah are among the symbols of Allah
+2:159 [أولئك يلعنهم الله ويلعنهم اللاعنون] those Allah curses, and those who curse curse them
+2:160 [إلا الذين تابوا وأصلحوا وبينوا فأولئك أتوب عليهم] except those who repent, put right and make clear; to those I turn in mercy
+2:163 [وإلهكم إله واحد لا إله إلا هو الرحمن الرحيم] And your God is one God; there is no god but He, the Most Merciful, the Especially Merciful
+2:164 [إن في خلق السماوات والأرض واختلاف الليل والنهار] In the creation of the heavens and the earth and the alternation of night and day
+2:164 [وتصريف الرياح والسحاب المسخر بين السماء والأرض] and the directing of the winds, and the clouds held between sky and earth
+2:164 [لآيات لقوم يعقلون] there are signs for a people who use reason
+2:165 [يحبونهم كحب الله والذين آمنوا أشد حبا لله] they love them as they should love Allah, but those who believe are stronger in love for Allah
+2:167 [كذلك يريهم الله أعمالهم حسرات عليهم] So Allah will show them their deeds as regrets for them
+> **How to read a long ayah.** Find {إِنَّ}, then look for its predicate. In 2:164 it opens {إِنَّ فِى خَلْقِ …}. The predicate comes first, then a long list, and the noun of {إِنَّ} waits until the end: {لَءَايَٰتٍ}, with its lām.
+> {فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا}: “no blame” does not mean “only allowed”. Some had felt uneasy, since idols once stood there. The words remove the unease. ʿĀʾishah explained this to her nephew.
+> {ٱلَّذِينَ ٱتُّبِعُوا۟} are those who **were followed** (passive), and {ٱلَّذِينَ ٱتَّبَعُوا۟} those who **followed**. One vowel separates leader from crowd.
+? What is the noun of {إِنَّ} in 2:164? | {لَءَايَٰتٍ} | {خَلْقِ} | {ٱلْفُلْكِ} | {قَوْمٍ} | Delayed to the end. | nahw
+? How do {ٱتُّبِعُوا۟} and {ٱتَّبَعُوا۟} differ? | Those followed, and those who followed | Those who came first, and those who came last | Those who loved, and those who were loved | Those who curse, and those who are cursed | Passive and active. | sarf
+? What does “no blame on him” remove in 2:158? | An unease about a place once used for idols | An order to walk between the two hills | A punishment for those who had walked there | A doubt about whether the hills existed | From ʿĀʾishah. | tafsir
+
+= Eat what is good: 168–176 | Read what is allowed, forbidden and hidden. | 2:168-176
+2:168 [كلوا مما في الأرض حلالا طيبا ولا تتبعوا خطوات الشيطان] eat of what is on earth, lawful and good, and do not follow the footsteps of Satan
+2:169 [وأن تقولوا على الله ما لا تعلمون] and that you say about Allah what you do not know
+2:170 [بل نتبع ما ألفينا عليه آباءنا] No, we follow what we found our fathers doing
+2:170 [أولو كان آباؤهم لا يعقلون شيئا ولا يهتدون] Even if their fathers understood nothing and were not guided?
+2:171 [ومثل الذين كفروا كمثل الذي ينعق بما لا يسمع إلا دعاء ونداء] And the likeness of those who disbelieve is that of one who shouts at what hears nothing but a call and a cry
+2:173 [فمن اضطر غير باغ ولا عاد فلا إثم عليه] but whoever is forced, neither desiring nor transgressing, has no sin on him
+2:174 [أولئك ما يأكلون في بطونهم إلا النار] those take nothing into their bellies but fire
+2:175 [فما أصبرهم على النار] How patient they must be of the Fire!
+> The likeness in 2:171 leaves out half of each side. In full: “The likeness of **you calling** those who disbelieve is that of a shepherd **calling sheep**.” The sheep hear a voice and no words. This trimming is called {ٱحْتِبَاك}.
+> {فَمَآ أَصْبَرَهُمْ}: the first pattern of wonder, with irony. No one is patient of fire. They act as if they were.
+> {غَيْرَ بَاغٍ وَلَا عَادٍ}: {غَيْرَ} is a state. {بَاغٍ} and {عَادٍ} lost their yāʾ, like {قَاضٍ}. This is the wording from which jurists draw the rule of need.
+? Which part must the reader supply in 2:171? | The caller on one side, the sheep on the other | The color of the sheep and the shepherd’s name | The time of the call and the place of the flock | The food of the sheep and the price of the wool | {ٱحْتِبَاك}. | balagha
+? What is {مَآ أَصْبَرَهُمْ}? | Wonder, with irony | A denial of their patience | A question about time | A command to be patient | {مَآ أَفْعَلَهُ}. | nahw
+? What is the state of {بَاغٍ}? | Jarr, with an estimated sign | Rafʿ, with a ḍammah | Naṣb, with a fatḥah | Jazm, with a letter fallen | Second part of an iḍāfah to {غَيْرَ}. | nahw
+
+= What goodness is: 177–179 | Break down the great ayah of {ٱلْبِرّ}. | 2:177-179
+2:177 [ليس البر أن تولوا وجوهكم قبل المشرق والمغرب] Goodness is not that you turn your faces toward the east and the west
+2:177 [ولكن البر من آمن بالله واليوم الآخر] but goodness is one who believes in Allah and the Last Day
+2:177 [وآتى المال على حبه ذوي القربى واليتامى والمساكين] and gives wealth, despite love for it, to relatives, orphans and the needy
+2:177 [والموفون بعهدهم إذا عاهدوا والصابرين في البأساء والضراء] and those who keep their promise when they promise, and those patient in hardship and suffering
+2:177 [أولئك الذين صدقوا وأولئك هم المتقون] Those are the ones who are true, and those are the mindful
+2:178 [فمن عفي له من أخيه شيء فاتباع بالمعروف] but whoever is pardoned something by his brother, let it be followed up with kindness
+2:179 [ولكم في القصاص حياة يا أولي الألباب] And in just retaliation there is life for you, O people of understanding
+> {لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟}: Ḥafṣ reads {ٱلْبِرَّ} in naṣb, as a predicate placed first. Most read {ٱلْبِرُّ} in rafʿ as the noun. Yet {وَلَٰكِنَّ ٱلْبِرَّ} is agreed by most readers here.
+> “Goodness is **one who** believes”: a quality equals a person? Supply a word: “goodness is **the goodness of** one who …”.
+> {وَٱلصَّٰبِرِينَ} breaks the row. After {وَٱلْمُوفُونَ} in rafʿ comes a word in naṣb: “and **I single out for praise** the patient”. The change of case makes you stop and look. It is {قَطْع لِلْمَدْح}.
+> {فِى ٱلْقِصَاصِ حَيَوٰةٌ}: life inside a death penalty. Rhetoricians compared it with the Arab proverb “killing prevents killing” and listed the ways in which the Quran’s wording is finer and shorter.
+? Why is {وَٱلصَّٰبِرِينَ} in naṣb? | It is singled out for praise | It is joined to a word in naṣb | It is a state of those who give | It is the object of “keep” | {قَطْع}, a deliberate break. | nahw
+? How is “goodness is one who believes” explained? | “the goodness of” is understood | “one who” means a quality here | “believes” is a noun in this place | “goodness” is the name of a man | Iḍāfah with its first part left out. | nahw
+? Why is “in retaliation there is life” admired? | It finds life in what looks like its opposite | It repeats the word for killing three times | It uses a simile without any word for “like” | It asks a question that has no answer at all | A few words, much meaning. | balagha
+
+= Bequest and fasting: 180–185 | Follow a law being made easier as it is given. | 2:180-185
+2:180 [كتب عليكم إذا حضر أحدكم الموت إن ترك خيرا الوصية] It is prescribed for you, when death comes near one of you, if he leaves wealth, to make a bequest
+2:181 [فمن بدله بعدما سمعه فإنما إثمه على الذين يبدلونه] But whoever changes it after hearing it, the sin is only on those who change it
+2:183 [كتب عليكم الصيام كما كتب على الذين من قبلكم] Fasting is prescribed for you as it was prescribed for those before you
+2:184 [فمن كان منكم مريضا أو على سفر فعدة من أيام أخر] so whoever of you is ill or on a journey, then a number of other days
+2:184 [وأن تصوموا خير لكم إن كنتم تعلمون] and that you fast is better for you, if you knew
+2:185 [شهر رمضان الذي أنزل فيه القرآن هدى للناس] The month of Ramadan, in which the Quran was sent down, a guidance for people
+2:185 [فمن شهد منكم الشهر فليصمه] so whoever of you is present in the month, let him fast it
+2:185 [يريد الله بكم اليسر ولا يريد بكم العسر] Allah intends ease for you and does not intend hardship for you
+> Count the comforts in the order to fast: it was asked of others too, it is a **number of days**, the ill and the traveler may wait, and Allah intends ease.
+> {كُتِبَ}: “is written”, passive. The one who prescribes is known and is not named with what is hard. When it comes to ease, He is named: {يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ}.
+> {أَن تَصُومُوا۟ خَيْرٌ لَّكُمْ}: {أَن} + verb is a noun, the subject: “your fasting is better”.
+> {ٱلشَّهْرَ} in {شَهِدَ مِنكُمُ ٱلشَّهْرَ} is not an object but a **time**: “is present, not traveling, **in** the month”.
+? What is the subject in {وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ}? | {أَن تَصُومُوا۟} | {خَيْرٌ} | {لَّكُمْ} | a hidden “it” | “Your fasting.” | nahw
+? Why might “prescribed” be passive but “intends ease” active? | His name is joined to the ease | The one who prescribes is unknown | The passive is the shorter form | The fast was ordered by the angels | A delicate choice. | balagha
+? What is {ٱلشَّهْرَ} in {فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ}? | A time: during the month | An object: he saw the month | A state: as a whole month | A subject: the month came | {مَفْعُول فِيهِ}. | nahw
+
+= I am near: 186–188 | Hear the one answer with no “say”. | 2:186-188
+2:186 [وإذا سألك عبادي عني فإني قريب] And when My servants ask you about Me, I am near
+2:186 [أجيب دعوة الداع إذا دعان] I answer the call of the caller when he calls on Me
+2:187 [هن لباس لكم وأنتم لباس لهن] They are a garment for you and you are a garment for them
+2:187 [وكلوا واشربوا حتى يتبين لكم الخيط الأبيض من الخيط الأسود] and eat and drink until the white thread becomes clear to you from the black thread
+2:187 [ثم أتموا الصيام إلى الليل] then complete the fast until the night
+2:187 [تلك حدود الله فلا تقربوها] Those are the limits of Allah, so do not go near them
+2:188 [ولا تأكلوا أموالكم بينكم بالباطل] And do not consume one another’s wealth unjustly
+> The surah often says {يَسْـَٔلُونَكَ … قُلْ}, “they ask you … **say**”. Here there is no “say”. Between the servant and his Lord no one stands, not even in the wording.
+> {ٱلدَّاعِ} and {دَعَانِ} both drop a yāʾ: {ٱلدَّاعِى}, {دَعَانِى}.
+> “White thread” and “black thread”: a companion, ʿAdī, laid two real threads by his pillow. {مِنَ ٱلْفَجْرِ} makes it clear: it is the light of dawn along the horizon. Two words turn a metaphor into a simile.
+> The ayah on being near stands in the middle of the ayahs on fasting: the fasting person’s prayer.
+? What is absent in 2:186 that one would expect? | The word “say” | The word “near” | The word “when” | The word “call” | So the answer is direct. | balagha
+? What explains the two threads? | {مِنَ ٱلْفَجْرِ} | {إِلَى ٱلَّيْلِ} | {بَيْنَكُم} | {فَلَا تَقْرَبُوهَا} | The light of dawn. | tafsir
+? What does the image of a garment suggest about husband and wife? | Closeness, cover and comfort | Weight, heat and trouble | Beauty that others can see | Something worn only at night | Each covers the other. | balagha
+
+= New moons and limits: 189–195 | Read the rules that restrain fighting. | 2:189-195
+2:189 [يسألونك عن الأهلة قل هي مواقيت للناس والحج] They ask you about the new moons. Say: They are measures of time for people and for the pilgrimage
+2:189 [وأتوا البيوت من أبوابها] and enter houses by their doors
+2:190 [وقاتلوا في سبيل الله الذين يقاتلونكم ولا تعتدوا] And fight in the way of Allah those who fight you, but do not transgress
+2:190 [إن الله لا يحب المعتدين] Allah does not love those who transgress
+2:192 [فإن انتهوا فإن الله غفور رحيم] But if they stop, Allah is forgiving, merciful
+2:194 [فمن اعتدى عليكم فاعتدوا عليه بمثل ما اعتدى عليكم] So whoever transgresses against you, respond to him in the same measure
+2:195 [ولا تلقوا بأيديكم إلى التهلكة وأحسنوا] and do not throw yourselves into destruction, and do good
+> They asked why the moon changes. The answer tells what the change is **for**. Turning a question toward what the asker needs is called {أُسْلُوب ٱلْحَكِيم}, the way of the wise.
+> {قَٰتِلُوا۟} is Form III, fighting **back and forth**. The object is limited: “those who fight you”. And a prohibition follows at once.
+> {فَٱعْتَدُوا۟ عَلَيْهِ}: a just response is called “transgression” only to match the first word. You met this matching, {مُشَاكَلَة}, in Sūrat aṭ-Ṭāriq.
+> {أَيْدِيكُمْ}, “your hands”, for “yourselves”.
+? What is “the way of the wise” in 2:189? | Answering with what the asker really needs | Refusing to answer a foolish question | Answering with a question of one’s own | Repeating the question before the answer | {أُسْلُوب ٱلْحَكِيم}. | balagha
+? What limits are in 2:190? | Only those who fight you, and no excess | Only at night, and only with permission | Only in the month that is sacred to you | Only near the Mosque, and only in groups | The ayah’s own wording. | tafsir
+? Why is the just response called {ٱعْتَدُوا۟}? | To match the word used just before | To allow going further than they went | To blame both of the sides equally | To rhyme with the ending of the ayah | {مُشَاكَلَة}. | balagha
+
+= The pilgrimage: 196–203 | Read instructions with exceptions inside exceptions. | 2:196-203
+2:196 [وأتموا الحج والعمرة لله] And complete the pilgrimage and the lesser pilgrimage for Allah
+2:196 [فإن أحصرتم فما استيسر من الهدي] but if you are prevented, then whatever offering is easy
+2:196 [تلك عشرة كاملة] that is ten complete
+2:197 [الحج أشهر معلومات] The pilgrimage is in well-known months
+2:197 [فلا رفث ولا فسوق ولا جدال في الحج] there is no intimate talk, no wickedness and no arguing during the pilgrimage
+2:197 [وتزودوا فإن خير الزاد التقوى] And take provisions, but the best provision is mindfulness
+2:200 [فاذكروا الله كذكركم آباءكم أو أشد ذكرا] remember Allah as you remember your fathers, or with greater remembrance
+2:201 [ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار] Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire
+> {تِلْكَ عَشَرَةٌ كَامِلَةٌ}: three days and seven are ten. Everyone can add. Why say it? So that no one takes “and” for “or”, and thinks three **or** seven are enough. And {كَامِلَةٌ} assures full reward.
+> {ٱلْحَجُّ أَشْهُرٌ}: pilgrimage is not months. Supply “**the time of** pilgrimage is …”.
+> {فَلَا رَفَثَ}: the {لَا} that denies a whole kind. A statement, “there is none”, with the force of a prohibition.
+> {قِنَا} is one root letter long: {قِ} from {وَقَىٰ يَقِى}, plus “us”.
+? Why does 2:196 add up three and seven? | So that no one reads “or” for “and” | So that children can learn to count | So that the ayah reaches its rhyme | So that the days are made longer | And to stress completeness. | tafsir
+? What is the root of {قِنَا}? | {و ق ي} | {ق ن و} | {ق و ن} | {ن ق ي} | A command with one letter left. | sarf
+? What does {لَا} do in {فَلَا رَفَثَ}? | It denies the whole kind, as a prohibition | It joins two nouns that are in rafʿ | It denies only one single instance of it | It gives emphasis and denies nothing | {لَا ٱلنَّافِيَة لِلْجِنْس}. | nahw
+
+= Two men: 204–212 | Compare smooth words with a life given. | 2:204-212
+2:204 [ومن الناس من يعجبك قوله في الحياة الدنيا] And among people is one whose talk pleases you in the life of this world
+2:204 [وهو ألد الخصام] yet he is the fiercest of opponents
+2:206 [أخذته العزة بالإثم] pride seizes him with sin
+2:207 [ومن الناس من يشري نفسه ابتغاء مرضات الله] And among people is one who sells himself, seeking the pleasure of Allah
+2:208 [ادخلوا في السلم كافة] enter into submission completely
+2:210 [هل ينظرون إلا أن يأتيهم الله في ظلل من الغمام] Are they waiting for anything but that Allah should come to them in shadows of clouds
+2:212 [زين للذين كفروا الحياة الدنيا ويسخرون من الذين آمنوا] The life of this world is made attractive to those who disbelieve, and they mock those who believe
+2:212 [والله يرزق من يشاء بغير حساب] and Allah provides for whom He wills without reckoning
+> Two portraits open alike: {وَمِنَ ٱلنَّاسِ مَن}. One talks well and spoils the earth. The other hardly speaks, and **sells himself**.
+> {كَآفَّةً} is a state. Of the people (“all of you”), or of submission (“all of it”)? Both are given.
+> {هَلْ يَنظُرُونَ إِلَّآ}: {هَلْ} followed by {إِلَّا} is a denial: “they are waiting for **nothing but** …”. {نَظَرَ} without a preposition is to wait.
+> 2:210 speaks of Allah’s coming. The early generations passed it on as it stands, without likening Him to creation and without asking how. Later scholars differed over explaining it. More in Stage 10.
+? What is {هَلْ} in {هَلْ يَنظُرُونَ إِلَّآ}? | A denial, as {إِلَّا} shows | A question that needs an answer | A command to look closely | An expression of real wonder | “Nothing but”. | nahw
+? What two descriptions can {كَآفَّةً} give in 2:208? | All of you, or all of it | At once, or little by little | In public, or in secret | By force, or by free choice | A state of the doers or of submission. | nahw
+? How do the two men of 2:204–207 differ? | One pleases by talk, the other gives himself | One is rich in land, the other rich in cattle | One is a believer, the other is a new believer | One is old in years, the other is still a child | Parallel openings. | comprehension
+
+= One community: 213–218 | Read why people differed, and a question from the hard-pressed. | 2:213-218
+2:213 [كان الناس أمة واحدة فبعث الله النبيين مبشرين ومنذرين] Mankind was one community, then Allah sent the prophets with good news and warnings
+2:213 [فهدى الله الذين آمنوا لما اختلفوا فيه من الحق بإذنه] then Allah guided those who believed to the truth they had differed about, by His permission
+2:214 [أم حسبتم أن تدخلوا الجنة ولما يأتكم مثل الذين خلوا من قبلكم] Or did you think you would enter the Garden, when there had not yet come to you the like of those who passed before you?
+2:214 [متى نصر الله ألا إن نصر الله قريب] When is the help of Allah? Surely the help of Allah is near
+2:216 [وعسى أن تكرهوا شيئا وهو خير لكم] and perhaps you hate a thing while it is good for you
+2:216 [والله يعلم وأنتم لا تعلمون] and Allah knows, while you do not know
+2:217 [والفتنة أكبر من القتل] and persecution is graver than killing
+> “One community, **then** He sent prophets”: a step is left out: “then they differed”. Ibn Masʿūd is reported to have read it so, as an explanation. The end of the ayah, “what they differed about”, points to it.
+> {وَلَمَّا يَأْتِكُم}: “has **not yet** come”. {لَمَّا} with a present verb in jazm. It hints that it will come.
+> {حَتَّىٰ يَقُولَ ٱلرَّسُولُ}: most read naṣb, “until”. Nāfiʿ reads {يَقُولُ}, rafʿ: “so that the messenger **was even saying** …”. The first looks ahead, and the second watches the scene.
+> {قِتَالٍ فِيهِ} in 2:217 is in jarr: a substitute of inclusion for {ٱلشَّهْرِ}. “They ask you about the sacred month: **fighting in it**.”
+? What does {لَمَّا} add over {لَمْ} in {وَلَمَّا يَأْتِكُم}? | That it is still expected | That it is impossible | That it is already over | That it is forbidden | Not **yet**. | nahw
+? Which step does the reader supply in 2:213? | “Then they differed” | “Then they died out” | “Then they traveled” | “Then they repented” | The end of the ayah shows it. | balagha
+? What is {قِتَالٍ فِيهِ} in 2:217? | A substitute for “the month” | An adjective of “the month” | A state of those who ask | The object of “they ask you” | {بَدَل ٱشْتِمَال}. | nahw
+
+= They ask you: 219–223 | Read five short answers. | 2:219-223
+2:219 [يسألونك عن الخمر والميسر قل فيهما إثم كبير ومنافع للناس] They ask you about wine and gambling. Say: In both is great sin, and benefits for people
+2:219 [وإثمهما أكبر من نفعهما] but their sin is greater than their benefit
+2:219 [ويسألونك ماذا ينفقون قل العفو] And they ask you what they should spend. Say: What is spare
+2:220 [ويسألونك عن اليتامى قل إصلاح لهم خير] And they ask you about orphans. Say: To set things right for them is best
+2:221 [ولأمة مؤمنة خير من مشركة ولو أعجبتكم] a believing slave woman is better than an idolatress, even if she pleases you
+2:221 [أولئك يدعون إلى النار والله يدعو إلى الجنة والمغفرة بإذنه] Those call to the Fire, while Allah calls to the Garden and forgiveness by His permission
+2:222 [إن الله يحب التوابين ويحب المتطهرين] Allah loves those who repent often and loves those who purify themselves
+> On wine, this ayah is an early step. Then came “do not come near prayer while drunk” (4:43), and last the full prohibition (5:90). The law came in stages.
+> {قُلِ ٱلْعَفْوَ}: naṣb: “**spend** what is spare”. Abū ʿAmr reads {ٱلْعَفْوُ}, rafʿ: “**it is** what is spare”. It depends on how you parse {مَاذَا}: one word (“what?”, an object) or two (“what is it that …?”).
+> {وَلَوْ أَعْجَبَتْكُمْ}: {وَلَوْ} is “even if”, with no answer needed after it.
+> In 2:221, {ٱلْمُؤْمِن} men and women stand in strict parallel, and so do {أَمَة} and {عَبْد}.
+? Why can {ٱلْعَفْو} be read in both naṣb and rafʿ? | {مَاذَا} can be parsed in two ways | The word is a diptote in origin | The verb {قُلْ} takes two objects | The rhyme allows any vowel there | One word or two. | nahw
+? What place does 2:219 have in the law on wine? | An early step before the prohibition | The final word that forbids it fully | A later ayah that allows it again | A rule for the sick and for travelers | Compare 4:43 and 5:90. | tafsir
+? What does {وَلَوْ أَعْجَبَتْكُمْ} mean? | Even if she pleases you | If only she pleased you | Unless she pleases you | Because she pleases you | {وَلَوْ}. | nahw
+
+= Oaths and waiting: 224–229 | Read the opening of the laws of divorce. | 2:224-229
+2:225 [لا يؤاخذكم الله باللغو في أيمانكم] Allah will not hold you to account for thoughtless words in your oaths
+2:225 [ولكن يؤاخذكم بما كسبت قلوبكم] but He will hold you to account for what your hearts have earned
+2:227 [وإن عزموا الطلاق فإن الله سميع عليم] and if they resolve on divorce, Allah is Hearing, Knowing
+2:228 [والمطلقات يتربصن بأنفسهن ثلاثة قروء] And divorced women shall wait by themselves for three periods
+2:228 [ولهن مثل الذي عليهن بالمعروف] And they have rights like those upon them, in fairness
+2:229 [الطلاق مرتان فإمساك بمعروف أو تسريح بإحسان] Divorce is twice; then keeping with fairness or releasing with kindness
+2:229 [ومن يتعد حدود الله فأولئك هم الظالمون] and whoever goes beyond the limits of Allah, those are the wrongdoers
+> {قُرْء} is the classic case of a word with two opposite senses in law: menstruation (so Abū Ḥanīfah) or the clean time between (so Mālik and ash-Shāfiʿī). The length of the waiting period turns on one word.
+> {يَتَرَبَّصْنَ}: a statement with the force of a command, like {يُرْضِعْنَ} in 2:233.
+> {ثَلَٰثَةَ قُرُوٓءٍ}: the number has a tāʾ, so what is counted is masculine. ash-Shāfiʿī’s followers used even this as evidence: “clean time”, {طُهْر}, is masculine.
+> “Rights **like** those upon them”: {ٱحْتِبَاك} again. In full: “they have rights **over the men**, like the men’s rights **over them**”.
+? Why does the waiting period differ among the schools? | {قُرْء} has two opposite senses | {ثَلَٰثَةَ} can mean three or more | {يَتَرَبَّصْنَ} is a doubtful form | {بِأَنفُسِهِنَّ} is sometimes left out | Menstruation, or the clean time. | vocabulary
+? What is the force of {يَتَرَبَّصْنَ}? | A command in the form of a statement | A report about an old custom | A question about what they do | A wish that is not a duty | 2:228. | balagha
+? How are the two choices after divorce described? | Keep fairly, or release kindly | Keep quietly, or release loudly | Keep forever, or release never | Keep half, or release the rest | 2:229. | comprehension
+
+= Kindness in parting: 230–233 | Read law that keeps speaking to the heart. | 2:230-233
+2:231 [ولا تمسكوهن ضرارا لتعتدوا] and do not keep them to do harm, so as to transgress
+2:231 [ومن يفعل ذلك فقد ظلم نفسه] and whoever does that has wronged himself
+2:231 [ولا تتخذوا آيات الله هزوا] and do not take the signs of Allah as a joke
+2:232 [فلا تعضلوهن أن ينكحن أزواجهن] do not prevent them from marrying their husbands
+2:232 [ذلكم أزكى لكم وأطهر والله يعلم وأنتم لا تعلمون] That is purer for you and cleaner, and Allah knows, while you do not know
+2:233 [والوالدات يرضعن أولادهن حولين كاملين] And mothers nurse their children for two full years
+2:233 [لا تكلف نفس إلا وسعها] No soul is burdened beyond its capacity
+2:233 [لا تضار والدة بولدها ولا مولود له بولده] No mother should be harmed because of her child, nor a father because of his child
+> {ٱلْمَوْلُودِ لَهُۥ}: “the one **to whom** the child is born”, not simply “father”. The wording gives the reason for his duty: the child is his, so he provides.
+> {لَا تُضَآرَّ} may come from {تُضَارِرْ} (active: let her not harm) or {تُضَارَرْ} (passive: let her not be harmed). The doubled letter hides the vowel, and both are meant to be avoided.
+> {بَلَغْنَ أَجَلَهُنَّ} in 2:231 means “**are about to** reach their term”. In 2:232 it means “**have** reached it”. The rules that follow show which: only before the end can he still keep her.
+? What two forms can {تُضَآرَّ} hide? | “harm” and “be harmed” | “nurse” and “be nursed” | “give” and “be given” | “leave” and “be left” | The merged rāʾ hides a vowel. | sarf
+? Why is the father called {ٱلْمَوْلُودِ لَهُۥ}? | To give the reason for his duty | Because his name is unknown | To say that he is a child himself | Because he is not in the house | The child is born “to him”. | balagha
+? How does {بَلَغْنَ أَجَلَهُنَّ} differ in 2:231 and 2:232? | About to reach it, and having reached it | Having passed it, and forgetting it | A term of years, and a term of days | A term of men, and a term of women | The rulings show it. | tafsir
+
+= Rights and remembrance: 234–242 | See prayer placed among the laws. | 2:234-242
+2:234 [والذين يتوفون منكم ويذرون أزواجا يتربصن بأنفسهن أربعة أشهر وعشرا] And those of you who die and leave wives: they shall wait by themselves four months and ten
+2:235 [ولا جناح عليكم فيما عرضتم به من خطبة النساء] And there is no blame on you for hinting at a proposal to women
+2:235 [ولا تعزموا عقدة النكاح حتى يبلغ الكتاب أجله] and do not resolve on the marriage tie until the prescribed term is reached
+2:236 [على الموسع قدره وعلى المقتر قدره] the wealthy according to his means and the poor according to his means
+2:237 [وأن تعفوا أقرب للتقوى ولا تنسوا الفضل بينكم] And to pardon is nearer to mindfulness; and do not forget kindness between you
+2:238 [حافظوا على الصلوات والصلاة الوسطى وقوموا لله قانتين] Guard the prayers, and the middle prayer, and stand before Allah in devotion
+2:239 [فإن خفتم فرجالا أو ركبانا] And if you are in fear, then on foot or riding
+> {ٱلَّذِينَ يُتَوَفَّوْنَ … يَتَرَبَّصْنَ}: the subject is the men, but the predicate is about the wives. Supply: “**their wives** shall wait after them”. The long gap between the two is a good test of reading.
+> {رِجَالًا} here is not “men”. It is the plural of {رَاجِل}, one on foot. The word next to it, {رُكْبَان}, tells you.
+> {أَن يَعْفُونَ} (2:237): there is {أَن}, so why is there a nūn? Because it is the **women’s** nūn, a pronoun, and never drops. The wāw is a root letter.
+> “Middle prayer”: the afternoon prayer according to a sound hadith and most scholars. Others held it to be dawn.
+? What does {فَرِجَالًا} mean in 2:239? | on foot | as men | in groups | on camels | Plural of {رَاجِل}. | vocabulary
+? Why does {أَن يَعْفُونَ} keep its nūn? | It is the pronoun for women | {أَن} is extra in this place | The verb is in rafʿ after all | It is the nūn of emphasis | A fixed verb. | sarf
+? What is the predicate about in 2:234, though its subject is the men who die? | Their wives | Their wealth | Their graves | Their sons | “Their wives shall wait”. | nahw
+
+= Talut and Goliath: 243–253 | Read a battle in ten ayahs. | 2:243-253
+2:245 [من ذا الذي يقرض الله قرضا حسنا فيضاعفه له] Who is it that will lend Allah a good loan, so that He multiplies it for him?
+2:246 [ابعث لنا ملكا نقاتل في سبيل الله] Send us a king, and we will fight in the way of Allah
+2:247 [أنى يكون له الملك علينا ونحن أحق بالملك منه] How can he have kingship over us, when we have more right to kingship than he?
+2:247 [وزاده بسطة في العلم والجسم] and has increased him greatly in knowledge and body
+2:249 [إلا من اغترف غرفة بيده فشربوا منه إلا قليلا منهم] except one who scoops a handful with his hand. But they drank from it, except a few of them
+2:249 [كم من فئة قليلة غلبت فئة كثيرة بإذن الله] How often has a small group overcome a large group by permission of Allah
+2:250 [ربنا أفرغ علينا صبرا وثبت أقدامنا] Our Lord, pour patience upon us and make our feet firm
+2:251 [ولولا دفع الله الناس بعضهم ببعض لفسدت الأرض] And if Allah did not repel some people by others, the earth would be corrupted
+2:253 [تلك الرسل فضلنا بعضهم على بعض] Those messengers, We favored some of them above others
+> {غُرْفَةًۢ} with ḍammah is the amount in the hand. The reading {غَرْفَةً} with fatḥah is **one** act of scooping. Pattern decides.
+> Watch the numbers shrink: many turn away at the order to fight, more at the choice of king, more at the river. The few who remain win.
+> {كَم مِّن فِئَةٍ}: the {كَم} of report: “**how many** …!”
+> {أَفْرِغْ عَلَيْنَا صَبْرًا}: patience poured over them, like cool water over a hot body.
+> {دَفْعُ ٱللَّهِ ٱلنَّاسَ}: a verbal noun in iḍāfah to its doer, and then its object in naṣb. {بَعْضَهُم} is a substitute.
+? What is {ٱلنَّاسَ} in {دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍ}? | The object of the verbal noun | The second part of the iḍāfah | The predicate of {لَوْلَا} | The doer of the verbal noun | {دَفْع} works like its verb. | nahw
+? What do {غُرْفَة} and {غَرْفَة} mean? | A handful, and one act of scooping | A room, and one small door | A river, and one drop of water | A cup, and one mouthful to drink | {فُعْلَة} and {فَعْلَة}. | sarf
+? What does the story show about numbers? | A faithful few can defeat many | The larger army always wins | Kings are chosen by their wealth | Rivers protect those who flee | 2:249. | tafsir
+
+= The Throne Verse: 254–257 | Study the greatest ayah. | 2:254-257
+2:254 [من قبل أن يأتي يوم لا بيع فيه ولا خلة ولا شفاعة] before there comes a Day with no trading in it, no friendship and no intercession
+2:255 [الله لا إله إلا هو الحي القيوم] Allah, there is no god but He, the Ever-Living, the Sustainer of all
+2:255 [لا تأخذه سنة ولا نوم] Neither drowsiness nor sleep overtakes Him
+2:255 [من ذا الذي يشفع عنده إلا بإذنه] Who is it that could intercede with Him except by His permission?
+2:255 [ولا يحيطون بشيء من علمه إلا بما شاء] and they encompass nothing of His knowledge except what He wills
+2:255 [ولا يئوده حفظهما وهو العلي العظيم] and guarding them both does not tire Him; He is the Most High, the Almighty
+2:256 [لا إكراه في الدين قد تبين الرشد من الغي] There is no compulsion in religion; right has become clear from error
+2:256 [فقد استمسك بالعروة الوثقى لا انفصام لها] has grasped the firmest handhold, which never breaks
+2:257 [يخرجهم من الظلمات إلى النور] He brings them out of darkness into light
+> A hadith in Ṣaḥīḥ Muslim calls 2:255 the greatest ayah in the Book.
+> Its ten sentences stand side by side, mostly with no “and” between them. Each explains the one before: He sustains all, **so** He does not sleep. He owns all, **so** none intercedes without permission. Leaving out “and” when the link is so close is {فَصْل}, which you will study in Stage 8.
+> {سِنَةٌ} is from {وَسِنَ}, with the first letter lost, like {عِدَة} from {وَعَدَ}. “Drowsiness” comes before “sleep”, in the order in which they happen.
+> {ٱلظُّلُمَٰت} is plural, {ٱلنُّور} singular, always in the Quran. Errors are many, and the truth is one.
+? Why are the sentences of 2:255 not joined by “and”? | Each one explains the one before it | Each one is about a different subject | They were revealed on different days | The word for “and” had been used up | {فَصْل}. | balagha
+? What is the root of {سِنَةٌ}, drowsiness? | {و س ن} | {س ن و} | {س ن ن} | {ن و س} | First letter dropped. | sarf
+? Why is “darknesses” plural but “light” singular? | Errors are many and truth is one | Darkness is heavier than light is | Light has no plural in Arabic | Night is longer than the day | A common remark of commentators. | balagha
+
+= Three proofs of life: 258–260 | Follow a debate, a sleeper and four birds. | 2:258-260
+2:258 [ألم تر إلى الذي حاج إبراهيم في ربه أن آتاه الله الملك] Have you not seen the one who argued with Abraham about his Lord, because Allah had given him kingship?
+2:258 [ربي الذي يحيي ويميت قال أنا أحيي وأميت] My Lord is He who gives life and causes death. He said: I give life and cause death
+2:258 [فإن الله يأتي بالشمس من المشرق فأت بها من المغرب] Allah brings the sun from the east, so bring it from the west
+2:258 [فبهت الذي كفر] So the one who disbelieved was dumbfounded
+2:259 [أنى يحيي هذه الله بعد موتها] How will Allah bring this to life after its death?
+2:259 [فأماته الله مائة عام ثم بعثه] So Allah made him die for a hundred years, then raised him
+2:259 [فانظر إلى طعامك وشرابك لم يتسنه] look at your food and your drink, it has not gone bad
+2:260 [رب أرني كيف تحيي الموتى قال أولم تؤمن] My Lord, show me how You give life to the dead. He said: Do you not believe?
+2:260 [قال بلى ولكن ليطمئن قلبي] He said: Yes, but so that my heart may be at rest
+> The king’s reply is a trick: he frees one prisoner and kills another. Abraham does not argue about words. He moves to a proof that cannot be twisted.
+> {فَبُهِتَ}: passive: “was struck speechless”. It almost never appears in the active in this sense.
+> {أَوْ كَٱلَّذِى مَرَّ}: joined to the meaning of the ayah before: “Have you **seen one like** him who argued, **or like** him who passed by …?”
+> {كَيْفَ تُحْىِ}: he asks **how**, not **whether**. {بَلَىٰ} says: I do believe. {لَٰكِن} says: I want to see.
+? How does Abraham deal with the king’s trick? | He turns to a proof that leaves no reply | He explains the trick to all the people | He repeats the first proof once again | He leaves the king without any answer | The sun. | tafsir
+? What is Abraham asking in 2:260? | How it happens, not whether it does | Whether it happens, not how it does | When it happens, not where it does | Why it happens, not how often | {كَيْفَ}. | nahw
+? What does {أَنْ ءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ} give in 2:258? | The reason for his arrogance | The time of the argument | The object of “have you seen” | The answer of Abraham | “Because”. | nahw
+
+= Seven ears: 261–269 | Read four parables on giving. | 2:261-269
+2:261 [كمثل حبة أنبتت سبع سنابل في كل سنبلة مائة حبة] like that of a grain that grows seven ears, in each ear a hundred grains
+2:263 [قول معروف ومغفرة خير من صدقة يتبعها أذى] A kind word and forgiveness are better than charity followed by hurt
+2:264 [لا تبطلوا صدقاتكم بالمن والأذى] do not cancel your charities by reminders and hurt
+2:264 [كمثل صفوان عليه تراب فأصابه وابل فتركه صلدا] like that of a smooth rock with earth on it: heavy rain strikes it and leaves it bare
+2:265 [كمثل جنة بربوة أصابها وابل فآتت أكلها ضعفين] like that of a garden on high ground: heavy rain strikes it, and it brings forth its fruit twofold
+2:266 [فأصابها إعصار فيه نار فاحترقت] then a whirlwind with fire in it strikes it, and it is burned
+2:267 [ولا تيمموا الخبيث منه تنفقون] and do not choose the bad of it to give away
+2:268 [الشيطان يعدكم الفقر ويأمركم بالفحشاء] Satan promises you poverty and commands you to indecency
+2:269 [ومن يؤت الحكمة فقد أوتي خيرا كثيرا] and whoever is given wisdom has been given much good
+> The same heavy rain, {وَابِل}, falls on the rock and on the garden. It ruins the one and doubles the other. What differs is what lies beneath.
+> The likeness is between **the spenders** and **a grain**. Supply a word: “the likeness **of the spending of** those who …”.
+> {أَيَوَدُّ أَحَدُكُمْ}: a question for a denial. None of you would like it. The picture grows darker with each detail: a fine garden, old age, weak children, fire.
+> 2:268: {وَعَدَ} is mostly for good and {أَوْعَدَ} for threat. Yet Satan “**promises**” poverty. The Quran uses {وَعَدَ} for both.
+? What is the same in the parables of the rock and the garden? | The heavy rain | The fine soil | The final harvest | The burning wind | {وَابِل}. | balagha
+? What cancels a charity, according to 2:264? | Reminding and hurting the receiver | Giving it in a place that is public | Giving less than one has given before | Giving it to a person who is unknown | {بِٱلْمَنِّ وَٱلْأَذَىٰ}. | tafsir
+? What answer does {أَيَوَدُّ أَحَدُكُمْ} expect? | No one would | All of us would | Only the poor would | Perhaps we would | A denial. | balagha
+
+= Giving and usury: 270–281 | Set two economies side by side. | 2:270-281
+2:271 [إن تبدوا الصدقات فنعما هي وإن تخفوها وتؤتوها الفقراء فهو خير لكم] If you show charities, how good that is; but if you hide them and give them to the poor, it is better for you
+2:273 [يحسبهم الجاهل أغنياء من التعفف] one who does not know thinks them rich because of their restraint
+2:273 [تعرفهم بسيماهم لا يسألون الناس إلحافا] you know them by their mark; they do not ask people insistently
+2:275 [وأحل الله البيع وحرم الربا] And Allah has allowed trade and forbidden usury
+2:276 [يمحق الله الربا ويربي الصدقات] Allah wipes out usury and makes charities grow
+2:279 [فلكم رءوس أموالكم لا تظلمون ولا تظلمون] you have your capital; you do no wrong and are not wronged
+2:280 [وإن كان ذو عسرة فنظرة إلى ميسرة] And if someone is in difficulty, then a delay until ease
+2:281 [واتقوا يوما ترجعون فيه إلى الله] And beware of a Day when you will be returned to Allah
+> {لَا يَسْـَٔلُونَ ٱلنَّاسَ إِلْحَافًا}: do they ask, but not insistently? Or do they **not ask at all**? “Those who do not know think them rich” supports the second. When you deny something with a description, you may be denying both.
+> {كَانَ ذُو عُسْرَةٍ}: this {كَانَ} is **complete**: “if there **is** one in difficulty”. So {ذُو} is its doer, in rafʿ, with no predicate.
+> {لَا تَظْلِمُونَ وَلَا تُظْلَمُونَ}: the same letters, active then passive. A whole law of fairness in four words.
+> 2:281 is reported by several early authorities to be the last ayah revealed.
+? What kind of {كَانَ} is in {وَإِن كَانَ ذُو عُسْرَةٍ}? | Complete: it only means “there is” | Incomplete: its predicate comes later | Extra: it has no meaning at all | Causing: it takes two objects | {كَانَ ٱلتَّآمَّة}. | nahw
+? What do {تَظْلِمُونَ} and {تُظْلَمُونَ} mean together? | You do no wrong and suffer no wrong | You did no wrong and will do no wrong | You see no wrong and hear no wrong | You fear no wrong and wish no wrong | Active and passive. | sarf
+? What supports the view that these poor do not ask at all? | Others take them for rich people | They are said to travel for trade | They are given their wealth back | They ask only during the night | 2:273. | tafsir
+
+= The longest ayah: 282–283 | Take apart the ayah of debt. | 2:282-283
+2:282 [إذا تداينتم بدين إلى أجل مسمى فاكتبوه] when you contract a debt for a stated term, write it down
+2:282 [وليكتب بينكم كاتب بالعدل] and let a scribe write it between you with justice
+2:282 [ولا يأب كاتب أن يكتب كما علمه الله] and let no scribe refuse to write as Allah has taught him
+2:282 [وليملل الذي عليه الحق وليتق الله ربه] and let the one who owes the debt dictate, and let him be mindful of Allah, his Lord
+2:282 [أن تضل إحداهما فتذكر إحداهما الأخرى] so that if one of them errs, the other can remind her
+2:282 [ولا تسأموا أن تكتبوه صغيرا أو كبيرا إلى أجله] and do not be weary of writing it, small or large, up to its term
+2:282 [ولا يضار كاتب ولا شهيد] and let neither scribe nor witness be harmed
+2:282 [واتقوا الله ويعلمكم الله] And be mindful of Allah, and Allah will teach you
+2:283 [فإن أمن بعضكم بعضا فليؤد الذي اؤتمن أمانته] And if one of you trusts another, let the one who is trusted hand over his trust
+> **A map of 2:282.** (1) Write it. (2) How the scribe behaves. (3) Who dictates. (4) If he cannot. (5) Witnesses. (6) Do not grow weary. (7) The exception: trade on the spot. (8) No harm to anyone. (9) Be mindful.
+> The debtor dictates, not the lender: it is his own admission, and he is the weaker party.
+> {وَلْيُمْلِلِ} and {يُمِلَّ}: the same verb. In jazm, Hijaz separates the doubled letters and Tamīm merges them. The ayah has both, for {يُمِلَّ} is in naṣb after {أَن}.
+> {وَلَا يُضَآرَّ}: again active or passive, as in 2:233.
+> {ٱؤْتُمِنَ}: when you start from it, say {اُوتُمِنَ}.
+? Who must dictate the terms of the debt? | The one who owes it | The one who lends it | The one who writes it | The one who witnesses it | {ٱلَّذِى عَلَيْهِ ٱلْحَقُّ}. | comprehension
+? When does 2:282 allow a deal without writing? | When goods change hands on the spot | When the sum of money is a small one | When the two people are relatives | When there is no scribe in the town | {تِجَٰرَةً حَاضِرَةً}. | comprehension
+? Which form is {وَلْيُمْلِلِ}? | Jazm, with the doubled letters apart | Naṣb, with the doubled letters merged | Rafʿ, with a letter added at its end | A command to the person who is present | After the lām of command. | sarf
+
+= We hear and obey: 284–286 | Read the seal of the surah. | 2:284-286
+2:284 [وإن تبدوا ما في أنفسكم أو تخفوه يحاسبكم به الله] And whether you show what is in yourselves or hide it, Allah will call you to account for it
+2:285 [آمن الرسول بما أنزل إليه من ربه والمؤمنون] The messenger believes in what was sent down to him from his Lord, and so do the believers
+2:285 [لا نفرق بين أحد من رسله] We make no distinction between any of His messengers
+2:285 [وقالوا سمعنا وأطعنا غفرانك ربنا وإليك المصير] And they say: We hear and we obey. Your forgiveness, our Lord; to You is the return
+2:286 [لا يكلف الله نفسا إلا وسعها] Allah does not burden a soul beyond its capacity
+2:286 [لها ما كسبت وعليها ما اكتسبت] It has what good it earned, and against it is what evil it earned
+2:286 [ربنا لا تؤاخذنا إن نسينا أو أخطأنا] Our Lord, do not hold us to account if we forget or make a mistake
+2:286 [ربنا ولا تحملنا ما لا طاقة لنا به] Our Lord, do not lay on us what we have no strength for
+2:286 [واعف عنا واغفر لنا وارحمنا] and pardon us, and forgive us, and have mercy on us
+> {سَمِعْنَا وَأَطَعْنَا} answers {سَمِعْنَا وَعَصَيْنَا} of 2:93. The surah has shown what one people said. It ends with what another should say.
+> {كَسَبَتْ} is used for good, {ٱكْتَسَبَتْ} for evil. Form VIII carries effort. Good comes naturally to a sound soul, and evil takes a struggle against it. So az-Zamakhsharī and others.
+> {غُفْرَانَكَ}: a single noun in naṣb: “**we ask** Your forgiveness”.
+> The opening named “the mindful, who believe in the unseen”. The end lists that faith. You have now read the longest surah, with its law, its stories and its prayers. That is a real milestone.
+? How does the end of the surah answer 2:93? | “We obey” replaces “we disobey” | “We heard” replaces “we forgot” | “Our Lord” replaces “your Lord” | “A messenger” replaces “a calf” | Two peoples, two replies. | balagha
+? What may the change from {كَسَبَتْ} to {ٱكْتَسَبَتْ} show? | Evil is done with effort against the soul | Good is done less often than evil is | Evil is earned by only a few people | Good is given without any action | Form VIII adds effort. | sarf
+? What is {غُفْرَانَكَ}? | An object with its verb left out | The subject of a new sentence | A state of the believers | A name used for calling | “We ask …”. | nahw

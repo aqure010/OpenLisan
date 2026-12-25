@@ -1,0 +1,176 @@
+r|وَقْعَت/N||occurrence, happening|56:2
+r|خافِضَة/N||bringing low|56:3
+r|رافِعَة/N||raising high|56:3
+r|رُجَّتِ/V||to be shaken|56:4
+r|رَجّ/N||a shaking|56:4
+r|بُسَّتِ/V||to be crumbled|56:5
+r|بَسّ/N||a crumbling|56:5
+r|هَباء/N||dust in the air|56:6
+r|مُنبَثّ/N||scattered|56:6
+r|ثُلَّة/N||a large company|56:13
+r|مَوْضُونَة/N||woven with gold|56:15
+r|مُتَقابِل/N||facing one another|56:16
+r|أَبارِيق/N||jugs|56:18
+r|يُصَدَّعُ/V||to get a headache|56:19
+r|يُنزَفُ/V||to be drunk, run out|56:19
+r|حُور/N||maidens with bright eyes|56:22
+r|عِين/N||with large eyes|56:22
+r|مَكْنُون/N||hidden, protected|56:23
+r|تَأْثِيم/N||accusing of sin|56:25
+r|أَنام/N||living creatures|55:10
+r|أَكْمام/N||sheaths of fruit|55:11
+r|رَيْحان/N||fragrant plants|55:12
+r|آلاء/N||favors, blessings|55:13
+r|صَلْصال/N||dry clay|55:14
+r|فَخّار/N||pottery|55:14
+r|جانّ/N||the jinn|55:15
+r|مارِج/N||smokeless flame|55:15
+r|مَرَجَ/V||to let mix|55:19
+r|بَرْزَخ/N||barrier|55:20
+r|مَرْجان/N||coral|55:22
+r|مُنشَآت/N||raised (sails), built|55:24
+r|أَعْلام/N||mountains, landmarks|55:24
+r|عَجِيب/N||strange, amazing|50:2
+r|مَرِيج/N||confused|50:5
+r|بَهِيج/N||delightful|50:7
+r|تَبْصِرَة/N||insight|50:8
+r|حَصِيد/N||harvested|50:9
+r|باسِقَة/N||tall, lofty|50:10
+r|طَلْع/N||first fruit of the palm|50:10
+r|نَضِيد/N||in rows|50:10
+r|بَلْدَة/N||land|50:11
+r|مَيْت/N||dead|50:11
+r|خُرُوج/N||a coming out|50:11
+r|رَسّ/N||ar-Rass, a well|50:12
+n|لُوط/N||Lot|50:13
+r|أَيْكَة/N||thicket, woods|50:14
+n|تُبَّع/N||Tubbaʿ, kings of Yemen|50:14
+r|عَيِي/V||to be tired by|50:15
+r|لَبْس/N||confusion|50:15
+r|مِرَّة/N||strength, soundness|53:6
+r|دَنا/V||to come near|53:8
+r|تَدَلَّى/V||to come down|53:8
+r|قاب/N||distance, length|53:9
+r|قَوْسَيْن/N||two bows|53:9
+r|تَمارَ/V||to dispute|53:12
+r|نَزْلَة/N||a descent; another time|53:13
+r|سِدْرَة/N||lote tree|53:14
+r|نَسْلَخُ/V||to strip off|36:37
+r|مُظْلِم/N||in darkness|36:37
+r|مَنازِل/N||phases, stations|36:39
+r|عُرْجُون/N||dried date stalk|36:39
+r|فَلَك/N||orbit|36:40
+r|يَسْبَحُ/V||to swim, float|36:40
+r|مَشْحُون/N||loaded|36:41
+r|صَرِيخ/N||one who answers a cry|36:43
+r|أَنقَذَ/V||to rescue|36:43
+r|جَهالَة/N||ignorance|49:6
+r|نادِم/N||regretful|49:6
+r|عَنِ/V||to suffer|49:7
+r|حَبَّبَ/V||to make dear|49:7
+r|كَرَّهَ/V||to make hateful|49:7
+r|عِصْيان/N||disobedience|49:7
+r|راشِد/N||rightly guided|49:7
+r|تُقْسِطُ/V||to act justly|49:9
+r|مُقْسِط/N||those who act justly|49:9
+r|يَلْمِزُ/V||to find fault with|49:11
+r|تَنابَزُ/V||to call one another by names|49:11
+r|أَلْقاب/N||nicknames|49:11
+r|تَجَسَّسُ/V||to spy|49:12
+r|يَغْتَب/V||to backbite|49:12
+r|شُعُوب/N||peoples, nations|49:13
+r|قَبائِل/N||tribes|49:13
+r|يَتَعارَفُ/V||to know one another|49:13
+r|أَلَّفَ/V||to join together|3:103
+r|شَفا/N||edge|3:103
+r|حُفْرَة/N||pit|3:103
+r|اسْوَدَّتْ/V||to turn black|3:106
+r|فائِز/N||winners|59:20
+r|مُتَصَدِّع/N||split apart|59:21
+r|قُدُّوس/N||the Most Holy|59:23
+r|مُهَيْمِن/N||the Guardian over all|59:23
+r|مُصَوِّر/N||the Shaper|59:24
+r|قَوّام/N||one who stands firm|4:135
+r|يَلْ/V||to distort, turn|4:135
+r|تَفاخُر/N||boasting to one another|57:20
+r|غَيْث/N||rain|57:20
+r|يَهِيجُ/V||to dry up, wither|57:20
+r|مُصْفَرّ/N||turned yellow|57:20
+r|حُطام/N||broken pieces|57:20
+r|سابِقُ/V||to race|57:21
+r|نَبْرَأَ/V||to bring into being|57:22
+n|كَي/P||so that|57:23
+r|مُخْتال/N||arrogant|57:23
+r|فَخُور/N||boastful|57:23
+r|بُخْل/N||stinginess|57:24
+r|أَصْل/N||root|14:24
+r|ثابِت/N||firm|14:24
+r|فَرْع/N||branch|14:24
+r|اجْتُثَّتْ/V||to be uprooted|14:26
+r|مِشْكاة/N||a niche|24:35
+r|زُجاجَة/N||glass|24:35
+r|دُرِّيّ/N||brilliant, pearl-like|24:35
+r|أَوْقَدُ/V||to light, kindle|24:35
+r|مُبارَكَة/N||blessed|24:35
+r|زَيْتُونَة/N||olive tree|24:35
+r|شَرْقِيَّة/N||eastern|24:35
+r|غَرْبِيَّة/N||western|24:35
+r|زَيْت/N||oil|24:35
+r|سالَتْ/V||to flow|13:17
+r|أَوْدِيَة/N||valleys|13:17
+r|احْتَمَلَ/V||to carry|13:17
+r|سَيْل/N||flood|13:17
+r|زَبَد/N||foam|13:17
+r|رابِي/N||rising|13:17
+r|حِلْيَة/N||ornaments|13:17
+r|جُفاء/N||cast off, useless|13:17
+r|مَكَثَ/V||to remain|13:17
+r|مَمْلُوك/N||owned, a slave|16:75
+r|كَلّ/N||a burden|16:76
+r|وَجَّهْ/V||to direct, send|16:76
+r|أَصْنام/N||idols|26:71
+r|أَقْدَم/N||the forefathers|26:76
+r|مَرِضْ/V||to be ill|26:80
+r|سَلِيم/N||sound|26:89
+n|آزَر/N||Āzar|6:74
+r|مَلَكُوت/N||kingdom, dominion|6:75
+r|مُوقِن/N||those who are certain|6:75
+r|جَنَّ/V||to cover (of night)|6:76
+r|آفِل/N||those that set|6:76
+r|بازِغ/N||rising (masculine)|6:77
+r|بازِغَة/N||rising (feminine)|6:78
+r|تَماثِيل/N||statues|21:52
+r|لاعِب/N||those who play|21:55
+r|جُذاذ/N||pieces|21:58
+r|فَتًى/N||a young man|21:60
+r|نُكِسُ/V||to be turned over|21:65
+r|أُفّ/N||ugh! (disgust)|21:67
+r|حَرِّقُ/V||to burn|21:68
+r|مُنادِي/N||a caller|3:193
+r|هَوْن/N||gentleness, humility|25:63
+r|خاطَبَ/V||to address, speak to|25:63
+r|يَبِيتُ/V||to spend the night|25:64
+r|غَرام/N||unending, clinging|25:65
+r|مُقام/N||place to stay|25:66
+r|يَقْتُرُ/V||to be stingy|25:67
+r|قَوام/N||a just balance|25:67
+r|أَثام/N||penalty of sin|25:68
+r|يَخْلُدْ/V||to stay forever|25:69
+r|مُهان/N||humiliated|25:69
+r|مَتاب/N||true repentance|25:71
+r|زُور/N||falsehood|25:72
+r|قُرَّة/N||coolness, comfort|25:74
+r|يَعْبَؤُا۟/V||to care about|25:77
+r|لِزام/N||clinging, certain|25:77
+r|صَلَحَ/V||to be righteous|40:8
+r|أَوْزِعْ/V||to inspire, enable|46:15
+r|نَتَجاوَزُ/V||to pass over, overlook|46:16
+r|تَبَسَّمَ/V||to smile|27:19
+r|ضاحِك/N||laughing|27:19
+n|اللَّهُمَّ/N||O Allah|3:26
+r|تُعِزُّ/V||to give honor|3:26
+r|تُذِلُّ/V||to humble|3:26
+r|أَزاغَ/V||to make swerve|3:8
+r|وَهّاب/N||the ever Giving|3:8
+r|جار/N||neighbor|4:36
+r|جُنُب/N||distant; not related|4:36

@@ -8,7 +8,8 @@ import { existsSync } from 'node:fs';
 import { LAST_WRITTEN } from '../public/js/rules.js';
 import { makeSarf } from './sarf.mjs';
 import { makeNahw } from './nahw.mjs';
-import { makeGrammar, vocabFor, vocabItem, coverage, words as allWords, W, has, per } from './grammar.mjs';
+import { makeGrammar, vocabFor, vocabItem, coverage, words as allWords, W, has, per, assign, glossOf, segs } from './grammar.mjs';
+import { makeReading } from './reading.mjs';
 const OUT = new URL('../public/courses/quranic-arabic/', import.meta.url);
 const V = { a: Q.F, i: Q.K, u: Q.D };
 const md5 = s => createHash('md5').update(s).digest('hex');
@@ -180,18 +181,21 @@ function block(b) {
 // ---- assemble ----
 const M = makeGrammar({ shuffle, ar, uniq }); Object.assign(G, Object.fromEntries(['pos', 'def', 'gender', 'number', 'kase', 'pron', 'obj', 'perf', 'impf', 'tense', 'pass', 'root', 'idafa', 'negp'].map(k => [k, M[k]])));
 Object.assign(G, makeSarf({ shuffle, ar, uniq, W, has, per }), makeNahw({ shuffle, ar, uniq, has, per }));
+const RD = makeReading({ shuffle, ar, uniq, segs, glossOf, G });
 const cats = []; for (let n = 1; existsSync(new URL(`../content/cat${n}.mjs`, import.meta.url)); n++) cats.push((await import(`../content/cat${n}.mjs`)).default); let total = 0; const credits = {};
 const meta = { id: 'quranic-arabic', language: 'Quranic Arabic', dir: 'rtl', pass: 80, skills, stages, categories: [] };
 for (const c of cats) {
   const pool = {};
+  const rows = []; c.lessons.forEach((l, i) => { if (!l.read) return; l.rows = l.read.rows.map(RD.find); rows.push(...l.rows); assign(c.id, i, RD.inside(l.read.ranges)); });
   const lessons = c.lessons.map((l, i) => {
     const id = `${c.id}-${i + 1}`, qs = [];
     for (const [q, ok, ...r0] of l.qs) { const r = [...r0], s = c.stage > 1 && !skills[r[r.length - 1]] ? c.stage === 3 ? 'sarf' : 'nahw' : r.pop(), why = r.pop(); qs.push({ f: 'concept', s, q, o: [ok, ...r], why, oa: [ok, ...r].every(x => /^\{[^}]*\}$/.test(x)) ? 1 : 0 }); }
     for (const [g, ...a] of l.gen) qs.push(...G[g](...a));
     const intro = [], outro = [];
     if (c.stage > 1) {
-      qs.push(...M.vocab(c.id, i), ...M.phrase(c.id, i));
+      qs.push(...M.vocab(c.id, i), ...(l.read ? [...RD.lines(l.rows, rows), ...RD.drills(l.read.ranges), ...RD.follow(l.read.ranges)] : M.phrase(c.id, i)));
       const vw = vocabFor(c.id, i); if (vw.length) intro.push({ t: 'vocab', x: vw.map(vocabItem) });
+      if (l.read) { l.read.ranges.forEach(([s, a, b]) => intro.push({ t: 'ayah', name: Q.surahNames[s], x: RD.passage(s, a, b) })); intro.push({ t: 'phrases', x: l.rows }); }
       const ph = M.phraseBlock(c.id, i); if (ph.length) outro.push({ t: 'phrases', x: ph.map(({ w, g, au, r }) => ({ w, g, au, r })) });
     }
     const seen = new Set();
@@ -208,9 +212,9 @@ for (const c of cats) {
   console.log(`Category ${c.id}: ${lessons.length} lessons, ${Object.values(pool).flat().length} questions`);
 }
 planned.slice(cats.length - 8).forEach((p, i) => meta.categories.push({ id: cats.length + 1 + i, ...p, ready: false }));
-meta.core = { words: allWords.all, share: Math.floor(coverage * 100) };
+meta.core = { words: allWords.all, share: Math.floor(coverage() * 100) };
 writeFileSync(new URL('course.json', OUT), JSON.stringify(meta));
 writeFileSync(new URL('letters.json', OUT), JSON.stringify({ places, areas, letters: letters.map(l => ({ ...l, audio: commons(l.audio[0]), by: l.audio[1], lic: l.audio[2], page: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(l.audio[0].replace(/ /g, '_')), heavy: sifat.istila.includes(l.c) })) }));
 writeFileSync(new URL('../index.json', OUT), JSON.stringify([{ id: 'quranic-arabic', title: 'Quranic Arabic', native: 'العربية', about: 'Learn to read the Quran and understand it in Arabic, from the first letter to classical commentary.', categories: meta.categories.length, written: cats.length, lessons: cats.length * 20 }]));
 if (LAST_WRITTEN !== cats.length) throw new Error(`Set LAST_WRITTEN to ${cats.length} in public/js/rules.js`);
-console.log(`${total} questions in all; ${meta.categories.length} categories; ${allWords.all} words cover ${(coverage * 100).toFixed(1)}% of the text`);
+console.log(`${total} questions in all; ${meta.categories.length} categories; ${allWords.all} words cover ${(coverage() * 100).toFixed(1)}% of the text`);
