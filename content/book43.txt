@@ -1,0 +1,350 @@
+= Restriction: what it is | Read {ٱلْقَصْر} and its two directions.
+@talkhis القصر حقيقي وغير حقيقي، وكل منهما نوعان قصر الموصوف على الصفة وقصر الصفة على الموصوف | Restriction is real and not real, and each is of two kinds: restricting a thing to a quality, and restricting a quality to a thing
+# Kind | Ayah | Sense
+- quality to a thing, real | {لَآ إِلَٰهَ إِلَّا ٱللَّهُ} (47:19) | true godhood belongs to Him alone
+- thing to a quality, relative | {وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ} (3:144) | a messenger, **not** one who never dies
+> 3:144 does not mean he had no other quality: he was also a husband, a judge, a neighbor. It is **relative** ({إِضَافِىّ}): against one wrong idea. Always ask: “restricted **as against what**?”
+* القصر | restriction
+* الموصوف | the thing described
+* حقيقي | real: against everything else
+* إضافي | relative: against one thing in mind
+? Against what is 3:144 restricting? | The idea that he would not die | The idea that he was a judge | The idea that he had a family | The idea that he was an Arab | {إِضَافِىّ}.
+? What is restricted in {لَآ إِلَٰهَ إِلَّا ٱللَّهُ}? | Godhood, to Allah | Allah, to godhood | Mankind, to worship | Worship, to mankind | Quality to a thing.
+? What question should you ask of every restriction? | “As against what?” | “In which year?” | “By which reader?” | “From which root?” | Find the wrong idea.
+ex 3:144
+
+= The four tools | Compare {إِلَّا}, {إِنَّمَا}, joining and order.
+@talkhis وللقصر طرق | and restriction has ways
+# Tool | Ayah
+- joining with {لَا}, {بَلْ} or {لَٰكِن} | {مَا كَانَ إِبْرَٰهِيمُ يَهُودِيًّا وَلَا نَصْرَانِيًّا وَلَٰكِن كَانَ حَنِيفًا} (3:67)
+- denial and exception | {إِنْ هَٰذَآ إِلَّا مَلَكٌ كَرِيمٌ} (12:31)
+- {إِنَّمَا} | {إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ} (2:173)
+- putting first | {لَكُمْ دِينُكُمْ وَلِىَ دِينِ} (109:6)
+@talkhis «إنما» لإثبات ما يذكر بعده ونفي ما سواه | “Innamā” is for affirming what is mentioned after it and denying what is other
+> Joining states **both** sides openly. The rest state one side and imply the other. Two more tools, noted by many: the pronoun of separation ({هُوَ ٱلْأَبْتَرُ}) and a definite predicate ({ذَٰلِكَ ٱلْكِتَٰبُ}).
+* النفي والاستثناء | denial and exception
+* العطف | joining, as with “not” or “but”
+* نفي ما سواه | denying all else
+* الطرق | the ways, tools
+? Which tool states both sides openly? | Joining with “not” or “but” | {إِنَّمَا} | Putting first | Denial and exception | 3:67.
+? What restricts in 109:6? | “For you” comes first | “Religion” is repeated | “And” joins two halves | “My” has lost its yāʾ | Order.
+? What does {إِنَّمَا} do, by the text? | Affirms one thing and denies the rest | Denies one thing and affirms the rest | Affirms both of the things together | Asks which of the two is the right one | In 2:173.
+! part إِلَّا/RES;إِلَّا/EXP 6
+
+= {إِنَّمَا} against {إِلَّا} | Read which hearer each one suits.
+@talkhis وأصل الثاني أن يكون ما استعمل له مما يجهله المخاطب وينكره بخلاف الثالث | The origin of the second is that it be used for what the hearer does not know and denies, unlike the third
+> **Second** = denial and exception. **Third** = {إِنَّمَا}, for what the hearer knows, or should.
+> **2:11–12, a duel of tools.** The hypocrites say {إِنَّمَا نَحْنُ مُصْلِحُونَ}: “we are only putting things right”, as if it were plain to all. The answer: {أَلَآ إِنَّهُمْ هُمُ ٱلْمُفْسِدُونَ}. Count the tools: {أَلَا}, {إِنَّ}, {هُمُ}, a definite predicate, a nominal sentence. Five blows against one claim.
+@talkhis وأحسن مواقعها التعريض نحو: {إنما يتذكر أولوا الألباب} | and its finest place is hinting, as in “only those with understanding remember”
+> 13:19 hints: to expect thought from those who deny is like expecting it from cattle.
+* التعريض | hinting, saying one thing and pointing at another
+* ادعاء الظهور | claiming that it is plain
+* الرد | reply, answer
+* المفسدون | those who spread corruption
+? Why do the hypocrites use {إِنَّمَا}? | They claim the matter is plain to all | They know that the hearers deny it | They wish to ask about the matter | They admit that they are in doubt | {ٱدِّعَآء ٱلظُّهُورِ}.
+? What does 13:19 hint? | Those who deny do not use their minds | Those who understand are few in number | Those who remember will soon forget it | Those who think are not in need of it | {ٱلتَّعْرِيض}.
+? For what hearer is “not … except” made? | One who does not know, or denies | One who knows it and agrees | One who has asked a question | One who cannot hear the words | The stronger tool.
+ex 2:11-12
+
+= Correcting a wrong idea | Name three kinds of relative restriction.
+# The hearer thinks | Kind | Ayah
+- both share it | {قَصْر إِفْرَاد}: singling out | {إِنَّمَا ٱللَّهُ إِلَٰهٌ وَٰحِدٌ} (4:171)
+- the opposite | {قَصْر قَلْب}: turning over | {إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ} (108:3)
+- he is not sure which | {قَصْر تَعْيِين}: pointing out | to one who asks “was it this or that?”
+@talkhis ويسمى قصر إفراد لقطع الشركة | and it is called restriction of singling out, for it cuts off sharing
+@talkhis ويسمى قصر قلب لقلب حكم المخاطب | and it is called restriction of turning over, for it turns the hearer’s judgment over
+> **14:10–11.** The people say {إِنْ أَنتُمْ إِلَّا بَشَرٌ مِّثْلُنَا}: “you are **only** men like us”, thinking a messenger cannot be a man. The messengers answer {إِن نَّحْنُ إِلَّا بَشَرٌ مِّثْلُكُمْ}: they **grant** it, and go on: {وَلَٰكِنَّ ٱللَّهَ يَمُنُّ عَلَىٰ مَن يَشَآءُ}. Walk with your opponent, then turn.
+* قصر الإفراد | restriction against sharing
+* قصر القلب | restriction against the opposite
+* قصر التعيين | restriction that points out
+* مجاراة الخصم | walking along with an opponent
+? What kind of restriction is {إِنَّمَا ٱللَّهُ إِلَٰهٌ وَٰحِدٌ}? | {إِفْرَاد} | {قَلْب} | {تَعْيِين} | {تَعْرِيض} | Against those who add partners.
+? Why do the messengers repeat “only men like you”? | To grant it, then show it proves nothing | To give up their claim to be messengers | To say that the people are messengers too | To ask for a sign that is greater than man | {مُجَارَاة ٱلْخَصْمِ}.
+? What does {قَصْر ٱلْقَلْبِ} do? | It reverses what the hearer holds | It adds one more to what he holds | It asks him which one he holds | It repeats what he already holds | Turning over.
+ex 14:10-11
+
+= Practice: restriction in one page | Find tool, direction and target.
+> For each: what is restricted to what, by which tool, against which idea?
+# Ayah | Reading
+- {إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ} (49:10) | believers, to brotherhood: against treating them as enemies in a quarrel
+- {وَمَا تَوْفِيقِىٓ إِلَّا بِٱللَّهِ} (11:88) | success, to Allah: against credit to oneself
+- {إِنَّمَا يَخْشَى ٱللَّهَ مِنْ عِبَادِهِ ٱلْعُلَمَٰٓؤُا۟} (35:28) | the fear of Allah, to those who know
+- {فَإِنَّمَا عَلَيْكَ ٱلْبَلَٰغُ} (3:20) | his duty, to delivering: against grief over their reply
+> **What is restricted with {إِنَّمَا} is what comes last.** Turn 35:28 around, {إِنَّمَا يَخْشَى ٱلْعُلَمَٰٓؤُا۟ ٱللَّهَ}, and it would say: scholars fear **only Allah**. Also true, but another meaning. In the Quran’s order: only those who **know** truly fear Him.
+* المقصور | what is restricted
+* المقصور عليه | that to which it is restricted
+* التوفيق | being helped to do right
+* البلاغ | delivering the message
+? With {إِنَّمَا}, where is the word that holds the restriction? | At the end | At the start | Next to the verb | Before {إِنَّ} | The last word.
+? What does 35:28 say in its own order? | Only those who know truly fear Him | Those who know fear only Him | Those who know fear Him only a little | Only He knows those who fear Him | {ٱلْعُلَمَٰٓؤُا۟} is last.
+? What wrong idea does 3:20 correct? | That their answer is his burden | That the message is not complete | That he may choose his listeners | That delivery is not his duty | {ٱلْبَلَٰغُ}.
+! kase NOM;ACC 5
+! part ما/PREV;إِلَّا/RES 4
+
+= Joining and separating | Read the hardest chapter’s first rule.
+@talkhis الوصل عطف بعض الجمل على بعض والفصل تركه | “Joining” is coupling some sentences to others, and “separating” is leaving it out
+> An early master, asked what eloquence is, is said to have answered: “knowing joining from separating”. It is about one letter: **wāw or no wāw?**
+# Join when | Ayah
+- two of one kind, with a link | {إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ وَإِنَّ ٱلْفُجَّارَ لَفِى جَحِيمٍ} (82:13–14)
+- the second shares the first’s role | {وَٱللَّهُ يَقْبِضُ وَيَبْصُۜطُ} (2:245)
+- to avoid a wrong sense | “No, **and** may Allah heal you”
+> The last: without the wāw, “No may Allah heal you” would be a curse!
+* الوصل | joining sentences with wāw
+* الفصل | leaving the wāw out
+* الجهة الجامعة | the link that lets two be joined
+* التناسب | being suited to one another
+? What must two joined sentences have? | A link between them | The same number of words | The same doer and verb | A pause between them | {جِهَة جَامِعَة}.
+? What links 82:13 and 82:14? | Opposites, in the same form | Cause, and then its effect | A question, and its reply | An order, and its reason | The good and the wicked.
+? Why is the wāw needed in “No, and may Allah heal you”? | Without it, a prayer becomes a curse | Without it, the verb would be a past | Without it, the doer would be unclear | Without it, the answer would be “yes” | Three little words.
+! part و/CONJ;و/REM;و/CIRC 6
+
+= Separate: the two are one | Read “complete connection”.
+> When the second sentence **is** the first in another dress, no wāw is needed. It may confirm, replace or explain.
+# Relation | Ayah
+- confirms | {ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ فِيهِ هُدًى لِّلْمُتَّقِينَ} (2:2)
+- replaces, with detail | {أَمَدَّكُم بِمَا تَعْلَمُونَ أَمَدَّكُم بِأَنْعَٰمٍ وَبَنِينَ} (26:132–133)
+- explains | {فَوَسْوَسَ إِلَيْهِ ٱلشَّيْطَٰنُ قَالَ يَٰٓـَٔادَمُ هَلْ أَدُلُّكَ} (20:120)
+@talkhis فإن المراد التنبيه على نعم الله تعالى والثاني أوفى بتأديته لدلالته عليها بالتفصيل | for the aim is to draw attention to the blessings of Allah, and the second does it more fully, since it shows them in detail
+> **2:2, four sentences, no wāw.** Alif-Lām-Mīm. That is the Book (perfect). No doubt in it (so it **is** perfect). A guidance (which is what its perfection means). Each leans on the one before, as “himself” leans on “Zayd”.
+* كمال الاتصال | complete connection
+* التأكيد | confirming
+* البدل | replacing
+* البيان | explaining
+? Why is there no wāw between the parts of 2:2? | Each confirms the one before it | Each speaks of something different | Each is a command to the reader | Each was sent down on its own day | {كَمَال ٱلِٱتِّصَالِ}.
+? What does the second “He has supplied you” add in 26:133? | The detail: cattle and sons | The reason: so you give thanks | The time: from days gone by | The people: those before you | {بَدَل}.
+? What does {قَالَ يَٰٓـَٔادَمُ} do in 20:120? | It explains the whispering | It answers the whispering | It denies the whispering | It follows the whispering in time | No fāʾ, no wāw.
+ex 2:1-2
+
+= Separate: the two are strangers | Read “complete break” and a false join.
+@talkhis أما كمال الانقطاع فلاختلافهما خبرا وإنشاء لفظا ومعنى | As for complete break: it is for their differing as statement and performance, in wording and sense
+@talkhis لم يعطف «الله يستهزئ بهم» على «إنا معكم» لأنه ليس من مقولهم | “Allah mocks them” was not coupled to “we are with you”, since it is not part of what they said
+> **2:14–15.** {قَالُوٓا۟ إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِءُونَ} … {ٱللَّهُ يَسْتَهْزِئُ بِهِمْ}. With a wāw, one might hear **the hypocrites** say “and Allah mocks them”. Or one might think that His answer happens only “when they go to their devils”. So: no wāw. The break itself is the message. He answers on their behalf, and needs no link to their words.
+> {إِنَّ ٱلَّذِينَ كَفَرُوا۟ سَوَآءٌ عَلَيْهِمْ} (2:6) after the ayahs on the believers: no wāw, for the aim has changed: from describing the **Book** to describing a people.
+* كمال الانقطاع | complete break
+* الإيهام | giving a wrong impression
+* مقولهم | what they said
+* الاستهزاء | mocking
+? What would a wāw suggest in 2:15? | That the hypocrites said it too | That Allah had said it before | That the devils were the ones mocked | That the believers had answered them | {لَيْسَ مِن مَّقُولِهِمْ}.
+? When is there a “complete break”? | A statement meets a command or wish | A noun meets a verb of the same root | A long sentence meets a short one | A Meccan surah meets a Medinan one | {خَبَر} and {إِنشَاء}.
+? Why has 2:6 no wāw? | The aim of the talk has changed | The people are the same as before | The verb there is in the passive | The ayah is the answer to an oath | From Book to people.
+ex 2:14-15
+
+= Separate: an answer to a silent question | Read {ٱلِٱسْتِئْنَاف}.
+> The first sentence raises a question in the hearer. The second answers it, with no wāw.
+# First | Silent question | Answer
+- {وَمَآ أُبَرِّئُ نَفْسِىٓ} (12:53) | why not? | {إِنَّ ٱلنَّفْسَ لَأَمَّارَةٌۢ بِٱلسُّوٓءِ}
+- {فَقَالُوا۟ سَلَٰمًا} (51:25) | and what did he say? | {قَالَ سَلَٰمٌ}
+- {يُسَبِّحُ لَهُۥ فِيهَا بِٱلْغُدُوِّ وَٱلْءَاصَالِ} (24:36) | who? | {رِجَالٌ} (24:37), in the passive reading
+- {وَلَا تُخَٰطِبْنِى فِى ٱلَّذِينَ ظَلَمُوٓا۟} (11:37) | why? | {إِنَّهُم مُّغْرَقُونَ}
+> This explains a pattern you have seen hundreds of times: {قَالَ} … {قَالَ} … {قَالَ}, with no “and”. A dialogue is a chain of “and what did the other say?”. See Moses and Pharaoh in 26:23–31.
+* الاستئناف | a new start that answers
+* شبه كمال الاتصال | near to complete connection
+* سؤال مقدر | an unspoken question
+* المحاورة | a dialogue
+? Why is there no wāw between the {قَالَ}s of a dialogue? | Each answers “and what did he say?” | Each comes at the very same time | Each speaker repeats the other one | Each is joined by a hidden fāʾ | {ٱلِٱسْتِئْنَاف}.
+? What silent question does 12:53 answer? | “Why do you not clear yourself?” | “Who was it that you had seen?” | “When did all of this happen?” | “What will you say to the king?” | “The soul urges to evil.”
+? What often marks such an answer? | {إِنَّ} at its head | {ثُمَّ} at its head | {قَدْ} at its head | {لَوْ} at its head | As in 11:37 and 12:53.
+ex 26:23-28
+
+= Practice: wāw or no wāw | Explain the joining in al-Infiṭār and Yūsuf.
+> {وَجَآءَتْ سَيَّارَةٌ} (12:19) has a wāw: another scene of the same story. {نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ ٱلْقَصَصِ} (12:3) has none: it tells the use of the Arabic Quran just spoken of.
+> **39:71 and 39:73** again: {فُتِحَتْ} and {وَفُتِحَتْ}. One letter, two welcomes.
+> **9:112**, a famous list: {ٱلتَّٰٓئِبُونَ ٱلْعَٰبِدُونَ ٱلْحَٰمِدُونَ ٱلسَّٰٓئِحُونَ ٱلرَّٰكِعُونَ ٱلسَّٰجِدُونَ ٱلْءَامِرُونَ بِٱلْمَعْرُوفِ وَٱلنَّاهُونَ عَنِ ٱلْمُنكَرِ}. Seven with no wāw: qualities of one person at one time. Then a wāw between “those who command good” and “those who forbid wrong”. Why there? The two are **opposites** in form (command, forbid), and always go together: so they are joined.
+* سيارة | a caravan
+* الأوصاف المتتابعة | qualities one after the other
+* التضاد | being opposites
+* التلازم | always going together
+? Why does the wāw appear between commanding and forbidding in 9:112? | They are opposites that belong together | They are done by two different groups | They are the last of all the qualities | They are less important than the others | {تَضَادّ} and {تَلَازُم}.
+? Why do the first seven qualities have no wāw? | They describe one person all at once | They describe seven different peoples | They describe things yet to come | They are the predicates of an oath | One portrait.
+? What does the wāw in {وَجَآءَتْ سَيَّارَةٌ} do? | It adds another scene of the story | It swears an oath by the caravan | It shows the state of the brothers | It gives the reason for the well | {عَطْف}.
+ex 82:13-19
+
+= Three lengths of speech | Read brevity, evenness and expansion.
+@talkhis المقبول من طرق التعبير عن المراد تأدية أصله بلفظ مساو له أو ناقص عنه واف أو زائد عليه لفائدة | The accepted ways of expressing what is meant: to give its basis in wording equal to it, or less than it yet sufficient, or more than it for a benefit
+# Length | Ayah
+- equal ({مُسَاوَاة}) | {وَلَا يَحِيقُ ٱلْمَكْرُ ٱلسَّيِّئُ إِلَّا بِأَهْلِهِۦ} (35:43)
+- shorter ({إِيجَاز}) | {وَلَكُمْ فِى ٱلْقِصَاصِ حَيَوٰةٌ} (2:179)
+- longer ({إِطْنَاب}) | {رَبِّ ٱشْرَحْ لِى صَدْرِى} (20:25)
+> Two words guard the door. **Sufficient**: else it is a gap ({إِخْلَال}). **For a benefit**: else it is padding ({حَشْو}). So never say of the Quran “this is an extra word, no more”. Ask what it gives.
+* الإيجاز | brevity
+* الإطناب | expansion with a benefit
+* المساواة | wording equal to the sense
+* الحشو | padding
+? What makes length into {إِطْنَاب} and not padding? | That it brings a benefit | That it keeps to the rhyme | That it has many adjectives | That it stays under one line | {لِفَآئِدَة}.
+? What is brevity that is not sufficient? | {إِخْلَال} | {إِيجَاز} | {مُسَاوَاة} | {إِطْنَاب} | A gap.
+? What makes 20:25 longer than needed at first sight? | “for me”, before “my chest” | “my Lord”, before “expand” | “expand”, before “for me” | “my chest”, after “my Lord” | Next: why.
+! root 5
+
+= {وَلَكُمْ فِى ٱلْقِصَاصِ حَيَوٰةٌ} | Read a famous comparison.
+@talkhis إيجاز القصر وهو ما ليس بحذف نحو: {ولكم في القصاص حياة} … فإن معناه كثير ولفظه يسير | Brevity of compression, that with nothing dropped, as in “and in just retribution there is life for you”; for its meaning is much and its wording little
+> The Arabs prided themselves on {ٱلْقَتْلُ أَنْفَىٰ لِلْقَتْلِ}: “killing best keeps killing away”. The Talkhīṣ sets the ayah beside it:
+# The ayah | The proverb
+- fewer letters in the matching part | more
+- states the goal: **life** | states a denial: no killing
+- {حَيَوٰةٌ} indefinite: a great life, or a kind of life | nothing like it
+- always true: only **just** retribution | not always: unjust killing brings more
+- no word repeated | “killing” twice
+- nothing to supply | “… than leaving it” must be supplied
+- a pair of opposites: retribution and life | none
+> And {لَكُمْ} speaks to all: the killer who holds back lives, his victim lives, and the tribe is spared a war.
+* إيجاز القصر | brevity by compression
+* القصاص | just retribution by law
+* الاطراد | being true in every case
+* التكرار | repetition
+? What does the indefinite {حَيَوٰةٌ} give? | Greatness, or a special kind of life | A single life, and not many of them | A life that was known to them before | A small amount of life, and no more | {تَعْظِيم} or {نَوْعِيَّة}.
+? Why is the proverb not always true? | Unjust killing leads to more killing | Killing is never spoken of by the Arabs | No one had ever put it into practice | It is found in only one of their poems | {ٱلِٱطِّرَاد}.
+? What pair of opposites does the ayah bring together? | Retribution and life | Killer and victim | Tribe and stranger | Law and mercy | From death, life.
+ex 2:178-179
+
+= Brevity by omission | Read what is dropped, from a word to a scene.
+@talkhis {وكان ورأئهم ملك يأخذ كل سفينة غصبا} … أي: صحيحة ونحوها بدليل ما قبله | “and behind them was a king seizing every ship by force”, that is, every sound one or the like, by the proof of what is before it
+# Dropped | Ayah
+- first part of an iḍāfah | {وَسْـَٔلِ ٱلْقَرْيَةَ} (12:82)
+- an adjective | {كُلَّ سَفِينَةٍ غَصْبًا} (18:79): every **sound** ship
+- an answer | {وَلَوْ تَرَىٰٓ إِذْ وُقِفُوا۟ عَلَى ٱلنَّارِ} (6:27)
+- a clause | {فَٱنفَجَرَتْ مِنْهُ} (2:60): he **struck**, and it burst
+- whole scenes | {فَأَرْسِلُونِ يُوسُفُ أَيُّهَا ٱلصِّدِّيقُ} (12:45–46)
+> **12:45–46.** “Send me! | Joseph, O man of truth …”. Between two words: they sent him, he went to the prison, came in, and spoke. The Quran **cuts** as a film does.
+* إيجاز الحذف | brevity by leaving out
+* المحذوف | what was left out
+* الدليل | the proof, the clue
+* الصديق | the man of truth
+? What proves “sound” in 18:79? | He made a hole in it to save it | The king had many ships already | The ship belonged to poor people | The sea had been calm that day | {فَأَرَدتُّ أَنْ أَعِيبَهَا}.
+? What is left out between 12:45 and 12:46? | The sending and the journey | The dream and its meaning | The king and his question | The prison and its guard | A cut of the scene.
+? What is dropped in 2:60? | “so he struck it” | “so they drank it” | “so he prayed there” | “so it was sweet” | The fāʾ points to it.
+ex 12:45-46
+
+= Expansion 1: unclear, then clear | Read {ٱلْإِيضَاح بَعْدَ ٱلْإِبْهَام}.
+@talkhis والإطناب إما بالإيضاح بعد الإبهام ليرى المعنى في صورتين مختلفتين أو ليتمكن في النفس فضل تمكن | Expansion is either by clearing up after being unclear, so the sense is seen in two different forms, or settles more firmly in the soul
+> {رَبِّ ٱشْرَحْ لِى} … expand for me … **what**? … {صَدْرِى}. You wait, then receive.
+# First unclear | Then clear
+- {وَقَضَيْنَآ إِلَيْهِ ذَٰلِكَ ٱلْأَمْرَ} | {أَنَّ دَابِرَ هَٰٓؤُلَآءِ مَقْطُوعٌ مُّصْبِحِينَ} (15:66)
+- {هَلْ أَدُلُّكُمْ عَلَىٰ تِجَٰرَةٍ} | {تُؤْمِنُونَ بِٱللَّهِ وَرَسُولِهِۦ} (61:10–11)
+- {وَإِذْ يَرْفَعُ إِبْرَٰهِۦمُ ٱلْقَوَاعِدَ} | {مِنَ ٱلْبَيْتِ} (2:127)
+> 2:127: not “the foundations of the House”, but “the foundations, **of the House**”. The honor of the place is given its own moment.
+* الإيضاح | making clear
+* الإبهام | leaving unclear
+* التمكن في النفس | settling in the soul
+* لذة العلم | the pleasure of finding out
+? What does {لِى} do in {ٱشْرَحْ لِى صَدْرِى}? | It makes us wait for what is to be expanded | It shows who it is that will do the expanding | It limits the expanding to one short moment | It turns the prayer into an act of giving thanks | Unclear, then clear.
+? What is “that matter” in 15:66? | That they would be cut off by morning | That the guests were not to be harmed | That the city would be built once more | That his wife would leave by herself | The clause after it.
+? Which benefit does the text name? | The sense is seen in two forms | The rhyme is kept in both lines | The sentence is easier to parse | The words become fewer in number | {صُورَتَيْنِ مُخْتَلِفَتَيْنِ}.
+ex 15:66
+
+= Expansion 2: general and particular | Read special mention.
+@talkhis وإما بذكر الخاص بعد العام للتنبيه على فضله حتى كأنه ليس من جنسه | or by mentioning the particular after the general, to draw attention to its merit, as if it were not of its kind
+# Order | Ayah
+- general, then particular | {تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ} (97:4)
+- general, then particular | {حَٰفِظُوا۟ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلْوُسْطَىٰ} (2:238)
+- general, then particular | {مَن كَانَ عَدُوًّا لِّلَّهِ وَمَلَٰٓئِكَتِهِۦ وَرُسُلِهِۦ وَجِبْرِيلَ وَمِيكَىٰلَ} (2:98)
+- particular, then general | {رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ} (71:28)
+> Noah’s prayer widens like rings in water: me, my parents, my household, all believers. The first are mentioned twice, once by name and once with everyone.
+* الخاص | the particular
+* العام | the general
+* التنبيه على الفضل | drawing attention to merit
+* الصلاة الوسطى | the middle prayer: ʿaṣr, by most and by sound hadith
+? Why name Gabriel after “the angels” in 97:4? | To honor him above the rest | To say he is not an angel | To correct what went before | To show he came down later | “The Spirit” is Gabriel, by most.
+? How does Noah’s prayer move? | From himself out to all believers | From all believers back to himself | From this world on to the next one | From fear at first to hope at last | {ٱلْعَامّ بَعْدَ ٱلْخَاصِّ}.
+? What is {ٱلصَّلَوٰةِ ٱلْوُسْطَىٰ}, by most scholars? | The ʿaṣr prayer | The noon prayer | The night prayer | The Friday prayer | A sound hadith.
+ex 97:1-5
+
+= Expansion 3: repetition | Read what repeating gives.
+@talkhis وإما بالتكرير لنكتة كتأكيد الإنذار في {كلا سوف تعلمون (3) ثم كلا سوف تعلمون} | or by repeating for a fine point, such as strengthening the warning in “No! You will know. Then, no! You will know”
+@talkhis وفي «ثم» دلالة على أن الإنذار الثاني أبلغ | and in “then” there is a sign that the second warning goes further
+# Repeated | Ayah | Why
+- warning | {كَلَّا سَوْفَ تَعْلَمُونَ ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ} (102:3–4) | rising
+- after a long gap | {ثُمَّ إِنَّ رَبَّكَ لِلَّذِينَ هَاجَرُوا۟} … {إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌ رَّحِيمٌ} (16:110) | picks up the thread
+- after each item | {فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ} (55:13) | each blessing asks its own question
+- to soften the heart | {يَٰقَوْمِ} … {يَٰقَوْمِ} (40:38–39) | a caring voice
+> Each {فَبِأَىِّ ءَالَآءِ} belongs to what comes just before it. So it is not **one** thing said thirty-one times, but thirty-one things.
+* التكرير | repeating
+* النكتة | the fine point
+* الإنذار | warning
+* طول الفصل | a long gap in the sentence
+? What does {ثُمَّ} show in 102:4? | The second warning is stronger | The second warning comes later in time | The first warning is taken back | The first warning was not heard | {أَبْلَغُ}.
+? Why is the refrain of ar-Raḥmān not mere repetition? | Each one follows a different blessing | Each one is recited in a different tone | Each one speaks to a different prophet | Each one has a different wording in it | Thirty-one questions.
+? Why is {إِنَّ رَبَّكَ} said twice in 16:110? | A long clause came between | Two different lords are meant | The rhyme needed one more | The first has no predicate at all | {طُول ٱلْفَصْلِ}.
+ex 102:1-8
+
+= Expansion 4: rounding off and guarding | Read {ٱلتَّذْيِيل}, {ٱلِٱحْتِرَاس} and {ٱلتَّتْمِيم}.
+@talkhis وإما بالتذييل وهو تعقيب الجملة بجملة أخرى تشتمل على معناها للتأكيد | or by rounding off: following a sentence with another that holds its meaning, for emphasis
+@talkhis وهو أن يؤتى في كلام يوهم خلاف المقصود بما يدفعه | which is that, in speech that could suggest other than what is meant, something is brought to push that away
+# Figure | Ayah
+- {تَذْيِيل}, as a proverb | {وَقُلْ جَآءَ ٱلْحَقُّ وَزَهَقَ ٱلْبَٰطِلُ إِنَّ ٱلْبَٰطِلَ كَانَ زَهُوقًا} (17:81)
+- {ٱحْتِرَاس} | {أَذِلَّةٍ عَلَى ٱلْمُؤْمِنِينَ أَعِزَّةٍ عَلَى ٱلْكَٰفِرِينَ} (5:54)
+- {ٱحْتِرَاس} | {ٱسْلُكْ يَدَكَ فِى جَيْبِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍ} (28:32)
+- {ٱحْتِرَاس} | {لَا يَحْطِمَنَّكُمْ سُلَيْمَٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ} (27:18)
+- {تَتْمِيم} | {وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ} (76:8)
+> **28:32**: “white” — could be leprosy? “**without harm**”. **27:18**: would a prophet crush ants? “**while they do not perceive**”. The ant is just to Solomon.
+> **76:8**: “they give food” is complete. “**Despite love for it**” raises it.
+* التذييل | rounding off with a general sentence
+* الاحتراس | guarding against a wrong idea
+* التتميم | completing with an extra that lifts
+* المثل | a proverb
+? What does “without harm” guard against in 28:32? | The idea that it was a disease | The idea that it was a trick | The idea that it was painful | The idea that it would last | {ٱلِٱحْتِرَاس}.
+? How is the ant fair to Solomon’s army? | It says they would do it unaware | It says they would do it in anger | It says they would do it by order | It says they would not come near | 27:18.
+? What makes the end of 17:81 like a proverb? | It is true by itself, anywhere | It has the rhythm of a poem | It was said before the Quran | It names no person or place | {مَخْرَج ٱلْمَثَلِ}.
+ex 27:18
+
+= Questions that do not ask | Read a list from the Talkhīṣ.
+@talkhis ثم إن هذه الكلمات كثيرا ما تستعمل في غير الاستفهام | Then these words are often used for other than asking
+# Sense | Ayah
+- wonder | {مَا لِىَ لَآ أَرَى ٱلْهُدْهُدَ} (27:20)
+- showing they are lost | {فَأَيْنَ تَذْهَبُونَ} (81:26)
+- denial | {أَغَيْرَ ٱللَّهِ تَدْعُونَ} (6:40)
+- “it did not happen” | {أَفَأَصْفَىٰكُمْ رَبُّكُم بِٱلْبَنِينَ} (17:40)
+- “it will not be” | {أَنُلْزِمُكُمُوهَا} (11:28)
+- mockery | {أَصَلَوٰتُكَ تَأْمُرُكَ} (11:87)
+- thinking it far off | {أَنَّىٰ لَهُمُ ٱلذِّكْرَىٰ} (44:13)
+@talkhis {أليس الله بكاف عبده} … أي: الله كاف، ونفي النفي إثبات | “Is not Allah enough for His servant?” means: Allah is enough; and denying a denial is affirming
+> After the hamzah of denial comes the **very thing** denied. {أَغَيْرَ ٱللَّهِ تَدْعُونَ}: calling is fine; calling **other than Him** is not.
+* الإنكار التوبيخي | denial that blames
+* الإنكار التكذيبي | denial that says “not so”
+* التهكم | mockery
+* الاستبعاد | thinking something far-fetched
+? What stands right after the hamzah of denial? | The very thing that is denied | The one who asks the question | The verb, in every single case | A particle that joins two parts | {أَغَيْرَ ٱللَّهِ}.
+? What does {فَأَيْنَ تَذْهَبُونَ} say? | You are lost, with no road left | Tell me where you plan to go | Go wherever you would like to | You have come back from there | No answer is expected.
+? Which question is mockery? | {أَصَلَوٰتُكَ تَأْمُرُكَ} | {أَنُلْزِمُكُمُوهَا} | {فَأَيْنَ تَذْهَبُونَ} | {أَنَّىٰ لَهُمُ ٱلذِّكْرَىٰ} | To Shuʿayb.
+! part ما/INTG;لَوْلا/EXH 4
+
+= Commands that do not command | Read the many voices of “Do!”.
+@talkhis موضوعة لطلب الفعل استعلاء | made for asking for an act, from above
+# Sense | Ayah
+- threat | {ٱعْمَلُوا۟ مَا شِئْتُمْ} (41:40)
+- showing they cannot | {فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ} (2:23)
+- changing by power | {كُونُوا۟ قِرَدَةً خَٰسِـِٔينَ} (2:65)
+- scorn | {كُونُوا۟ حِجَارَةً أَوْ حَدِيدًا} (17:50)
+- “it is all the same” | {فَٱصْبِرُوٓا۟ أَوْ لَا تَصْبِرُوا۟} (52:16)
+- permission | {وَإِذَا حَلَلْتُمْ فَٱصْطَادُوا۟} (5:2)
+- prayer | {ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ} (1:6)
+- mockery | {ذُقْ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْكَرِيمُ} (44:49)
+> The same goes for {لَا}: {لَا تَعْتَذِرُوا۟} (9:66) brings despair; {رَبَّنَا لَا تُؤَاخِذْنَآ} (2:286) is prayer.
+> And news can be a command: {وَٱلْوَٰلِدَٰتُ يُرْضِعْنَ أَوْلَٰدَهُنَّ} (2:233). “Mothers **nurse**”: as if they had already obeyed.
+* التعجيز | showing that someone is unable
+* التسوية | “both are the same”
+* الإباحة | permission
+* الاستعلاء | speaking from above
+? What is the command in {ٱعْمَلُوا۟ مَا شِئْتُمْ}? | A threat | A permission | A prayer | A piece of advice | “He sees what you do.”
+? Why put a command as news in 2:233? | As if it were already being obeyed | As if it were a story of the past | As if there were doubt about it | As if it were a matter of choice | Stronger than an order.
+? What makes the command in 44:49 mockery? | The one who tastes is called “mighty” | The one who speaks is a guard of fire | The one who hears it is still alive | The one who is meant is not named | {ٱلتَّهَكُّم}.
+! mood 4
+
+= Full analysis: al-ʿAṣr | Apply both halves of Maʿānī.
+ex 103:1-3
+# Choice | Reason
+- an oath by time | what man loses is his time
+- {إِنَّ}, the lām, a nominal sentence | against people who feel no loss
+- {ٱلْإِنسَٰن} with {ٱلْ} of all | none is left out, until the exception
+- {لَفِى خُسْرٍ}: **in** loss | surrounded by it, as by water
+- {خُسْرٍ} indefinite | a loss beyond measure
+- no object: loss **of what**? | of everything
+- {وَتَوَاصَوْا۟} twice | patience is part of truth, and gets its own mention
+> Four conditions, two and two: belief and deeds are for oneself; urging to truth and to patience is with others ({تَوَاصَوْا۟} is Form VI: **one another**).
+> A saying passed on from ash-Shāfiʿī: if people thought about this surah alone, it would be enough for them.
+* خسر | loss
+* التواصي | urging one another
+* الظرفية | being “in” something
+* ذكر الخاص بعد العام | the particular after the general
+? What does {فِى} add in {لَفِى خُسْرٍ}? | Loss surrounds man on all sides | Loss comes at the end of his life | Loss is only a small part of him | Loss is something he has chosen | {ٱلظَّرْفِيَّة}.
+? Why is patience given its own “urge one another”? | To honor it, though it is part of truth | To say that it is the opposite of truth | To show that it is for prophets only | To keep the two halves equal in length | {ٱلْخَاصّ بَعْدَ ٱلْعَامِّ}.
+? What does Form VI tell us in {تَوَاصَوْا۟}? | It goes both ways, among them | It is done by one, to another | It is done over and over again | It is asked for, and not done | {تَفَاعَلَ}.

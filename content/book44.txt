@@ -1,0 +1,347 @@
+= One meaning, many roads | Read what {ٱلْبَيَان} studies.
+@talkhis وهو علم يعرف به إيراد المعنى الواحد بطرق مختلفة في وضوح الدلالة عليه | It is a science by which one knows how to bring one meaning by ways that differ in how clearly they point to it
+# “He is generous”, said four ways | Road
+- “He is generous.” | plain
+- “He is like the sea.” | simile, {تَشْبِيه}
+- “I sat with a sea.” | metaphor, {ٱسْتِعَارَة}
+- “His cooking pots leave much ash.” | allusion, {كِنَايَة}
+> The Quran uses all four. For guidance: plain ({يَهْدِى}); simile ({مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍ}); metaphor ({لِتُخْرِجَ ٱلنَّاسَ مِنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ}, 14:1); allusion ({ثَانِىَ عِطْفِهِۦ}, 22:9: “twisting his side” = turning away in pride).
+* الدلالة | how a word points to its meaning
+* التشبيه | simile
+* الاستعارة | metaphor based on likeness
+* الكناية | allusion
+? What stays the same in {ٱلْبَيَان}, and what changes? | The meaning stays, the road changes | The road stays, the meaning changes | The words stay, the order changes | The order stays, the endings change | {طُرُق مُخْتَلِفَة}.
+? What is “much ash” an allusion to? | Generosity to guests | Great poverty | Burning anger | Long mourning | Fire, cooking, guests.
+? What does {ثَانِىَ عِطْفِهِۦ} picture? | Pride turning away | Pain in one’s side | Sleep on one’s side | Prayer with a bow | 22:9.
+! root 4
+
+= The four pillars of simile | Take a simile apart.
+@talkhis التشبيه الدلالة على مشاركة أمر لأمر في معنى | Simile is pointing to one thing sharing a meaning with another
+@talkhis والنظر ههنا في أركانه وهي طرفاه ووجهه وأداته | and here one looks at its pillars: its two sides, its point, and its tool
+> {كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍ} (69:7), on the people of ʿĀd.
+# Pillar | Here
+- the likened ({مُشَبَّه}) | “they”, the dead of ʿĀd
+- what it is likened to ({مُشَبَّه بِهِۦ}) | hollow trunks of palm trees
+- the tool ({أَدَاة}) | {كَأَنَّ}
+- the point ({وَجْه ٱلشَّبَهِ}) | huge, fallen, and empty: not said, but felt
+> Tools: {كَـ}, {كَأَنَّ}, {مَثَل}, and verbs such as {تَحْسَبُهُمْ}. Leave out the tool or the point, and the simile grows stronger.
+* المشبه | the likened
+* المشبه به | that to which it is likened
+* وجه الشبه | the point of likeness
+* أداة التشبيه | the tool of simile
+? What is the {مُشَبَّه بِهِۦ} in 69:7? | Hollow palm trunks | The people of ʿĀd | A roaring wind | Seven nights | Fallen giants.
+? What makes a simile stronger? | Dropping the tool and the point | Adding a second tool to it | Naming all four of the pillars | Placing it at the end of a story | {أَعْلَىٰ مَرَاتِبِهِۦ}.
+? What is the point of likeness in 69:7? | Huge, fallen, empty | Tall, green, fruitful | Many, small, quick | Old, dry, burning | Unstated.
+ex 69:6-8
+
+= Simile with no tool | Read {ٱلتَّشْبِيه ٱلْبَلِيغ}.
+> “They are deaf, dumb, blind” (2:18). Simile or metaphor? The likened (“they”) is there in thought, so most call it a simile with its tool dropped.
+@talkhis فدخل فيه نحو قولنا: «زيد أسد» وقوله تعالى: {صم بكم عمي} | so there enters into it such as our saying “Zayd is a lion”, and His word “deaf, dumb, blind”
+# Ayah | Likeness
+- {هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ} (2:187) | closeness, cover, warmth, beauty
+- {وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا} (78:10) | covering
+- {نِسَآؤُكُمْ حَرْثٌ لَّكُمْ} (2:223) | a field, from which offspring come
+- {وَهِىَ تَمُرُّ مَرَّ ٱلسَّحَابِ} (27:88) | mountains gliding as clouds do
+> With “like”, garment and spouse are two things that resemble. Without it, **they are one**.
+* التشبيه البليغ | a simile without tool or point
+* لباس | a garment
+* الحذف | dropping
+* الادعاء | claiming the two are one
+? Why is 2:187 stronger without “like”? | It claims that the two are one | It hides which of the two is meant | It makes the wording a question | It limits the likeness to clothes | {بَلِيغ}.
+? How do the mountains move in 27:88? | As clouds pass by | As ships sail out | As sand is blown | As waves crash | {مَرَّ ٱلسَّحَابِ}.
+? Why is 2:18 called a simile by most? | “They” is understood in it | “Like” is written in it | “As” comes in the next ayah | “Blind” is a verb there | Both sides are present.
+ex 2:17-18
+
+= The composite simile | Read {ٱلتَّمْثِيل}: scene for scene.
+@talkhis تمثيل وهو ما وجهه منتزع من متعدد | a “representation”: that whose point is drawn from several things
+> Here you may **not** match piece by piece only. The whole scene is the likeness.
+# Ayah | Scene | Point
+- {كَمَثَلِ ٱلْحِمَارِ يَحْمِلُ أَسْفَارًۢا} (62:5) | a donkey under great books | the toil of carrying, with no gain from what is carried
+- {كَمَثَلِ ٱلْعَنكَبُوتِ ٱتَّخَذَتْ بَيْتًا} (29:41) | a spider in its house | trusting in what cannot protect
+- {كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ} (2:261) | one seed, seven ears | little given, much returned
+> **62:5**: take away one part and the point is lost. Books without a donkey: no blame. A donkey without books: no loss.
+* التمثيل | a likeness between scenes
+* منتزع من متعدد | drawn from several things
+* أسفار | large books
+* الهيئة | the scene as a whole
+? What is the point of 62:5? | Labor in carrying without any benefit | The great patience of a pack animal | The weight of books made from stone | The long road from one city to another | A drawn-out whole.
+? What is wrong with a spider’s house as a shelter? | It cannot protect from anything | It is seen by all who pass by | It takes a whole life to finish | It belongs to more than one spider | 29:41.
+? What does 2:261 make visible? | How a small gift grows | How hard farming can be | How long a harvest takes | How seeds differ in kind | Seven hundredfold.
+ex 62:5
+
+= Two fires, two storms | Read the great similes of al-Baqarah.
+ex 2:17-20
+> **The fire (2:17).** One lit a fire; it lit up **what was around him**; Allah took **their light**. Not “their fire”: the light goes, the burning stays. He took {بِنُورِهِمْ}, not “their glow” ({ضَوْء}): to take the glow might leave some light; to take the light leaves none.
+> **The storm (2:19).** Rain (the Quran, some say), with darkness (doubts), thunder (threats), lightning (proofs). They put {أَصَٰبِعَهُمْ}, whole “fingers”, in their ears: the fear is so great that fingertips do not seem enough.
+> **2:20.** {كُلَّمَآ أَضَآءَ لَهُم مَّشَوْا۟ فِيهِ وَإِذَآ أَظْلَمَ عَلَيْهِمْ قَامُوا۟}. {كُلَّمَا} for light: eager for each chance. {إِذَا} for dark. A picture of people who follow truth when it is easy.
+* صيب | a rainstorm
+* المثل الناري | the likeness of the fire
+* المثل المائي | the likeness of the water
+* أظلم | grew dark
+? Why “their light” and not “their fire” in 2:17? | The light leaves, the burning stays | The fire had never been their own | The light was not seen by others | The fire was lit again at once | A sharp choice.
+? What does “fingers” instead of “fingertips” show? | How great their fear is | How large their hands are | How loud their voices are | How quick their steps are | A part is meant by the whole.
+? What do they do in 2:20 when it lights up? | They walk in it | They stand still | They turn back | They sit down | When easy, they go.
+
+= Similes of this life | Read water, plants and dust.
+@talkhis {واضرب لهم مثل الحياة الدنيا كمآء أنزلناه} | “And give them the likeness of the life of this world: like water that We sent down”
+> **A note by al-Qazwīnī.** The tool {كَـ} normally touches what is likened to. But here life is not like **water**. It is like the whole: water, green, then dry stalks scattered by the wind.
+# Ayah | Stages
+- 18:45 | water → plants mingle → broken straw, blown about
+- 57:20 | rain → delights the growers → yellow → crumbled
+- 10:24 | the earth puts on its gold and is adorned → Our command by night or day → as if it had not flourished yesterday
+> In 10:24 the earth is a bride: {أَخَذَتِ ٱلْأَرْضُ زُخْرُفَهَا وَٱزَّيَّنَتْ}. Then {كَأَن لَّمْ تَغْنَ بِٱلْأَمْسِ}.
+* هشيم | broken, dry stalks
+* تذروه الرياح | the winds scatter it
+* زخرف | gold, ornament
+* زوال | passing away
+? To what is this life likened in 18:45? | To the whole course from rain to straw | To the rain, since it gives life to all | To the wind, since it can never be held | To the plants, since they are of many kinds | Not to water alone.
+? What metaphor is in {أَخَذَتِ ٱلْأَرْضُ زُخْرُفَهَا}? | The earth as a bride who dresses | The earth as a mother who feeds | The earth as a ship that sails off | The earth as a book that is closed | Adorned.
+? What ends the scene in 10:24? | As if it had not been there yesterday | As if it would come again tomorrow | As if it were asleep in the night | As if it had been made of iron | {كَأَن لَّمْ تَغْنَ}.
+ex 18:45
+ex 10:24
+
+= Similes for deeds | Read ash, mirage and darkness.
+# Deeds of those who deny | Ayah
+- ash in a hard wind | {كَرَمَادٍ ٱشْتَدَّتْ بِهِ ٱلرِّيحُ فِى يَوْمٍ عَاصِفٍ} (14:18)
+- a mirage on a plain | {كَسَرَابٍۭ بِقِيعَةٍ يَحْسَبُهُ ٱلظَّمْـَٔانُ مَآءً} (24:39)
+- layers of dark in a deep sea | {أَوْ كَظُلُمَٰتٍ فِى بَحْرٍ لُّجِّىٍّ} (24:40)
+> **24:39**: he comes to it and finds **nothing**. “And he finds Allah there”: the one he forgot. The thirsty one ({ٱلظَّمْـَٔانُ}), not just “one who looks”: the greater the thirst, the greater the loss. Ar-Rummānī made this ayah his example of a simile that brings what the eye does not see to what it does.
+> **24:40**: wave above wave, above that cloud. He puts out his hand and {لَمْ يَكَدْ يَرَىٰهَا}, “hardly sees it”. Set this beside 24:35, {نُّورٌ عَلَىٰ نُورٍ}: light upon light, dark upon dark, in one surah.
+* سراب | a mirage
+* قيعة | a flat plain
+* رماد | ash
+* لجي | deep, of a sea
+? Why “the thirsty one” in 24:39? | Need makes the disappointment greater | Thirst makes the eyes see less clearly | Only the thirsty ever cross such plains | The word was needed for the ending | A chosen word.
+? What answers {ظُلُمَٰتٌۢ بَعْضُهَا فَوْقَ بَعْضٍ} in the same surah? | {نُّورٌ عَلَىٰ نُورٍ} | {كَوْكَبٌ دُرِّىٌّ} | {زَيْتُونَةٍ} | {ٱلْمِصْبَاحُ} | Light on light.
+? What do ash and mirage have in common? | They leave nothing in the hand | They are found near the sea | They give light for a moment | They come from the same root | Deeds without faith.
+ex 24:39-40
+
+= Literal and figurative | Read the definition of {مَجَاز}.
+@talkhis الحقيقة الكلمة المستعملة فيما وضعت له في اصطلاح التخاطب | The literal is a word used for what it was set down for, in the usage of the talk
+@talkhis أما المفرد فهو الكلمة المستعملة في غير ما وضعت له | As for the single figurative: it is a word used for other than what it was set down for
+@talkhis فلا بد من العلاقة | so there must be a link
+# If the link is | The figure is
+- likeness | {ٱسْتِعَارَة}
+- something else: part, cause, place … | {مَجَاز مُرْسَل}
+- the literal **may** also be meant | {كِنَايَة}
+> **A question of principle.** Some scholars, Ibn Taymiyyah the best known, denied that the Quran has {مَجَاز}, or doubted the whole division: words mean what their context gives them. Most accept it. Both sides agree on how nearly every ayah is **understood**; they differ on what to **call** it, and on some ayahs about Allah’s attributes.
+* الحقيقة | the literal
+* المجاز | the figurative
+* العلاقة | the link between two senses
+* القرينة المانعة | the clue that rules out the literal
+? What separates {ٱسْتِعَارَة} from {مَجَاز مُرْسَل}? | Whether the link is likeness | Whether the word is a verb | Whether there is any clue | Whether it is found in verse | {ٱلْمُشَابَهَة}.
+? What two things must every {مَجَاز} have? | A link and a clue | A tool and a point | A poet and a poem | A cause and a time | {عَلَاقَة} and {قَرِينَة}.
+? Who is best known for rejecting the division? | Ibn Taymiyyah | Al-Qazwīnī | Al-Jurjānī | Az-Zamakhsharī | A minority view, but weighty.
+! kase NOM 4
+
+= Metaphor laid open | Take a metaphor apart.
+@talkhis أي: ضالا فهديناه | that is: one astray, and We guided him
+> {أَوَمَن كَانَ مَيْتًا فَأَحْيَيْنَٰهُ وَجَعَلْنَا لَهُۥ نُورًا يَمْشِى بِهِۦ فِى ٱلنَّاسِ كَمَن مَّثَلُهُۥ فِى ٱلظُّلُمَٰتِ لَيْسَ بِخَارِجٍ مِّنْهَا} (6:122). Dead → astray; giving life → guiding; light → faith or the Quran; darkness → denial.
+# Part | In “We gave him life”
+- borrowed from ({مُسْتَعَار مِنْهُ}) | giving life
+- borrowed for ({مُسْتَعَار لَهُۥ}) | guiding
+- the shared point ({جَامِع}) | bringing out the good that was hidden
+- the clue | he is walking among people
+> {ٱسْتِعَارَة تَصْرِيحِيَّة}: the image is **said**, the thing is hidden. Compare next lesson.
+* المستعار منه | the image borrowed from
+* المستعار له | the thing it is borrowed for
+* الجامع | the shared point
+* التصريحية | metaphor where the image is spoken
+? What is {مَيْتًا} borrowed for in 6:122? | One who is astray | One who is asleep | One who is poor | One who is old | {ضَالًّا}.
+? What is spoken in an {ٱسْتِعَارَة تَصْرِيحِيَّة}? | The image itself | The thing itself | Both of the two | Neither of the two | {مُشَبَّه بِهِۦ}.
+? What does {نُورًا يَمْشِى بِهِۦ} add? | Guidance shows in how he lives with others | Guidance keeps him away from other people | Guidance is only for the hours of daylight | Guidance is something that others gave him | “Among the people.”
+ex 6:122
+
+= The hidden image | Read {ٱلِٱسْتِعَارَة ٱلْمَكْنِيَّة}.
+> The thing is said, the image is **hidden**, and only one of its marks shows.
+# Ayah | Hidden image | Its mark
+- {وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ} (17:24) | a bird | the wing
+- {وَٱلصُّبْحِ إِذَا تَنَفَّسَ} (81:18) | a living being | breathing
+- {ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ} (2:27) | a rope | undoing its strands
+- {وَلَمَّا سَكَتَ عَن مُّوسَى ٱلْغَضَبُ} (7:154) | someone who goads him | falling silent
+> **7:154.** Not “calmed down”, but “**fell silent**”: as if anger had been speaking in his ear: “throw down the tablets, pull your brother’s head!”
+> **17:24.** A bird lowers its wing over its young. You were once under theirs.
+@talkhis شبه المنية بالسبع | he likened death to a beast of prey
+> That is his comment on an old line in which death “sinks its claws”.
+* المكنية | metaphor with a hidden image
+* التخييلية | giving the thing a mark of the image
+* جناح | a wing
+* سكت | fell silent
+? What hidden image is in 81:18? | Dawn as a being that breathes | Dawn as a sea that rises | Dawn as a rider who arrives | Dawn as a door that opens | {تَنَفَّسَ}.
+? What is anger like in 7:154? | One who urges him on, then stops | A fire that has burned down to ash | A sea that rises and then falls back | A sword put back into its sheath | {سَكَتَ}.
+? What image hides in “breaking” a covenant (2:27)? | A twisted rope | A clay vessel | A stone wall | A written page | {نَقْض} is untwisting.
+ex 17:23-24
+
+= Metaphor in verbs and letters | Read {ٱلتَّبَعِيَّة}.
+@talkhis لأنه إن كان اسم جنس فأصلية … وإلا فتبعية كالفعل وما يشتق منه والحرف | for if it is a noun of kind, it is original; and otherwise it is dependent, as the verb, what is derived from it, and the particle
+# In a verb or letter | Ayah
+- a verb | {وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا} (19:4): white hair **flared up** like fire
+- a verb | {فَٱصْدَعْ بِمَا تُؤْمَرُ} (15:94): **split** open: proclaim so that it leaves a mark
+- a verb | {لَمَّا طَغَا ٱلْمَآءُ} (69:11): water **transgressed**
+- a letter | {لِيَكُونَ لَهُمْ عَدُوًّا وَحَزَنًا} (28:8): the lām of aim, used for outcome
+- a letter | {أُو۟لَٰٓئِكَ عَلَىٰ هُدًى} (2:5): “**upon**” guidance, as a rider on his mount
+> **2:5 and 34:24.** {لَعَلَىٰ هُدًى أَوْ فِى ضَلَٰلٍ مُّبِينٍ}: **upon** guidance, but **in** error. The guided rides high and sees; the lost is sunk in it. Two prepositions, two pictures.
+* الأصلية | metaphor in a plain noun
+* التبعية | metaphor in a verb, participle or particle
+* اشتعل | flared up
+* اصدع | split open, proclaim
+? What do {عَلَىٰ} and {فِى} picture in 34:24? | One rides high, the other is sunk | One is far off, the other is near | One is certain, the other in doubt | One is at rest, the other in haste | Both by one letter.
+? What is likened to fire in 19:4? | The spread of white hair | The heat of old age | The light of the face | The pain of the bones | {ٱشْتَعَلَ}.
+? Why is the lām in 28:8 a metaphor? | They took him up for joy, and grief came | They took him up by force, and they lost him | They took him up in secret, and it was known | They took him up by night, and dawn came | Outcome dressed as aim.
+ex 19:3-4
+
+= Carrying the image on | Read {ٱلتَّرْشِيح} and {ٱلتَّجْرِيد}.
+@talkhis ومرشحة وهي ما قرن بما يلائم المستعار منه | and strengthened, which is that joined to what suits the image
+@talkhis والترشيح أبلغ لاشتماله على تحقيق المبالغة | and strengthening goes further, for it holds the fulfilment of the heightening
+> **2:16.** {أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ}: they **bought** error with guidance. Then the image goes on: {فَمَا رَبِحَت تِّجَٰرَتُهُمْ}: their **trade** made no **profit**. The metaphor is taken so seriously that its market has accounts.
+> **16:112**, the other way: {فَأَذَٰقَهَا ٱللَّهُ لِبَاسَ ٱلْجُوعِ وَٱلْخَوْفِ}. Hunger is a **garment** (it wraps them), yet Allah made them **taste** it, not “wear” it. “Taste” suits the real thing, suffering. Garment: from all sides. Taste: felt deep within. Two senses in one phrase.
+* الترشيح | adding what suits the image
+* التجريد | adding what suits the real thing
+* المطلقة | metaphor with nothing added
+* تناسي التشبيه | acting as if there were no simile
+? What makes 2:16 a strengthened metaphor? | Profit and trade continue the buying | Guidance and error are true opposites | The people spoken of are not named | The sentence opens with a pointing word | {رَبِحَت}.
+? Why “taste” with “garment” in 16:112? | It shows suffering that is felt within | It shows that the garment was of food | It shows that it lasted a short while | It shows that they had asked for it | {تَجْرِيد}.
+? Which goes further, by the text? | {ٱلتَّرْشِيح} | {ٱلتَّجْرِيد} | {ٱلتَّشْبِيه} | {ٱلْحَقِيقَة} | The simile is forgotten.
+ex 2:16
+ex 16:112
+
+= Metaphor by opposites | Read {ٱلتَّهَكُّم}.
+@talkhis ومنها التهكمية والتمليحية وهما ما استعمل في ضده أو نقيضه | among it are the mocking and the witty, which are those used for the opposite or the contradictory
+# Ayah | Word | Expected
+- {فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ} (3:21) | give good news | warn
+- {ذُقْ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْكَرِيمُ} (44:49) | mighty, noble | lowly
+- {فَٱهْدُوهُمْ إِلَىٰ صِرَٰطِ ٱلْجَحِيمِ} (37:23) | guide them | drive them
+- {هَٰذَا نُزُلُهُمْ يَوْمَ ٱلدِّينِ} (56:56) | a guest’s welcome | punishment
+- {يُغَاثُوا۟ بِمَآءٍ كَٱلْمُهْلِ} (18:29) | they will be helped | tormented
+> The words of kindness make the punishment harsher: they show what could have been.
+* التهكم | bitter mockery
+* النزل | what is prepared for a guest
+* البشارة | good news
+* النقيض | the contradictory
+? What is a {نُزُل}? | What is set out to welcome a guest | What is left behind by a traveler | What is written down by an angel | What is paid back to a lender | 56:56, in irony.
+? What does the word “good news” add in 3:21? | Mockery that sharpens the threat | Mercy that softens the threat | Doubt about when it will come | Praise of those who believed | {تَهَكُّم}.
+? Which verb is used in irony in 18:29? | “They will be helped” | “They will be asked” | “They will be led” | “They will be fed” | {يُغَاثُوا۟}.
+! mood 4
+
+= The scene as metaphor | Read {ٱلِٱسْتِعَارَة ٱلتَّمْثِيلِيَّة} and proverbs.
+@talkhis كما يقال للمتردد في أمر: «إني أراك تقدم رجلا وتؤخر أخرى» | as is said to one who wavers in a matter: “I see you putting one foot forward and drawing the other back”
+@talkhis ولهذا لا تغير الأمثال | and for this reason proverbs are not changed
+# Ayah | Scene | For
+- {وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًا} (3:103) | many holding one rope | keeping together to His Book or religion
+- {سَنَسِمُهُۥ عَلَى ٱلْخُرْطُومِ} (68:16) | branding the snout | a shame that cannot be hidden
+- {إِنَّا جَعَلْنَا فِىٓ أَعْنَٰقِهِمْ أَغْلَٰلًا} (36:8) | heads forced up by collars | pride that cannot look down
+- {أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا} (49:12) | eating a dead brother | backbiting
+> **49:12**, count the blows: a question of rebuke; “would he **like**”; “one of **you**”; **flesh**; of his **brother**; **dead**: he cannot answer, as the absent cannot.
+* الاستعارة التمثيلية | a whole scene as metaphor
+* الاعتصام | holding fast
+* الغيبة | backbiting
+* المثل السائر | a proverb in common use
+? Why “dead” in 49:12? | The absent one cannot defend himself | The dead are forgotten by their brothers | The flesh of the living is not eaten | The word fits the ending of the ayah | A complete picture.
+? What does the rope of 3:103 stand for? | What binds the believers to Allah | A long journey through the desert | A promise made between two tribes | A punishment for those who parted | The Quran, or Islam.
+? Why are proverbs not changed? | They are metaphors taken as a whole | They are the words of the prophets | They are sentences with no meaning | They are always lines of old verse | A scene.
+ex 49:12
+
+= Figures by part, cause and time | Read {ٱلْمَجَاز ٱلْمُرْسَل} 1.
+@talkhis وتسميته باسم سببه … أو مسببه … أو ما كان عليه نحو: {وآتوا اليتامى أموالهم} | and naming it by its cause, or its effect, or what it used to be, as in “and give the orphans their wealth”
+# Link | Ayah
+- part for whole | {فَتَحْرِيرُ رَقَبَةٍ} (4:92): freeing a **neck** = a slave
+- whole for part | {يَجْعَلُونَ أَصَٰبِعَهُمْ فِىٓ ءَاذَانِهِم} (2:19): fingertips
+- effect for cause | {وَيُنَزِّلُ لَكُم مِّنَ ٱلسَّمَآءِ رِزْقًا} (40:13): **provision** = rain
+- what it was | {وَءَاتُوا۟ ٱلْيَتَٰمَىٰٓ أَمْوَٰلَهُمْ} (4:2): they are grown now
+- what it will be | {إِنِّىٓ أَرَىٰنِىٓ أَعْصِرُ خَمْرًا} (12:36): pressing grapes
+> **Each has a reason.** “Neck”: the place of the yoke. “Orphans”: hurry! Do it while the name still clings to them, and remember their weakness. “Wine”: he sees the end already.
+* المجاز المرسل | a figure whose link is not likeness
+* الجزئية | part for whole
+* السببية | cause for effect
+* اعتبار ما كان | naming by what it was
+? Why “neck” for a slave? | It is where bondage was shown | It is the first thing one sees | It is the part that works most | It is what the law had named | {رَقَبَة}.
+? Why are grown heirs still “orphans” in 4:2? | To hurry the guardian and wake his mercy | To say that they are not yet of full age | To mark them off from the other children | To show that their father has come back | {مَا كَانَ}.
+? What is pressed in 12:36? | Grapes, that will be wine | Wine, that had been grapes | Olives, for the lamps | Dates, for the king | {مَا يَؤُولُ إِلَيْهِ}.
+! number 4
+
+= Figures by place and tool | Read {ٱلْمَجَاز ٱلْمُرْسَل} 2.
+@talkhis أو محله نحو: {فليدع ناديه} | or its place, as in “so let him call his assembly”
+@talkhis أي: ذكرا حسنا | that is, a good name
+# Link | Ayah
+- place for people | {فَلْيَدْعُ نَادِيَهُۥ} (96:17): his **club** = its men
+- what is in it, for the place | {فَفِى رَحْمَةِ ٱللَّهِ} (3:107): His **mercy** = Paradise
+- tool for product | {وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْءَاخِرِينَ} (26:84): **tongue** = a good name
+- cause for effect | {وَجَزَٰٓؤُا۟ سَيِّئَةٍ سَيِّئَةٌ مِّثْلُهَا} (42:40): a just penalty called “a bad deed”
+> **3:107.** The faces that turned white are “in the mercy of Allah”. Not “in Paradise”: for they entered it by mercy, and it is mercy all through.
+> **2:143.** {وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ}: “your **faith**” = your prayers, by the well-known explanation. So prayer is called faith.
+* المحلية | place for what is in it
+* الحالية | what is in it, for the place
+* الآلية | tool for product
+* لسان صدق | a good name among people
+? Why “in the mercy of Allah” for Paradise? | They enter it by mercy alone | Paradise has no name in Arabic | Mercy is a gate in Paradise | They have not entered it yet | 3:107.
+? What does Abraham ask for with “a tongue of truth”? | That he be remembered well | That he be able to speak well | That he be given another language | That he be spared from lying | {ذِكْرًا حَسَنًا}.
+? What does {نَادِيَهُۥ} stand for? | The men of his assembly | The tent of his family | The gods of his people | The wealth of his house | 96:17.
+ex 96:15-19
+
+= Allusion 1: a quality | Read {ٱلْكِنَايَة}.
+@talkhis الكناية لفظ أريد به لازم معناه مع جواز إرادته معه | Allusion is wording by which what follows from its meaning is intended, while it is also possible to intend the meaning itself
+> That last clause is the difference from {مَجَاز}. In “much ash” there **may** really be much ash.
+# Ayah | Literally | Points to
+- {فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ} (18:42) | turning his palms over | regret
+- {وَيَوْمَ يَعَضُّ ٱلظَّالِمُ عَلَىٰ يَدَيْهِ} (25:27) | biting his hands | regret, deeper
+- {وَلَا تَجْعَلْ يَدَكَ مَغْلُولَةً إِلَىٰ عُنُقِكَ وَلَا تَبْسُطْهَا كُلَّ ٱلْبَسْطِ} (17:29) | hand chained, hand spread wide | meanness, waste
+- {وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ} (31:18) | twisting your cheek | scorn
+> He who alludes brings a **claim with its proof**: you see the ash, and conclude the guests.
+* الكناية عن صفة | allusion to a quality
+* لازم المعنى | what follows from the meaning
+* جواز إرادة المعنى | the literal may also be meant
+* تقليب الكفين | turning over the palms
+? How does allusion differ from {مَجَاز}? | The literal sense may also be true | The literal sense is ruled out | The literal sense is not known | The literal sense is a likeness | {مَعَ جَوَازِ إِرَادَتِهِۦ}.
+? What does turning over the palms show in 18:42? | Regret | Prayer | Anger | Welcome | His garden was ruined.
+? What does the chained hand of 17:29 point to? | Meanness | Weakness | Slavery | Theft | And the open one: waste.
+ex 18:42
+
+= Allusion 2: courtesy and hints | Read how the Quran speaks of private things.
+> Arabic has many plain words for the body. The Quran chooses allusion, and so teaches manners.
+# Ayah | Points to
+- {أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ} (4:43) | intimacy, in the view of Ibn ʿAbbās; others: touch
+- {أَوْ جَآءَ أَحَدٌ مِّنكُم مِّنَ ٱلْغَآئِطِ} (4:43) | “came from the low ground”: relieving oneself
+- {فَلَمَّا تَغَشَّىٰهَا} (7:189) | “when he covered her”
+- {كَانَا يَأْكُلَانِ ٱلطَّعَامَ} (5:75) | “they used to eat food”: so they had human needs: so they were not gods
+> **5:75** is an argument in three words. No insult, only: they ate.
+> **{ٱلتَّعْرِيض}**, a hint: {إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ}. And Abraham: {بَلْ فَعَلَهُۥ كَبِيرُهُمْ هَٰذَا} (21:63): “rather this, the biggest of them, did it”: pointing at how absurd it is to worship what cannot act.
+* الغائط | low ground; then, relieving oneself
+* التعريض | a hint, a sideways remark
+* الأدب القرآني | the courtesy of the Quran
+* كناية عن نسبة | allusion to a relation
+? What does “they used to eat food” prove in 5:75? | That they were human, not divine | That they were rich, not in need | That they lived in a time of plenty | That they shared their food with all | A courteous proof.
+? What was {ٱلْغَآئِط} at first? | Low ground | A deep well | A dark night | A closed room | A place out of sight.
+? What does Abraham’s hint in 21:63 make them see? | Their idols cannot act or speak | Their idols fight among themselves | Their idols have a leader they obey | Their idols were broken long before | They “turned back to themselves”.
+ex 5:75
+
+= Allusion 3: about Allah | Read a sensitive subject fairly.
+> Some ayahs speak of Allah’s hand, face, or rising over the Throne: {بَلْ يَدَاهُ مَبْسُوطَتَانِ} (5:64), {وَيَبْقَىٰ وَجْهُ رَبِّكَ} (55:27), {ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ} (20:5). Books of rhetoric often use them as examples. You need to know that scholars differ.
+# Approach | How they read
+- the early generations, and those who follow their wording | affirm what the text says, without asking “how”, and without likening Him to creation
+- leaving the meaning to Allah ({تَفْوِيض}) | pass over them as they came
+- many Ashʿarīs and Māturīdīs of later times | explain by the usage of the Arabs: “hand” for giving or power
+- the Muʿtazilah | explain figuratively as a rule
+> All begin from {لَيْسَ كَمِثْلِهِۦ شَىْءٌ} (42:11). Az-Zamakhsharī was a Muʿtazilī and al-Qazwīnī an Ashʿarī: so when they say “this is an image”, you now know from where they speak. Many who love their rhetoric do not follow them here.
+* تفويض | leaving the meaning to Allah
+* تأويل | explaining by another meaning
+* التشبيه بالخلق | likening Him to creation
+* بلا كيف | without asking “how”
+? What ayah do all the groups start from? | {لَيْسَ كَمِثْلِهِۦ شَىْءٌ} | {وَيَبْقَىٰ وَجْهُ رَبِّكَ} | {بَلْ يَدَاهُ مَبْسُوطَتَانِ} | {إِلَىٰ رَبِّكَ مُنتَهَىٰهَآ} | 42:11.
+? What does {بِلَا كَيْفٍ} mean? | Without asking how | Without any doubt | Without a reason | Without repeating | A famous phrase.
+? Why should you know an author’s school? | It shapes how he reads such ayahs | It decides which script he will use | It tells how long his book will be | It proves that his grammar is right | Read with open eyes.
+! def 4
+
+= Why images say more | Read the closing rule, then practice.
+@talkhis أطبق البلغاء على أن المجاز والكناية أبلغ من الحقيقة والتصريح | The masters of eloquence agree that the figurative and allusion go further than the literal and the plain
+@talkhis فهو كدعوى الشيء ببينة | for it is like claiming a thing with proof
+@talkhis وأن الاستعارة أبلغ من التشبيه لأنها نوع من المجاز | and that metaphor goes further than simile, for it is a kind of the figurative
+> **Method for any image.** (1) What is said, and what is meant? (2) The link: likeness, or something else? (3) The clue. (4) Which part of the image is at work, and which is not? (5) **What would be lost in plain words?** The last step is the one that matters.
+> Try it on {وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ} (2:93): “they were made to **drink** the calf into their hearts”. Drink: it spreads through the whole body, without being seen. Plain words: “they loved the calf very much”.
+* أبلغ | going further, more eloquent
+* البينة | clear proof
+* التصريح | saying it plainly
+* أشربوا | they were made to drink in
+? Why is allusion “a claim with proof”? | It shows a sign from which you conclude | It quotes a witness by his full name | It is backed by a line of old verse | It repeats the claim more than once | The ash, then the guests.
+? What does “drink” add in 2:93? | Love that spread all through them | Thirst that was never satisfied | Water that had been forbidden | Shame that they tried to hide | {أُشْرِبُوا۟}.
+? What is the final step in reading an image? | What would plain words lose? | Which reader recites it so? | How old is this expression? | Where else is the word used? | The point of it all.
+ex 2:93

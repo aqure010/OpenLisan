@@ -1,0 +1,331 @@
+= The man and his question | Meet ʿAbd al-Qāhir al-Jurjānī.
+> ʿAbd al-Qāhir lived and died in Jurjān, by the Caspian Sea (d. 471 AH). He is said never to have left it to seek a teacher. He was a grammarian first. His question: the Arabs were challenged to bring the like of the Quran, and could not. **What exactly was it that they could not do?**
+@dalail أعجزتهم مزايا ظهرت لهم في نظمه، وخصائص صادفوها في سياق لفظه | Merits that appeared to them in its arrangement made them unable, and special qualities that they met in the course of its wording
+# Was it … | His answer
+- single words? | no: they knew and used them before
+- sounds and rhythm? | no: these can be copied
+- metaphors? | not alone: many ayahs have none
+- {ٱلنَّظْم}, how words are joined | yes
+* النظم | the arranging of words by their relations
+* المزية | a merit, a point of excellence
+* الإعجاز | making others unable to match
+* دلائل الإعجاز | “Proofs of Inimitability”, his main work
+? What was al-Jurjānī’s question? | What was it that could not be matched? | Who was it that wrote the first copy? | When was it that the Arabs gave up? | Where was it that rhetoric began? | {ٱلْإِعْجَاز}.
+? Why can the secret not be in single words? | The Arabs knew them already | The Arabs had no dictionaries | The words are too few in number | The words are not from Arabic | They used them daily.
+? Why not in metaphor alone? | Many ayahs have no metaphor | All metaphors are very old | Metaphors belong to the poets | Metaphors are hard to explain | Yet all ayahs are inimitable.
+! root 4
+
+= What {نَظْم} is | Read the most famous sentence in rhetoric.
+@dalail إعلم أن ليس "النظم" إلا أن تضع كلامك الوضع الذي يقتضيه "علم النحو"، وتعمل على قوانينه وأصوله | Know that arranging is nothing but to set your speech in the way that the science of grammar calls for, and to work by its laws and roots
+> **So grammar is not a list of errors to avoid. It is the set of tools for meaning.** Each rule you have learned gives a **choice**, and each choice says something.
+@dalail فينظر في "الخبر" إلى الوجوه التي تراها في قولك: "زيد منطلق" و "زيد ينطلق"، و "ينطلق زيد" | so he looks, in the predicate, at the ways you see in your saying “Zayd is leaving”, “Zayd leaves”, “leaves Zayd”
+> He goes on with conditions, states, particles, joining, order, omission. Then: he “knows for each its place, and brings it where it should be”.
+* توخي معاني النحو | aiming at the meanings of grammar
+* الوضع | setting, placing
+* القوانين | laws
+* الوجوه | the ways, options
+? What is {نَظْم}, for al-Jurjānī? | Placing words by the meanings of grammar | Putting words into meter and into rhyme | Choosing the rarest words that one knows | Joining sentences by the letter wāw only | {تَوَخِّى مَعَانِى ٱلنَّحْوِ}.
+? How does he see grammar? | As the tools for making meaning | As a list of mistakes to avoid | As a study for young children | As a branch of the art of logic | A new view of an old science.
+? What does each option in grammar carry? | A difference in meaning | A difference in dialect | A difference in rhyme | A difference in age | No two are the same.
+! why inna;adj;prep 6
+
+= Words are not good by themselves | Read his proof from a single word.
+@dalail أن الألفاظ لا تتفاضل من حيث هي ألفاظ مجردة، ولا من حيث هي كلم مفردة | that words are not better than one another as bare words, nor as single words
+@dalail وأن الفضيلة وخلاقها، في ملائمة معنى اللفظة لمعنى التي تليها | and that merit, and its opposite, lies in how the meaning of the word suits the meaning of the one after it
+@dalail أنك ترى الكلمة تروقك وتؤنسك في موضع، ثم تراها بعينها تثقل عليك وتوحشك في موضع آخر | that you see a word delight you and befriend you in one place, then see that very word weigh on you and estrange you in another
+> He takes {شَىْء}, “thing”, lovely in one poet’s line and lifeless in another’s. If beauty were in the word, it would be beautiful **always**.
+> He does not say that all sounds are alike. He says that when critics praise “the wording”, they are often, without knowing it, praising the **arrangement**.
+* مجردة | bare, by itself
+* التفاضل | being better one than another
+* الملاءمة | suiting
+* توحشك | it estranges you
+? How does he prove that beauty is not in single words? | One word is fine here and dull there | One word is found in all the languages | One word can be read in several ways | One word has never been called beautiful | So its place decides.
+? Where does merit lie, by the text? | In how a word’s sense suits the next | In how a word’s letters suit the ear | In how few people know of the word | In how old the root of the word is | {مُلَآءَمَة}.
+? What are critics often really praising? | The arrangement | The handwriting | The poet’s fame | The rare words | Without knowing it.
+! root 5
+
+= {وَقِيلَ يَٰٓأَرْضُ ٱبْلَعِى مَآءَكِ} 1 | Read a page of analysis on 11:44.
+ex 11:44
+@dalail فتأمل: هل ترى لفظة منها بحيث لو أخذت من بين أخواتها وأفردت، لأدت من الفصاحة ما تؤديه وهي في مكانها من الآية | then reflect: do you see a word of it such that, were it taken from among its sisters and set alone, it would give of eloquence what it gives in its place in the ayah?
+@dalail ومعلوم أن مبدأ العظمة في أن نوديت الأرض، ثم أمرت | and it is known that the greatness begins in that the earth was called, and then commanded
+@dalail ثم في أن كان النداء "بيا" دون "أي" | then in that the calling was by “yā” and not by “ayyu”
+> Take {ٱبْلَعِى}, “swallow”, alone. Nothing special. Now put it back: the earth is **called by name**, as a servant is; told to swallow **its** water, as its own affair; then the sky is called and told to hold back. Flood ended in two orders.
+* أخواتها | its sisters: the words around it
+* أفردت | was set alone
+* نوديت | was called
+* أقلعي | hold back, cease
+? What test does he give us for a word? | Take it out and see if it still shines | Say it aloud and hear if it still rhymes | Look it up and see if it is rare | Change its root and see if it is clear | {أُفْرِدَتْ}.
+? Where does the greatness of 11:44 begin? | The earth is called, then commanded | The water is seen, then is described | The ship is named, then it has rest | The people are lost, then are cursed | As if it could hear.
+? Why {مَآءَكِ}, “your water”? | It is the earth’s own business | It is water that comes from the sky | It is a sign of the earth’s wealth | It is kinder than saying “the water” | He points to the {ك}.
+
+= {وَقِيلَ يَٰٓأَرْضُ ٱبْلَعِى مَآءَكِ} 2 | Finish the analysis.
+@dalail ثم أن قيل: و {وغيض الماء}، فجاء الفعل على صيغة "فعل" الدالة على أنه لم يغض إلا بأمر آمر وقدرة قادر | then that it was said “and the water was made to sink”: the verb came in the passive form, which shows that it did not sink except by the order of One who orders and the power of One who has power
+@dalail ثم إضمار "السفينة" قبل الذكر، كما هو شرط الفخامة | then using a pronoun for “the ship” before it is mentioned, as grandeur requires
+@dalail ثم مقابلة "قيل" في الخاتمة "بقيل" في الفاتحة | then setting “it was said” at the close against “it was said” at the opening
+# Word | What it adds
+- {وَقِيلَ} | who said it need not be named
+- {وَغِيضَ} | by command, not by itself
+- {وَقُضِىَ ٱلْأَمْرُ} | confirms: it is over
+- {وَٱسْتَوَتْ} | “she”: no one asks who
+- {وَقِيلَ بُعْدًا} | the end answers the beginning
+> He sums up: does any of this belong to “sound heard and letters following each other”? Or to the **wonderful order between the meanings**?
+* غيض | was made to sink
+* الفخامة | grandeur
+* الاتساق | order, harmony
+* الخاتمة | the close
+? What does the passive {غِيضَ} show? | That the water sank by command | That the water sank by itself | That the water was clean again | That the water had never risen | {بِأَمْرِ آمِرٍ}.
+? Why is the ship only “she” in {وَٱسْتَوَتْ}? | Its greatness makes a name needless | Its name had been forgotten by then | Its name is not an Arabic word at all | Its name comes in the ayah after it | {شَرْط ٱلْفَخَامَة}.
+? What does the last {قِيلَ} do? | It answers the first {قِيلَ} | It corrects the first {قِيلَ} | It explains the first {قِيلَ} | It cancels the first {قِيلَ} | A frame.
+! pass 5
+
+= Two kinds of fronting | Read a chapter “of many benefits”.
+@dalail هو باب كثير الفوائد، جم المحاسن، واسع التصرف، بعيد الغاية | It is a chapter of many benefits, full of beauties, wide in its turns, far in its reach
+@dalail ثم تنظر فتجد سبب أن راقك ولطف عندك، أن قدم فيه شيء، وحول اللفظ عن مكان إلى مكان | then you look, and find that the reason it pleased you and was fine to you is that something in it was put first, and a word was moved from place to place
+# Kind | Example
+- put first, “intended to be last” | {ضَرَبَ عَمْرًا زَيْدٌ}: still the object
+- put first, and changed in role | {زَيْدٌ ضَرَبْتُهُ}: now a subject
+@dalail وتقديم لا على نية التأخير، ولكن على أن تنقل الشيء عن حكم إلى حكم | and a putting first that is not with the intention of being last, but by moving the thing from one rule to another
+> The second kind explains {وَٱلْقَمَرَ قَدَّرْنَٰهُ} (36:39), with its two canonical readings: naṣb, an object of a hidden verb; rafʿ, a subject. The same words, two buildings.
+* على نية التأخير | with the intention of being last
+* نقل الحكم | a change of role
+* راقك | it pleased you
+* لطيفة | a fine point
+? What is the first kind of fronting? | The word moves but keeps its role | The word moves and changes its role | The word is said two times over | The word is dropped from its place | {عَلَىٰ نِيَّة ٱلتَّأْخِيرِ}.
+? What is {زَيْدٌ} in {زَيْدٌ ضَرَبْتُهُ}? | A subject now | Still an object | The doer now | A substitute | Its iʿrāb changed.
+? What did he often find behind a line that pleased him? | Something had been moved forward | Something had been said by rhyme | Something had been left unproved | Something had been taken from Greek | His own discovery.
+! kase ACC;NOM 5
+
+= “Did you do it?” | Read what the hamzah touches.
+@dalail كان الشك في الفاعل من هو، وكان التردد فيه | the doubt would be about who the doer is, and the wavering about him
+@dalail لأن السؤال عن الفعل نفسه والشك فيه | because the question is about the act itself, and the doubt is in it
+# Say | You doubt
+- {أَفَعَلْتَ؟} | whether it was done
+- {أَأَنتَ فَعَلْتَ؟} | who did it
+> **21:62.** {ءَأَنتَ فَعَلْتَ هَٰذَا بِـَٔالِهَتِنَا يَٰٓإِبْرَٰهِيمُ}. The idols lie in pieces, and they say “this”: no doubt about the act. So the **pronoun** stands next to the hamzah: “was it **you**?” And his answer keeps to that question: {بَلْ فَعَلَهُۥ كَبِيرُهُمْ هَٰذَا}: he talks about **who**.
+> **5:116.** {ءَأَنتَ قُلْتَ لِلنَّاسِ}: “did **you** say to the people …?”: people did say it. The question clears Jesus, before all.
+* التردد | wavering
+* المستفهم عنه | that which is asked about
+* نفي الفعل | denying the act
+* التقرير | making someone confirm or answer
+? Where is the doubt in {أَأَنتَ فَعَلْتَ}? | In the doer | In the act | In the time | In the place | What touches the hamzah.
+? Why did they say {ءَأَنتَ} first to Abraham? | The act was plain, only the doer was asked | The act was in doubt, and the doer known | The act was yet to come, and so was the doer | The act was theirs, and he was only a witness | {هَٰذَا}: it lay before them.
+? What does the question of 5:116 do for Jesus? | It clears him before all people | It blames him before all people | It asks him for a further sign | It tells him what he has to do | Not a real question.
+ex 21:62-63
+ex 5:116
+
+= Denial and what follows it | Read “not I …” and “I did not …”.
+> {مَا فَعَلْتُ هَٰذَا}: I did not do this. Perhaps no one did. {مَا أَنَا فَعَلْتُ هَٰذَا}: it was **not I** who did this: it **was** done, by someone else. So you cannot say {مَا أَنَا قُلْتُ شِعْرًا قَطُّ}, “it was not I who ever said any verse”: that would mean someone said **every** verse there is.
+# Ayah | Order says
+- {وَمَآ أَنتَ عَلَيْنَا بِعَزِيزٍ} (11:91) | “it is not **you** who are strong against us”: your clan is
+- {وَمَا هُم بِمُؤْمِنِينَ} (2:8) | **they** of all people are no believers
+- {وَمَآ أَنَا۠ بِطَارِدِ ٱلْمُؤْمِنِينَ} (26:114) | **I** will not be the one to drive them out
+> 11:91–92 proves the point. Shuʿayb answers: {أَرَهْطِىٓ أَعَزُّ عَلَيْكُم مِّنَ ٱللَّهِ}: “is my **clan** mightier to you than Allah?” He heard exactly what their word order said.
+* إيلاء | putting one thing right after another
+* نفي الفاعل | denying the doer
+* المفهوم | what is understood without being said
+* رهط | a clan
+? What does {مَا أَنَا فَعَلْتُ هَٰذَا} imply? | Someone else did it | No one has done it | I will do it later | I used to do it | The act stands.
+? How does Shuʿayb show that he understood them? | He replies about his clan | He replies about his age | He replies about his prayer | He replies about their city | 11:92.
+? Why can one not say “it was not I who ever said any verse”? | It implies one man said all verse | It implies that verse is forbidden | It implies that I did say some of it | It implies no verse was ever said | Nonsense.
+ex 11:91-92
+
+= {وَجَعَلُوا۟ لِلَّهِ شُرَكَآءَ ٱلْجِنَّ} | Read 6:100 with him.
+@dalail ليس بخاف أن لتقديم "الشركاء" حسنا وروعة ومأخذا من القلوب | it is not hidden that putting “partners” first has beauty and splendor, and takes hold of hearts
+@dalail وهو أنه ما كان ينبغي أن يكون لله شريك، لا من الجن ولا غير الجن | which is that it was never fitting that Allah should have a partner, neither from the jinn nor from any other
+# Say | You learn
+- “They made the jinn partners of Allah” | they worshiped jinn. Perhaps others might do?
+- “They made for Allah **partners**: the jinn” | having **any** partner is the crime; the jinn are a detail
+> His parsing: {شُرَكَآءَ} is the first object and {لِلَّهِ} the second. {ٱلْجِنَّ} answers a silent question: “And whom did they make partners?” “The jinn!” The horror falls in two waves.
+> “As if you moved from a delightful picture to something plain”, he says of the other order.
+* روعة | splendor
+* مأخذ من القلوب | a hold on hearts
+* المفعول الأول | the first object
+* الإنكار | denial, rejection
+? What does the order of 6:100 reject? | Any partner at all | Only the jinn as partners | Only partners that are seen | Partners who do no good | {لَا مِنَ ٱلْجِنِّ وَلَا غَيْرِ ٱلْجِنِّ}.
+? What role has {ٱلْجِنَّ} in his parsing? | An answer to a silent question | A doer of the verb “they made” | An adjective that praises Allah | A state of those who worshiped | “Whom?” “The jinn.”
+? What would the other order tell us? | Only that they worshiped jinn | Only that the jinn worshiped them | That no one had worshiped at all | That all partners are rejected | A report, no more.
+ex 6:100
+
+= Noun or verb: the dog at the door | Read 18:18 with him.
+@dalail فإن أحدا لا يشك في امتناع الفعل ههنا | for no one doubts that a verb is impossible here
+@dalail لأن الفعل يقتضي مزاولة وتجدد الصفة في الوقت، ويقتضي الاسم ثبوت الصفة وحصولها من غير أن يكون هناك مزاولة | because a verb calls for doing, and for the quality’s being renewed at the time; and a noun calls for the quality’s being fixed and present, without any doing
+> {وَكَلْبُهُم بَٰسِطٌ ذِرَاعَيْهِ بِٱلْوَصِيدِ}. “**Stretches** its forelegs” would show a dog moving. The Quran paints a still picture. Three hundred years, and he has not stirred.
+# Compare | Verb: renewed
+- {هَلْ مِنْ خَٰلِقٍ غَيْرُ ٱللَّهِ يَرْزُقُكُم} (35:3) | provision comes again and again
+- {ٱللَّهُ يَسْتَهْزِئُ بِهِمْ} (2:15) | time after time
+- {إِنَّا سَخَّرْنَا ٱلْجِبَالَ مَعَهُۥ يُسَبِّحْنَ} (38:18) | the mountains, praise after praise; but {وَٱلطَّيْرَ مَحْشُورَةً}, the birds gathered all at once
+@dalail فالغرض إذن تأدية هيئة الكلب | so the aim, then, is to give the posture of the dog
+* مزاولة | being busy with doing
+* تجدد | being renewed
+* ثبوت | being fixed
+* الوصيد | the threshold
+? Why is {يَبْسُطُ} impossible in 18:18? | It would show the dog in motion | It would show the dog as asleep | It would make the dog a definite one | It would make the dog belong to none | The scene is still.
+? Why {يُسَبِّحْنَ} for the mountains but {مَحْشُورَةً} for the birds? | Praise recurs, gathering was at once | Praise is loud, gathering was silent | Praise is owed, gathering was chosen | Praise is past, gathering is to come | Verb, then noun.
+? What does a noun call for, by the text? | A quality that is fixed | An act that is renewed | A time that has passed | A cause that is known | {ثُبُوت}.
+ex 18:18
+ex 38:17-19
+
+= Omission: like magic | Read the most quoted lines of the book.
+@dalail هو باب دقيق المسلك، لطيف المأخذ، عجيب الأمر، شبيه بالسحر | It is a chapter whose path is fine, whose approach is subtle, wondrous in its affair, like magic
+@dalail فإنك ترى به ترك الذكر، أفصح من الذكر، والصمت عن الإفادة، أزيد للإفادة | for by it you see that leaving out the mention is clearer than the mention, and being silent about the information gives more information
+@dalail وتجدك أنطق ما تكون إذا لم تنطق، وأتم ما تكون بيانا إذا لم تبن | and you find yourself most speaking when you do not speak, and most complete in making clear when you do not make clear
+> Try it. {وَٱلضُّحَىٰ وَٱلَّيْلِ إِذَا سَجَىٰ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ}. “Nor has He come to dislike.” **Whom?** Not said: the Prophet is spared even hearing “dislike” next to “you”. But “has not taken leave of **you**”: there the “you” is love.
+> {فَـَٔاوَىٰ} … {فَهَدَىٰ} … {فَأَغْنَىٰ}: sheltered, guided, enriched. **Whom?** Him, and through him, multitudes.
+* دقيق المسلك | with a fine path
+* الصمت | silence
+* الإفادة | giving information
+* أنطق | more speaking
+? What does he compare omission to? | Magic | Water | Fire | Sleep | {شَبِيه بِٱلسِّحْرِ}.
+? What courtesy may lie in {وَمَا قَلَىٰ}? | “You” is not set beside “dislike” | “He” is not named beside “leave” | “Night” is not said before “day” | “Lord” is not said without “your” | A dropped object.
+? What does {فَـَٔاوَىٰ} without an object allow? | Him, and others through him | Him alone, and no one else | Others alone, and not him | No one that we could name | A widening silence.
+ex 93:1-8
+
+= Omission at the well | Read 28:23–24 with him.
+@dalail فيها حذف مفعول في أربعة مواضع | in it there is the dropping of an object in four places
+@dalail وما ذاك إلا أن الغرض في أن يعلم أنه كان من الناس في تلك الحال سقي، ومن المرأتين ذود | and that is only because the aim is that it be known that there was, from the people in that state, a watering, and from the two women a holding back
+@dalail فأما ما كان المسقي؟ أغنما أم إبلا أم غير ذلك، فخارج عن الغرض | as for what was watered, sheep or camels or other than that: it is outside the aim
+> **Why it would even harm to say it.** “Holding back **their sheep**” could suggest that Moses minded it because they were **sheep**; had they been camels, he would not have cared. He compares: “Why do you hold back **your brother**?”: there you do not mind holding back as such, but holding back a **brother**.
+> So the omission is not to save words. **Said, the object would change the point.**
+* الغرض | the aim
+* ذود | holding back, driving off
+* سقي | watering
+* موهم خلافه | suggesting the opposite of what is meant
+? What is the aim of 28:23, for him? | That there was watering, and holding back | That there were more sheep than camels | That there were two wells in that place | That there was no one else to help them | The acts themselves.
+? What would “their sheep” wrongly suggest? | That he cared because it was sheep | That he wanted some of the sheep | That the sheep were not their own | That the sheep had run from them | {مُوهِم خِلَافَهُۥ}.
+? How many objects does he count as dropped? | Four | Two | Three | Five | Each named in the text.
+ex 28:23-24
+
+= {وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا} | Read why metaphor needs arrangement.
+@dalail لم يزيدوا فيه على ذكر الاستعارة، ولم ينسبوا الشرف إلا إليها | they add nothing about it beyond mentioning the metaphor, and credit its nobility only to that
+@dalail فإن السبب أنه يفيد، مع لمعان الشيب في الرأس الذي هو أصل المعنى، الشمول | the reason is that it gives, besides the shining of white hair on the head, which is the basic meaning, a sense of covering all
+# Say | You see
+- “the white hair of the head flared up” | some white hair
+- {ٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا} | the **whole head** ablaze: no black left
+@dalail ووزان هذا أنك تقول: "اشتعل البيت نارا" | and the like of this is that you say “the house blazed with fire”
+> “Fire blazed **in** the house”: in some corner. “The **house** blazed with fire”: all of it.
+> And 54:12: {وَفَجَّرْنَا ٱلْأَرْضَ عُيُونًا}: not “We made springs burst from the earth”, but “We made the **earth** burst **into springs**”: as if all of it had become springs. The metaphor is the same in both forms. **The difference is grammar**: a doer, and a specification in naṣb.
+* الشمول | covering all
+* لمعان | shining
+* الإسناد | giving the verb to a doer
+* التمييز | specification
+? What does {ٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا} give beyond the metaphor? | That the white covered the whole head | That the white came all in one night | That the white was only at the sides | That the white had brought him shame | {ٱلشُّمُول}.
+? What makes that difference? | Who is made the doer | Which root is chosen | How many words there are | Where the pause falls | {إِسْنَاد} and {تَمْيِيز}.
+? What does 54:12 picture? | The whole earth turned to springs | A spring that opened in the earth | A few springs that had long been dry | A sea that was covering the earth | Same structure.
+ex 19:4
+ex 54:11-12
+
+= The Philosopher and Thaʿlab | Read a story about {إِنَّ}.
+@dalail إني لأجد في كلام العرب حشوا | I do find padding in the speech of the Arabs
+@dalail فالألفاظ متكررة والمعنى واحد | so the words are repeated and the meaning is one
+@dalail بل المعاني مختلفة لاختلاف الألفاظ | rather, the meanings differ because the words differ
+> The philosopher al-Kindī said: they say “ʿAbdullāh is standing”; “**indeed** ʿAbdullāh is standing”; “indeed ʿAbdullāh **is surely** standing”. One meaning! The grammarian Thaʿlab (Abū al-ʿAbbās) answered: the first **tells**; the second **answers one who asks**; the third **answers one who denies**.
+> You met these three listeners in the first rhetoric category. This is where the idea was born, and al-Jurjānī adds: if al-Kindī had only looked closely, he would have found many more fine points in {إِنَّ}.
+@dalail ثم ألطف النظر وأكثر التدبر | then had looked finely and reflected much
+* الحشو | padding
+* المتفلسف | one who takes up philosophy
+* التدبر | reflection
+* سواء | the same, equal
+? What did al-Kindī claim? | Arabic says one thing in three ways | Arabic has no word for “to be” | Arabic has too few words for logic | Arabic was taken from Greek | {حَشْو}.
+? To whom is “indeed he is surely standing” said? | To one who denies it | To one who asks of it | To one who is unaware | To one who agrees | {إِنَّ} and lām.
+? What is al-Jurjānī’s principle here? | A change in words is a change in meaning | A change in words is a change in beauty | A change in meaning needs no new words | A change in dialect is a change in rhyme | No true synonyms in structure.
+! part إِنّ/ACC;ل/EMPH;لٰكِنّ/ACC 4
+
+= Meaning, and the meaning of the meaning | Read his theory of images.
+@dalail تعني بالمعنى المفهوم من ظاهر اللفظ والذي تصل إليه بغير واسطة | you mean, by “the meaning”, what is understood from the surface of the wording, which you reach with nothing in between
+@dalail أن تعقل من اللفظ معنى، ثم يفضي بك ذلك المعنى إلى معنى آخر | that you grasp from the wording a meaning, and then that meaning leads you on to another meaning
+# Wording | Meaning | Meaning of the meaning
+- {يُقَلِّبُ كَفَّيْهِ} (18:42) | he turns his palms | regret
+- {وَلَمَّا سُقِطَ فِىٓ أَيْدِيهِمْ} (7:149) | it fell into their hands | they bit their hands in remorse
+- {وَحَمَلْنَٰهُ عَلَىٰ ذَاتِ أَلْوَٰحٍ وَدُسُرٍ} (54:13) | a thing of planks and nails | a ship, frail, kept safe by Him
+> **54:13.** Not “on a ship”: “on something of planks and nails”. How weak it is! So who kept it safe?
+> Allusion, metaphor and {تَمْثِيل} all work this way, he says: you infer the second meaning by thought ({ٱسْتِدْلَال}). So you, the listener, take part. That is why images move us more.
+* معنى المعنى | the meaning of the meaning
+* بغير واسطة | with nothing in between
+* الاستدلال | inferring
+* دسر | nails, or ropes of palm fiber
+? What is “the meaning of the meaning”? | What the first meaning leads you to | What the dictionary says of the word | What the word used to mean long ago | What two words have in common | A second step.
+? What does “planks and nails” lead to in 54:13? | How frail the ship was, and who saved it | How long the ship had taken to be built | How many people the ship could carry | How rich the ones who built it were | An allusion.
+? Why do images move us more, by this theory? | We reach the sense by our own thinking | We hear more words than in plain speech | We have met the same images many times | We are not able to understand them fully | {ٱسْتِدْلَال}.
+ex 54:13-15
+
+= Definite predicate, and “the one who” | Read fine shades of {زَيْدٌ ٱلْمُنطَلِقُ}.
+# Say | The hearer
+- {زَيْدٌ مُنطَلِقٌ} | does not know that anyone left
+- {زَيْدٌ ٱلْمُنطَلِقُ} | knows someone left; you tell him **who**
+- {زَيْدٌ هُوَ ٱلْمُنطَلِقُ} | thinks it was another
+> So {أُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ} (2:5): “those are **the** successful”: you have heard that some will succeed; it is they. {وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ} (85:14): He is the one in whom forgiving and loving are complete.
+> Sometimes {ٱلْ} says “the real one”: {ذَٰلِكَ ٱلْكِتَٰبُ}: that is **the** Book, as you say “he is **the** man”. And: {هُمُ ٱلْعَدُوُّ فَٱحْذَرْهُمْ} (63:4): they are **the** enemy.
+@dalail وهو فرق لطيف تمس الحاجة في علم البلاغة إليه | and it is a fine difference, much needed in the science of eloquence
+* تعريف المسند | making the predicate definite
+* الكمال | being complete in a quality
+* المعهود | what is already known to the hearer
+* القصر | restriction
+? What does the hearer already know in {زَيْدٌ ٱلْمُنطَلِقُ}? | That someone left | That Zayd left | That no one left | That all have left | You tell him who.
+? What does {هُمُ ٱلْعَدُوُّ} say in 63:4? | They are the real enemy | They are one enemy of many | They were an enemy before | They have an enemy as well | Complete in it.
+? What does {هُمُ} add in 2:5? | They, and not others | They, and others too | They, but only later | They, as it is hoped | Separation and restriction.
+! def 5
+
+= {أَسْرَار ٱلْبَلَاغَة}: why likeness delights | Read his other book.
+@asrar إذ الألفاظ خدم المعاني والمصرفة في حكمها، وكانت المعاني هي المالكة سياستها | for words are the servants of meanings and move at their command, and it is meanings that own the governing of them
+@asrar أن أنس النفوس موقوف على أن تخرجها من خفي إلى جلي، وتأتيها بصريح بعد مكنى | that the delight of souls depends on your bringing them out from what is hidden to what is plain, and giving them the clear after the veiled
+@asrar كما قالوا: ليس الخبر كالمعاينة، ولا الظن كاليقين | as they said: being told is not like seeing, nor is thinking like being certain
+> **A theory of the mind, a thousand years old.** What we learned **first**, we learned by our senses. So the soul is at home there. An idea in the mind alone is like a stranger. Give it an image, and the soul meets an old friend.
+> So {مَثَلُ ٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِ ٱللَّهِ أَوْلِيَآءَ كَمَثَلِ ٱلْعَنكَبُوتِ}: you knew that idols cannot protect. Now you **see** it.
+* أنس النفوس | the delight and ease of souls
+* المعاينة | seeing for oneself
+* خدم المعاني | servants of meanings
+* خفي وجلي | hidden and plain
+? Why does an image please the soul? | It leads from the hidden to the plain | It leads from the plain to the hidden | It takes less time than a proof does | It is easier for the tongue to say | {مِنْ خَفِىٍّ إِلَىٰ جَلِىٍّ}.
+? What knowledge came first to us, he says? | That of the senses | That of the books | That of reasoning | That of language | Hence the ease.
+? What is the relation of words to meanings? | Words serve meanings | Meanings serve words | Words hide meanings | Meanings follow words | {خَدَم}.
+ex 29:41
+
+= {أَسْرَار}: the donkey and the books | Read his analysis of 62:5.
+@asrar الشبه منتزع من أحوال الحمار، وهو أنه يحمل الأسفار التي هي أوعية العلوم ومستودع ثمر العقول، ثم لا يحس بما فيها | the likeness is drawn from the states of the donkey: that it carries the books, which are vessels of knowledge and stores of the fruit of minds, and then does not feel what is in them
+@asrar فليس له مما يحمل حظ سوى أنه يثقل عليه، ويكد جنبيه | so it has no share of what it carries, except that it weighs on it and wearies its sides
+> He insists: this is not three similes in a row. (1) There must be **carrying**; (2) what is carried must be **books**; (3) the carrier must be **ignorant** of them. Each stands on the one before.
+@asrar حتى تحدث صورة غير ما كان لهما في حال الإفراد | until there comes about a picture other than what the two had when each was alone
+> Like two things **mixed**, not two things set side by side.
+> And when an image comes after an idea, he says, “it clothes it in splendor … and doubles its power to move souls”. For praise, for blame, for proof, for **admonition**.
+* أوعية العلوم | vessels of knowledge
+* المزج | mixing
+* الإفراد | being alone, single
+* الوعظ | admonition
+? How are the parts of 62:5 related? | Mixed into one new picture | Set side by side as three | Opposed to one another | Listed from small to great | {يُمْزَجُ}.
+? What share has the donkey in the books? | Weight and weariness | Praise and good care | A little of their sense | The honor of bearing them | {يَكُدُّ جَنْبَيْهِ}.
+? Which three things must be together? | Carrying, books, and ignorance | A donkey, a road, and a load | A prophet, a law, and a people | Water, thirst, and a long day | Then the likeness holds.
+
+= Useful and useless metaphor | Read how he ranks images.
+@asrar أن يكون للفظ أصل في الوضع اللغوي معروف … ثم يستعمله الشاعر أو غير الشاعر في غير ذلك الأصل، وينقله إليه نقلا غير لازم، فيكون هناك كالعارية | that a word has a known origin as language set it down; then a poet, or one who is not, uses it for other than that origin and moves it there, with a moving that does not stay, so that it is there like something on loan
+> **Without benefit:** using a horse’s word for a camel’s lip. A swap of names, no more. **With benefit:** when you gain a picture you could not have otherwise.
+# Rising ranks | Example
+- both sides of one kind | “he **flew** to the enemy”: flying and running are both fast motion
+- a shared quality seen in both | “I saw a **sun**”: a bright face
+- an idea made from the senses | {وَٱتَّبَعُوا۟ ٱلنُّورَ ٱلَّذِىٓ أُنزِلَ مَعَهُۥٓ} (7:157): **light** for proof
+> The last is the summit, he says: here the mind alone sees the likeness. Between light and proof there is nothing for the eye. But: as light shows things to sight, proof shows things to insight.
+* العارية | a thing on loan
+* المفيد | that which has a benefit
+* البصيرة | insight, the sight of the heart
+* الحجة | a proof
+? What is a borrowed word like, by the text? | Something on loan | Something stolen | Something for sale | Something broken | {كَٱلْعَارِيَّةِ}.
+? What do light and proof share? | Both show things as they are | Both come down from the sky | Both are seen by the eye | Both grow less with time | The sight of the heart.
+? What makes a metaphor “useful”? | It gives a picture not had without it | It gives a shorter way to say a name | It gives the poet a word that rhymes | It gives an old word a new spelling | Else it is a swap of names.
+ex 7:157
+
+= Applying the method | Do for one ayah what he did for 11:44.
+> **His four habits.** (1) Take the word out and look. (2) Change the order, the tense, the article, and compare. (3) Ask what the other wording would have said. (4) Do not say “it is beautiful”: say **what** it gives.
+> A model: {وَقِيلَ لِلنَّاسِ هَلْ أَنتُم مُّجْتَمِعُونَ} (26:39).
+# Change | What is lost
+- “gather!” | the coaxing question: “are you going to gather?”
+- {هَلْ تَجْتَمِعُونَ} | the noun: he wants them settled, not about to be
+- naming who called out | the crowd noise: someone cried, it does not matter who
+> Now you: {فَأَجَآءَهَا ٱلْمَخَاضُ إِلَىٰ جِذْعِ ٱلنَّخْلَةِ قَالَتْ يَٰلَيْتَنِى مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا} (19:23). What does {أَجَآءَ}, “**drove** her”, give, that {جَآءَ} would not? Why the **trunk** of the palm, not “the palm”? Why {هَٰذَا}, with no name for it? Why two words of forgetting?
+@dalail وأن الفضل تناتج ما بينها، وحصل من مجموعها | and that the merit was born from what is between them, and came about from their sum
+* الموازنة بالبديل | comparing with an alternative wording
+* المخاض | the pains of birth
+* جذع | a trunk
+* نسي منسي | a thing forgotten, thrown away
+? What is the heart of his method? | Compare with the wording not chosen | Count the letters in every word | Learn the opinions of the poets | Find the oldest use of each root | “What if it had said …?”
+? What does {أَجَآءَهَا} add over “she came”? | The pains drove her there | The pains had left her | She went there by choice | She went there with help | Form IV of “come”.
+? What does “this” without a name show in 19:23? | It is too heavy for her to name | It is not known to her at all | It is a thing that she has made | It is a word in another tongue | Grief in one pronoun.
+ex 19:22-26

@@ -1,0 +1,353 @@
+= Beauty after fitness | Read where {ٱلْبَدِيع} stands.
+@talkhis وهو علم يعرف به وجوه تحسين الكلام بعد رعاية المطابقة ووضوح الدلالة | It is a science by which the ways of beautifying speech are known, after regard for fitness and for clarity
+@talkhis وأصل الحسن في ذلك كله أن تكون الألفاظ تابعة للمعاني دون العكس | and the root of beauty in all of that is that the words follow the meanings, and not the reverse
+> **After.** First fit the situation, then be clear, then be beautiful. Late poets often turned this around, and piled figure on figure. The Quran’s figures never look like decoration: take one away, and a meaning goes with it.
+# Kind | Beauty of
+- {مَعْنَوِىّ} | meaning: opposites, pairs, order
+- {لَفْظِىّ} | sound: like-sounding words, endings
+* البديع | the science of beauty in speech
+* التحسين | beautifying
+* معنوي | of meaning
+* لفظي | of wording and sound
+? What must come before beauty? | Fitness and clarity | Rhyme and rhythm | Length and depth | Rarity and surprise | {بَعْدَ}.
+? What is the root of beauty in speech? | Words follow meanings | Meanings follow words | Words are all of one length | Meanings are kept hidden | The Talkhīṣ’s closing rule.
+? What are the two kinds of {بَدِيع}? | Of meaning, and of sound | Of prose, and of verse | Of the old, and of the new | Of praise, and of blame | {مَعْنَوِىّ} and {لَفْظِىّ}.
+! root 4
+
+= Opposites | Read {ٱلطِّبَاق}.
+@talkhis وهي الجمع بين متضادين أي: معنيين متقابلين في الجملة | which is bringing together two opposites, that is, two meanings that face each other
+# Between | Ayah
+- nouns | {وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ} (18:18)
+- verbs | {رَبِّىَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ} (2:258)
+- particles | {لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ} (2:286)
+- a denial and an affirmation | {فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ} (5:44)
+- a hidden pair | {أَشِدَّآءُ عَلَى ٱلْكُفَّارِ رُحَمَآءُ بَيْنَهُمْ} (48:29): hard, and **merciful** (the cause of softness)
+> **2:286.** {لَهَا}: to its credit. {عَلَيْهَا}: against it. The whole of justice in two prepositions. And {كَسَبَتْ}, light, for good; {ٱكْتَسَبَتْ}, heavier, for evil: good is counted easily, evil only when one works at it.
+* الطباق | bringing opposites together
+* التضاد | being opposites
+* طباق السلب | opposites by denying and affirming
+* متقابلان | facing each other
+? What pair of particles faces each other in 2:286? | {لَهَا} and {عَلَيْهَا} | {مَا} and {مَا} | {فِيهَا} and {مِنْهَا} | {إِلَّا} and {لَا} | For and against.
+? What does the heavier form {ٱكْتَسَبَتْ} suggest? | Evil counts only when worked at | Evil weighs less than good does | Evil is done by many, not by one | Evil is forgiven before it is done | As many commentators explain.
+? What kind of opposites is in 5:44? | Denying and affirming one verb | Two nouns of opposite meaning | Two particles of opposite sense | A color set against another | {طِبَاق ٱلسَّلْبِ}.
+ex 2:286
+
+= Facing rows | Read {ٱلْمُقَابَلَة}.
+@talkhis المقابلة وهي أن يؤتى بمعنيين متوافقين أو أكثر ثم بما يقابل ذلك على الترتيب | “Facing” is that two or more agreeing meanings are brought, then what faces them, in order
+> The Talkhīṣ’s best example is al-Layl:
+# {فَأَمَّا مَنْ …} (92:5–7) | {وَأَمَّا مَنۢ …} (92:8–10)
+- {أَعْطَىٰ}: gave | {بَخِلَ}: was miserly
+- {وَٱتَّقَىٰ}: was mindful | {وَٱسْتَغْنَىٰ}: felt no need
+- {وَصَدَّقَ بِٱلْحُسْنَىٰ}: believed in the best | {وَكَذَّبَ بِٱلْحُسْنَىٰ}: denied it
+- {فَسَنُيَسِّرُهُۥ لِلْيُسْرَىٰ}: ease | {فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ}: hardship
+@talkhis المراد ب «استغنى» أنه زهد فيما عند الله تعالى كأنه مستغن عنه فلم يتق | what is meant by “felt no need” is that he cared little for what is with Allah, as if he could do without it, and so was not mindful
+> Is “felt no need” the opposite of “was mindful”? Al-Qazwīnī shows the hidden link. **A row that does not fit at first asks you to think.**
+* المقابلة | setting a row against a row
+* على الترتيب | in order
+* العسرى | hardship
+* اليسرى | ease
+? What faces {وَٱتَّقَىٰ} in al-Layl? | {وَٱسْتَغْنَىٰ} | {بَخِلَ} | {وَكَذَّبَ} | {لِلْعُسْرَىٰ} | Feeling no need of Allah.
+? How does {مُقَابَلَة} differ from {طِبَاق}? | It sets several against several, in order | It uses only verbs, and never nouns | It repeats one word in two meanings | It needs a tool, as a simile does | Row against row.
+? What is odd in {فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ}? | “We ease his way” to hardship | “We ease his way” to forgiveness | “We ease his way” to the ease | “We ease his way” to old age | Irony again.
+ex 92:1-10
+
+= What belongs together | Read harmony of parts.
+@talkhis وهي جمع أمر وما يناسبه لا بالتضاد | which is bringing together a thing and what suits it, not by opposition
+# Harmony of | Ayah
+- things | {ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ} (55:5)
+- an ending with its ayah | {لَّا تُدْرِكُهُ ٱلْأَبْصَٰرُ وَهُوَ يُدْرِكُ ٱلْأَبْصَٰرَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ} (6:103)
+> **6:103, an ending explained.** “Sight does not grasp Him”: so {ٱللَّطِيف}, the Subtle. “He grasps all sight”: so {ٱلْخَبِير}, the All-aware. First to first, second to second.
+> **55:5–6.** “The sun and moon by reckoning, and the {نَجْم} and the trees bow down.” After sun and moon you hear “star”. But {نَجْم} also means small plants without a stem, and “trees” is next to it! The word looks both ways.
+* مراعاة النظير | harmony: keeping like with like
+* تشابه الأطراف | an ending that suits the beginning
+* النجم | a star; or a stemless plant
+* المناسبة | suitability
+? Which name answers “sight does not grasp Him”? | {ٱللَّطِيفُ} | {ٱلْخَبِيرُ} | {ٱلْعَزِيزُ} | {ٱلْحَكِيمُ} | The Subtle.
+? What two senses may {نَجْم} have in 55:6? | Star, and stemless plant | Star, and guiding light | Tree, and falling fruit | Moon, and its phases | It looks both ways.
+? What is an ending that suits its ayah called? | {تَشَابُه ٱلْأَطْرَافِ} | {طِبَاق ٱلسَّلْبِ} | {تَجَاهُل ٱلْعَارِفِ} | {حُسْن ٱلتَّعْلِيلِ} | Head and tail.
+ex 55:5-9
+
+= Same word by company | Read {ٱلْمُشَاكَلَة}.
+@talkhis وهي ذكر الشيء بلفظ غيره لوقوعه في صحبته | which is mentioning a thing by the word of another, because it falls in its company
+# Ayah | The second word
+- {تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ} (5:116) | “Yours” in company with “mine”
+- {وَمَكَرُوا۟ وَمَكَرَ ٱللَّهُ} (3:54) | they plotted; He answered their plot
+- {فَمَنِ ٱعْتَدَىٰ عَلَيْكُمْ فَٱعْتَدُوا۟ عَلَيْهِ} (2:194) | a just answer is no “transgression”
+- {نَسُوا۟ ٱللَّهَ فَنَسِيَهُمْ} (9:67) | He left them, and He does not forget
+> **2:138.** {صِبْغَةَ ٱللَّهِ}, “the **dye** of Allah”: said in the company of a **custom**, not a word: some dipped their children in colored water, and called it making them pure. The answer: the coloring that counts is faith.
+> Others say of 3:54: a plan in return for a plot is good and just, so the word is literal and praises Him. Both agree: no treachery.
+* المشاكلة | using a word by company
+* في صحبته | in its company
+* الجزاء | a return in kind
+* صبغة | a dye, a coloring
+? Why is a just reply called {ٱعْتِدَاء} in 2:194? | It stands beside the first wrong | It is as wrong as the first act | It goes further than the first act | It was done before the first act | {مُشَاكَلَة}.
+? In whose company is “the dye of Allah” said? | A custom of dipping children | A story about dyers of cloth | A poem about a white garment | A ruling on washing before prayer | Not in the text, but known.
+? What does “He forgot them” mean in 9:67? | He left them without His help | He did not know where they were | He forgave what they had done | He had never spoken of them | “Your Lord never forgets.”
+ex 3:54
+
+= Folding and unfolding | Read {ٱللَّفّ وَٱلنَّشْر}.
+@talkhis وهو ذكر متعدد على التفصيل أو الإجمال ثم ما لكل واحد من غير تعيين | which is to mention several, in detail or in sum, then what belongs to each, without saying which
+@talkhis ثقة بأن السامع يرده إليه | trusting that the hearer will return it to its owner
+# Ayah | Folded | Unfolded
+- 28:73 | night and day | to **rest** in it, and to **seek** His bounty
+- 2:111 | “they said” (Jews and Christians) | none enters but a Jew, or a Christian
+- 3:106 | faces white and black | “as for those whose faces **blackened**” … first!
+> {وَمِن رَّحْمَتِهِۦ جَعَلَ لَكُمُ ٱلَّيْلَ وَٱلنَّهَارَ لِتَسْكُنُوا۟ فِيهِ وَلِتَبْتَغُوا۟ مِن فَضْلِهِۦ} (28:73). You are trusted to match rest with night.
+> 2:111: without this key one would think that each group let the **other** in. They did not: each closed the door for itself.
+* اللف | folding: naming several
+* النشر | unfolding: giving each its own
+* على الترتيب | in the same order
+* على عكس الترتيب | in reverse order
+? What is trusted to the hearer in this figure? | Matching each item to its owner | Guessing the name of the speaker | Finding the root of each word | Supplying the ending of the verse | {ثِقَةً}.
+? How must 2:111 be read? | Each group said it of its own | Both groups said it of both | One group said it of the other | No group had said it at all | Folded.
+? In 3:106, which is taken up first? | The blackened faces | The whitened faces | Both at the same time | Neither one of the two | Reverse order.
+ex 28:73
+ex 2:111
+
+= Gathering, parting, dividing | Read order in al-Baqarah and Hūd.
+@talkhis ومنه الجمع وهو أن يجمع بين متعدد في حكم | among it is gathering, which is to gather several in one judgment
+@talkhis ومنه التقسيم وهو ذكر متعدد ثم إضافة ما لكل إليه على التعيين | and among it is dividing, which is to mention several and then attach what belongs to each, saying which
+# Figure | Ayah
+- gathering | {ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا} (18:46)
+- full division | {يَهَبُ لِمَن يَشَآءُ إِنَٰثًا وَيَهَبُ لِمَن يَشَآءُ ٱلذُّكُورَ أَوْ يُزَوِّجُهُمْ ذُكْرَانًا وَإِنَٰثًا وَيَجْعَلُ مَن يَشَآءُ عَقِيمًا} (42:49–50)
+- all three | {لَا تَكَلَّمُ نَفْسٌ إِلَّا بِإِذْنِهِۦ فَمِنْهُمْ شَقِىٌّ وَسَعِيدٌ} (11:105–108)
+> **42:49–50** leaves no case out: daughters; sons; both; none. And daughters are named **first**, against the pride of the people of that time.
+> **11:105–108**: every soul (gathered); wretched and happy (parted); then the lot of each (divided).
+* الجمع | gathering under one judgment
+* التفريق | parting
+* التقسيم | dividing and assigning
+* الاستيفاء | leaving no case out
+? What does 42:49–50 do well as a division? | It names every possible case | It names only the best cases | It names cases in rising order | It names one case, twice over | {ٱسْتِيفَاء}.
+? Why might daughters come first there? | To honor those whom people looked down on | To follow the order of the alphabet | To agree with a law about inheritance | To answer a question about a queen | Many point this out.
+? What is gathered in 18:46? | Wealth and sons | Life and death | Good and bad deeds | Heaven and earth | One judgment: adornment.
+ex 42:49-50
+
+= Two senses at once | Read {ٱلتَّوْرِيَة}.
+@talkhis وهي أن يطلق لفظ له معنيان قريب وبعيد ويراد به البعيد | which is that a word with two senses is used, one near and one far, and the far one is meant
+# Ayah | Near | Far
+- {تَٱللَّهِ إِنَّكَ لَفِى ضَلَٰلِكَ ٱلْقَدِيمِ} (12:95) | error | love: his old, excessive love for Joseph
+- {وَهُوَ ٱلَّذِى يَتَوَفَّىٰكُم بِٱلَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِٱلنَّهَارِ} (6:60) | wounded | earned
+> The Talkhīṣ itself gives {ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ} (20:5) and {وَٱلسَّمَآءَ بَنَيْنَٰهَا بِأَيْي۟دٍ} (51:47). On 20:5 many scholars object: to say that the plain sense is “not meant” takes a side in a question of creed. You met the approaches in the last category.
+> 51:47: {أَيْد} there is not the plural of “hand” at all. It is a noun, **strength**, from {أ ي د}, as in {دَاوُۥدَ ذَا ٱلْأَيْدِ} (38:17). Knowing the dictionary settles what a figure cannot.
+* التورية | a word with a near sense and a far one meant
+* المعنى القريب | the near sense
+* المعنى البعيد | the far sense
+* الإيهام | making one think of another sense
+? What is {أَيْي۟د} in 51:47, by its root? | Strength | Hands | Signs | Help from others | {أ ي د}.
+? What may Jacob’s “old error” mean in 12:95? | His deep love for Joseph | His leaving of the true faith | His losing the way in the desert | His old age and weak sight | The far sense.
+? Which sense is meant in {تَوْرِيَة}? | The far one | The near one | Both equally | Neither one | By a hidden clue.
+ex 12:94-95
+
+= Proof as beauty | Read arguments made in one line.
+@talkhis وهو إيراد حجة للمطلوب على طريقة أهل الكلام نحو: {لو كان فيهمآ آلهة إلا الله لفسدتا} | which is to bring a proof for what is sought, in the way of the theologians, as in “if there were in them gods other than Allah, both would be ruined”
+# Ayah | The argument
+- 21:22 | Two rulers → ruin. No ruin → no two rulers.
+- 30:27 | {وَهُوَ ٱلَّذِى يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ وَهُوَ أَهْوَنُ عَلَيْهِ}: he who can begin can repeat
+- 6:76 | {فَلَمَّآ أَفَلَ قَالَ لَآ أُحِبُّ ٱلْءَافِلِينَ}: it sets. What sets is not God.
+- 36:78–79 | “Who gives life to bones?” {قُلْ يُحْيِيهَا ٱلَّذِىٓ أَنشَأَهَآ أَوَّلَ مَرَّةٍ}
+> **Turning a man’s words on himself**: {لَيُخْرِجَنَّ ٱلْأَعَزُّ مِنْهَا ٱلْأَذَلَّ} (63:8). “The mightier will drive out the lowlier.” True! {وَلِلَّهِ ٱلْعِزَّةُ وَلِرَسُولِهِۦ وَلِلْمُؤْمِنِينَ}. He was right about the rule, and wrong about who is who.
+* المذهب الكلامي | arguing as theologians do
+* القول بالموجب | granting the words and turning the sense
+* الحجة | proof
+* القياس | reasoning from one case to another
+? How does 63:8 answer the hypocrite? | It grants the rule and changes who it fits | It denies that anyone will be driven out | It repeats his words without any reply | It asks him to name the one he means | {ٱلْقَوْل بِٱلْمُوجَبِ}.
+? What is Abraham’s argument in 6:76? | What sets cannot be a god | What shines cannot be small | What moves cannot be alive | What is far cannot be seen | {أَفَلَ}.
+? What form has the argument of 21:22? | If A, then B; but not B, so not A | If A, then B; and A, so B is so | Either A or B; and it is not A | All of A is B; and C is an A | From the ruin that did not occur.
+ex 36:78-79
+
+= Praise that looks like blame | Read a surprise.
+@talkhis أن يستثنى من صفة ذم منفية عن الشيء صفة مدح | that from a quality of blame, denied of a thing, a quality of praise is excepted
+# Ayah | The turn
+- {وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ} (85:8) | their only “crime”: faith
+- {وَمَا تَنقِمُ مِنَّآ إِلَّآ أَنْ ءَامَنَّا بِـَٔايَٰتِ رَبِّنَا} (7:126) | the magicians to Pharaoh
+- {لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا إِلَّا قِيلًا سَلَٰمًا سَلَٰمًا} (56:25–26) | no idle talk — except “Peace, peace”
+> When you hear “except”, you expect a fault to follow. Then comes a virtue. The praise doubles: “I looked for a fault, and found only this”.
+> **Pretending not to know** ({تَجَاهُل ٱلْعَارِفِ}): {وَإِنَّآ أَوْ إِيَّاكُمْ لَعَلَىٰ هُدًى أَوْ فِى ضَلَٰلٍ مُّبِينٍ} (34:24). “Either we or you.” He knows which. But fairness opens ears.
+* تأكيد المدح بما يشبه الذم | stressing praise by what looks like blame
+* نقم | to hold against someone
+* تجاهل العارف | one who knows acting as if he does not
+* الإنصاف | fairness to an opponent
+? What did they hold against the believers in 85:8? | Only that they believed in Allah | Only that they had left their city | Only that they had burned a house | Only that they had hidden a king | A “fault” that is praise.
+? Why say “either we or you” in 34:24? | Fairness leads the other to think | The speaker is truly in some doubt | The two sides are both in the right | The answer will come only later on | {ٱلْإِنصَاف}.
+? What does the hearer expect after “except” in 56:26? | Some fault | Some praise | A new subject | A command | And finds “peace”.
+ex 85:4-9
+
+= Reasons, heightening and “almost” | Read claims kept within truth.
+@talkhis منها ما أدخل عليه ما يقربه إلى الصحة نحو «يكاد» | among them what has had brought in something that draws it near to truth, such as “almost”
+# Ayah | What keeps it true
+- {يَكَادُ زَيْتُهَا يُضِىٓءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ} (24:35) | “almost”
+- {يَكَادُ ٱلْبَرْقُ يَخْطَفُ أَبْصَٰرَهُمْ} (2:20) | “almost”
+- {تَكَادُ ٱلسَّمَٰوَٰتُ يَتَفَطَّرْنَ مِنْهُ} (19:90) | “almost”
+- {لَوْ أَنزَلْنَا هَٰذَا ٱلْقُرْءَانَ عَلَىٰ جَبَلٍ لَّرَأَيْتَهُۥ خَٰشِعًا} (59:21) | “if”
+> An old saying about poetry holds that the sweetest of it is the most untrue. The Quran moves people without one false word. {وَأَنَّهُمْ يَقُولُونَ مَا لَا يَفْعَلُونَ} (26:226), it says of the poets.
+* المبالغة | heightening
+* الغلو | going beyond the possible
+* كاد | almost
+* التقريب | bringing near
+? What word keeps the heightening of 24:35 true? | {يَكَادُ} | {زَيْتُهَا} | {وَلَوْ} | {نَارٌ} | “Almost”.
+? What keeps 59:21 true? | It is put as an “if” | It is put as a question | It is put as a dream | It is put as a wish | {لَوْ}.
+? What does the Quran say of the poets in 26:226? | They say what they do not do | They do what they do not say | They hear what no one else can | They ask for what is not theirs | A line about truth.
+ex 59:21
+
+= Words that sound alike | Read {ٱلْجِنَاس}.
+@talkhis وهو تشابههما في اللفظ | which is their being alike in wording
+# Kind | Ayah
+- complete | {وَيَوْمَ تَقُومُ ٱلسَّاعَةُ يُقْسِمُ ٱلْمُجْرِمُونَ مَا لَبِثُوا۟ غَيْرَ سَاعَةٍ} (30:55): the Hour, an hour
+- one more letter | {وَٱلْتَفَّتِ ٱلسَّاقُ بِٱلسَّاقِ إِلَىٰ رَبِّكَ يَوْمَئِذٍ ٱلْمَسَاقُ} (75:29–30)
+- one near letter changed | {وَهُمْ يَنْهَوْنَ عَنْهُ وَيَنْـَٔوْنَ عَنْهُ} (6:26)
+- one far letter changed | {وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ} (104:1)
+- vowels only | {وَلَقَدْ أَرْسَلْنَا فِيهِم مُّنذِرِينَ فَٱنظُرْ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُنذَرِينَ} (37:72–73): warners, warned
+> **30:55.** The Hour comes, and they swear they stayed no more than an hour. The echo **is** the point: they gave away the Hour for an hour.
+> **6:26.** They **forbid** others from it and **stay away** from it. Two sounds a breath apart, two sins that go together.
+* الجناس التام | words alike in every way
+* الجناس الناقص | words alike but for a letter
+* المضارع | like-sounding, with near letters
+* المساق | the driving, the journey
+? What are the two senses of {سَاعَة} in 30:55? | The Last Hour, and a short while | The Last Hour, and a clock | A short while, and a long while | The time of prayer, and of rest | Complete likeness.
+? What differs between {يَنْهَوْنَ} and {يَنْـَٔوْنَ}? | A hāʾ and a hamzah | A nūn and a yāʾ | A wāw and an alif | Nothing but a vowel | Neighbors in the throat.
+? What differs in {مُنذِرِينَ} and {ٱلْمُنذَرِينَ}? | One vowel: active, passive | One letter: strong, weak | One root: warn, fear | One number: many, two | And a world of meaning.
+ex 75:26-30
+
+= Echoes of roots | Read {ٱلِٱشْتِقَاق} and echo at the end.
+# Echo | Ayah
+- one root | {فَأَقِمْ وَجْهَكَ لِلدِّينِ ٱلْقَيِّمِ} (30:43)
+- looks like one root | {قَالَ إِنِّى لِعَمَلِكُم مِّنَ ٱلْقَالِينَ} (26:168): “he said” ({ق و ل}); “those who hate” ({ق ل ي})
+- looks like one root | {وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍ يَقِينٍ} (27:22)
+- start echoed at the end | {وَتَخْشَى ٱلنَّاسَ وَٱللَّهُ أَحَقُّ أَن تَخْشَىٰهُ} (33:37)
+- start echoed at the end | {فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا} (71:10)
+@talkhis أن يجعل أحد اللفظين المكررين أو المتجانسين أو الملحقين بهما في أول الفقرة والآخر في آخرها | that one of two repeated words, or like-sounding ones, or those attached to them, is put at the start of the phrase and the other at its end
+> **27:22, az-Zamakhsharī’s delight.** The hoopoe could have said “with **news**” ({خَبَر}). {نَبَأ} is news of weight. It is the right word in sense, **and** it chimes with Sabaʾ.
+* الاشتقاق | sharing a root
+* رد العجز على الصدر | the end returning to the start
+* القالون | those who hate
+* نبأ | weighty news
+? Why is {نَبَإٍ} better than {خَبَرٍ} in 27:22? | It is weighty news, and it chimes too | It is shorter, and so it is easier | It is older, and known to the bird | It is a name, and so it is definite | Sense, then sound.
+? Are {قَالَ} and {ٱلْقَالِينَ} from one root? | No, they only look alike | Yes, both are from “say” | Yes, both are from “hate” | No one knows the roots | {ق و ل} and {ق ل ي}.
+? What returns at the end of 71:10? | The root of forgiving | The root of asking | The root of being | The root of raising | {غَفَّارًا}.
+ex 27:20-22
+
+= Ayah endings | Read {ٱلْفَوَاصِل}.
+@talkhis ولا يقال «في القرآن أسجاع» بل يقال «فواصل» | and it is not said “in the Quran there are rhymes of prose”, but “there are endings”
+> {سَجْع} was the rhymed prose of soothsayers, and at root the cooing of doves. The ending of an ayah has its own name, taken from {فُصِّلَتْ ءَايَٰتُهُۥ} (41:3).
+@talkhis وأحسن السجع ما تساوت قرائنه نحو: {في سدر مخضود (28) وطلح منضود (29) وظل ممدود} | and the finest is that whose partners are equal in length, as in “among lote trees without thorns, and layered acacias, and shade spread wide”
+# Endings | Ayah
+- same rhyme and pattern | {فِيهَا سُرُرٌ مَّرْفُوعَةٌ وَأَكْوَابٌ مَّوْضُوعَةٌ} (88:13–14)
+- same rhyme, other pattern | {وَقَارًا} … {أَطْوَارًا} (71:13–14)
+- same pattern, no rhyme | {وَنَمَارِقُ مَصْفُوفَةٌ وَزَرَابِىُّ مَبْثُوثَةٌ} (88:15–16)
+* الفاصلة | the ending word of an ayah
+* السجع | rhymed prose
+* القرينة | a partner phrase
+* الموازنة | balance without rhyme
+? Why do scholars say {فَوَاصِل} and not {سَجْع}? | To keep the Quran apart from soothsayers | To show that endings never do rhyme | To follow a line of an early poem | To mark the end of each surah | Respect and accuracy.
+? What makes the finest pairs, by the text? | Partners of equal length | Partners of rising length | Partners of falling length | Partners with no rhyme | {تَسَاوَتْ}.
+? What links 88:15 and 88:16? | Pattern, without rhyme | Rhyme, without pattern | Root, without meaning | Nothing in their sound | {ٱلْمُوَازَنَة}.
+ex 56:27-34
+ex 88:13-16
+
+= Endings that carry meaning | See why each name closes its ayah.
+> A desert Arab, it is told, heard someone recite 5:38, on the thief, but end it with “Forgiving, Merciful”. “That is not the word of Allah,” he said. The reciter checked: {نَكَٰلًا مِّنَ ٱللَّهِ وَٱللَّهُ عَزِيزٌ حَكِيمٌ}. “Yes,” said the Arab: “He was mighty, so He judged; had He forgiven, He would not have ordered it.”
+# Ayah | Expected | Said, and why
+- {وَإِن تَغْفِرْ لَهُمْ فَإِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ} (5:118) | Forgiving, Merciful | the scene is judgment; forgiveness would come from power, not weakness
+- {إِنَّ ٱللَّهَ كَانَ لَطِيفًا خَبِيرًا} (33:34) | | He knows what is in homes, however hidden
+- {لِّقَوْمٍ يَسْمَعُونَ} (28:71) / {أَفَلَا تُبْصِرُونَ} (28:72) | | night: one hears; day: one sees
+> **28:71–72**: “If Allah made the **night** last … do you not **hear**?” “If He made the **day** last … do you not **see**?”
+* التمكين | an ending for which the ayah has prepared
+* العزيز | the Mighty
+* نكال | a deterrent punishment
+* الختام | the closing
+? Why “do you not hear” with the night in 28:71? | In the dark, hearing serves | In the dark, prayer is heard | In the dark, people sleep | In the dark, voices carry far | And seeing with the day.
+? Why does 5:118 end with might and wisdom? | Forgiveness there comes from full power | Forgiveness there is asked of a judge | Forgiveness there is not allowed at all | Forgiveness there was given long before | Not from weakness.
+? How did the desert Arab know there was a mistake? | The ending did not fit the ruling | The rhyme had changed in the ayah | The reciter had stopped too early | The word was not an Arabic one | Sense, not memory.
+ex 28:71-72
+
+= Patterns of sound | Hear how sound follows scene.
+> Commentators, old and modern, have pointed to sound that suits its sense. Take this as listening practice, not as law.
+# Surah | Sound | Scene
+- an-Nās | {ٱلْخَنَّاسِ}, {ٱلنَّاسِ}: sīn upon sīn | whispering
+- al-ʿĀdiyāt 1–5 | short beats: {ضَبْحًا}, {قَدْحًا}, {صُبْحًا} | galloping
+- aḍ-Ḍuḥā | long open {ـىٰ} | calm after grief
+- ʿAbasa 33 | {ٱلصَّآخَّةُ}: a doubled khāʾ after a long vowel | a blast that splits the ear
+- 9:38 | {ٱثَّاقَلْتُمْ إِلَى ٱلْأَرْضِ} | a heavy word for heavy feet
+> In al-ʿĀdiyāt the rhyme changes at ayah 6, when the charge ends and the thought begins. **A change of rhyme often marks a change of subject.** Test this in Maryam 34–40, in the middle of the story.
+@talkhis لزوم ما لا يلزم وهو أن يجيء قبل حرف الروي أو ما في معناه من الفاصلة ما ليس بلازم | “Keeping to what one need not”: that before the rhyme letter, or its like in an ending, comes something not required
+> As in {تَقْهَرْ} and {تَنْهَرْ} (93:9–10): the hāʾ too returns.
+* الإيقاع | rhythm
+* الروي | the rhyme letter
+* الصاخة | the deafening blast
+* لزوم ما لا يلزم | keeping a sound that is not required
+? What does a change of rhyme often mark? | A change of subject | A change of reader | A mistake in copying | An end of a surah | As in al-ʿĀdiyāt 6.
+? What sound fits whispering in an-Nās? | Sīn | Khāʾ | Qāf | Ḍād | {ٱلْوَسْوَاسِ ٱلْخَنَّاسِ}.
+? What extra letter returns in 93:9–10? | Hāʾ | Tāʾ | Lām | Nūn | {تَقْهَرْ}, {تَنْهَرْ}.
+ex 100:1-8
+
+= Three places to take care | Read about openings, passages and closings.
+@talkhis ينبغي للمتكلم أن يتأنق في ثلاثة مواضع من كلامه | A speaker should take care in three places of his speech
+@talkhis وأحسنه ما ناسب المقصود ويسمى براعة الاستهلال | the finest of it is what suits the purpose, and it is called skill in opening
+@talkhis وجميع فواتح السور وخواتمها واردة على أحسن الوجوه وأكملها يظهر ذلك بالتأمل | and all the openings of the surahs and their closings come in the finest and most perfect way; that appears by reflection
+# Place | Example
+- opening ({ٱلِٱبْتِدَاء}) | {سُبْحَٰنَ ٱلَّذِىٓ أَسْرَىٰ} (17:1): wonder first
+- passage ({ٱلتَّخَلُّص}) | 26:69–104: from Abraham’s idols, to his Lord, to the Last Day
+- closing ({ٱلِٱنتِهَاء}) | {هَٰذَا بَلَٰغٌ لِّلنَّاسِ وَلِيُنذَرُوا۟ بِهِۦ} (14:52)
+> With that sentence the Talkhīṣ **ends**. The next category of this stage but one takes up its invitation: to reflect on whole surahs.
+* براعة الاستهلال | skill in opening
+* حسن التخلص | passing smoothly to the aim
+* حسن الانتهاء | a fine ending
+* التأمل | reflection
+? What makes an opening skillful? | It already hints at the purpose | It begins with an oath or a call | It is shorter than what follows | It names the speaker and his tribe | {مَا نَاسَبَ ٱلْمَقْصُودَ}.
+? How does al-Qazwīnī end his book? | With the openings and closings of surahs | With a list of the poets he had quoted | With a prayer for the students of grammar | With a rule about the letters of rhyme | An invitation to reflect.
+? What is {حُسْن ٱلتَّخَلُّصِ}? | A smooth passage to the main aim | A sudden end to a long speech | A clever answer to an opponent | A single word with two senses | From one theme to the next.
+ex 14:52
+
+= Turning word order around | Read {ٱلْعَكْس} and pointing ahead.
+@talkhis وهو أن يقدم جزء في الكلام ثم يؤخر | which is that a part is put first in the speech, and then last
+@talkhis وهو أن يجعل قبل العجز من الفقرة أو البيت ما يدل عليه إذا عرف الروي | which is that before the end of a phrase or line is put what points to it, once the rhyme is known
+# Figure | Ayah
+- turning around | {يُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَيُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ} (30:19)
+- turning around | {لَا هُنَّ حِلٌّ لَّهُمْ وَلَا هُمْ يَحِلُّونَ لَهُنَّ} (60:10)
+- pointing ahead | {وَمَا كَانَ ٱللَّهُ لِيَظْلِمَهُمْ وَلَٰكِن كَانُوٓا۟ أَنفُسَهُمْ يَظْلِمُونَ} (29:40)
+> **Pointing ahead** makes a listener finish the ayah in his heart. It is told that a scribe, hearing the stages of creation in 23:12–14, said by himself {فَتَبَارَكَ ٱللَّهُ أَحْسَنُ ٱلْخَٰلِقِينَ} before it was recited to him.
+* العكس | turning the order around
+* الإرصاد | pointing ahead to the ending
+* العجز | the last part of a line
+* حل | lawful
+? What does {ٱلْإِرْصَاد} let a listener do? | Guess the ending before it comes | Forget the opening as he listens | Hear two meanings in one word | Correct the reciter’s mistakes | {يَظْلِمُونَ}.
+? What is turned around in 30:19? | Living from dead, dead from living | Night into day, and day into night | Heaven over earth, earth over heaven | Men for women, and women for men | {ٱلْعَكْس}.
+? In 29:40, which word prepares the ending? | {لِيَظْلِمَهُمْ} | {كَانَ} | {ٱللَّهُ} | {وَلَٰكِن} | Same root.
+ex 23:12-14
+
+= Practice: figures in Yūsuf | Find figures inside a story.
+# Ayah | Figure
+- {يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ} (12:84) | like-sounding words: {أَسَف}, {يُوسُف}
+- {سَبْعَ بَقَرَٰتٍ سِمَانٍ يَأْكُلُهُنَّ سَبْعٌ عِجَافٌ} (12:43) | facing: seven fat, seven lean
+- {إِن كَانَ قَمِيصُهُۥ قُدَّ مِن قُبُلٍ فَصَدَقَتْ} (12:26) | division of cases: front, back; and facing: truth, lie
+- {وَٱسْتَبَقَا ٱلْبَابَ وَقَدَّتْ قَمِيصَهُۥ مِن دُبُرٍ} (12:25) | pointing ahead: the clue is laid before anyone needs it
+> **The shirt** ({قَمِيص}) comes three times: with false blood (12:18), torn from behind (12:26–28), and bringing back sight (12:93). A lie, a proof, a cure. A single object ties the story.
+> **12:84.** Grief and Joseph share their sounds. The father hears one in the other. And his eyes “turned white with grief, and he {كَظِيم}”: he **held it in**, as one ties the mouth of a full waterskin.
+* أسف | deep grief
+* قميص | a shirt
+* عجاف | lean, starved
+* كظيم | holding in one’s grief
+? How many roles has the shirt in Yūsuf? | Three: a lie, a proof, a cure | Two: a gift, and then a cover | One: a mark of the royal house | Four: one for each of the kings | 12:18, 12:26, 12:93.
+? What sounds alike in 12:84? | Grief, and Joseph’s name | Tears, and the word for eyes | Father, and the word for sons | White, and the word for long | {أَسَفَىٰ}, {يُوسُفَ}.
+? What figure is in the witness’s words in 12:26–27? | Division into the only two cases | A word used in a far sense | Praise that looks like blame | A reason that is only imagined | Front or back.
+ex 12:25-28
+
+= Full analysis: ar-Raḥmān 1–13 | Find figures of meaning and sound.
+ex 55:1-13
+# Figure | Where
+- opening with a Name alone | {ٱلرَّحْمَٰنُ}: an ayah by itself
+- no wāw in the first four | each a gift, counted on its own
+- order: Quran, **then** man | he was made **for** it
+- pairs | sun and moon, plant and tree, sky and earth
+- opposites | {رَفَعَهَا} (raised), {وَضَعَهَا} (laid down)
+- {ٱلْمِيزَان} three times | the balance of the heavens; of justice; of the scales
+- the refrain in the dual | jinn and mankind, before they are named in 55:14–15
+> Why say {ٱلْمِيزَان} three times where a pronoun would do? Each ayah is to stand by itself, as a law stands: “He set the balance”, “do not transgress in the balance”, “do not make the balance short”.
+> **To finish, choose another page** and make the same table: figure, place, what it adds. If the last column is empty, it was only decoration, so look again.
+* الميزان | the balance, scales
+* الآلاء | bounties
+* المثنى | the dual
+* التعداد | counting out, listing
+? Why are the first ayahs of ar-Raḥmān without wāw? | Each gift is counted by itself | Each gift explains the last one | Each gift belongs to another people | Each gift was given at one time | {ٱلتَّعْدَاد}.
+? To whom does the refrain speak? | Jinn and mankind | Men and women | Moses and Aaron | Sun and moon | The dual.
+? Why is {ٱلْمِيزَان} repeated by name? | Each ayah stands alone as a rule | Each ayah speaks of a new thing | Each ayah has a different reader | Each ayah needs one more syllable | A noun for a pronoun.

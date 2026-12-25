@@ -1,0 +1,346 @@
+= Why rhetoric? | See what grammar leaves unexplained.
+> Grammar tells you a sentence is **correct**. Rhetoric ({ٱلْبَلَاغَة}) asks why it was said **this** way, here, to these people. {إِيَّاكَ نَعْبُدُ} and {نَعْبُدُكَ} are both correct. Only one stands in the Fātiḥah.
+@talkhis وهو علم يعرف به أحوال اللفظ العربي التي بها يطابق مقتضى الحال | It is a science by which the states of Arabic wording are known, by which it matches what the situation requires
+# Science | Its question
+- {ٱلْمَعَانِى} | Does the wording fit the situation?
+- {ٱلْبَيَان} | How clearly, and by which image?
+- {ٱلْبَدِيع} | What adds beauty?
+> We read {تَلْخِيص ٱلْمِفْتَاح} of al-Khaṭīb al-Qazwīnī, preacher of Damascus (d. 739 AH), the text most students of rhetoric have learned for centuries.
+* البلاغة | rhetoric: speech that reaches its goal
+* مقتضى الحال | what the situation requires
+* المعاني | the science of matching wording to situation
+* البيان | the science of images
+* البديع | the science of beauty in speech
+? What does rhetoric ask that grammar does not? | Why it was said in just this way | Whether the endings are correct | How many roots the words have | Which reader recited the words | Fit, not only correctness.
+? Which science studies simile and metaphor? | {ٱلْبَيَان} | {ٱلْمَعَانِى} | {ٱلْبَدِيع} | {ٱلصَّرْف} | Images.
+? What does {مُقْتَضَى ٱلْحَالِ} mean? | What the situation calls for | What the reader feels inside | What the dictionary records | What the rhyme demands | The heart of the science.
+! kase NOM;ACC 4
+
+= The clear word | Read what makes a word {فَصِيح}.
+@talkhis فالفصاحة في المفرد: خلوصه من تنافر الحروف والغرابة ومخالفة القياس | Purity in a single word is its being free of clashing letters, of strangeness, and of breaking the pattern
+# Fault | What it is
+- {تَنَافُر} | letters that are hard to say together
+- {غَرَابَة} | a word so rare that it must be hunted for
+- {مُخَالَفَة ٱلْقِيَاس} | a form against the rules of word building
+> **Is {ضِيزَىٰٓ} (53:22) “strange”?** {تِلْكَ إِذًا قِسْمَةٌ ضِيزَىٰٓ}: “that, then, would be an unfair division”. The word is rare, but known to the first hearers. And writers on style have noted: a strange word for a strange act — giving Allah daughters, whom they themselves despised. The sound fits.
+* الفصاحة | purity and clarity of language
+* تنافر الحروف | letters that clash
+* الغرابة | strangeness, rarity
+* مخالفة القياس | breaking the regular pattern
+? Which is NOT a fault of a single word in the Talkhīṣ? | Having more than three letters | Letters clashing together | Being strange and rare | Breaking the pattern | Length alone is no fault.
+? What does {ضِيزَىٰٓ} describe? | An unfair division | A cruel punishment | A distant journey | A hidden meaning | 53:22.
+? How has its rarity been explained? | A strange word suits a strange act | A copyist chose it for the rhyme | A poet had made it famous before | A foreign tongue had no other word | Sound and sense.
+! root 5
+
+= Eloquent speech | Read the definition you will use for two years.
+@talkhis والبلاغة في الكلام: مطابقته لمقتضى الحال مع فصاحته | Eloquence in speech is its matching what the situation requires, together with its purity
+@talkhis فإن مقامات الكلام متفاوتة | for the settings of speech differ
+@talkhis ولكل كلمة مع صاحبتها مقام | and every word has, with its companion, a setting
+> The setting ({مَقَام}) that wants an indefinite is not the one that wants a definite. The one that wants brevity is not the one that wants length. So no form is “best” in itself.
+> **Test:** in 6:151 {نَّحْنُ نَرْزُقُكُمْ وَإِيَّاهُمْ} and in 17:31 {نَّحْنُ نَرْزُقُهُمْ وَإِيَّاكُمْ}. The first speaks to parents who **are** poor ({مِّنْ إِمْلَٰقٍ}): so **your** provision first. The second to those who **fear** poverty ({خَشْيَةَ إِمْلَٰقٍ}): so **the children’s** first. Same message, two situations, two orders.
+* المقام | the setting, the occasion of speech
+* مطابقة | matching
+* متفاوتة | differing in degree
+* إملاق | poverty
+? Why is “you” first in 6:151? | The parents are already poor | The parents only fear poverty | The parents are asking for wealth | The parents have many children | {مِّنْ إِمْلَٰقٍ}.
+? Why are the children first in 17:31? | The fear is about feeding them | The surah is a longer one | The rhyme calls for that order | The command is to the children | {خَشْيَةَ إِمْلَٰقٍ}.
+? What makes speech eloquent, by this definition? | Fitting the situation, in pure language | Using the rarest words one can find | Saying as much as possible each time | Following the order of grammar books | Two conditions.
+ex 6:151
+ex 17:31
+
+= Statement and request | Divide all speech in two.
+@talkhis لأن الكلام إما خبر أو إنشاء | for speech is either a statement or a performance
+> {خَبَر}: it can match reality or not, so it may be true or false. {إِنشَاء}: it brings something about by being said: a command, a question, a wish, an oath. No one can answer “that’s false!” to “Stand!”.
+# Kind | Ayah
+- {خَبَر} | {ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ} (39:62)
+- command | {أَقِمِ ٱلصَّلَوٰةَ} (17:78)
+- prohibition | {وَلَا تَقْرَبُوا۟ ٱلزِّنَىٰٓ} (17:32)
+- question | {هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ} (88:1)
+- wish | {يَٰلَيْتَنِى كُنتُ تُرَٰبًۢا} (78:40)
+- call | {يَٰٓأَيُّهَا ٱلنَّاسُ} (2:21)
+* الخبر | a statement: true or false
+* الإنشاء | speech that performs an act
+* الواقع | reality, what is the case
+* المسند إليه | that which something is said about
+* المسند | what is said about it
+? Which is {إِنشَاء}? | {يَٰلَيْتَنِى كُنتُ تُرَٰبًۢا} | {ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ} | {وَجَآءَ رَبُّكَ} | {إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ} | A wish.
+? What is the test for {خَبَر}? | It can be called true or false | It begins with a noun or a name | It is about something in the past | It has an object and an adverb | Reality.
+? What are the two pillars of every sentence in rhetoric? | {ٱلْمُسْنَد إِلَيْهِ} and {ٱلْمُسْنَد} | {ٱلْمُضَاف} and {ٱلْمُضَاف إِلَيْهِ} | {ٱلْحَال} and {ٱلتَّمْيِيز} | {ٱلْجَارّ} and {ٱلْمَجْرُور} | Subject and predicate, by sense.
+! part ما/INTG;لا/PRO;ل/IMPV 4
+
+= Three listeners | Match emphasis to the hearer.
+@talkhis فإن كان خالي الذهن من الحكم والتردد فيه استغني عن مؤكدات الحكم | If his mind is empty of the matter and of doubt in it, emphasis is not needed
+@talkhis وإن كان مترددا فيه طالبا له حسن تقويته بمؤكد | and if he wavers in it, seeking it, it is good to strengthen it with an emphasis
+@talkhis وإن كان منكرا وجب توكيده بحسب الإنكار | and if he denies it, it must be emphasized according to the denial
+> Al-Qazwīnī’s own proof is Yā-Sīn. First the messengers say {إِنَّآ إِلَيْكُم مُّرْسَلُونَ} (36:14): one emphasis. They are called liars. Then: {رَبُّنَا يَعْلَمُ إِنَّآ إِلَيْكُمْ لَمُرْسَلُونَ} (36:16): an oath-like phrase, {إِنَّ}, and the lām. **The denial grew, so the emphasis grew.**
+* خالي الذهن | with an empty mind: has not heard of it
+* المتردد | one who wavers
+* المنكر | one who denies
+* المؤكد | a tool of emphasis
+? What was added in 36:16 to the words of 36:14? | “Our Lord knows”, and a lām | “Our Lord knows”, and a wāw | A question, and a second verb | A promise, and a new subject | The denial had grown.
+? What does a hearer with an empty mind need? | No emphasis | One emphasis | Two emphases | An oath | {خَالِى ٱلذِّهْنِ}.
+? With whom is emphasis required? | The one who denies | The one who wavers | The one who listens | The one who agrees | {ٱلْمُنكِر}.
+ex 36:13-17
+
+= Emphasis against expectation | Read emphasis where no one denies.
+> Sometimes a hearer is **treated as** something he is not.
+# Ayah | Hearer | Treated as
+- {ثُمَّ إِنَّكُم بَعْدَ ذَٰلِكَ لَمَيِّتُونَ} (23:15) | no one denies death | a denier: he lives as if he will not die
+- {ثُمَّ إِنَّكُمْ يَوْمَ ٱلْقِيَٰمَةِ تُبْعَثُونَ} (23:16) | many deny rising | less than a denier: the proofs are so clear
+- {وَلَا تُخَٰطِبْنِى فِى ٱلَّذِينَ ظَلَمُوٓا۟ إِنَّهُم مُّغْرَقُونَ} (11:37) | Noah has not asked | one who wonders: the first words raise the question
+> Death: {إِنَّ} **and** lām. Resurrection: {إِنَّ} only. One would expect the reverse! The heedless need waking about what they know. The deniers need only look at the proofs.
+@talkhis فيجعل غير السائل كالسائل إذا قدم إليه ما يلوح له بالخبر | One who does not ask is treated as one who asks, when something is put before him that hints at the news
+* تنزيل منزلة | treating someone as if he were
+* الغفلة | heedlessness
+* يلوح بالخبر | hints at the news
+* مقتضى الظاهر | what one would expect at first sight
+? Why is death given more emphasis than rising in 23:15–16? | People live as if they will not die | People have no proof of their death | People deny death more than rising | People had asked about death first | Treated as deniers.
+? Why does 11:37 have {إِنَّ}? | “Do not speak to Me” makes one ask why | Noah had denied what he was told | The people were listening to the talk | The verb after it is in the passive | A hinted question.
+? What is it called when wording goes against first expectation? | Leaving {مُقْتَضَى ٱلظَّاهِرِ} | Leaving {ٱلْفَصَاحَة} | Leaving {ٱلْقِيَاس} | Leaving {ٱلْخَبَر} | On purpose.
+ex 23:12-16
+
+= Real and figurative attribution | Read {ٱلْمَجَاز ٱلْعَقْلِىّ}.
+> “The spring made the herbs grow.” Every word is literal. The figure lies in **who** is said to do it. This is {مَجَاز عَقْلِىّ}: giving an act to something linked with it: its time, place, cause or tool.
+# Ayah | Act given to | Link
+- {فَمَا رَبِحَت تِّجَٰرَتُهُمْ} (2:16) | the trade, not the traders | cause
+- {يُذَبِّحُ أَبْنَآءَهُمْ} (28:4) | Pharaoh, not his soldiers | he commanded it
+- {يَوْمًا يَجْعَلُ ٱلْوِلْدَٰنَ شِيبًا} (73:17) | the day | time
+- {تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ} (2:25) | the rivers, not the water | place
+- {زَادَتْهُمْ إِيمَٰنًا} (8:2) | the ayahs | cause
+@talkhis ينزع عنهما لباسهما | pulling from them their clothing
+> That phrase, from 7:27, is one of his examples: Satan is said to strip them, for he was the cause.
+* المجاز العقلي | figurative attribution of an act
+* الإسناد | attributing one thing to another
+* العلاقة | the link that allows the figure
+* القرينة | the clue that the literal is not meant
+? Where does the figure lie in {فَمَا رَبِحَت تِّجَٰرَتُهُمْ}? | In saying the trade profits | In saying the trade was bad | In the word “trade” only | In the denial at the front | Traders profit.
+? What is the link in {يَوْمًا يَجْعَلُ ٱلْوِلْدَٰنَ شِيبًا}? | Time | Place | Tool | Likeness | The day it happens.
+? How does this figure differ from metaphor? | The words are literal, the doer is not | The doer is literal, the words are not | There is no clue that points it out | It is found in poetry but not in prose | {إِسْنَاد}.
+! perf 3FS;3MS 5
+
+= Leaving the subject out | Read reasons for silence.
+@talkhis أما حذفه فللاحتراز عن العبث بناء على الظاهر | As for dropping it: to guard against saying what is needless, going by what is plain
+@talkhis واختبار تنبه السامع | or testing how alert the hearer is
+# Ayah | Dropped | Why
+- {وَمَآ أَدْرَىٰكَ مَا هِيَهْ نَارٌ حَامِيَةٌۢ} (101:10–11) | “it is” | the hearer waits for the word
+- {صُمٌّۢ بُكْمٌ عُمْىٌ} (2:18) | “they are” | they are not worth naming
+- {عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ} (6:73) | “He is” | only One can be meant
+- {وَخُلِقَ ٱلْإِنسَٰنُ ضَعِيفًا} (4:28) | the Creator | known to all
+> 72:10 is delicate: {وَأَنَّا لَا نَدْرِىٓ أَشَرٌّ أُرِيدَ بِمَن فِى ٱلْأَرْضِ أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًا}. The jinn say “evil **was intended**”, naming no one. But for good: “**their Lord** intended”. Courtesy in grammar.
+* العبث | what is needless
+* الاحتراز | guarding against
+* صون اللسان | sparing one’s tongue a name
+* الأدب | courtesy
+? What courtesy do the jinn show in 72:10? | They name their Lord with good, not evil | They ask for leave before they speak | They thank the Prophet for reciting | They lower their voices for the Quran | Passive, then active.
+? Why is “it is” dropped in 101:11? | The awaited word stands alone | The subject is not known at all | The rhyme has no room for it | The word had been said before | {نَارٌ حَامِيَةٌۢ}.
+? What does dropping the subject in 2:18 suggest? | They do not deserve a mention | They are too many to be named | They have turned to the truth | They had been praised before | Scorn.
+! pass 6
+
+= Naming the subject | Read reasons for saying what could be left out.
+> The subject is said because that is the default; to make it firm; to honor; or because one enjoys the talk. Asked {وَمَا تِلْكَ بِيَمِينِكَ يَٰمُوسَىٰ} (20:17), “a staff” would do. Moses says {هِىَ عَصَاىَ أَتَوَكَّؤُا۟ عَلَيْهَا وَأَهُشُّ بِهَا عَلَىٰ غَنَمِى وَلِىَ فِيهَا مَـَٔارِبُ أُخْرَىٰ}.
+@talkhis أو بسط الكلام حيث الإصغاء مطلوب | or drawing out the talk where being listened to is desired
+> Who would cut short a talk with his Lord? Then he stops himself: “and I have **other uses** for it”: love, then reverence.
+> Repeating a name where a pronoun would do: {وَبِٱلْحَقِّ أَنزَلْنَٰهُ وَبِٱلْحَقِّ نَزَلَ} (17:105); {ٱلْحَآقَّةُ مَا ٱلْحَآقَّةُ} (69:1–2); {قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ} (112:1–2). Each statement stands on its own feet.
+* الذكر | mentioning
+* بسط الكلام | drawing out the talk
+* الإصغاء | listening
+* وضع الظاهر موضع المضمر | a noun where a pronoun is expected
+? Why does Moses say more than was asked? | He delights in speaking with his Lord | He does not understand the question | He is afraid that the staff be taken | He was told to describe it in full | {بَسْط ٱلْكَلَامِ}.
+? What does repeating {ٱللَّهُ} in 112:2 do? | It makes the statement stand by itself | It marks the start of a new surah | It makes good the lack of a verb | It gives a second name to the same One | A noun for a pronoun.
+? What does {مَا ٱلْحَآقَّةُ} express by repeating the noun? | Awe | Doubt | Thanks | Regret | Not “what is it?”
+ex 20:17-18
+ex 69:1-3
+
+= Pronouns that turn | Read {ٱلِٱلْتِفَات}.
+@talkhis الالتفات هو التعبير عن معنى بطريق من الثلاثة بعد التعبير عنه بآخر منها | “Turning” is expressing a sense by one of the three ways after expressing it by another of them
+> The three ways: “I/we”, “you”, “he”. A turn wakes the listener, and each has its own point.
+# Turn | Ayah
+- he → you | {مَٰلِكِ يَوْمِ ٱلدِّينِ إِيَّاكَ نَعْبُدُ} (1:4–5)
+- we → He | {إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ فَصَلِّ لِرَبِّكَ} (108:1–2)
+- you → they | {حَتَّىٰٓ إِذَا كُنتُمْ فِى ٱلْفُلْكِ وَجَرَيْنَ بِهِم} (10:22)
+- I → you | {وَمَا لِىَ لَآ أَعْبُدُ ٱلَّذِى فَطَرَنِى وَإِلَيْهِ تُرْجَعُونَ} (36:22)
+- he → We | {وَٱللَّهُ ٱلَّذِىٓ أَرْسَلَ ٱلرِّيَٰحَ فَتُثِيرُ سَحَابًا فَسُقْنَٰهُ} (35:9)
+> **1:5.** Praise, mercy, mastery: each name moves the servant nearer, until he can say “**You**”.
+> **10:22.** “You were on the ship, and they ran with **them**”: as if telling others about these people, to make them wonder at them.
+* الالتفات | turning from one person to another
+* التكلم | speaking as I or we
+* الخطاب | speaking to you
+* الغيبة | speaking of him or them
+? What does the turn in 1:5 express? | The servant has come near enough to say “You” | The servant has begun to speak of someone else | The servant is no longer sure who hears him | The servant now speaks for the angels | Praise brings near.
+? What turn is in 108:1–2? | From “We” to “your Lord” | From “you” to “they” | From “He” to “We” | From “I” to “you” | {لِرَبِّكَ}, not {لَنَا}.
+? What turn is in 36:22? | From “I” to “you” | From “you” to “I” | From “they” to “you” | From “we” to “he” | “… and to Him **you** return.”
+ex 10:22
+
+= Defining the subject: names and relatives | Read why a relative clause was chosen.
+@talkhis أو زيادة التقرير نحو: {وراودته التي هو في بيتها عن نفسه} | or for more confirmation, as in “and she in whose house he was sought to seduce him”
+@talkhis أو التفخيم نحو: {فغشيهم من اليم ما غشيهم} | or for awe, as in “and there covered them, of the sea, what covered them”
+> **12:23.** Not her name, not “the ruler’s wife”. “**She in whose house he was**”: he lived under her power, she had every means, and still he refused. The clause proves his purity. And it spares a name.
+> **20:78.** “What covered them”: words fail, so the mind must fill in.
+> **40:60.** {إِنَّ ٱلَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِى سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ}. The clause hints at what is coming: those too proud will enter **humbled**.
+* التقرير | confirming, making firm
+* التفخيم | inspiring awe
+* الإيماء | a hint
+* الموصولية | using a relative noun
+? What does “in whose house he was” prove in 12:23? | How strong the temptation was | How large the ruler’s house was | How long the boy had been a slave | How kind his mistress had been | And his purity.
+? What does {مَا غَشِيَهُمْ} leave to the hearer? | To imagine the size of it | To count the drowned | To name the sea itself | To ask who was saved | {ٱلتَّفْخِيم}.
+? What hint lies in 40:60? | Pride will be answered by humbling | Worship will be made very easy | The proud will ask for more time | The clause has nothing to add | {دَاخِرِينَ}.
+ex 12:23
+
+= Defining the subject: this, that, and the | Read near and far.
+@talkhis أو تحقيره بالقرب نحو: {أهذا الذي يذكر آلهتكم} | or belittling it by nearness, as in “Is this the one who speaks of your gods?”
+@talkhis أو تعظيمه بالبعد نحو: {الم (1) ذلك الكتاب} | or honoring it by distance, as in “Alif-Lām-Mīm. That is the Book”
+# Tool | Near | Far
+- honors | {إِنَّ هَٰذَا ٱلْقُرْءَانَ يَهْدِى} (17:9): within reach | {ذَٰلِكَ ٱلْكِتَٰبُ}: high above
+- belittles | {أَهَٰذَا ٱلَّذِى بَعَثَ ٱللَّهُ رَسُولًا} (25:41) | {فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ} (107:2)
+> After a list of qualities, {أُو۟لَٰٓئِكَ} says: **because of these** they deserve what follows: {أُو۟لَٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ} (2:5).
+> **{ٱلْ}** may point to one that is known ({فَعَصَىٰ فِرْعَوْنُ ٱلرَّسُولَ}, 73:16), to the kind ({وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ}, 21:30), or to all ({إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ}, 103:2).
+* التحقير | belittling
+* التعظيم | honoring
+* العهد | pointing to something known
+* الاستغراق | taking in all
+? Why “that” Book in 2:2? | Its rank is high and far above | It was kept in a distant place | It had not yet been written down | It is not the one being recited | {ٱلتَّعْظِيم بِٱلْبُعْدِ}.
+? What does {أُو۟لَٰٓئِكَ} add in 2:5? | They earn it by the qualities just listed | They stand far away from the speaker | They are few in number among the people | They are not the ones listed before it | “Those” after a list.
+? What is {ٱلْ} in {ٱلْإِنسَٰنَ} (103:2)? | For all, as the exception proves | For one man who was well known | For a man just spoken of before | For the kind of thing man is made of | {إِلَّا ٱلَّذِينَ ءَامَنُوا۟}.
+! def 5
+
+= The indefinite subject | Read greatness, smallness and kind.
+@talkhis وأما تنكيره فللإفراد نحو: {وجآء رجل من أقصا المدينة يسعى} | As for its being indefinite: for one only, as in “and a man came from the farthest part of the city, running”
+@talkhis أو النوعية نحو: {وعلى أبصارهم غشاوة} | or for a kind, as in “and over their sight is a covering”
+@talkhis أو التقليل نحو: {ورضوان من الله أكبر} | or for smallness of amount, as in “and approval from Allah is greater”
+> **9:72 is worth a day’s thought.** After gardens and fine dwellings: “and **a little** approval from Allah is greater” than all of it. The smallness of {رِضْوَٰنٌ} makes it greater still. Others: indefinite for **greatness**, “an approval beyond describing”.
+> **2:279.** {فَأْذَنُوا۟ بِحَرْبٍ مِّنَ ٱللَّهِ}: “**a** war”, one whose size you do not know. Worse than “the war”.
+> **2:7.** “A covering”: a strange kind, one of blindness to signs.
+* النوعية | showing a kind
+* التقليل | showing a small amount
+* التكثير | showing a great number
+* الإفراد | showing just one
+? What does the indefinite {رِضْوَٰنٌ} say, for al-Qazwīnī? | Even a little of it is greater than all | It is one approval among very many | It is an approval of an unknown kind | It is the approval spoken of before | {ٱلتَّقْلِيل}.
+? What does the indefinite {حَرْبٍ} do in 2:279? | It makes the war beyond measure | It makes the war a short one | It makes the war one of many | It makes the war a known one | {ٱلتَّعْظِيم}.
+? What does the indefinite {رَجُلٌ} show in 28:20? | A single man, whoever he was | A great man, known to them all | A kind of man, like no other | A few men, coming together | {ٱلْإِفْرَاد}.
+! def 5
+
+= Followers of the subject | Read what adjectives and substitutes are for.
+> An adjective may do more than describe.
+# Ayah | What it does
+- {فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ وَٰحِدَةٌ} (69:13) | confirms: one is enough
+- {وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ وَلَا طَٰٓئِرٍ يَطِيرُ بِجَنَاحَيْهِ} (6:38) | widens: truly every bird
+- {لَا تَتَّخِذُوٓا۟ إِلَٰهَيْنِ ٱثْنَيْنِ} (16:51) | shows the point: it is **two** that is forbidden
+- {يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟} (5:44) | praises the quality itself
+> **Birds fly with wings. Why say it?** Al-Qazwīnī follows az-Zamakhsharī: to make the meaning cover the whole **kind**, on land and in the air, so none is left out of “communities like you”.
+> **{إِلَٰهَيْنِ ٱثْنَيْنِ}.** The dual already means two. But a word like “two gods” says both “god” and “two”. The adjective tells which one is the target: the number.
+* الوصف الكاشف | an adjective that uncovers the meaning
+* التوكيد | emphasis
+* رفع التوهم | removing a wrong idea
+* الشمول | covering all
+? Why add “that flies with its two wings” in 6:38? | To take in every single kind of bird | To leave out the birds that only walk | To tell birds from the winged insects | To describe the beauty of the flight | {ٱلشُّمُول}.
+? What does {ٱثْنَيْنِ} make clear in 16:51? | That the number is the point | That the gods are known ones | That the word is not a dual | That three would be allowed | Two is what is denied.
+? What does {وَٰحِدَةٌ} do in 69:13? | It confirms a oneness already heard | It gives a number not known before | It tells this blast from a second one | It makes the word agree with “horn” | {تَوْكِيد}.
+! why adj 6
+
+= The predicate: noun or verb | Weigh lasting against renewed.
+> A **noun** as predicate says a thing **is so**, with no time. A **verb** says it **happens**, again and again, or at a time.
+# Ayah | Contrast
+- {يُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَمُخْرِجُ ٱلْمَيِّتِ مِنَ ٱلْحَىِّ} (6:95) | verb for life, noun for death
+- {سَوَآءٌ عَلَيْكُمْ أَدَعَوْتُمُوهُمْ أَمْ أَنتُمْ صَٰمِتُونَ} (7:193) | calling: at times; silence: their usual state
+- {أَوَلَمْ يَرَوْا۟ إِلَى ٱلطَّيْرِ فَوْقَهُمْ صَٰٓفَّٰتٍ وَيَقْبِضْنَ} (67:19) | wings spread: lasting; drawn in: now and then
+- {قَالُوا۟ سَلَٰمًا قَالَ سَلَٰمٌ} (11:69) | verb implied; then a lasting peace
+> **67:19**, az-Zamakhsharī: flight is like swimming; the basis is spreading the limbs, and drawing in only comes at times to help. So a noun, and then a verb. **Two words describe how a bird flies.**
+@talkhis وأما كونه فعلا فللتقييد بأحد الأزمنة الثلاثة على أخصر وجه مع إفادة التجدد | As for its being a verb: to limit it to one of the three times in the shortest way, while giving the sense of renewal
+* الثبوت | being fixed, lasting
+* التجدد | being renewed, happening again
+* الدوام | lasting on
+* التقييد | limiting
+? Why {صَٰٓفَّٰتٍ} but {وَيَقْبِضْنَ} in 67:19? | Spreading is the base, drawing in is occasional | Spreading is past, drawing in is yet to come | Spreading is for many, drawing in is for one | Spreading is seen, drawing in is only heard | Noun, then verb.
+? What does a verb add as predicate? | Renewal and time | Permanence | Praise | Doubt | {ٱلتَّجَدُّد}.
+? What does {أَنتُمْ صَٰمِتُونَ} suggest in 7:193? | That silence is their usual state | That silence was commanded them | That silence came after the call | That silence is better than a call | A noun.
+ex 67:19
+
+= The present for the past | Read a verb that makes you see.
+> A story told in the past suddenly uses a **present** verb. The scene moves before your eyes. This is {ٱسْتِحْضَار ٱلصُّورَةِ}.
+# Ayah | What you see
+- {وَٱللَّهُ ٱلَّذِىٓ أَرْسَلَ ٱلرِّيَٰحَ فَتُثِيرُ سَحَابًا} (35:9) | the clouds being stirred up
+- {فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا تَقْتُلُونَ} (2:87) | the killing, still shocking
+- {إِنِّىٓ أَرَىٰ فِى ٱلْمَنَامِ أَنِّىٓ أَذْبَحُكَ} (37:102) | the dream, again in front of him
+- {أَلَمْ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَتُصْبِحُ ٱلْأَرْضُ مُخْضَرَّةً} (22:63) | the green spreading
+> The reverse: a **past** verb for the future says “so sure it has happened”: {أَتَىٰٓ أَمْرُ ٱللَّهِ فَلَا تَسْتَعْجِلُوهُ} (16:1); {وَنُفِخَ فِى ٱلصُّورِ} (39:68); {وَنَادَىٰٓ أَصْحَٰبُ ٱلْجَنَّةِ} (7:44).
+* استحضار الصورة | bringing the scene before the eyes
+* تحقق الوقوع | certainty that it will happen
+* حكاية الحال الماضية | telling the past as if present
+* العدول | moving from the expected form
+? Why {تَقْتُلُونَ} and not {قَتَلْتُمْ} in 2:87? | To make the ugly act present to the eye | To say that it has not yet taken place | To agree with the number of “a group” | To make it a lighter charge than denial | And it fits the rhyme.
+? What does {أَتَىٰٓ أَمْرُ ٱللَّهِ} express? | It is as sure as if it had come | It came before the ayah was revealed | It will come only when they ask | It comes once in each generation | “So do not seek to hasten it.”
+? How do you know {أَتَىٰٓ} is not a real past? | “Do not hasten it” follows | “Allah” is the doer in it | The surah is a Meccan one | The verb has a weak letter | 16:1.
+! tense 6
+
+= Conditions chosen with care | Read {إِنْ}, {إِذَا} and {لَوْ} as rhetoric.
+> {إِذَا} for the expected, {إِنْ} for the doubtful or rare, {لَوْ} for what did not happen. Watch 7:131.
+@talkhis {فإذا جاءتهم الحسنة قالوا لنا هذه وإن تصبهم سيئة يطيروا بموسى ومن معه} | “So when good came to them, they said: this is ours. And if a bad thing befell them, they saw a bad omen in Moses and those with him”
+> **Good**: {إِذَا}, a past verb, definite {ٱلْحَسَنَةُ}: it comes often. **Bad**: {إِن}, a present verb, indefinite {سَيِّئَةٌ}: rare and small. Three choices, one message: Allah gives much good, and little harm. And yet!
+# Ayah | Why this word
+- {وَإِن كُنتُمْ فِى رَيْبٍ} (2:23) | doubt should hardly exist, given the proofs
+- {قُلْ إِن كَانَ لِلرَّحْمَٰنِ وَلَدٌ} (43:81) | supposed, only to be refuted
+- {وَلَوْ تَرَىٰٓ إِذْ وُقِفُوا۟ عَلَى ٱلنَّارِ} (6:27) | the scene is certain, but not yet seen
+* الجزم بالوقوع | certainty that it will happen
+* النادر | what is rare
+* الفرض | supposing, for argument
+* التوبيخ | rebuke
+? What three choices show that good is common in 7:131? | “When”, a past verb, a definite noun | “If”, a present verb, an indefinite noun | “Were it”, a denial, and a plural noun | “Until”, a command, and a dual noun | Compare the second half.
+? Why {إِن كُنتُمْ فِى رَيْبٍ} and not {إِذَا}? | Doubt has no good reason to exist | Doubt had not reached any of them | Doubt is something in the future | Doubt was common among them all | A gentle rebuke.
+? What is {إِن} doing in 43:81? | Supposing the impossible, to refute it | Hoping for what may yet come | Asking a question he cannot answer | Promising what will soon be seen | {ٱلْفَرْض}.
+ex 7:131
+
+= Word order 1: what comes first | Read why the subject leads.
+> The Prophet’s language has a free order, so order **means** something. In a nominal sentence the subject comes first by default. It may also lead to bring joy or dread early, to hold the ear, or to restrict.
+@dalail كأنهم يقدمون الذي بيانه أهم لهم، وهم ببيانه أعنى | It is as if they put first what matters more to them to make clear, and what they care more to make clear
+> Al-Jurjānī quotes this from **Sībawayh**, and adds: do not stop at “it was put first for care”. Ask **why** it deserved care.
+# Order | Ayah
+- subject first, verb after: the doer is stressed | {ٱللَّهُ يَبْسُطُ ٱلرِّزْقَ} (13:26)
+- in a denial: “it is not they who …” | {وَمَا هُم بِخَٰرِجِينَ مِنَ ٱلنَّارِ} (2:167)
+- to build up | {وَهُمْ يُخْلَقُونَ} (16:20)
+> {وَٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ لَا يَخْلُقُونَ شَيْـًٔا وَهُمْ يُخْلَقُونَ}: “they create nothing, and it is **they** who are created”.
+* التقديم | putting first
+* التأخير | putting last
+* الاختصاص | singling out
+* تقوية الحكم | making the statement strong
+? What does al-Jurjānī add to Sībawayh’s remark? | Ask why it deserved the care | Ask who first said it that way | Leave the question of order alone | Count how often the order occurs | “For care” is not enough.
+? What does {ٱللَّهُ يَبْسُطُ ٱلرِّزْقَ} stress? | That it is He who does it | That provision is always wide | That the act happened only once | That the hearer already agrees | Subject before verb.
+? What is default in a nominal sentence? | The subject first | The predicate first | The verb first | No fixed order | Then ask why it changed.
+! kase NOM 6
+
+= Word order 2: object and phrase first | Read restriction and rhyme together.
+# Ayah | Moved forward | Effect
+- {إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ} (1:5) | the object | You alone
+- {بَلِ ٱللَّهَ فَٱعْبُدْ} (39:66) | the object | Him, not others
+- {ثُمَّ ٱلْجَحِيمَ صَلُّوهُ} (69:31) | the object | dread, and rhyme
+- {فَأَوْجَسَ فِى نَفْسِهِۦ خِيفَةً مُّوسَىٰ} (20:67) | object before doer | rhyme, and suspense
+@talkhis {فأوجس في نفسه خيفة موسى} | “So he felt within himself a fear, did Moses”
+> **Is it only for rhyme?** Az-Zamakhsharī and later writers held that the ending is never **merely** for sound: a sense goes with it. In 20:67 the fear is told before its owner; you wait to learn who was afraid.
+> **{ٱقْرَأْ بِٱسْمِ رَبِّكَ} (96:1).** Why not “In the name of your Lord, read”, as in {بِسْمِ ٱللَّهِ}? It was the first revelation. **Reading** was the matter in hand.
+* رعاية الفاصلة | care for the ayah’s ending
+* تقديم المعمول | putting the governed word first
+* التشويق | making one wait eagerly
+* الأهم | what matters most
+? Why does “Read” come first in 96:1? | Reading was the matter in hand | Allah’s name may not come first | The verb is always first in Arabic | It is an answer to a question | The first revelation.
+? What besides rhyme does the order of 20:67 give? | We wait to learn who felt fear | We learn that the fear was small | We hear that Moses was alone | We see that the staff had moved | Suspense.
+? What does {بَلِ ٱللَّهَ فَٱعْبُدْ} mean? | Worship Him alone | Worship Him also | Worship Him first | Worship Him again | Object first.
+! obj 4
+ex 20:65-69
+
+= Full analysis: al-Kawthar | Apply all of Maʿānī 1 to three ayahs.
+ex 108:1-3
+# Choice | Reason
+- {إِنَّآ} | emphasis, and the plural of majesty: a gift worthy of the Giver
+- {أَعْطَيْنَٰكَ}, past | as sure as done
+- verb after the subject | “it is **We** who gave”
+- {ٱلْكَوْثَرَ} | {فَوْعَل}, from {كَثْرَة}: abundance beyond bounds; and a river in Paradise, in the sound hadith
+- {لِرَبِّكَ}, not {لَنَا} | a turn: the One who raised you deserves your prayer
+- {هُوَ ٱلْأَبْتَرُ} | restriction: **he**, and not you
+> They said the Prophet was {أَبْتَر}, cut off, with no sons living. The surah answers in ten words: you have been given everything; it is your hater who is cut off. The first ayah gives, the second asks for thanks, the third defends.
+@talkhis {إنآ أعطيناك الكوثر (1) فصل لربك وانحر} | “We have given you abundance. So pray to your Lord and sacrifice”
+* الكوثر | abundance; a river in Paradise
+* شانئ | one who hates
+* الأبتر | cut off, without offspring or good
+* ضمير الفصل | the pronoun that separates and restricts
+? What does {هُوَ} do in {هُوَ ٱلْأَبْتَرُ}? | It says: he and none other | It says: he was once so | It stands in place of a name | It turns the words to a question | {ضَمِير ٱلْفَصْلِ}.
+? Why {لِرَبِّكَ} and not “to Us”? | It reminds him who raised him | It hides the One who had given | It keeps the count of the letters | It changes who is to be prayed to | {ٱلِٱلْتِفَات} with a reason.
+? What does the pattern {فَوْعَل} add in {ٱلْكَوْثَر}? | Overflowing plenty | Smallness of size | The place of an act | The doer of an act | From {كَثْرَة}.
