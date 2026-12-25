@@ -1,0 +1,343 @@
+= The gatherer of rulings | Read al-Qurṭubī’s promise.
+@qurtubi وشرطي في هذا الكتاب: إضافة الأقوال إلى قائليها، والأحاديث إلى مصنفيها | and my condition in this book is to trace views to those who said them, and hadiths to those who compiled them
+@qurtubi فإنه يقال: من بركة العلم أن يضاف القول إلى قائله | for it is said: of the blessing of knowledge is that a saying be traced to the one who said it
+> Muḥammad ibn Aḥmad al-Qurṭubī left Córdoba when it fell (633 AH), and died in Upper Egypt (671 AH). His {ٱلْجَامِع لِأَحْكَامِ ٱلْقُرْءَانِ} explains the whole Quran, and stops longest where an ayah carries a **ruling**. A Mālikī, but often he says {قُلْتُ} against his own school, when the proof is stronger.
+> His form: {فِيهِ خَمْسُ مَسَآئِلَ}: “in it are five questions: the first …”.
+* مصنف | a compiler, an author
+* بركة العلم | the blessing of knowledge
+* المسألة | a question, an issue
+* آيات الأحكام | ayahs that carry rulings
+? What is his condition? | To name the owner of each view | To leave out all weak reports | To follow the Mālikī school alone | To explain only ayahs of law | {إِضَافَةُ ٱلْأَقْوَالِ إِلَىٰ قَآئِلِيهَا}.
+? How are his pages arranged? | In numbered questions | In alphabetical order | In chains of reports | In lines of verse | {مَسَآئِل}.
+? When does he leave the view of his own school? | When the proof is stronger | When the ayah is a short one | When his teacher had died | When the caliph asks him to | Fairness.
+! root 5
+
+= The words of the jurists | Learn five rulings and more.
+# Term | Meaning
+- {وَاجِب}, {فَرْض} | required: rewarded if done, sinful if left
+- {مَنْدُوب}, {مُسْتَحَبّ} | recommended
+- {مُبَاح} | allowed, either way
+- {مَكْرُوه} | disliked: better left
+- {حَرَام} | forbidden
+- {صَحِيح} / {بَاطِل}, {فَاسِد} | valid / invalid
+- {شَرْط} | a condition, outside the act: washing for prayer
+- {رُكْن} | a pillar, inside the act: bowing
+- {رُخْصَة} / {عَزِيمَة} | a concession / the original rule
+> The Ḥanafīs part {فَرْض} (proved by certain text) from {وَاجِب} (proved by probable text). Others use them as one. **Ask which school is speaking.**
+> The Quran rarely uses these labels. It says {كُتِبَ}, {حُرِّمَتْ}, {لَا جُنَاحَ}, {خَيْرٌ لَّكُمْ}, or simply commands. The jurist **translates** its many voices into five degrees.
+* المندوب | the recommended
+* المباح | the allowed
+* الرخصة | a concession
+* الركن | a pillar of an act
+? What is the difference of {شَرْط} and {رُكْن}? | Outside the act, and inside it | Before noon, and after noon | For men only, and for women | In the Quran, and in hadith | Washing; bowing.
+? Who distinguishes {فَرْض} from {وَاجِب}? | The Ḥanafīs | The Mālikīs | The Shāfiʿīs | The Ḥanbalīs | By strength of proof.
+? What does {لَا جُنَاحَ} show? | Permission | Command | Prohibition | Dislike | “No blame.”
+! pass 4
+
+= Purity: 5:6 and its thirty-two questions | See how much one ayah holds.
+@qurtubi فيه اثنتان وثلاثون مسألة | in it are thirty-two questions
+@qurtubi لكن من حيث كان الوضوء متقررا عندهم مستعملا، فكان الآية لم تزدهم فيه إلا تلاوته، وإنما أعطتهم الفائدة والرخصة في التيمم | but since washing for prayer was already settled and practiced among them, it was as if the ayah added nothing for them about it but its recitation; what it gave them was the benefit and concession of cleansing with earth
+> That is from Ibn ʿAṭiyyah. A fine observation: they had prayed with wuḍūʾ for years **before** 5:6 came down in Medina. So law may live in practice before its ayah.
+# Wording | Question it raises
+- {إِذَا قُمْتُمْ} | wash for each prayer, or only when purity is broken?
+- {وُجُوهَكُمْ} | from where to where? the beard?
+- {إِلَى ٱلْمَرَافِقِ} | are the elbows included?
+- {بِرُءُوسِكُمْ} | all of the head, or a part?
+- {وَأَرْجُلَكُمْ} | wash, or wipe?
+- {وَ} … {وَ} | must the order be kept?
+> Each question stands on a **letter or a vowel**. You can now see each one yourself.
+* الوضوء | washing for prayer
+* التيمم | cleansing with clean earth
+* متقرر | settled
+* الترتيب | order
+? What did 5:6 really add, by Ibn ʿAṭiyyah? | The concession of clean earth | The washing of the hands first | The number of daily prayers | The direction of the prayer | Wuḍūʾ was known.
+? What question does the wāw raise in 5:6? | Must the order be kept? | Must the water be cold? | Must one speak while washing? | Must the feet be bare? | {مُطْلَق ٱلْجَمْعِ}.
+? On what do such questions rest? | Letters and vowels | Dreams and omens | Names of places | Lines of verse | Grammar as law.
+ex 5:6
+
+= {إِلَىٰ}: up to, or with? | Follow one letter into five books.
+> Are the **elbows** washed? Most: yes. How, when {إِلَىٰ} means “up to”?
+# Argument | By whom
+- {إِلَىٰ} = {مَعَ}, “with”, as {إِلَىٰٓ أَمْوَٰلِكُمْ} (4:2) | some
+- the limit is of the **same kind** as what comes before, so it is included; but “to the night” (2:187) is another kind, so it is not | Sībawayh’s circle, many jurists
+- the Prophet washed them: practice explains the letter | most
+- the letter is open: caution includes them | many
+> **2:187.** {ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ}: the night is not fasted: night is not of the kind “day”.
+> {ٱلْمَرَافِقِ}: plural, {مِرْفَق}: what one leans on, from {رِفْق}.
+@qurtubi وليطوفوا بالبيت العتيق | and let them go round the Ancient House
+> Compare that lām of command (22:29) with {بِـ}: does “around the House” include the low wall ({ٱلْحِجْر}) beside it? Again a letter.
+* الغاية | the limit, the end point
+* المرفق | the elbow
+* من جنسه | of the same kind
+* الاحتياط | caution
+? Why is night not included in “fast until the night”? | Night is of another kind than day | Night is too long for any fast | Night is named before the day | Night is feminine in Arabic | The limit’s kind.
+? Why are elbows included, by the same rule? | An elbow is a part of the arm | An elbow is a joint that bends | An elbow is easy to be washed | An elbow is mentioned by name | Same kind.
+? What settles it for most scholars? | The Prophet’s practice | The plural of the word | The view of the poets | The order of the ayah | He washed them.
+! why prep 5
+
+= Prayer while drunk: 4:43 | Read a ruling in stages.
+@qurtubi خص الله سبحانه وتعالى بهذا الخطاب المؤمنين، لأنهم كانوا يقيمون الصلاة وقد أخذوا من الخمر وأتلفت عليهم أذهانهم | He, glorified and exalted, addressed the believers in particular with these words, because they used to hold the prayer having drunk wine, when it had ruined their minds
+@qurtubi لما نزل تحريم الخمر قال عمر: اللهم بين لنا في الخمر بيانا شافيا | When the forbidding of wine was coming down, ʿUmar said: “O Allah, make clear to us about wine with a clarity that heals!”
+# Stage | Ayah
+- a hint | {تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا} (16:67): “strong drink **and** good provision”: two different things
+- more harm than good | {وَإِثْمُهُمَآ أَكْبَرُ مِن نَّفْعِهِمَا} (2:219)
+- not near prayer | {لَا تَقْرَبُوا۟ ٱلصَّلَوٰةَ وَأَنتُمْ سُكَٰرَىٰ} (4:43)
+- never | {فَٱجْتَنِبُوهُ} … {فَهَلْ أَنتُم مُّنتَهُونَ} (5:90–91)
+> **{وَأَنتُمْ سُكَٰرَىٰ}**: a wāw of **state**: the ban is on prayer **in that state**. **{حَتَّىٰ تَعْلَمُوا۟ مَا تَقُولُونَ}**: the reason in a clause. Jurists draw from it: whoever does not know what he is saying, from sleep or illness, should wait.
+* التدرج | going step by step
+* الشافي | that heals, satisfies
+* السكر | strong drink; drunkenness
+* الانتهاء | stopping
+? What did ʿUmar pray for? | A healing clarity about wine | A cup that has no harm in it | A victory over those who drink | A land where vines do not grow | {بَيَانًا شَافِيًا}.
+? What hint do scholars find in 16:67? | Strong drink is set apart from good provision | Strong drink is counted with good provision | Strong drink is made from bad provision | Strong drink is given instead of provision | {وَ} joins two unlike things.
+? What does the clause “until you know what you say” supply? | The reason of the ruling | The time of the prayer | The name of the drink | The place of the mosque | Understanding.
+ex 4:43
+ex 5:90-91
+
+= Touching: one word, five schools | Read 4:43 and its {لَٰمَسْتُمُ}.
+@qurtubi واختلف العلماء في حكم الآية على مذاهب خمسة | and scholars differed on the ruling of the ayah in five ways
+@qurtubi فقالت فرقة: الملامسة هنا مختصة باليد | one group said: “touching” here is particular to the hand
+# View | Reason
+- touch of the hand breaks wuḍūʾ | {لَمَسَ} is by hand at root; and the reading {لَمَسْتُمُ}
+- only if with desire (Mālik) | that is the sense that matters
+- intimacy only (Abū Ḥanīfah; Ibn ʿAbbās) | the Quran alludes; Form III is of two sides; and ʿĀʾishah’s hadith: he touched her foot while praying
+> **Language, reading, hadith, courtesy of style**: each side holds real evidence. When you see such a page, do not hurry to say “obviously”.
+> Whoever follows the one who holds “the hand” washes again; whoever follows the other does not; and each prays behind the other.
+* لامس | touched one another
+* المذهب | a school, a way
+* الفرقة | a group
+* الاحتياط في العبادة | caution in worship
+? What supports “intimacy only”? | The Quran’s habit of allusion | The rhyme at the ayah’s end | The use of the word “hand” | The place of revelation | And ʿĀʾishah’s report.
+? What does the second canonical reading, {لَمَسْتُمُ}, support? | Touch from one side | Touch from both sides | Touch with water | Touch in a dream | Form I.
+? How did the schools live with this dispute? | They prayed behind one another | They prayed in different cities | They left the prayer in groups | They agreed on a sixth view | {ٱلْخِلَافُ لَا يُفْسِدُ}.
+ex 4:43
+
+= The white thread | Read figure and law, 2:187.
+@qurtubi إني أجعل تحت وسادتي عقالين: عقالا أبيض وعقالا أسود، أعرف بهما الليل من النهار | “I put two cords under my pillow, a white cord and a black cord, to know by them night from day”
+@qurtubi أن وسادك لعريض إنما هو سواد الليل وبياض النهار | “Then your pillow is wide indeed! It is only the blackness of the night and the whiteness of the day”
+@qurtubi وقول النبي صلى الله عليه وسلم هو الفيصل في ذلك والحكم | and the word of the Prophet is what decides in that, and the judge
+> ʿAdī ibn Ḥātim, a noble Arab, son of Ḥātim aṭ-Ṭāʾī, took a **metaphor** literally! The Prophet’s joke: if day and night fit under it, what a pillow!
+> **{مِنَ ٱلْفَجْرِ}** settles it: {مِن} that makes clear. By a report it came down later, after such mistakes. With it, the metaphor turns into a **simile**, say the rhetoricians: for the thing itself is now named.
+* الخيط الأبيض | the white thread: first light
+* الوسادة | a pillow
+* الفيصل | what decides
+* العقال | a cord for a camel
+? What did ʿAdī misunderstand? | He took an image as literal | He took a command as a wish | He took a past as a future | He took a plural as a dual | Two threads.
+? Which words of the ayah remove the doubt? | {مِنَ ٱلْفَجْرِ} | {ٱلْخَيْطُ ٱلْأَبْيَضُ} | {ثُمَّ أَتِمُّوا۟} | {إِلَى ٱلَّيْلِ} | {مِن} of clarification.
+? What was the Prophet’s joke? | A pillow that covers day and night | A cord that is as long as a road | A camel that can tell the time | A man who sleeps through noon | Very wide.
+ex 2:187
+
+= Brief commands: prayer and zakāh | Read how Sunnah fills an ayah.
+@qurtubi فالزكاة في الكتاب مجملة بينها النبي صلى الله عليه وسلم | so zakāh in the Book is brief; the Prophet made it clear
+@qurtubi (ليس في حب ولا تمر صدقة حتى يبلغ خمسة أوسق | “There is no charity on grain or dates until it reaches five loads …”
+@qurtubi والآية أمر بالمحافظة على إقامة الصلوات في أوقاتها بجميع شروطها | and the ayah is a command to keep up the holding of the prayers in their times, with all their conditions
+> **{وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ}** (2:43): how many units? which wealth? how much? No answer in the ayah: it is {مُجْمَل}. Whoever says “the Quran is enough for me, I need no hadith” cannot pray a single prayer by it.
+# Brief in the Quran | Filled by
+- hold the prayer | “Pray as you have seen me pray”
+- give zakāh | the letters on camels, sheep, silver, grain
+- the pilgrimage | “Take from me your rites”
+> And the reverse: {حَٰفِظُوا۟} is Form III, “keep guard **with** it”: keep the prayer, and it keeps you ({إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ}, 29:45).
+* مجملة | brief, needing detail
+* الوسق | a camel load (a measure)
+* النصاب | the least amount on which zakāh is due
+* الشروط | conditions
+? What is a {مُجْمَل} command? | One that needs details from outside | One that is no longer in force | One that holds for a few people | One that is said more than once | Like zakāh.
+? What does the form of {حَٰفِظُوا۟} hint at? | Prayer guards the one who guards it | Prayer is held by two persons at least | Prayer was first given to the angels | Prayer may be given to someone else | Form III.
+? What does the measure of five loads show? | The Sunnah gives what the ayah left brief | The Sunnah takes back what the ayah gave | The Sunnah repeats what the ayah had said | The Sunnah speaks of what is not in law | Details.
+ex 2:43
+
+= Fasting: 2:184 and {يُطِيقُونَهُۥ} | Read one pronoun with two owners.
+@qurtubi الضمير في" يطيقونه" يجوز أن يعود على الصيام، أي وعلى الذين يطيقون الصيام أن يطعموا إذا أفطروا، ثم نسخ | the pronoun in “are able for it” may go back to the fast: that is, those who are able to fast must feed, if they do not fast; then that was replaced
+@qurtubi ويجوز أن يعود على الفداء، أي وعلى الذين يطيقون الفداء فدية | and it may go back to the ransom: that is, on those who are able to pay the ransom there is a ransom
+@qurtubi وأما قراءة" يطوقونه" على معنى يكلفونه مع المشقة اللاحقة لهم، كالمريض والحامل | and as for the reading “yuṭawwaqūnahu”, it is in the sense that they are burdened with it along with the hardship that comes on them, as the sick and the pregnant woman
+> First voice: al-Farrāʾ. Third: Ibn ʿAbbās, a reading outside the canon, used as **explanation**. So he held that 2:184 was **not** replaced: it is for the old who can fast only with great hardship.
+# View | Result
+- replaced by 2:185 | first a choice, then a duty
+- not replaced (Ibn ʿAbbās) | the very old feed the poor instead
+> Both lead to **one** practice today: the very old may feed. Two roads to one door.
+* عود الضمير | what a pronoun goes back to
+* الفدية | a ransom: feeding the poor
+* النسخ | replacing a ruling
+* المشقة | hardship
+? What two owners may the pronoun have? | The fast, or the ransom | The poor, or the traveler | The month, or the days | The sick, or the healthy | Al-Farrāʾ’s two.
+? How did Ibn ʿAbbās read the ayah? | As still in force for the very old | As replaced in every one of its parts | As spoken only to those on a journey | As meant for the people before Islam | No replacing.
+? What part does the reading outside the canon play here? | It explains, but is not recited | It is recited in prayer by some | It cancels the canonical reading | It is a proof only in grammar | {قِرَآءَة تَفْسِيرِيَّة}.
+ex 2:183-185
+
+= Eating wealth: 2:188 | Read a general rule of trade.
+@qurtubi والمعنى: لا يأكل بعضكم مال بعض بغير حق | and the meaning is: let none of you eat the wealth of another without right
+@qurtubi فيدخل في هذا: القمار والخداع والغصوب وجحد الحقوق، وما لا تطيب به نفس مالكه، أو حرمته الشريعة وإن طابت به نفس مالكه | so there enters into this: gambling, cheating, things taken by force, denying rights, what its owner is not glad to give, or what the law has forbidden, even if its owner is glad to give it
+> **From grammar to law.** {أَمْوَٰلَكُم بَيْنَكُم}: “**your** wealth among **you**”: he explains: one another’s. By calling it “your own”, the ayah makes another’s property as dear as mine.
+> **Two gates**: consent ({طِيب ٱلنَّفْسِ}), **and** law. Consent does not make a bribe lawful.
+> **{وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ}**: {أَدْلَىٰ}: to let down a **bucket** into a well: so one lets down money to a judge, and draws up a verdict. (Joseph’s rescuer: {فَأَدْلَىٰ دَلْوَهُۥ}, 12:19.)
+* الباطل | what is without right
+* الغصب | taking by force
+* القمار | gambling
+* أدلى | let down a bucket; offered (a bribe)
+? What two things must a lawful gain have? | Consent, and the law’s permission | Profit, and speed | Witnesses, and a judge | Writing, and a date | Two gates.
+? What picture is behind {تُدْلُوا۟}? | A bucket let down in a well | A door opened with a key | A field sown by night | A scale tipped by a finger | A bribe.
+? Why does the ayah say “your wealth” of others’ property? | To make it as dear as one’s own | To say that all things are shared | To permit it to those in need | To leave its owner unknown | {أَمْوَٰلَكُم}.
+ex 2:188
+
+= Trade and {رِبَا}: 2:275 | Read a definition through grammar.
+@qurtubi يأكلون يأخذون، فعبر عن الأخذ بالأكل، لأن الأخذ إنما يراد للأكل | “they eat” means they take; so “taking” was expressed by “eating”, because taking is only wanted for eating
+@qurtubi تضمنت أحكام الربا وجواز عقود المبايعات، والوعيد لمن استحل الربا وأصر على فعله | they contain the rulings of ribā, the lawfulness of contracts of sale, and the threat for one who holds ribā lawful and persists in doing it
+> **The figure**: naming a thing by its main purpose.
+> **The deniers’ argument**: {إِنَّمَا ٱلْبَيْعُ مِثْلُ ٱلرِّبَوٰا۟}: “sale is only like ribā”. One expects “ribā is like sale”. They turned the simile around: as if ribā were the model! The answer gives no debate, only: {وَأَحَلَّ ٱللَّهُ ٱلْبَيْعَ وَحَرَّمَ ٱلرِّبَوٰا۟}.
+> **{ٱلْ} in {ٱلْبَيْعَ}**: general: every sale is lawful until something forbids it. Or in need of detail ({مُجْمَل})? Jurists discuss both.
+* الربا | an unlawful increase; usury
+* العقد | a contract
+* الاستحلال | holding something lawful
+* التشبيه المقلوب | a reversed simile
+? What is strange in “sale is only like ribā”? | The simile is turned around | The verb is left out of it | The order is a question | The subject is a plural | As if ribā were the norm.
+? Why “eat” for “take”? | Eating is the main aim of taking | Eating is quicker than taking | Eating is a milder word for it | Eating is what traders call it | Figure by purpose.
+? What does {ٱلْبَيْعَ} with {ٱلْ} suggest to many? | Every sale is lawful at root | One known sale is lawful | Some sales may be lawful | No sale is lawful at first | {ٱلِٱسْتِغْرَاق}.
+ex 2:275
+
+= Debt: 2:282 and fifty-two questions | Read a contract in an ayah.
+@qurtubi حقيقة الدين عبارة عن كل معاملة كان أحد العوضين فيها نقدا والآخر في الذمة نسيئة | The reality of “debt” is any dealing in which one of the two exchanged things is in cash, and the other is on one’s responsibility, for later
+@qurtubi فإن العين عند العرب ما كان حاضرا، والدين ما كان غائبا | for among the Arabs {عَيْن} is what is present, and {دَيْن} what is absent
+> **{بِدَيْنٍ}** after {تَدَايَنتُم}: is it not repetition? It makes sure that {تَدَايَن} is of **debt**, not of “requiting one another”; and it is indefinite: **any** debt, small or large; and gives {فَٱكْتُبُوهُ} a noun to point to.
+# {فَٱكْتُبُوهُ}: required? | Reason
+- most: recommended | {فَإِنْ أَمِنَ بَعْضُكُم بَعْضًا} (2:283) follows; and people always left it
+- aṭ-Ṭabarī, the Ẓāhirīs: required | a command is for obligation until something turns it
+> Here is a whole chapter of {أُصُول} in one verb: does a command **oblige**?
+* الذمة | one’s responsibility, liability
+* النسيئة | deferred payment
+* العوض | what is given in exchange
+* الأجل | the term
+? What does {بِدَيْنٍ} add after {تَدَايَنتُم}? | It fixes the sense, and covers any debt | It repeats the sense, and adds nothing | It limits the sense to very large debts | It changes the sense to a gift | Three benefits.
+? Why do most not require the writing? | The next ayah allows trust | The scribe may be far away | The verb is not a command | The debt may be forgiven | 2:283.
+? What are {عَيْن} and {دَيْن} in law? | Present, and absent | Old, and new | Mine, and yours | Heavy, and light | Cash and credit.
+ex 2:282-283
+
+= Restriction and food: 2:173 | Read {إِنَّمَا} as law.
+@qurtubi كلمة موضوعة للحصر، تتضمن النفي والإثبات، فتثبت ما تناوله الخطاب وتنفي ما عداه | a word made for restriction; it includes denying and affirming: it affirms what the address covers, and denies what is other
+@qurtubi فأفادت الإباحة على الإطلاق، ثم عقبها بذكر المحرم بكلمة" إنما" | so it gave permission without limit; then He followed it with mention of the forbidden, with the word “innamā”
+> 2:172 “Eat of the good things”: all allowed. 2:173 “He has **only** forbidden …”: four. So food is lawful **unless** named. But hadith forbids animals with fangs! How? (1) the restriction is relative, against what the idolaters forbade; (2) or the ruling came later; (3) or such meat is disliked, not forbidden (one report from Mālik).
+> **{فَمَنِ ٱضْطُرَّ}**: passive: **was driven** to it. **{غَيْرَ بَاغٍ وَلَا عَادٍ}**: a state: not wanting it, nor going past need. Then {فَلَآ إِثْمَ عَلَيْهِ}: from this one ayah comes a law known to every jurist: {ٱلضَّرُورَاتُ تُبِيحُ ٱلْمَحْظُورَاتِ}.
+* الحصر | restriction
+* الاضطرار | being driven by need
+* الإباحة | permission
+* الضرورة | necessity
+? What does {إِنَّمَا} do, by the text? | Affirms the named and denies the rest | Denies the named and affirms the rest | Asks about the named and leaves the rest | Praises the named and blames the rest | Law from rhetoric.
+? What does the passive {ٱضْطُرَّ} show? | He did not choose it | He did not know it | He did not like it | He did not finish it | Driven.
+? Which maxim is drawn from the ayah? | Necessity makes the forbidden allowed | Certainty is not removed by doubt | Deeds are judged by their intentions | Hardship is a reason to be patient | {ٱلضَّرُورَاتُ}.
+ex 2:172-173
+
+= Who receives charity? 9:60 | Read a lām that divides schools.
+@qurtubi خص الله سبحانه بعض الناس بالأموال دون بعض نعمة منه عليهم، وجعل شكر ذلك منهم إخراج سهم يؤدونه إلى من لا مال له | Allah singled out some people with wealth and not others, as a favor to them; and He made the thanks for that, from them, the giving of a share to one who has no wealth
+@qurtubi تبيين لمصارف الصدقات والمحل، حتى لا تخرج عنهم | a making clear of the outlets of charity and its place, so that it does not go outside them
+> **{لِلْفُقَرَآءِ}**: which lām?
+# Lām of | Then
+- **ownership** (ash-Shāfiʿī) | each of the eight groups **owns** a share: divide among all
+- **making clear who may receive** (Mālik, Abū Ḥanīfah) | one group may get all
+> **And see the change of particle**: four with {لِـ}, then {وَفِى ٱلرِّقَابِ … وَفِى سَبِيلِ ٱللَّهِ}. Az-Zamakhsharī: {فِى} says they are **more** deserving, as vessels in which charity is put. Others: the first four receive it as owners; for the last four it is spent **in** a cause.
+* المصارف | outlets: where it may be spent
+* لام الملك | the lām of ownership
+* الغارمون | those burdened with debt
+* السهم | a share
+? What follows if the lām is of ownership? | Each group must get a share | One group may get it all | No group may refuse it | Each group must ask for it | Ash-Shāfiʿī.
+? What change of particle comes halfway in 9:60? | From {لِـ} to {فِى} | From {فِى} to {مِن} | From {عَلَىٰ} to {لِـ} | From {بِـ} to {إِلَىٰ} | Ownership, then causes.
+? How does he see the giving of zakāh? | As thanks for a favor | As payment for a sin | As a loan to the state | As a gift among friends | {شُكْر}.
+ex 9:60
+
+= Just retribution: 2:178 | Read law, mercy and history.
+@qurtubi كان في بني إسرائيل القصاص ولم تكن فيهم الدية | Among the Children of Israel there was just retribution, and there was no blood money among them
+@qurtubi لا خلاف أن القصاص في القتل لا يقيمه إلا أولو الأمر | there is no dispute that retribution for killing is carried out only by those in authority
+@qurtubi فأقاموا السلطان مقام أنفسهم في إقامة القصاص وغيره من الحدود | so they set the ruler in their own place for carrying out retribution and other fixed penalties
+> **The address is to all** ({يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟}), but the **act** is for authority. A key rule against private revenge: a plural command does not mean that each person carries it out.
+> **{فَمَنْ عُفِىَ لَهُۥ مِنْ أَخِيهِ شَىْءٌ}**: “his **brother**”: the killer and the heir of the killed are still called brothers! {شَىْءٌ}: **any** bit of pardon ends retribution.
+* الدية | blood money
+* الحدود | fixed penalties
+* أولو الأمر | those in authority
+* العفو | pardon
+? Who carries out retribution? | Only the authorities | The nearest relative | Any of the believers | The tribe as a whole | No dispute, he says.
+? What does “his brother” do in 2:178? | It wakes mercy even after a killing | It limits the rule to one family | It names the one who was killed | It shows that both were witnesses | {أَخِيهِ}.
+? What does the indefinite {شَىْءٌ} allow? | Any amount of pardon ends it | Only a full pardon ends it | A gift may be given instead | A witness may take it back | {تَقْلِيل}.
+ex 2:178
+
+= Counsel as a duty: 3:159 | Read politics in an ayah.
+@qurtubi الشورى من قواعد الشريعة وعزائم الأحكام، من لا يستشير أهل العلم والدين فعزله واجب | Counsel is one of the foundations of the law and its firm rulings; one who does not consult the people of knowledge and religion must be removed
+@qurtubi ما غبنت قط حتى يغبن قومي … لا أفعل شيئا حتى أشاورهم | “I am never cheated unless my people are cheated … I do nothing until I consult them”
+@qurtubi واجب على الولاة مشاورة العلماء فيما لا يعلمون، وفيما أشكل عليهم من أمور الدين | it is a duty for rulers to consult scholars in what they do not know, and in what is unclear to them of matters of religion
+> The first is Ibn ʿAṭiyyah’s; the second a desert Arab’s; the third Ibn Khuwayz Mandād’s. **He names each.** His promise kept.
+> **The setting**: 3:159 came after **Uḥud**, where he had consulted them, followed the majority, and it had gone badly. And still: {وَشَاوِرْهُمْ فِى ٱلْأَمْرِ}! Consult them **again**.
+> Order: pardon them, ask forgiveness for them, **then** consult: a climb.
+* الشورى | counsel
+* العزل | removal from office
+* الولاة | rulers
+* غبن | was cheated
+? After what event was “consult them” revealed? | Uḥud | Badr | The Trench | Ḥudaybiyah | After a loss.
+? What does Ibn ʿAṭiyyah say of a ruler who does not consult? | He must be removed | He must be advised | He must pay a fine | He must be obeyed | {فَعَزْلُهُ وَاجِبٌ}.
+? What order has the ayah? | Pardon, ask forgiveness, consult | Consult, pardon, ask forgiveness | Decide, consult, and then pardon | Trust, decide, and then consult | Rising trust.
+ex 3:159
+
+= “Mothers nurse”: 2:233 | Read news as command.
+@qurtubi ابتداء. (يرضعن أولادهن) في موضع الخبر | “[Mothers]” is a beginning; “nurse their children” is in the place of the predicate
+@qurtubi ولما ذكر الله سبحانه النكاح والطلاق ذكر الولد، لأن الزوجين قد يفترقان وثم ولد | and when Allah had mentioned marriage and divorce He mentioned the child; for the two spouses may part while there is a child
+> **Link, iʿrāb, then law.** Is it a duty for the mother, or a right? The form is news. Some: news in the sense of a **command**, for recommendation. Mālik: a duty while she is a wife, unless she is of those who by custom do not nurse. Others: **her right**, before any other’s.
+> **{لَا تُضَآرَّ وَٰلِدَةٌۢ بِوَلَدِهَا}**: active or passive? {تُضَارِرَ} or {تُضَارَرَ}: merged, they look the same! “Let no mother **do** harm by her child”, or “let no mother **be** harmed”. Both are meant. A merged letter guards two people.
+> **{بِٱلْمَعْرُوفِ}**, “by what is recognized”: the law hands the measure to custom.
+* الرضاع | nursing
+* المضارة | harming one another
+* العرف | custom
+* المعروف | what is recognized as good
+? What does the merging in {تُضَآرَّ} allow? | Active and passive at once | Past and future at once | One and many at once | Praise and blame at once | {تُضَارِر}, {تُضَارَر}.
+? What link does he see to the ayahs before? | Spouses may part while there is a child | Children are a reason not to marry | Mothers are mentioned before fathers | Two years pass before one may divorce | {ٱلْمُنَاسَبَة}.
+? To what does {بِٱلْمَعْرُوفِ} leave the measure? | Custom | The judge’s mood | The child’s wish | The father’s wealth | {عُرْف}.
+ex 2:233
+
+= Reading a dispute fairly | Learn the anatomy of {خِلَاف}.
+# Cause of difference | Example
+- a word with two senses | {قُرُوٓء}
+- iʿrāb or reading | {وَأَرْجُلَكُمْ}
+- a letter | {بِرُءُوسِكُمْ}
+- does a command oblige? | {فَٱكْتُبُوهُ}
+- general against particular | 5:38 and the value stolen
+- a hadith that did not reach one side, or was weak to him | many
+- which came later? | 2:234 and 2:240
+@qurtubi فقال مالك وأصحابه: هي متعينة للإمام والمنفرد في كل ركعة | Mālik and his companions said: it is set, for the one who leads and the one alone, in every unit
+> On al-Fātiḥah in prayer. Abū Ḥanīfah: **any** part of the Quran is the pillar, by {فَٱقْرَءُوا۟ مَا تَيَسَّرَ مِنَ ٱلْقُرْءَانِ} (73:20). The others: “No prayer for one who does not recite the opening of the Book”: the hadith **explains** the ayah. Same texts, a different view of how hadith and Quran work together.
+* سبب الخلاف | the cause of a dispute
+* المنفرد | one who prays alone
+* متعينة | set, required in particular
+* الترجيح | preferring by evidence
+? Which cause lies behind the dispute on {قُرُوٓء}? | A word with two senses | A reading with two vowels | A hadith with a weak chain | A command with no answer | Period or clean time.
+? On which ayah does Abū Ḥanīfah rest on recitation? | 73:20 | 15:87 | 17:78 | 7:204 | “What is easy of the Quran.”
+? What should one find first in any dispute? | Its cause | Its winner | Its oldest book | Its shortest view | {سَبَب ٱلْخِلَافِ}.
+! root 5
+
+= {قُلْتُ}: his own voice | Read him correcting others.
+@qurtubi قلت: هذا هو الصحيح، وهو الذي عليه جماعة فقهاء الأمصار من الشافعيين والكوفيين وجماعة أهل الحديث والمالكيين | I say: this is what is sound, and it is what the body of jurists of the cities hold, the Shāfiʿīs and the Kufans, and the body of the people of hadith, and the Mālikīs
+@qurtubi كما يفعل القراء بالديار المصرية الذين يقرءون أمام الملوك والجنائز، ويأخذون على ذلك الأجور والجوائز | as the reciters do in the lands of Egypt, who recite before kings and at funerals, and take for that wages and prizes
+> The second closes a debate about reciting with melody: a melody that beautifies, yes; one that stretches words until none can be understood, no. Then he **looks out of the window**, and describes what he sees in his own city. Law is about life.
+> **He also quotes long passages of Ibn al-ʿArabī and disagrees with his sharp tongue**: a model of manners in dispute.
+* التطريب | singing with melody
+* الأجور | wages
+* فقهاء الأمصار | the jurists of the great cities
+* الديار المصرية | the lands of Egypt
+? What does he criticize in the reciters? | Stretching words for pay until none understand | Reciting too softly for kings to hear | Teaching children without asking a wage | Writing the Quran on the walls of tombs | {ٱلْجَوَآئِز}.
+? What does {قُلْتُ} mark in his book? | His own judgment | A hadith’s end | A doubtful view | A line of verse | “I say.”
+? What does he do with Ibn al-ʿArabī? | Quotes him much, and answers his harshness | Hides that he is quoting from his books | Leaves out his name out of respect | Agrees with him on every question | Manners.
+! kase NOM;ACC 5
+
+= A full question of your own | Work through 24:33.
+@qurtubi ثم قد تجوز الكتابة وإن لم يعلم أن في العبد خيرا، ولكن الخطاب ورد في الترغيب والاستحباب | then a contract of freedom may be allowed even if it is not known that there is good in the slave; but the address came as encouragement and recommendation
+> **{فَكَاتِبُوهُمْ إِنْ عَلِمْتُمْ فِيهِمْ خَيْرًا}**: when a slave asks to buy his freedom, “write it for them, if you know good in them”. Prepare a page in five questions:
+# Question | Hint
+- the words: {كَاتَبَ}, {خَيْر} | Form III: two sides; “good”: earning power? trust? faith?
+- does {فَكَاتِبُوهُمْ} oblige? | ʿUmar pressed Anas to do it; most: recommended
+- does the condition limit? | the line quoted above
+- what is {وَءَاتُوهُم مِّن مَّالِ ٱللَّهِ}? | to whom is it said? masters, or all?
+- the aim | the law opens many doors out of slavery: here, in oaths, in charity (9:60)
+> Then add his missing line: what would you ask today, about workers and debts, in the light of {وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ} (7:85)?
+> **You are not issuing a fatwā.** You are learning to **follow** an argument. Knowing the evidence of a ruling is one thing; giving rulings to people is another, with its own long training.
+* الاستحباب | recommendation
+* الترغيب | encouragement
+* المفهوم | what is understood from a limit
+* الفتوى | a legal opinion for a questioner
+? What does Form III show in {كَاتَبَ}? | An agreement of two sides | An act done by force | An act done again and again | A wish that was not met | Master and slave.
+? What does this study not make you? | One who gives rulings | One who follows an argument | One who knows the terms | One who reads the sources | A different training.
+? What is meant by {ٱلْمَفْهُوم} of a condition? | What holds when it is absent | What holds when it is present | What the hearer already knows | What the grammarians supply | “If not, then not?”
+ex 24:33

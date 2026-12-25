@@ -1,0 +1,336 @@
+= The great arguer | Read who ar-Rāzī was.
+> Fakhr ad-Dīn ar-Rāzī (d. 606 AH), of Rayy, doctor, theologian, preacher in Arabic and Persian, traveled with three hundred students beside his mule. His {مَفَاتِيح ٱلْغَيْبِ}, “Keys of the Unseen”, is the longest classical tafsīr of thought. A critic said: “In it is everything but tafsīr”; a defender: “In it is everything **along with** tafsīr”.
+@razi من تأمل في لطائف نظم هذه السورة وفي بدائع ترتيبها علم أن القرآن كما أنه معجز بحسب فصاحة ألفاظه وشرف معانيه، فهو أيضا معجز بحسب ترتيبه ونظم آياته | Whoever reflects on the subtleties of this surah’s arrangement and the wonders of its order knows that the Quran, as it is inimitable in the purity of its words and nobility of its meanings, is inimitable also in its ordering and the arrangement of its ayahs
+@razi إلا أني رأيت جمهور المفسرين معرضين عن هذه اللطائف غير متنبهين لهذه الأمور | except that I have seen most commentators turning away from these subtleties, unaware of these matters
+@razi أكثر لطائف القرآن مودعة في الترتيبات والروابط | most of the subtleties of the Quran are laid up in the orderings and links
+> The first is at the end of al-Baqarah. He is the first great commentator to seek the link of **every** ayah.
+* مفاتيح الغيب | “Keys of the Unseen”, his tafsīr
+* الروابط | links
+* مودعة | laid up, deposited
+* البدائع | wonders of art
+? Where, for him, are most subtleties of the Quran? | In its orderings and links | In its rare and old words | In its letters and numbers | In its stories of the past | {ٱلتَّرْتِيبَاتِ وَٱلرَّوَابِطِ}.
+? Of what does he complain? | Most commentators overlook order | Most readers recite too quickly | Most students ask no questions | Most rulers do not read at all | {مُعْرِضِينَ}.
+? How did a defender answer “everything but tafsīr”? | “Everything along with tafsīr” | “Nothing at all but tafsīr” | “Tafsīr is what is missing” | “Tafsīr is not for everyone” | A witty correction.
+! root 5
+
+= The shape of his page | Learn to follow {مَسَآئِل}.
+@razi المسألة الأولى | the first question
+# Signpost | What it opens
+- {وَفِى ٱلْآيَةِ مَسَآئِلُ} | the list of questions on an ayah
+- {ٱعْلَمْ أَنَّ} | “know that”: a main point
+- {فِى ٱلنَّظْمِ} | the link with what came before
+- {ٱحْتَجَّ مَنْ قَالَ} | “he who says … argues”
+- {وَلِقَآئِلٍ أَن يَقُولَ} | “one might say”: an objection
+- {وَٱلْجَوَابُ} | “the answer is”
+- {أَحَدُهَا … وَثَانِيهَا … وَثَالِثُهَا} | first, second, third
+- {ٱللَّطَآئِف} | fine points for the heart
+> A list inside a list inside a list. **Draw a tree** as you read: question → views → arguments → objections → answers. Without it one is lost by the second page.
+@razi ولقائل أن يقول: لا نسلم | and one might say: we do not grant
+> {لَا نُسَلِّمُ}, “we do not grant”: the first word of debate: you attack a **premise**, not the man.
+* المسألة | a question
+* احتج | argued
+* لا نسلم | “we do not grant (this premise)”
+* المقدمة | a premise
+? What does {لَا نُسَلِّمُ} attack? | A premise | A person | A reading | A chain | “We do not grant.”
+? What helps most in reading him? | Drawing the argument as a tree | Learning the page by heart | Skipping from ayah to ayah | Reading the last line first | Lists in lists.
+? What does {وَٱلْجَوَابُ} open? | The answer to an objection | The start of a new surah | The text of a hadith | The name of a scholar | “The answer is.”
+! kase NOM 4
+
+= Links: 2:21 after 2:20 | Read how he sees order.
+@razi واعلم أنه تعالى لما تمم الكلام في الصفات المعتبرة في الربوبية أردفه بالكلام المعتبر في العبودية | Know that He, exalted, when He had completed the words on the qualities that belong to lordship, followed it with words on what belongs to servanthood
+@razi واعلم أن الإنسان مركب من جسد، ومن روح، والمقصود من الجسد أن يكون آلة للروح في اكتساب الأشياء النافعة للروح | and know that man is composed of a body and a spirit; and what is intended by the body is that it be a tool for the spirit in gaining what benefits the spirit
+> Those lines are on al-Fātiḥah: 1:2–4 speak of **Him**; 1:5 of **us**. Then he builds: why worship first, then help? Because the body serves the spirit …
+> **His formula for links**: {لَمَّا … أَرْدَفَهُ بِـ}: “when He had … He followed it with …”. Try it on 2:255–256: when He had shown who He is, He followed it with: no compulsion: for the way has become clear.
+* الربوبية | lordship
+* العبودية | servanthood
+* أردف | made to follow
+* مركب | composed
+? What follows lordship in al-Fātiḥah, as he sees it? | Servanthood | Kingship | Punishment | Prophethood | 1:5.
+? What is the body for, in his view? | A tool of the spirit | A prison of the spirit | An enemy of the spirit | An equal of the spirit | {آلَة لِلرُّوحِ}.
+? What is his formula for links? | “When He had …, He followed it with …” | “If you say …, then I say in reply …” | “Two scholars differed …, and I prefer …” | “The first question is …, the second is …” | {أَرْدَفَهُۥ}.
+ex 1:1-5
+
+= Al-ʿAṣr: is work part of faith? | Read a debate from one wāw.
+@razi احتج من قال: العمل غير داخل في مسمى الإيمان، بأن الله تعالى عطف عمل الصالحات على الإيمان | One who says that deeds do not enter into what is named “faith” argues that Allah coupled doing good deeds to faith
+@razi ولو كان عمل الصالحات داخلا في مسمى الإيمان لكان ذلك تكريرا | and were doing good deeds included in what is named “faith”, that would be repetition
+> **The argument**: {ءَامَنُوا۟ وَعَمِلُوا۟}: a wāw joins **different** things. So deeds are not faith.
+> **The reply** he brings from the other side: the Quran also names a part after the whole: {مِيثَٰقَهُمْ وَمِنكَ وَمِن نُّوحٍ} (33:7); “and Gabriel” after “angels”. He answers: that is to **honor** the part; here deeds are not nobler than faith …
+# | Deeds are part of faith | Not part, but its fruit
+- who | ash-Shāfiʿī, Aḥmad, most of ahl al-ḥadīth | Abū Ḥanīfah, many theologians
+- texts | “Faith has seventy-odd branches”; 2:143 “your **faith**” = prayer | this wāw
+> See: you can now follow a famous debate of creed through **one letter** and the figure “particular after general”.
+* مسمى الإيمان | what the name “faith” covers
+* التكرير | repetition
+* عطف الخاص على العام | coupling the particular to the general
+* الشعبة | a branch
+? On what does the argument rest? | The wāw joins different things | The verb is in the past tense | The noun is a plural of persons | The surah is one of the shortest | {ٱلْعَطْف}.
+? How does the other side reply? | A part may be named after its whole | A wāw may have no meaning at all | A deed may be done without faith | A surah may repeat an earlier one | As Gabriel after angels.
+? Which hadith supports “deeds are part of faith”? | Faith has seventy-odd branches | Deeds are only by intentions | Religion is sincere advice | Leave what makes you doubt | {شُعْبَة}.
+! part و/CONJ;و/CIRC 5
+
+= Two gods? 21:22 as logic | Read the proof unfolded.
+> Ar-Rāzī turns one ayah into pages: if there were two gods, both able to do **all**, and one willed that a body move and the other that it rest: (a) both happen: impossible; (b) neither: both weak; (c) one: only he is God. {بُرْهَان ٱلتَّمَانُعِ}, “the proof from mutual hindering”.
+@razi وأنت لو فتشت علم الكلام لم تجد فيه إلا تقرير هذه الدلائل والذب عنها ودفع المطاعن والشبهات القادحة فيها | and you, if you searched the science of kalām, would find in it nothing but the setting out of these proofs, defending them, and pushing away the attacks and doubts that wound them
+> He is **defending** theology against those who blame it: “its proofs are the Quran’s own”: 21:22 for oneness, 2:23 for prophethood, 36:79 for the raising.
+> **Others answered**: the Quran’s proofs are short, clear, and move the heart; the books of kalām are none of these. And near his death ar-Rāzī himself is reported to have said that he had tried the ways of kalām and philosophy, and found the nearest way the way of the Quran.
+* برهان التمانع | the proof from mutual hindering
+* الشبهة | a doubt that looks like proof
+* علم الكلام | theology by argument
+* الذب عن | defending
+? What is the proof from hindering? | Two almighty wills cannot both be done | Two almighty wills are always the same | Two almighty gods would never create | Two almighty gods could not be seen | One must fail.
+? What did he say of kalām in that quoted line? | It only sets out the Quran’s own proofs | It is better than the proofs of the Quran | It should be left to the Greek thinkers | It has nothing to do with the Quran | His defense.
+? What is reported of his last view? | The way of the Quran is the nearest | The way of philosophy is the nearest | All ways are equally far from truth | No way can lead a man to the truth | A turning.
+ex 21:21-22
+
+= Abraham and the star | Read dialogue as method, 6:76–79.
+@razi وهذا هو طريقة المتكلمين في الاستدلال بتغيرها على حدوثها | and this is the way of the theologians in concluding, from their changing, that they came into being
+@razi ثم إن الله تعالى مدحه على ذلك فقال: وتلك حجتنا آتيناها إبراهيم على قومه | then Allah praised him for that, and said: “That is Our argument that We gave to Abraham against his people”
+> **{هَٰذَا رَبِّى}**: did a prophet say that? He lists answers: (1) a question with its hamzah dropped: “**this** is my Lord?!”; (2) said as **they** say, to refute it: {مُجَارَاة ٱلْخَصْمِ}; (3) mockery; (4) before he reached understanding: he rejects this one strongly, for {وَلَقَدْ ءَاتَيْنَآ إِبْرَٰهِيمَ رُشْدَهُۥ مِن قَبْلُ} (21:51).
+> **The steps climb**: star, moon, sun: each brighter; each sets. {لَآ أُحِبُّ} … {لَئِن لَّمْ يَهْدِنِى رَبِّى} … {يَٰقَوْمِ إِنِّى بَرِىٓءٌ}: from taste, to need, to a public break.
+* الحدوث | coming into being
+* الاستدلال | drawing a proof
+* الأفول | setting, disappearing
+* الرشد | right judgment
+? What does “that is Our argument” show, for him? | Reasoning is praised in the Quran | Arguing with one’s people is a sin | Abraham had learned it from a book | Stars may be used to tell the future | 6:83.
+? Which answer to “this is my Lord” does he reject? | That he said it before he understood | That he said it as they used to say it | That he said it as a kind of question | That he said it so as to mock them | 21:51.
+? How does the passage climb? | From the star to the moon to the sun | From the sun to the moon to the star | From the earth to the sea to the sky | From the king to his people to his son | Each brighter.
+ex 6:75-79
+
+= “I seek refuge”: news or prayer? | Read ar-Rāzī on a phrase you say each day.
+@razi قوله: (أعوذ بالله) لفظه الخبر ومعناه الدعاء، والتقدير: اللهم أعذني | His saying “I seek refuge with Allah”: its wording is news, and its meaning is a prayer; and it is to be understood as: O Allah, give me refuge
+@razi كقوله: «أستغفر الله» أي اللهم اغفر لي | as in saying “I ask forgiveness of Allah”, that is: O Allah, forgive me
+@razi أعوذ بالله إشارة إلى نفي ما لا ينبغي من العقائد والأعمال، وقوله بسم الله إشارة إلى ما ينبغي من الاعتقادات والعمليات | “I seek refuge with Allah” points to denying what should not be, of beliefs and deeds; and saying “In the name of Allah” points to what should be, of beliefs and acts
+> **First empty, then fill.** The refuge clears the house; the Name furnishes it. The shape of the testimony itself: “no god” … “but Allah”.
+> **Why news for prayer?** Merely telling people “I am seeking refuge” is of no use; the use is that He **gives** it. So the statement must be a request: {إِنشَآء} in the clothes of {خَبَر}, from the first month of rhetoric.
+> His support: {وَإِنِّىٓ أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا} (3:36).
+* الاستعاذة | seeking refuge
+* لفظه الخبر ومعناه الدعاء | news in wording, prayer in meaning
+* التخلية والتحلية | emptying, then adorning
+* العقائد | beliefs
+? What is “I seek refuge” in meaning? | A request | A report | A question | An oath | {ٱلدُّعَآء}.
+? How do refuge and Name work together? | One clears away, the other fills | One is for day, the other for night | One is spoken, the other is written | One is for men, the other for jinn | Empty, then fill.
+? Which other phrase has the same shape? | “I ask forgiveness of Allah” | “There is no god but Allah” | “All praise is for Allah” | “Allah is the greatest” | News for prayer.
+ex 3:36
+
+= Questions on order | Read him ask “why first?”.
+@razi فإن قيل: لم قدم ذكر العصاة على ذكر الكفرة؟ قلنا: لأن كل واحد يحترز عن الكفر أما قد لا يحترز عن الفسق فكان أهم | If it is said: Why did He mention the disobedient before the deniers? We say: because everyone is on guard against denial, but may not be on guard against sin; so it was more important
+> On 1:7: {ٱلْمَغْضُوبِ عَلَيْهِمْ} before {ٱلضَّآلِّينَ}, in one reading of who they are.
+# He also asks | His kind of answer
+- why three groups? | man is moved by knowledge and by deed: whole in both; lacking in deed; lacking in knowledge
+- why “the path **of those** …”, and not only “the straight path”? | one does not walk alone: a road needs companions
+- 1:7: why {غَيْرِ}? | hope and fear are the two wings of faith
+> **Judge each answer.** Is it in the **words**, or only a fine thought hung on them? Ar-Rāzī gives both kinds, side by side, by the dozen. Take the first as tafsīr, the second as preaching.
+* احترز | was on guard
+* العصاة | the disobedient
+* الفسق | sin, leaving obedience
+* الجناحان | the two wings
+? Why, in his answer, do sinners come first? | People are less on guard against sin | People are more afraid of sinners | Sinners are fewer than the deniers | Sinners will be judged before them | {أَهَمّ}.
+? What test should you put to each fine answer? | Is it in the words, or hung on them? | Is it long, or is it short enough? | Is it his own, or was it borrowed? | Is it in Arabic, or in Persian? | Tafsīr or preaching.
+? What are the two wings of faith? | Hope and fear | Prayer and fasting | Silence and speech | Youth and old age | A classic image.
+ex 1:6-7
+
+= Al-Māʿūn against al-Kawthar | Read a link he made famous.
+> Ar-Rāzī opens al-Kawthar so: this surah stands **opposite** the one before.
+# Al-Māʿūn: the hypocrite | Al-Kawthar: to the Prophet
+- {يَدُعُّ ٱلْيَتِيمَ}: stingy | {إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ}: given much, so give much
+- {عَن صَلَاتِهِمْ سَاهُونَ}: leaves prayer | {فَصَلِّ}: pray
+- {يُرَآءُونَ}: for show | {لِرَبِّكَ}: for your Lord
+- {وَيَمْنَعُونَ ٱلْمَاعُونَ}: withholds | {وَٱنْحَرْ}: slaughter, and give the meat away
+@razi يدع اليتيم [الماعون: 2] أي يدفعه | “yaduʿʿu the orphan”: that is, he pushes him away
+> Look at the fit: four and four, in **order**. You have met this in Stage 8; here is its owner.
+> He then sees al-Kawthar as the **sum** of the surahs before it (aḍ-Ḍuḥā: “your Lord will give to you”; ash-Sharḥ …) and the root of those after it (since you were given all, say to the deniers: “to you your religion”). Is that too much? Test it with your two questions from the last lesson.
+* المقابلة بين السورتين | facing two surahs with one another
+* المراءاة | showing off
+* النحر | slaughter of a camel
+* البخل | stinginess
+? What faces “for show” in al-Kawthar? | “to your Lord” | “abundance” | “the one cut off” | “We have given you” | {لِرَبِّكَ}.
+? What faces “withholds small things”? | “and sacrifice” | “so pray” | “your hater” | “We gave” | Meat given away.
+? Whose idea is this pairing? | Ar-Rāzī’s | Aṭ-Ṭabarī’s | As-Suyūṭī’s | Ibn Kathīr’s | He made it famous.
+ex 107:4-7
+ex 108:1-3
+
+= Science in tafsīr | Weigh his long digressions.
+> On 2:164 he writes of the spheres, the sizes of stars, tides, the heart and lungs: the best **science of his day**. Much of it is now known to be wrong. Yet his **question** is right: the ayah calls us to look at the heavens; so he looks, with the best eyes he has.
+# Danger | Example
+- tying the text to a theory | the nine spheres of the Greeks: gone
+- reading today’s science back into old words | {ذَرَّةٍ} (99:7) as “atom”: to the first hearers, a tiny ant or speck
+- turning signs into a textbook | the aim of 2:164 is its end: {لِّقَوْمٍ يَعْقِلُونَ}
+> **A sound position held by many**: the Quran’s words do not contradict what is firmly established; they speak to all ages, in words each age understands at its level. But the meaning of a word is what the **Arabs** knew by it; no new fact changes a dictionary.
+@maqayis أصل صحيح يدل على فتح شيء وإبرازه | a sound root that points to opening a thing and bringing it out
+> So in {فَاطِرِ ٱلسَّمَٰوَٰتِ}: opening, beginning; not a theory by its name.
+* الاستطراد | digression
+* الهيئة | astronomy, in the old sense
+* الذرة | a speck, a tiny ant
+* التفسير العلمي | explaining by natural science
+? What did {ذَرَّة} mean to the first hearers? | A speck, or a tiny ant | A part of a molecule | A grain of pure gold | A star seen from afar | Usage of the Arabs.
+? What is right in his approach to 2:164? | He looks where the ayah tells him to look | He proves the ayah by the Greek spheres | He leaves the ayah for a book of science | He denies whatever the ayah does not say | The aim: reflection.
+? What decides the meaning of a word in the Quran? | How the Arabs used it then | What science has found since | What each reader feels today | What it sounds like in another tongue | Language first.
+ex 2:164
+
+= Reading him well | Learn to take and leave.
+# Take from him | Be careful with
+- links between ayahs and surahs | hadith: he seldom grades
+- questions no one else asks | objections stated strongly, answers sometimes thin (“cash doubts, credit answers”, said a critic)
+- the structure of an argument | long pages of philosophy
+- the Muʿtazilī view, fairly stated, then answered | his Ashʿarī replies: compare other schools
+@razi والجواب عن الأول أن ما ذكرتم … خفي في مقابلة البديهيات فيكون باطلا | The answer to the first is that what you have mentioned … is obscure, set against what is self-evident; so it is false
+> (joined from his page on the createdness of sounds.) The rule in it is useful anywhere: **an obscure argument does not overturn a plain fact**.
+> The book may not be all his: it is reported that he died before finishing, and that a student, al-Khūʾī or al-Qamūlī, completed it. Researchers still discuss which surahs.
+* البديهيات | what is self-evident
+* النسيئة | credit, deferred payment
+* الإلزام | forcing a conclusion on an opponent
+* التكملة | a completion of an unfinished book
+? What did a critic mean by “cash doubts, credit answers”? | Strong objections, weaker replies | Short questions, much longer replies | Old objections, and newer replies | Many questions, and very few replies | Pay later.
+? What rule does the quoted line teach? | Obscure arguments do not beat plain facts | Plain facts always need obscure arguments | The first answer is better than the second | What is mentioned last is what is meant | {ٱلْبَدِيهِيَّات}.
+? What is discussed about the end of his book? | Whether a student completed it | Whether it was written in verse | Whether he burned the last part | Whether it was meant for children | He died before the end.
+! root 5
+
+= Abū Ḥayyān: the ocean | Meet the grammarian’s tafsīr.
+> Abū Ḥayyān of Granada (d. 745 AH) crossed North Africa to Cairo, knew Turkish, Ethiopic and Persian, and is said to have carried Sībawayh’s book by heart. {ٱلْبَحْر ٱلْمُحِيط}, “the Encompassing Ocean”, gives for each ayah, in order: single words; occasion; link; readings, canonical and not; meaning; iʿrāb; rulings; and a closing summary of its eloquence.
+@bahr على أحسن الوجوه، وأبعدها من التكلف، وأسوغها في لسان العرب | in the best of ways, the furthest from forcing, and the most natural in the tongue of the Arabs
+@bahr ولسنا كمن جعل كلام الله تعالى كشعر امرئ القيس، وشعر الأعشى، يحمله جميع ما يحتمله اللفظ من وجوه الاحتمالات | and we are not like one who makes the speech of Allah like the verse of Imruʾ al-Qays and of al-Aʿshā, loading on it all the possibilities that the wording can bear
+@bahr فكما أن كلام الله من أفصح كلام، فكذلك ينبغي إعرابه أن يحمل على أفصح الوجوه | so as the speech of Allah is of the purest speech, so its parsing should be taken in the purest of ways
+> The same rule as Ibn Hishām’s, his younger rival in Cairo! The two could not stand each other, and agreed on this.
+* البحر المحيط | “the Encompassing Ocean”
+* التكلف | forcing
+* أسوغ | more natural, easier to accept
+* الاحتمالات | possibilities
+? What rule does he set for parsing the Quran? | Only the purest and most natural way | Every way that the wording can bear | Only the way of the school of Kufa | Every way that a poet has ever used | {أَفْصَح ٱلْوُجُوهِ}.
+? Who gave the same rule in the Mughnī? | Ibn Hishām | Az-Zamakhsharī | Ibn Mālik | Al-Farrāʾ | His rival.
+? What does the {ٱلْبَحْر} give first for each ayah? | Its single words | Its rulings in law | Its hidden meanings | Its number of letters | Then occasion, link …
+! root 5
+
+= The defender of readings | Read him on 4:1.
+@bahr ولسنا متعبدين بقول نحاة البصرة ولا غيرهم ممن خالفهم | We are not bound in worship by the word of the grammarians of Basra, nor of others who differed from them
+@bahr فكم حكم ثبت بنقل الكوفيين من كلام العرب لم ينقله البصريون، وكم حكم ثبت بنقل البصريين لم ينقله الكوفيون | for how many a rule was established by what the Kufans passed on of the speech of the Arabs, which the Basrans did not pass on; and how many a rule by what the Basrans passed on, which the Kufans did not
+@bahr لا أصحاب الكنانيس المشتغلون بضروب من العلوم الآخذون عن الصحف دون الشيوخ | not the men of notebooks, busy with all kinds of sciences, who take from pages and not from teachers
+> **The reply you were promised in Stage 7.** {وَٱلْأَرْحَامِ}, by Ḥamzah: a reader “who recited no letter but with a report”. The rule must widen, not the reading bow.
+> **{ٱلْآخِذُونَ عَنِ ٱلصُّحُفِ دُونَ ٱلشُّيُوخِ}**: a barb for az-Zamakhsharī and Ibn ʿAṭiyyah; and a warning to us, who learn from a screen: **find a teacher too**, at least for recitation.
+* متعبدون بـ | bound to (as worship)
+* النحاة | grammarians
+* الكنانيس | notebooks
+* الشيوخ | teachers
+? What is his argument against the Basrans? | They did not hear all that Arabs said | They had not studied the Quran at all | They were not Arabs by their fathers | They had changed the wording of verse | Nor did the Kufans.
+? What warning is there in the last line? | Do not learn from pages alone | Do not learn from many teachers | Do not write in small notebooks | Do not study more than one science | {دُونَ ٱلشُّيُوخِ}.
+? What should bow, reading or rule? | The rule widens for the reading | The reading bends to the rule | Each keeps to its own region | Neither, for both are doubtful | {ٱلْقِرَآءَة حُجَّة}.
+ex 4:1
+
+= Water from a stone | Read him on 2:60.
+@bahr لا ينبغي أن يحمل إلا على أحسن الوجوه في التركيب وفي المعنى، إذ هو أفصح الكلام | it should not be taken except in the best of ways, in structure and in meaning, for it is the purest of speech
+@bahr وفي هذا الانفجار من الإعجاز ظهور نفس الماء من حجر لا اتصال له بالأرض | and in this gushing, as a miracle, is that water itself appeared from a stone with no connection to the ground
+@bahr وخروجه كثيرا من حجر صغير، وخروجه بقدر حاجتهم، وخروجه عند الضرب بالعصا، وانقطاعه عند الاستغناء عنه | and its coming out in plenty from a small stone, and its coming out in the measure of their need, and its coming out at the striking with the staff, and its stopping when it was no longer needed
+> **The dispute there**: is {فَٱنفَجَرَتْ} the answer of a dropped **condition** (“if you strike, it will have gushed”), as az-Zamakhsharī has it, or joined to a dropped **verb** (“so he struck, and it gushed”)? Abū Ḥayyān: the first forces a past after a future; the second is simple. The simple wins.
+> And one word, {ٱثْنَتَا عَشْرَةَ عَيْنًا}: twelve springs for twelve tribes: {قَدْ عَلِمَ كُلُّ أُنَاسٍ مَّشْرَبَهُمْ}: order prevents quarrels.
+* الاتصال | connection
+* الانقطاع | stopping, being cut off
+* المشرب | a drinking place
+* تقدير الشرط | supplying a condition
+? What does he supply before {فَٱنفَجَرَتْ}? | “so he struck” | “if you strike” | “when they drank” | “then We said” | The simplest.
+? Why does he refuse to supply a condition? | It forces the tense | It adds a new doer | It needs a new reading | It breaks the rhyme | A past after a future.
+? What shows the measure in the miracle? | It came by need and stopped after it | It came by night and stopped by day | It came once and never came again | It came to one tribe before the rest | {بِقَدْرِ حَاجَتِهِمْ}.
+ex 2:60
+
+= Catching az-Zamakhsharī | Read critique with fairness.
+@bahr وليس كما زعم | and it is not as he claimed
+@bahr على مذهبه الاعتزالي من أن العبد مختار، وأنه لا يريد الله منه إلا فعل الخير | by his Muʿtazilī school: that the servant has free choice, and that Allah wills from him nothing but doing good
+@bahr والذي يظهر ترجيحه أن يكون: لعلكم تتقون متعلقا بقوله: اعبدوا ربكم | and what appears to have more weight is that “so that you may be mindful” hangs on His word “worship your Lord”
+> **First**: on restriction by word order. Az-Zamakhsharī says the fronted word restricts; Abū Ḥayyān, with Sībawayh’s text in hand: it is for **care**; restriction must come from context. So even a rule you learned as firm is **discussed**.
+> **Second**, 2:21: does {لَعَلَّكُمْ تَتَّقُونَ} hang on “who **created** you” or on “**worship**”? By the first, He created all that they be mindful, and wills only good from them: Muʿtazilī. By the second: worship, so that you become mindful.
+> He praises him too: in verse he calls him a knight of eloquence, and then lists his faults. **Praise and blame, both with reasons.**
+* زعم | claimed
+* الاهتمام | care, attention
+* الاختيار | free choice
+* الإنصاف | fairness
+? What does he deny about fronting? | That it restricts by itself | That it is found in the Quran | That it was known to Sībawayh | That it changes the word order | Care first.
+? On what does he hang {لَعَلَّكُمْ تَتَّقُونَ}? | “worship your Lord” | “who created you” | “and those before you” | “O mankind” | 2:21.
+? What does the other hook imply? | That He wills only good from all | That He wills nothing from men | That men were made without aim | That fear comes before belief | Muʿtazilah.
+ex 2:21
+
+= Readings by the dozen | Read a page on 1:2–4.
+@bahr وقرأ هارون العتكي، ورؤبة، وسفيان بن عيينة الحمد بالنصب | and Hārūn al-ʿAtakī, Ruʾbah and Sufyān ibn ʿUyaynah read “al-ḥamda” in naṣb
+@bahr ومن رفع الكاف ونون أو لم ينون فعلى القطع إلى الرفع. ومن نصب فعلى القطع إلى النصب، أو على النداء | and whoever put the kāf in rafʿ, with tanwīn or without, it is by cutting to rafʿ; and whoever put it in naṣb, it is by cutting to naṣb, or by calling
+> **{ٱلْحَمْدَ}** in naṣb (outside the canon): an absolute object: “[I praise] with praise”: a **verb** is felt, so an act at a time. The canonical {ٱلْحَمْدُ}, rafʿ: nominal, **lasting**: praise is His, whether or not I am praising now. The rare reading serves to show why the canonical one is so good.
+# {مَٰلِك} at 1:4 | Parsing
+- {مَٰلِكِ}, jarr | adjective: canonical
+- {مَالِكُ}, rafʿ | cut: “He is …”
+- {مَالِكَ}, naṣb | cut: “I praise …”; or call: “O Master …!”
+> **Never recite them.** They belong to grammar and history.
+* القطع إلى الرفع | cutting to rafʿ
+* القطع إلى النصب | cutting to naṣb
+* القراءة الشاذة | a reading outside the canon
+* الدوام | lasting
+? What does the canonical rafʿ of {ٱلْحَمْدُ} express? | Lasting praise | A single act of praise | A command to praise | A question on praise | Nominal.
+? What use have readings outside the canon? | They serve grammar and history | They may be recited in prayer | They correct the canonical ones | They have no use of any kind | Not Quran for worship.
+? How may {مَالِكَ} in naṣb be a call? | “O Master of the Day” | “I am the Master of the Day” | “Is he Master of the Day?” | “No one is Master of the Day” | {ٱلنِّدَآء}.
+! why adj 4
+
+= Closing with eloquence | Read how he sums up a passage.
+@bahr الفصاحة والبلاغة أنواع: النوع الأول: حسن الافتتاح وبراعة المطلع | purity and eloquence are of several kinds; the first kind: beauty of opening and skill in the first line
+> At the end of a group of ayahs he lists its figures, often ten or more. For al-Fātiḥah: skill in opening; heightened praise ({ٱلْ} of all); address changing person; restriction by {إِيَّاكَ}; dropping (what are we asking help **for**? everything); clearing up after being unclear ({ٱلصِّرَٰط} … {صِرَٰطَ ٱلَّذِينَ}); equal endings; fronting; and explaining by opposites.
+> **Do it for yourself** with 14:24–26, the good word as a good tree. How many can you find? (Composite simile; facing rows, {طَيِّبَة}/{خَبِيثَة}; {ثَابِت}/{ٱجْتُثَّتْ}; indefinite for greatness; present for renewal, {تُؤْتِىٓ أُكُلَهَا كُلَّ حِينٍ}.)
+* المطلع | the first line, the opening
+* حسن الافتتاح | beauty of opening
+* الأكل | fruit, produce
+* اجتثت | was torn out by the roots
+? What does {نَسْتَعِينُ} without an object give? | Help in everything | Help in one thing | Help for others only | Help that is past | Generality.
+? What faces {ثَابِت} in the simile of the two trees? | {ٱجْتُثَّتْ} | {فَرْعُهَا} | {ٱلسَّمَآءِ} | {أُكُلَهَا} | Firm; torn up.
+? What closes each of his sections? | A list of its figures | A prayer in rhymed prose | A list of the reciters | A story about a scholar | {أَنْوَاع ٱلْبَلَاغَةِ}.
+ex 14:24-26
+
+= Two temperaments | Compare ar-Rāzī and Abū Ḥayyān.
+# | Ar-Rāzī | Abū Ḥayyān
+- asks | why is it **true**? | how is it **said**?
+- strongest in | links, theology | grammar, readings
+- patience for | philosophy | none: “leave that to its people”
+- sources | reason, earlier theologians | Sībawayh, Arab usage
+- on order | meaning in every link | gives links, more soberly
+> Abū Ḥayyān on ar-Rāzī: he “gathered in his tafsīr many long things for which there is no need in the science of tafsīr”.
+> **You need both temperaments**: one makes you think; one keeps you honest. When your thought runs ahead, ask Abū Ḥayyān: where is that in the words? When your grammar goes dry, ask ar-Rāzī: so what?
+@bahr ومناسبة هذه الآية لما قبلها | and the link of this ayah to what is before it
+> Even the sober one asks it: the seed ar-Rāzī planted had grown.
+* المزاج | temperament
+* الدقة | precision
+* التأمل | reflection
+* الأصول | roots, principles
+? What question is typical of Abū Ḥayyān? | How is it said? | Why is it true? | Whom does it bind? | When did it come? | Language.
+? What does each correct in you? | Dryness, and running ahead | Laziness, and forgetting | Pride, and too much fear | Speed, and weak memory | Rāzī; Abū Ḥayyān.
+? What did Abū Ḥayyān take over from ar-Rāzī’s interests? | Asking for the link of ayahs | Proving the size of the stars | Defending the Muʿtazilah | Writing in two languages | {ٱلْمُنَاسَبَة}.
+! root 5
+
+= Extended reading: 2:23 | Follow a link, a challenge and a pronoun.
+@bahr أنه لما احتج تعالى عليهم بما يثبت الوحدانية ويبطل الإشراك … أخذ يحتج على من شك في النبوة بما يزيل شبهته، وهو كون القرآن معجزة | that when He had argued against them with what establishes oneness and refutes idolatry … He began to argue against one who doubts prophethood, with what removes his doubt: and that is the Quran’s being a miracle
+> **Link**: 2:21–22, one God; 2:23, His Prophet; 2:24–25, the next life. The three roots of belief, in five ayahs.
+> **The pronoun**: {مِّن مِّثْلِهِۦ}: like **it** (the Quran), or from one like **him** (an unlettered man)?
+# Evidence | For “like it” | For “from one like him”
+- wording | 10:38 {بِسُورَةٍ مِّثْلِهِۦ}, 11:13, 17:88: always of the Quran | nearest noun: {عَبْدِنَا}
+- sense | the challenge is to all, learned or not | it doubles the wonder
+> Most: like it. The parallels decide.
+> **{وَإِن كُنتُمْ فِى رَيْبٍ}**: “**in** doubt”: sunk in it; {إِن}: it should hardly exist. **{عَبْدِنَا}**, “Our **servant**”: his highest title, in the moment of defense.
+* الوحدانية | oneness
+* الشبهة | a doubt that looks like proof
+* التحدي | the challenge
+* عود الضمير | what a pronoun refers to
+? What decides {مِّثْلِهِۦ} for most? | Parallels such as 10:38 | The nearest noun before it | The rhyme at the ayah’s end | A report about its occasion | {ٱلنَّظَآئِر}.
+? What three roots of belief come in 2:21–25? | One God, the Prophet, the next life | Prayer, charity, and the great fast | Angels, books, and the old nations | Law, story, and then a parable | In order.
+? Which title is given to the Prophet at the defense? | “Our servant” | “Our friend” | “Our light” | “Our king” | {عَبْدِنَا}.
+ex 2:21-25
+
+= A debate of your own | Finish with a structured argument.
+> Choose: does {بِٱسْمِ ٱللَّهِ} belong to al-Fātiḥah as an ayah? Build the page as ar-Rāzī would, and then let Abū Ḥayyān cut it.
+# Part | Notes
+- question | yes (ash-Shāfiʿī; Kufan and Meccan count) / no (Mālik) / a separate ayah between surahs (Aḥmad, many Ḥanafīs)
+- arguments for | written in all copies; hadith of Umm Salamah
+- arguments against | the hadith of the prayer divided in two begins with {ٱلْحَمْدُ}; reciters of Medina
+- objection | “written, but is it counted?” 
+- answer | seven ayahs by all: then where do they divide? {صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ} as a sixth?
+- cut | which argument is from the **words**, and which is only a report?
+> End with {وَٱللَّهُ أَعْلَمُ}. If your page is honest, a reader should not be able to guess your school until the last line.
+@razi أجمعوا على أن | they agreed that
+> And check each “they agreed” of his … and of yours.
+* محل النزاع | the exact point of dispute
+* الدليل | evidence
+* الاعتراض | an objection
+* الترجيح | giving weight to one side
+? What must be found before any debate? | The exact point of dispute | The most famous opponent | The longest list of proofs | The name of one’s own school | {مَحَلّ ٱلنِّزَاعِ}.
+? How many ayahs has al-Fātiḥah, by agreement? | Seven | Six | Eight | Five | They differ where to divide.
+? What is a sign of an honest page? | The author’s side shows only at the end | The author’s side is praised in each line | The other side is left out of kindness | The other side is given in its worst form | Fair statement.

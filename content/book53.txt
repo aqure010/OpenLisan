@@ -1,0 +1,349 @@
+= The best way to explain | Read the most quoted page on method.
+@ibnkathir إن أصح الطرق في ذلك أن يفسر القرآن بالقرآن، فما أجمل في مكان فإنه قد فسر في موضع آخر | The soundest way in that is that the Quran be explained by the Quran; for what was brief in one place has been explained in another
+@ibnkathir فإن أعياك ذلك فعليك بالسنة فإنها شارحة للقرآن وموضحة له | If that is beyond you, then hold to the Sunnah, for it explains the Quran and makes it clear
+> Ismāʿīl ibn Kathīr of Damascus (d. 774 AH): historian, hadith master, student of Ibn Taymiyyah, from whose short introduction these lines come almost word for word.
+# Step | Source
+- 1 | the Quran itself
+- 2 | the Sunnah
+- 3 | the Companions
+- 4 | the Successors
+- 5 | the language of the Arabs, where these are silent or differ
+* أجمل | was put briefly, without detail
+* فسر | was explained
+* أعياك | was beyond you
+* شارحة | explaining
+? What is the first source of explanation? | The Quran | The Sunnah | The Companions | The dictionaries | {تَفْسِير ٱلْقُرْءَانِ بِٱلْقُرْءَانِ}.
+? From whose introduction are the lines taken over? | Ibn Taymiyyah’s | Aṭ-Ṭabarī’s | As-Suyūṭī’s | Al-Qurṭubī’s | His teacher.
+? What does “brief here, explained there” describe? | {إِجْمَال} and {تَفْصِيل} | {نَاسِخ} and {مَنْسُوخ} | {مَكِّىّ} and {مَدَنِىّ} | {عَامّ} and {خَاصّ} | One text in two places.
+! root 4
+
+= Quran by Quran | Practice his first step.
+# Brief | Explained
+- {فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَٰتٍ} (2:37) | {قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا} (7:23)
+- {صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ} (1:7) | {مِّنَ ٱلنَّبِيِّـۧنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ} (4:69)
+- {وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ} (86:2) | {ٱلنَّجْمُ ٱلثَّاقِبُ} (86:3)
+- {إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ} (5:1) | {حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ} (5:3)
+- {يَوْمِ ٱلدِّينِ} (1:4) | {يَوْمَ لَا تَمْلِكُ نَفْسٌ لِّنَفْسٍ شَيْـًٔا} (82:19)
+> **Careful.** Even this needs judgment: **you** decide that two ayahs speak of one thing. For 2:37 he gives 7:23 from Mujāhid and others: so the link is itself passed on.
+@ibnkathir ومن الكلمات أيضا: {ربنا ظلمنا أنفسنا وإن لم تغفر لنا وترحمنا لنكونن من الخاسرين} | and of the words also: “Our Lord, we have wronged ourselves; and if You do not forgive us and have mercy on us, we shall surely be among the losers”
+* المجمل | what is brief and needs detail
+* المبين | what gives the detail
+* النظير | a parallel ayah
+* الاجتهاد | the effort of judgment
+? What explains “words” in 2:37? | 7:23 | 2:30 | 20:120 | 38:71 | Adam’s prayer.
+? Who are “those You have blessed”, by 4:69? | Prophets, the truthful, martyrs, the righteous | Kings, judges, scholars, and the traders | Angels, jinn, men, and all of the animals | The first, the last, the near, and the far | Quran by Quran.
+? What judgment lies even in this method? | That two ayahs speak of one thing | That one ayah is better than another | That a reading is a canonical one | That the shorter ayah is the older | You make the link.
+ex 86:1-4
+
+= By the Sunnah | Read three kinds of hadith in tafsīr.
+# Kind | Example
+- explains a word | {بِظُلْمٍ} (6:82): “wrong” = shirk; he recited {إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌ} (31:13)
+- gives detail | {أَقِيمُوا۟ ٱلصَّلَوٰةَ}: “Pray as you have seen me pray”
+- limits | {وَٱلسَّارِقُ} (5:38): not for things of small value
+@ibnkathir والسنة أيضا تنزل عليه بالوحي، كما ينزل القرآن؛ إلا أنها لا تتلى كما يتلى القرآن | and the Sunnah too comes down to him by revelation, as the Quran does; except that it is not recited as the Quran is recited
+> **6:82 is a jewel.** When it came down, “those who believe and do not mix their faith with **wrong**”, the Companions were distressed: “Which of us has not wronged himself?” They understood the Arabic perfectly! Native speakers needed the Prophet to tell them **which** {ظُلْم}. So language alone is not enough.
+* الوحي | revelation
+* تتلى | is recited
+* البيان | making clear
+* التخصيص | limiting what is general
+? What does 6:82 teach about method? | Knowing Arabic is not always enough | Poetry can settle every hard word | The Companions did not know Arabic | The Sunnah came before the Quran | They needed the Prophet.
+? What did “wrong” mean in 6:82? | Shirk | Theft | Lying | Anger | By 31:13.
+? How does the Sunnah differ from the Quran, in the text? | It is not recited as the Quran is | It is not from revelation in any way | It is not to be written in a book | It is not known by any who live now | {لَا تُتْلَىٰ}.
+ex 6:82
+
+= Companions and Successors | Read why their word carries weight.
+@ibnkathir إذا لم نجد التفسير في القرآن ولا في السنة، رجعنا في ذلك إلى أقوال الصحابة، فإنهم أدرى بذلك، لما شاهدوا من القرائن والأحوال التي اختصوا بها | When we do not find the explanation in the Quran nor in the Sunnah, we go back in that to the words of the Companions; for they know it best, because of the clues and circumstances that they alone witnessed
+@ibnkathir عرضت المصحف على ابن عباس ثلاث عرضات، من فاتحته إلى خاتمته، أوقفه عند كل آية منه، وأسأله عنها | I went through the Quran with Ibn ʿAbbās three times, from its opening to its close, stopping him at every ayah of it and asking him about it
+> The second is **Mujāhid** (d. 104 AH). Three times, every ayah! Sufyān ath-Thawrī said: “When the explanation comes to you from Mujāhid, that is enough for you.”
+# School | Teacher | Students
+- Mecca | Ibn ʿAbbās | Mujāhid, ʿIkrimah, ʿAṭāʾ, Saʿīd ibn Jubayr, Ṭāwūs
+- Medina | Ubayy ibn Kaʿb | Zayd ibn Aslam, Abū al-ʿĀliyah
+- Iraq | Ibn Masʿūd | ʿAlqamah, Masrūq, al-Ḥasan, Qatādah
+* القرائن | clues, circumstances
+* عرضة | a full reading-through before a teacher
+* التابعون | the Successors
+* أدرى | knowing best
+? Why do the Companions know best? | They witnessed the circumstances | They had the largest libraries | They wrote the first dictionaries | They lived in many countries | {ٱلْقَرَآئِن}.
+? How often did Mujāhid go through the Quran with Ibn ʿAbbās? | Three times | One time | Seven times | Thirty times | Asking at each ayah.
+? To which school belongs ʿAlqamah? | Iraq | Mecca | Medina | Egypt | Ibn Masʿūd’s.
+! root 5
+
+= Speaking from mere opinion | Read a warning, and its limit.
+@ibnkathir فأما تفسير القرآن بمجرد الرأي فحرام | As for explaining the Quran by mere opinion, it is forbidden
+@ibnkathir فأما من تكلم بما يعلم من ذلك لغة وشرعا، فلا حرج عليه | As for one who speaks of what he knows of that, by language and by law, there is no blame on him
+@ibnkathir فإنه كما يجب السكوت عما لا علم له به، فكذلك يجب القول فيما سئل عنه مما يعلمه | for just as one must be silent about what he has no knowledge of, so one must speak about what he is asked, when he knows it
+> **{بِمُجَرَّدِ}**, “**mere**”: the key word. {رَأْى}, thinking, is praised when it rests on evidence. All great tafsīrs hold much of it.
+> **Two sins, not one**: speaking without knowledge, and **hiding** knowledge: {لَتُبَيِّنُنَّهُۥ لِلنَّاسِ وَلَا تَكْتُمُونَهُۥ} (3:187).
+* مجرد الرأي | mere opinion
+* حرج | blame
+* كتمان العلم | hiding knowledge
+* الرأي المحمود | opinion that is praised: based on evidence
+? Which word limits the ban on opinion? | “mere” | “every” | “never” | “public” | {بِمُجَرَّدِ}.
+? What is the second sin beside speaking without knowledge? | Hiding what one knows | Asking what one does not know | Writing what one has heard | Learning from too many teachers | 3:187.
+? On what may one speak without blame? | What one knows by language and law | What one has thought of all by oneself | What one has seen in a good dream | What one has heard people repeat often | {لُغَةً وَشَرْعًا}.
+! root 5
+
+= Three kinds of old reports | Read his rule on {ٱلْإِسْرَآئِيلِيَّات}.
+@ibnkathir ولكن هذه الأحاديث الإسرائيلية تذكر للاستشهاد، لا للاعتضاد، فإنها على ثلاثة أقسام | But these Israelite reports are mentioned to illustrate, not to rely on; for they are of three kinds
+@ibnkathir أحدها: ما علمنا صحته مما بأيدينا مما يشهد له بالصدق، فذاك صحيح | One: what we know to be true from what is in our hands that bears witness to its truth: that is sound
+@ibnkathir والثاني: ما علمنا كذبه بما عندنا مما يخالفه | the second: what we know to be false, by what we have that contradicts it
+@ibnkathir والثالث: ما هو مسكوت عنه لا من هذا القبيل ولا من هذا القبيل، فلا نؤمن به ولا نكذبه، وتجوز حكايته | and the third: what is passed over in silence, neither of this kind nor of that; so we do not believe it, nor call it a lie, and it may be told
+> Then: “and most of that is of what has no benefit that goes back to a matter of religion.” The color of the dog in the cave, the wood of Moses’ staff, the names of the birds of Abraham …
+* الاستشهاد | illustrating, quoting as a witness
+* الاعتضاد | relying on for support
+* مسكوت عنه | passed over in silence
+* الإسرائيليات | reports from Jewish and Christian lore
+? What do we do with the third kind? | Neither believe nor deny it | Believe it, and act by it | Deny it, and forbid telling it | Keep it for scholars alone | {لَا نُؤْمِنُ بِهِۦ وَلَا نُكَذِّبُهُۥ}.
+? For what are such reports mentioned? | To illustrate, not to rely on | To rely on, not to illustrate | To correct the Quran’s stories | To settle questions of law | {لِلِٱسْتِشْهَادِ}.
+? Which question does he call useless? | The color of the sleepers’ dog | The meaning of a rare word | The number of the prayers | The reading of a master | It changes nothing.
+ex 18:22
+
+= Hārūt and Mārūt | Watch the rule at work.
+@ibnkathir وحاصلها راجع في تفصيلها إلى أخبار بني إسرائيل، إذ ليس فيها حديث مرفوع صحيح متصل الإسناد إلى الصادق المصدوق | and their outcome goes back, in its details, to reports of the Children of Israel; for there is on it no sound hadith, traced back with a connected chain to the truthful one, the confirmed
+@ibnkathir وظاهر سياق القرآن إجمال القصة من غير بسط ولا إطناب فيها | and what is plain from the course of the Quran is that it gives the story in brief, without spreading out or lengthening it
+@ibnkathir فنحن نؤمن بما ورد في القرآن على ما أراده الله تعالى، والله أعلم بحقيقة الحال | so we believe in what has come in the Quran, as Allah, exalted, meant it; and Allah knows best the truth of the matter
+> Before these lines stand **pages** of reports: two angels tempted by a woman who became the planet Venus. He quotes them, weighs the chains, and sets them aside. **So when you see a tale in Ibn Kathīr, read on to his verdict.** Many who “quote Ibn Kathīr” quote what he rejects.
+* حاصلها | their outcome, what they come to
+* مرفوع | traced back to the Prophet
+* متصل الإسناد | with an unbroken chain
+* حقيقة الحال | the truth of the matter
+? What does he find about the long tale? | No sound, connected hadith supports it | A sound hadith confirms each detail | The Quran tells it in greater detail | The Companions had all rejected it | From Israelite lore.
+? What common mistake do people make with his book? | Quoting tales that he goes on to reject | Leaving out the ayahs that he explains | Reading only the last volume of the work | Taking his name for that of his teacher | Read to the verdict.
+? What is a {مَرْفُوع} report? | One traced to the Prophet | One stopped at a Companion | One with a missing name | One told by a single man | {رُفِعَ}.
+ex 2:102
+
+= Reading a chain | Learn the vocabulary of {إِسْنَاد}.
+# Phrase | Meaning
+- {حَدَّثَنَا}, {أَخْبَرَنَا} | “told us”: heard directly
+- {عَنْ} | “from”: less explicit
+- {بِهِۦ} | “with it”: from here on the same chain and text
+- {مَرْفُوع} / {مَوْقُوف} / {مَقْطُوع} | stops at the Prophet / a Companion / a Successor
+- {مُرْسَل} | a Successor says “the Prophet said”: a link is missing
+- {مُنقَطِع} | a break in the chain
+- {غَرِيب} | through one man only
+- {فِيهِ نَكَارَة} | contradicts what is better known
+@ibnkathir وهذا إسناد صحيح | and this is a sound chain
+@ibnkathir وهذا حديث غريب من هذا الوجه وفيه انقطاع | and this is a hadith known by one line only, by this route, and there is a break in it
+@ibnkathir وهذا موقوف، وهو قوي جيد | and this stops at a Companion, and it is strong and good
+> **{غَرِيب} is not “strange”** here, nor “false”: one line of transmission. {تَفَرَّدَ بِهِ ٱلْبُخَارِىُّ}: “al-Bukhārī alone has it”, that is, not Muslim: no blame at all.
+* موقوف | stopping at a Companion
+* مرسل | with the Companion missing
+* غريب | known through one line only
+* انقطاع | a break
+? What does {غَرِيب} mean of a hadith? | Known through one line only | Told in rare, unknown words | Made up by a storyteller | Heard in a foreign country | Not a verdict by itself.
+? Where does a {مَوْقُوف} report stop? | At a Companion | At the Prophet | At a Successor | At a collector | Ibn ʿUmar, say.
+? What does {بِهِۦ} at the end of a chain mean? | “With the same chain and text” | “With a weaker chain and text” | “With no chain that we know of” | “With a chain that comes later” | A space saver.
+! root 5
+
+= Al-ʿAṣr in Ibn Kathīr 1 | Read a story before the tafsīr.
+@ibnkathir فقال له مسيلمة: ماذا أنزل على صاحبكم في هذه المدة؟ قال لقد أنزل عليه سورة وجيزة بليغة | Musaylimah said to him: “What has been sent down on your companion in this time?” He said: “A surah has been sent down on him, brief and eloquent”
+@ibnkathir ففكر مسيلمة هنيهة ثم قال: وقد أنزل علي مثلها | Musaylimah thought for a little while, then said: “And the like of it has been sent down on me”
+@ibnkathir يا وبر يا وبر، إنما أنت أذنان وصدر، وسائرك حفز نقز | “O hyrax, O hyrax! You are only two ears and a chest, and the rest of you is a hole and a scratch”
+@ibnkathir فقال له عمرو: والله إنك لتعلم أني أعلم أنك تكذب | ʿAmr said to him: “By Allah, you surely know that I know that you are lying”
+> ʿAmr ibn al-ʿĀṣ was still an **unbeliever**. The best judge of a language is an opponent who knows it.
+> **{إِنَّكَ لَتَعْلَمُ أَنِّى أَعْلَمُ أَنَّكَ تَكْذِبُ}**: three {أَنَّ}s, one inside another. Parse it: what is the object of each “know”?
+> {ذَكَرُوا۟}, “**they** mentioned”: his way of telling you that he does not stand behind the chain.
+* وجيزة | brief
+* بليغة | eloquent
+* هنيهة | a little while
+* الوبر | the hyrax, a small animal
+? What does {ذَكَرُوا۟} at the start signal? | He does not vouch for the chain | He was told it by his own teacher | He found it in all sound books | He heard it from the grandchildren | “They mentioned.”
+? What makes ʿAmr’s judgment strong? | He did not yet believe | He was a famous poet | He was related to them | He had known both men | An opponent’s verdict.
+? What is the imitation’s failing? | Rhyme with nothing to say | Sense with no rhyme at all | Words that are not Arabic | Length that has no end | Two ears and a chest.
+! mood 4
+
+= Al-ʿAṣr in Ibn Kathīr 2 | Read the explanation itself.
+@ibnkathir كان الرجلان من أصحاب رسول الله صلى الله عليه وسلم إذا التقيا، لم يتفرقا إلا على أن يقرأ أحدهما على الآخر | Two men of the Companions of the Messenger of Allah, when they met, would not part until one of them had recited to the other
+@ibnkathir لو تدبر الناس هذه السورة، لوسعتهم | Were people to reflect on this surah, it would be enough for them
+@ibnkathir العصر: الزمان الذي يقع فيه حركات بني آدم، من خير وشر | “Al-ʿaṣr”: the time in which the movements of the children of Adam take place, of good and evil
+@ibnkathir فاستثنى من جنس الإنسان | so He excepted from the kind “man”
+> The second is from ash-Shāfiʿī: here is the **source** of the saying you met in Stage 8.
+> **Set the three side by side.** Al-Jalālayn: three senses, no choice. Aṭ-Ṭabarī: time, with all the word covers. Ibn Kathīr: time, in which man **acts**: his gloss already tells you why time is sworn by: it is the stage of deeds.
+> {عَلَىٰ أَن يَقْرَأَ}: “on the condition that”.
+* التقيا | the two met
+* تدبر | reflected on
+* حركات | movements, actions
+* استثنى | excepted
+? Whose saying is “it would be enough for them”? | Ash-Shāfiʿī’s | Mālik’s | Ibn ʿAbbās’s | Al-Bukhārī’s | On al-ʿAṣr.
+? What does his gloss on time add? | It is where man’s deeds take place | It is what man can never measure | It is what was made before all else | It is a name of one of the prayers | Linking oath and answer.
+? What did two Companions do before parting? | One recited al-ʿAṣr to the other | One wrote al-ʿAṣr for the other | They prayed two units together | They gave each other a gift | Then the greeting.
+ex 103:1-3
+
+= Ibn ʿAbbās and the elders of Badr | Read a hidden meaning in an-Naṣr.
+@ibnkathir عمر يدخلني مع أشياخ بدر، فكأن بعضهم وجد في نفسه، فقال: لم يخل هذا معنا ولنا أبناء مثله | ʿUmar used to bring me in with the elders of Badr; and it was as if one of them felt something about it, and said: “Why does this one come in with us, when we have sons like him?”
+@ibnkathir أمرنا أن نحمد الله ونستغفره إذا نصرنا وفتح علينا | We were commanded to praise Allah and ask His forgiveness when we are helped and given victory
+@ibnkathir هو أجل رسول الله صلى الله عليه وسلم أعلمه له | It is the term of the Messenger of Allah; He let him know of it
+@ibnkathir لا أعلم منها إلا ما تقول | I know of it only what you say
+> **Two levels.** The elders gave the plain meaning, and it is right. Ibn ʿAbbās heard what it **leads to**: the work is done, so the worker is called home. {مَعْنَى ٱلْمَعْنَىٰ}, more than four centuries before al-Jurjānī gave it that name … by ear.
+> {وَجَدَ فِى نَفْسِهِۦ}: “found in himself”: was displeased. {لِمَ يَدْخُلُ … وَلَنَا أَبْنَآءٌ}: a wāw of state.
+* وجد في نفسه | felt displeased
+* الأجل | the term, the end of life
+* أعلمه | let him know
+* الأشياخ | the elders
+? What did Ibn ʿAbbās hear in an-Naṣr? | That the Prophet’s death was near | That Mecca would be lost again | That Badr was the great victory | That the elders should be thanked | His work was done.
+? Were the elders wrong? | No, they gave the plain meaning | Yes, and ʿUmar corrected them all | No, but they had spoken too late | Yes, for they had forgotten Badr | Two levels.
+? What is the wāw in {وَلَنَا أَبْنَآءٌ مِثْلُهُۥ}? | Of state | Of oath | Of “with” | Of “many a” | “While we have …”.
+ex 110:1-3
+
+= Al-Ikhlāṣ in Ibn Kathīr | Read an occasion and many reports.
+@ibnkathir أن المشركين قالوا للنبي صلى الله عليه وسلم: يا محمد، انسب لنا ربك | that the idolaters said to the Prophet: “Muḥammad, tell us the lineage of your Lord!”
+@ibnkathir لأنه ليس شيء يولد إلا سيموت، وليس شيء يموت إلا سيورث، وإن الله جل جلاله لا يموت ولا يورث | for there is nothing that is born but it will die, and nothing that dies but it will be inherited from; and Allah, great is His majesty, does not die and is not inherited from
+> They asked for a **family tree**; the answer: {لَمْ يَلِدْ وَلَمْ يُولَدْ}. The occasion explains why these words.
+# {ٱلصَّمَد}: reported views | From
+- the One to whom all turn in need | Ibn ʿAbbās
+- the Master whose mastery is complete | Ibn ʿAbbās, Abū Wāʾil
+- who remains after His creation | al-Ḥasan, Qatādah
+- who does not eat or drink; who has no hollow | ash-Shaʿbī, ʿIkrimah, Mujāhid
+> He then says with a scholar before him: **all of these are true** of Him: He is turned to, is Master, has no hollow, remains. This is {ٱخْتِلَاف تَنَوُّعٍ}: a difference of variety, not of contradiction.
+* انسب لنا | tell us the lineage of
+* يورث | is inherited from
+* السيد | the master
+* اختلاف تنوع | difference of variety
+? What did the idolaters ask for? | A family tree of the Lord | A picture of His Paradise | A sign that came from heaven | A place where He could be seen | {ٱنسُبْ لَنَا رَبَّكَ}.
+? How does he treat the views on {ٱلصَّمَد}? | All of them are true together | Only the first one is acceptable | None of them has a good chain | They contradict, so he is silent | Variety.
+? What is the reasoning in the second line? | Born, so mortal; mortal, so inherited from | Seen, so real; real, so worthy of worship | Known, so near; near, so easy to speak to | One, so alone; alone, so in need of others | He is neither.
+ex 112:1-4
+
+= Āyat al-Kursī 1 | Read a master’s page, first half.
+@ibnkathir إخبار بأنه المتفرد بالإلهية لجميع الخلائق | news that He alone has godhood over all creatures
+@ibnkathir الحي في نفسه الذي لا يموت أبدا القيم لغيره | the One who lives in Himself, who never dies; the One who maintains others
+@ibnkathir فجميع الموجودات مفتقرة إليه وهو غني عنها ولا قوام لها بدون أمره | so all that exists is in need of Him, and He is free of need of it, and it has no standing without His command
+@ibnkathir أي: لا يعتريه نقص ولا غفلة ولا ذهول عن خلقه | that is: no lack comes over Him, nor heedlessness, nor distraction from His creation
+> **Quran by Quran** in the next line of his page: {وَمِنْ ءَايَٰتِهِۦٓ أَن تَقُومَ ٱلسَّمَآءُ وَٱلْأَرْضُ بِأَمْرِهِۦ} (30:25).
+> **{سِنَة} then {نَوْم}**: why say “sleep” after denying “drowsiness”? He answers: {لِأَنَّهُۥ أَقْوَىٰ مِنَ ٱلسِّنَةِ}: sleep is stronger. One might resist a light doze, yet be overcome by sleep.
+@ibnkathir ولهذا قال: {ولا نوم} لأنه أقوى من السنة | and therefore He said “nor sleep”, since it is stronger than drowsiness
+* المتفرد | the one who is alone in
+* القيم | the maintainer
+* مفتقرة | in need
+* الوسن | drowsiness
+? Why is “sleep” mentioned after “drowsiness”? | It is stronger than drowsiness | It is lighter than drowsiness | It is another word for the same | It is needed for the rhyme | {أَقْوَىٰ}.
+? How does he explain {ٱلْقَيُّوم}? | All things stand by Him | All things return to Him | All things speak of Him | All things are hidden in Him | He maintains.
+? Which ayah does he bring beside it? | 30:25 | 40:65 | 20:111 | 3:2 | Heaven and earth stand by His command.
+ex 2:255
+
+= Al-Ḥujurāt 1: manners with the Prophet | Read his opening.
+@ibnkathir هذه آداب، أدب الله بها عباده المؤمنين فيما يعاملون به الرسول صلى الله عليه وسلم من التوقير والاحترام والتبجيل والإعظام | These are courtesies with which Allah has trained His believing servants, in how they treat the Messenger: respect, reverence, honor and esteem
+@ibnkathir أي: لا تسرعوا في الأشياء بين يديه، أي: قبله، بل كونوا تبعا له في جميع الأمور | that is: do not hurry in things before his hands, meaning before him; rather, follow him in all matters
+> **{لَا تُقَدِّمُوا۟}**: transitive, with **no object**: do not put **anything** forward: no word, no act. You know the tool: generality by omission.
+> **{بَيْنَ يَدَىِ}**: “between the two hands” of = in front of: a frozen image.
+> He then brings the hadith of Muʿādh: “By what will you judge?”: Book, Sunnah, then effort. (He calls its chain good; other hadith masters found it weak. Notice: even his gradings are discussed.)
+* التوقير | respect
+* التبجيل | honor
+* تبعا | following
+* بين يديه | before him
+? What does the missing object of {لَا تُقَدِّمُوا۟} do? | It makes the ban cover everything | It limits the ban to public speech | It softens the ban to an advice | It hides who the ban is meant for | {تَعْمِيم}.
+? How does he describe the surah? | As courtesies taught by Allah | As a reply to a question | As news about old peoples | As a rule for the marketplace | {آدَاب}.
+? What do we learn from the note on Muʿādh’s hadith? | Even great scholars’ gradings are discussed | A weak hadith may never be mentioned | A good chain proves the text beyond doubt | The hadith is found in the Quran as well | Keep checking.
+ex 49:1-3
+
+= Al-Ḥujurāt 2: suspicion | Read on inner sins.
+@ibnkathir يقول تعالى ناهيا عباده المؤمنين عن كثير من الظن، وهو التهمة والتخون للأهل والأقارب والناس في غير محله | He, exalted, says, forbidding His believing servants much suspicion: that is accusing and distrusting family, relatives and people without cause
+@ibnkathir لأن بعض ذلك يكون إثما محضا، فليجتنب كثير منه احتياطا | for some of that is pure sin; so let much of it be avoided, out of caution
+@ibnkathir ولا تظنن بكلمة خرجت من أخيك المسلم إلا خيرا، وأنت تجد لها في الخير محملا | and never think of a word that has come from your Muslim brother anything but good, as long as you find for it a good way to be taken
+@ibnkathir أي: لا تلمزوا الناس | that is: do not find fault with people
+> **{كَثِيرًا … بَعْضَ}**: avoid **much**, because **some** is sin. He draws the rule: {ٱحْتِيَاطًا}. You do not know which.
+> The third is ʿUmar’s: what a rule for reading, too! Take an author’s words in the best sense they can bear, before you object.
+> **{أَنفُسَكُمْ}** = one another: the community is one body.
+* التهمة | accusation
+* احتياطا | out of caution
+* محمل | a way of taking words
+* محض | pure
+? Why avoid “much” suspicion when only “some” is sin? | One cannot tell which is which | All of it is equally sinful | Most of it later proves true | Some of it is an obligation | {ٱحْتِيَاطًا}.
+? What is ʿUmar’s rule? | Take a brother’s word in its best sense | Ask a brother to say his word again | Tell a brother of what others have said | Forget a brother’s word after a day | {مَحْمَلًا}.
+? What does “do not blame **yourselves**” mean in 49:11? | Do not blame one another | Do not regret your past | Do not speak in public | Do not follow your desires | One body.
+ex 49:12
+
+= Al-Fīl: history in tafsīr | Read God’s aim behind an event.
+@ibnkathir هذه من النعم التي امتن الله بها على قريش، فيما صرف عنهم من أصحاب الفيل، الذين كانوا قد عزموا على هدم الكعبة | This is of the favors by which Allah was gracious to Quraysh, in turning from them the people of the elephant, who had resolved to tear down the Kaʿbah
+@ibnkathir ولكن كان هذا من باب الإرهاص والتوطئة لمبعث رسول الله صلى الله عليه وسلم | but this was by way of a foreshadowing and preparation for the sending of the Messenger of Allah
+@ibnkathir ولسان حال القدر يقول: لم ننصركم -يا معشر قريش-على الحبشة لخيريتكم عليهم، ولكن صيانة للبيت العتيق | and the decree, by its very state, says: “We did not help you, O people of Quraysh, against the Abyssinians because you were better than they, but to protect the Ancient House”
+> The attackers were Christians, he says, **nearer** to truth than idol-worshiping Quraysh. So why were they defeated? For the House, and for the Prophet, born that year by the best-known view. A historian’s question, fairly put.
+> **{لِسَان ٱلْحَالِ}**, “the tongue of the state”: what a situation says without words: a figure you know from {بَيَان}.
+> {خَيْرِيَّة}: a noun made from {خَيْر}: “being better”.
+* امتن على | was gracious to
+* الإرهاص | a sign that foreshadows a prophet
+* التوطئة | preparing the way
+* لسان الحال | what a situation says without words
+? Why, he says, were Quraysh helped? | To protect the House and prepare for the Prophet | To reward them for being better than their enemy | To punish the king for his old wars with Persia | To give them rule over the land of the south | Not for merit.
+? What is {لِسَان ٱلْحَالِ}? | What a state of things says silently | What a witness says when he is asked | What a translator says for another | What a poet says of himself | A figure.
+? What is {إِرْهَاص}? | A sign before a prophet is sent | A law that ends an older one | A story with a hidden moral | A year that has no harvest | Foreshadowing.
+ex 105:1-5
+
+= Weighing two views | Read how he prefers.
+# Phrase | Strength
+- {وَٱلْأَظْهَرُ} | the clearer view: he prefers it
+- {وَٱلصَّحِيحُ} | the sound one: he is firm
+- {وَفِى هَٰذَا نَظَرٌ} | “there is something to look at here”: polite doubt
+- {وَهَٰذَا ٱلْقَوْلُ مَرْغُوبٌ عَنْهُ} | turned away from
+- {وَكُلُّهَا صَحِيحَةٌ} | all right together
+- {وَٱللَّهُ أَعْلَمُ} | he leaves it open
+@ibnkathir وكل هذه الأقوال صحيحة، وهي متلازمة، فإن من اتبع النبي صلى الله عليه وسلم، واقتدى باللذين من بعده أبي بكر وعمر، فقد اتبع الحق | and all of these views are sound, and they go together; for whoever follows the Prophet, and models himself on the two after him, Abū Bakr and ʿUmar, has followed the truth
+@ibnkathir كلها متقاربة المعنى، فإن اسم "المهيمن" يتضمن هذا كله، فهو أمين وشاهد وحاكم على كل كتاب قبله | all of them are near in meaning; for the name “al-Muhaymin” includes all this: it is a trustee, a witness and a judge over every Book before it
+> The first is on “the straight path” (Islam? the Quran? the way of the Prophet and his two companions?); the second on 5:48. **His habit**: before choosing, ask whether the views really exclude each other. Most often they do not: each scholar named **one side** of a wide word.
+* متلازمة | going together, inseparable
+* متقاربة | near to each other
+* فيه نظر | open to doubt
+* المهيمن | trustee, witness and judge
+? What does {فِيهِ نَظَرٌ} politely say? | “I doubt this” | “I have seen this” | “This is beautiful” | “This is well known” | Look again.
+? What does he ask before choosing between views? | Whether they really exclude each other | Whether their owners were born in Mecca | Whether the longer one is also older | Whether his teacher had mentioned them | Often all hold.
+? What do three views on {ٱلْمُهَيْمِن} have in common? | Each names one side of a wide word | Each rests on a different reading | Each comes from a line of poetry | Each belongs to a different surah | {يَتَضَمَّنُ هَٰذَا كُلَّهُ}.
+ex 5:48
+
+= Who was to be sacrificed? | Follow an argument in history.
+> 37:101–113 does not name the son. Jewish and Christian scripture names Isaac; so do some early Muslims by report. Ibn Kathīr argues for **Ishmael**. Follow the steps in the text itself.
+# Step | Ayah
+- first good news: a **patient** boy | {فَبَشَّرْنَٰهُ بِغُلَٰمٍ حَلِيمٍ} (37:101)
+- the sacrifice | 37:102–107
+- **then**, after it, news of Isaac | {وَبَشَّرْنَٰهُ بِإِسْحَٰقَ نَبِيًّا مِّنَ ٱلصَّٰلِحِينَ} (37:112)
+- Isaac was promised with a son **after** him | {وَمِن وَرَآءِ إِسْحَٰقَ يَعْقُوبَ} (11:71)
+- so a command to kill Isaac as a boy could be no test | he was promised a child
+- Isaac is called {عَلِيمٍ} (51:28), the other {حَلِيمٍ} | two different sons
+> Aṭ-Ṭabarī, with the same Quran, prefers **Isaac**! He reads 37:112 as news of Isaac’s **prophethood**. Two great masters; one text; two conclusions. Most later scholars side with Ishmael.
+* الذبيح | the one to be sacrificed
+* حليم | patient, forbearing
+* عليم | knowing
+* الاستدلال | drawing a conclusion from evidence
+? What does the order of 37:101 and 37:112 suggest? | The son of the sacrifice is not Isaac | The son of the sacrifice has no name | The two sons were born as twins | The good news was given only once | News of Isaac follows.
+? How does 11:71 support the argument? | Isaac was promised a son after him | Isaac was promised a very long life | Isaac was the older of the two sons | Isaac was born in another country | So no test in killing him.
+? How does aṭ-Ṭabarī explain 37:112? | As news of Isaac’s prophethood | As news of Isaac’s birth | As a reading outside the canon | As a story told in another order | He prefers Isaac.
+ex 37:100-107
+
+= Comparing Ibn Kathīr with the Jalālayn | Learn when to use which.
+# Question | Jalālayn | Ibn Kathīr
+- quick meaning of a word | yes | slower
+- iʿrāb | brief, constant | little
+- hadith with grading | rarely | yes, his strength
+- Quran by Quran | little | yes, always
+- stories of prophets | short, not always sifted | long, sifted
+- law | in a word | with the views of schools
+@ibnkathir ولهذا روي عن هؤلاء وغيرهم أقوال في التفسير، ولا منافاة؛ لأنهم تكلموا فيما علموه، وسكتوا عما جهلوه | and therefore views in tafsīr have been reported from these and others, and there is no contradiction; for they spoke of what they knew, and were silent about what they did not know
+> **Reading strategy for Ibn Kathīr.** (1) Read the ayah group. (2) Read his first paragraph: the summary {يَقُولُ تَعَالَىٰ …}. (3) Skim the chains; stop at the **texts**. (4) Look for {قُلْتُ}, “I say”, and the verdict phrases. (5) Note one thing to keep.
+> There are many abridgments, which drop the chains. They are easier, but they also drop his **method**. Use them to begin, not to end.
+* منافاة | contradiction
+* المختصر | an abridgment
+* قلت | “I say”: the author speaks
+* الجمع | bringing views together
+? What marks the author’s own voice? | {قُلْتُ} | {حَدَّثَنَا} | {رُوِىَ} | {قِيلَ} | “I say”.
+? What do abridgments of Ibn Kathīr lose? | His method of weighing | His view of the prophets | His order of the surahs | His plain first paragraph | The chains and verdicts.
+? For which question is Ibn Kathīr strongest? | Which hadith bear on this ayah, and how sound? | What is the iʿrāb of each word in this ayah? | What do the rhetoricians say of its images? | What does the root mean in old poetry? | His craft.
+! root 4
+
+= Practice: a page of your own | Do a full study by his method.
+> Take 2:37–38 or 24:39. Write in his order:
+# Part | Fill in
+- {يَقُولُ تَعَالَىٰ} | three sentences of plain meaning
+- the parallels | at least two ayahs, with a word on **why** they are parallel
+- one hadith | with its source, its grade, **and who graded it**
+- one Companion or Successor | through whom?
+- a difference | variety or contradiction?
+- your verdict | with one of his phrases
+@ibnkathir والغرض أنك تطلب تفسير القرآن منه، فإن لم تجده فمن السنة | and the point is that you seek the explanation of the Quran from it; and if you do not find it, then from the Sunnah
+> **Honesty rule**: if you took the hadith from a website or from this course, write that. “I have seen it in al-Bukhārī” may be said only by one who has.
+* الغرض | the point, the aim
+* المصدر | the source
+* الدرجة | the grade of a report
+* الخلاصة | the summary, the result
+? What must go beside every hadith you quote? | Source, grade, and who graded it | Its length, and the date of writing | Your own feeling, and that of friends | The city in which you had heard it | {ٱلدَّرَجَة}.
+? When may you say “it is in al-Bukhārī”? | When you have seen it there | When a friend has told you so | When it sounds as if it were | When it is widely known | Honesty.
+? What do you ask of two differing views? | Variety, or contradiction? | East, or west? | Prose, or verse? | Early, or late? | {تَنَوُّع} or {تَضَادّ}.
+ex 24:39

@@ -1,0 +1,324 @@
+= Two Jalāls, one book | Meet the most read small tafsīr.
+> Jalāl ad-Dīn **al-Maḥallī** (d. 864 AH) explained al-Kahf to an-Nās, then al-Fātiḥah, and died. Jalāl ad-Dīn **as-Suyūṭī** (d. 911 AH), aged about twenty-one, completed al-Baqarah to al-Isrāʾ in forty days, keeping his teacher’s style. So: {ٱلْجَلَالَيْنِ}, “the two Jalāls”.
+@jalalayn {قل هو الله أحد} فالله خبر هو وأحد بدل منه أو خبر ثان | “Say: He is Allah, One”: so “Allah” is the predicate of “He”, and “One” is a substitute for it or a second predicate
+@jalalayn {الله الصمد} مبتدأ وخبر أي المقصود في الحوائج على الدوام | “Allah, the Ṣamad”: subject and predicate; that is, the One turned to in needs, always
+> The text runs **between** the words of the Quran. Take the brackets away, and the whole reads as one sentence: {قُلْ هُوَ ٱللَّهُ أَحَدٌ} … It is said that a scholar of Yemen counted the letters of Quran and tafsīr, and found them equal up to al-Muzzammil.
+* تفسير مزجي | a commentary woven into the text
+* المقصود | the one aimed at, turned to
+* الحوائج | needs
+* على الدوام | always
+? Who wrote the half from al-Kahf to the end? | Al-Maḥallī | As-Suyūṭī | Az-Zamakhsharī | Ibn Kathīr | The elder Jalāl.
+? How is the commentary written? | Woven between the Quran’s words | In a separate part below the text | As questions with their answers | As a list of reports with chains | {مَزْجِىّ}.
+? What two parsings does he give {أَحَد}? | Substitute, or second predicate | Adjective, or state | Doer, or its deputy | Object, or specification | In six words.
+! kase NOM 4
+
+= The signals | Learn the code of short words.
+# Signal | What it tells
+- {أَىْ} | “that is”: meaning
+- a word after a noun with no {أَىْ} | supplied: “that he …”
+- {وَفِى قِرَاءَةٍ} | another **canonical** reading
+- {وَقُرِئَ} | (in the plan of the book) a reading outside the canon
+- {قِيلَ} | a view he does not choose
+- {نَزَلَ فِى} | the occasion
+- {حَالٌ}, {بَدَلٌ}, {جَوَابُ …} | iʿrāb in one word
+- {تَقْرِيرٌ}, {تَوْبِيخٌ}, {رَدْعٌ} | the rhetoric of a question or particle
+@jalalayn {ألم نشرح} إستفهام تقرر أي شرحنا | “Did We not expand”: a question of confirmation, that is: We did expand
+@jalalayn {كلا} ردع | “No!”: a rebuke
+@jalalayn {الم} الله أعلم بمراده بذلك | “Alif-Lām-Mīm”: Allah knows best what He means by that
+> Each signal opens a drawer of what you have learned: Maʿānī in one word, naḥw in one word.
+* تقرير | confirmation
+* ردع | rebuke
+* أي | that is
+* مراده | what He means
+? What does {وَفِى قِرَاءَةٍ} signal in this book? | A canonical reading | A weak view | A poet’s line | A missing word | One of the seven.
+? How does he treat {الٓمٓ}? | He leaves the sense to Allah | He gives three meanings for it | He calls it the surah’s title | He passes over it in silence | {أَعْلَمُ بِمُرَادِهِۦ}.
+? What does he mean by one word such as {حَالٌ}? | The iʿrāb of what stands before | The mood of the one who speaks | The time when the ayah came down | The rank of the one who reads | Grammar in a nutshell.
+! root 5
+
+= Al-ʿAṣr, word by word | Compare him with your own analysis.
+@jalalayn {والعصر} الدهر أو ما بعد الزوال إلى الغروب أو صلاة | “By ʿaṣr”: time; or what is after noon until sunset; or the prayer
+@jalalayn {إن الإنسان} الجنس {لفي خسر} في تجارته | “Man”: the kind; “is in loss”: in his trade
+@jalalayn {وتواصوا} أوصى بعضهم بعضا {بالحق} الإيمان {وتواصوا بالصبر} على الطاعة وعن المعصية | “and urge one another”: some of them urged some; “to truth”: faith; “and urge one another to patience”: in obedience, and away from sin
+> Three views on {ٱلْعَصْر} in one line, joined by {أَوْ}. {ٱلْجِنْس}: the {ٱلْ} of kind: one word. {فِى تِجَارَتِهِ}: he brings out the **image** in {خُسْر}: life as trade.
+> {عَلَىٰ ٱلطَّاعَةِ وَعَنِ ٱلْمَعْصِيَةِ}: {صَبَرَ عَلَىٰ}, to keep on with; {صَبَرَ عَنْ}, to keep from. Two prepositions, two halves of patience.
+* الجنس | the kind (all of it)
+* الدهر | time
+* الزوال | midday, when the sun begins to go down
+* المعصية | sin, disobedience
+? What does {فِى تِجَارَتِهِ} bring out? | The image of life as trade | The job that man does best | The place where he was born | The debt that he has to pay | {خُسْر}.
+? What is the difference of {صَبَرَ عَلَىٰ} and {صَبَرَ عَنْ}? | Keeping on with, and keeping away from | Waiting for a time, and waiting for ever | Bearing pain, and giving pain to others | Being silent, and speaking when asked | Two prepositions.
+? What does the word {ٱلْجِنْس} explain? | The article in {ٱلْإِنسَٰن} | The oath at the start | The plural in {ءَامَنُوا۟} | The verb {تَوَاصَوْا۟} | {ٱلْ} of all.
+ex 103:1-3
+
+= At-Takāthur: grammar under the surface | Unpack a very dense line.
+@jalalayn {ألهاكم} شغلكم عن طاعة الله | “distracted you”: kept you busy, away from obeying Allah
+@jalalayn {لترون الجحيم} النار جواب قسم محذوف | “you will surely see Hell”: the Fire; the answer of a dropped oath
+@jalalayn {ثم لتسألن} حذف منه نون الرفع لتوالي النونات وواو ضمير الجمع لالتقاء الساكنين | “then you will surely be asked”: the nūn of rafʿ was dropped from it for the coming of nūns one after another, and the wāw, pronoun of the plural, for the meeting of two still letters
+> **Unpack {لَتُسْـَٔلُنَّ}.** {تُسْأَلُونَ} + {نَّ} → three nūns in a row: drop the nūn of rafʿ → {تُسْأَلُوْنَّ}: still wāw meets still nūn: drop the wāw, keep its ḍammah → {تُسْأَلُنَّ}. He says it in ten words. You learned it in Stage 3.
+> {كَلَّا} is {رَدْع} at 102:3, and {حَقًّا} at 102:5: he takes the wider view of {كَلَّا}.
+* توالي النونات | nūns following one another
+* التقاء الساكنين | the meeting of two still letters
+* قسم محذوف | a dropped oath
+* شغلكم | kept you busy
+? Why was the first nūn dropped in {لَتُسْـَٔلُنَّ}? | Three nūns would follow one another | The verb is in the state of naṣb | The oath before it calls for that | The root has one nūn too many | {تَوَالِى ٱلنُّونَاتِ}.
+? What remains to show the plural in {لَتُسْـَٔلُنَّ}? | The ḍammah on the lām | The shaddah on the nūn | The lām at the start | The tāʾ of the present | Sign of the dropped wāw.
+? What is {لَتَرَوُنَّ}, for him? | The answer of a dropped oath | The answer of {لَوْ} before it | A new command to the reader | A state of those who know | Not of {لَوْ}.
+ex 102:1-8
+
+= Al-Māʿūn and al-Kawthar | Read occasions, and supplied words.
+@jalalayn {أرأيت الذي يكذب بالدين} بالجزاء والحساب أي هل عرفته وإن لم تعرفه {فذلك} بتقدير هو بعد الفاء | “Have you seen the one who denies the dīn”: requital and reckoning; that is: do you know him? And if you do not know him: “that”, with “he is” supplied after the fāʾ
+@jalalayn {ويمنعون الماعون} كالإبرة والفأس والقدر والقصعة | “and refuse small kindnesses”: such as a needle, an axe, a pot and a bowl
+@jalalayn والكوثر الخير الكثير من النبوة والقرآن والشفاعة ونحوها | and “al-kawthar” is the great good: prophethood, the Quran, intercession and the like
+@jalalayn {هو الأبتر} المنقطع عن كل خير أو المنقطع العقب | “he is the one cut off”: cut off from all good, or cut off from offspring
+> A **needle**. How small, and how exactly right. The gloss makes the ayah a mirror for a house, not only for a city.
+> {فَذَٰلِكَ}: he hears a dropped condition: “if you do not know him, **then** that is he who …”: the {فَ} of a condition not spoken: {ٱلْفَآء ٱلْفَصِيحَة}.
+* الجزاء | requital
+* العقب | offspring, those who come after
+* الشفاعة | intercession
+* الفاء الفصيحة | the fāʾ that reveals a dropped sentence
+? What examples does he give of {ٱلْمَاعُون}? | Needle, axe, pot, bowl | Gold, silver, silk, land | Bread, dates, milk, honey | Horse, camel, sheep, cow | Things neighbors lend.
+? What does {ٱلْفَآء ٱلْفَصِيحَة} show? | That a sentence before it was dropped | That the speaker speaks very clearly | That two events took place at once | That the verb after it is in jazm | “If you do not know him …”.
+? How does he explain {ٱلدِّين} in 107:1? | Requital and reckoning | Belief and good deeds | Prayer and charity | Custom and law | As in 1:4.
+ex 107:1-7
+
+= Al-ʿAlaq: from dots to law | Read implied objects and readings.
+@jalalayn {اقرأ} أوجد القراءة مبتدئا {باسم ربك الذي خلق} الخلائق | “Read”: bring about the reading, beginning “with the name of your Lord who created” the creatures
+@jalalayn {وربك الأكرم} الذي لا يوازيه كريم حال من الضمير في اقرأ | “and your Lord is the Most Generous”: whom no generous one equals; a state, of the pronoun in “read”
+@jalalayn {أن رآه} أي نفسه {استغنى} بالمال | “because he sees him”, that is, himself, “free of need”, by wealth
+> **{أَوْجِدِ ٱلْقِرَآءَةَ}**: “bring about reading”: he treats the verb as one with **no object** (al-Jurjānī’s point): not “read **it**”.
+> **{خَلَقَ}** first with no object; he supplies “the creatures”: general. Then {خَلَقَ ٱلْإِنسَٰنَ}: the particular after the general.
+> **{رَّءَاهُ}**: he sees **himself**: only verbs of the heart allow doer and object to be one person. Hence {رَأَىٰ} here is “thinks”, with two objects.
+* أوجد | brought about
+* لا يوازيه | no one equals him
+* الخلائق | creatures
+* استغنى | felt free of need
+? Why “bring about reading” and not “read it”? | The verb is taken with no object | The object is a word he did not know | The verb is in the passive voice | The object comes in the next ayah | The act itself.
+? What shows that {رَّءَاهُ} means “thinks himself”? | Doer and object are one person | Doer and object are both plural | The verb has a doubled letter | The verb is in the future | Verbs of the heart.
+? What does he make {وَرَبُّكَ ٱلْأَكْرَمُ}? | A state | An oath | A call | An answer | Of the one reading.
+ex 96:1-8
+
+= ʿAbasa: a story in brief | Read how an occasion is told.
+@jalalayn {عبس} النبي كلح وجهه {وتولى} أعرض لأجل {أن جاءه الأعمى} عبد الله بن أم مكتوم | “He frowned”: the Prophet, his face became stern; “and turned”: turned away, because of “that the blind man came to him”: ʿAbdullāh ibn Umm Maktūm
+@jalalayn فكان بعد ذلك يقول له إذا جاء مرحبا بمن عاتبني فيه ربي ويبسط له رداءه | and after that he used to say to him, when he came: “Welcome to the one about whom my Lord reproached me!” and spread his cloak for him
+@jalalayn فيه إدغام التاء في الأصل في الزاي أي يتطهر من الذنوب | in it is the merging of what was originally a tāʾ into the zāy; that is, he is cleansed of sins
+> **{لِأَجْلِ}** supplied before {أَن}: an object of reason.
+> **{يَزَّكَّىٰ}** from {يَتَزَكَّىٰ}: Form V with merging, as you learned.
+> The surah says “**He** frowned”, not “you frowned”: courtesy toward the one blamed. Then “you”: {وَمَا يُدْرِيكَ}, to comfort him by speaking to him.
+> That such a surah was recited by the very man it reproves is among the signs scholars point to: he hid nothing.
+* كلح | became stern (of a face)
+* عاتب | to reproach with affection
+* الرداء | a cloak
+* الإدغام | merging one letter into another
+? Why “he frowned” and not “you frowned”? | To spare him the blunt “you” | To speak of another person there | To agree with the rhyme of the ayah | To say that it happened long before | Courtesy.
+? What is supplied before {أَن جَآءَهُ ٱلْأَعْمَىٰ}? | “because of” | “in order to” | “instead of” | “together with” | {لِأَجْلِ}.
+? What was {يَزَّكَّىٰ} at first? | {يَتَزَكَّىٰ} | {يَسْتَزْكِى} | {يُزَكِّى} | {يَنزَكِى} | Form V.
+ex 80:1-10
+
+= Adding the missing link: al-Fātiḥah | Read how he handles the voice.
+@jalalayn ويقدر في أولها قولوا ليكون ما قبل إياك نعبد مناسبا له بكونها من مقول العباد | and at its start “Say” is supplied, so that what comes before “You we worship” suits it, being words that the servants say
+@jalalayn {الحمد لله} جملة خبرية قصد بها الثناء على الله بمضمونها | “All praise is for Allah”: a sentence of news, by which is intended praising Allah with its content
+@jalalayn وخص بالذكر لأنه لا ملك ظاهرا فيه لأحد إلا لله تعالى | and it is singled out for mention because no one has dominion in it openly except Allah, exalted
+> A statement in form ({خَبَرِيَّة}), praise in use ({إِنشَآء}). You know the pair.
+> Why “Master of the **Day of Judgment**”, when He is Master of every day? On that day no one else even **seems** to own anything: {لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ} (40:16).
+@jalalayn وغلب في جمعه بالياء والنون أولي العلم على غيرهم | and in its plural with yāʾ and nūn those who have knowledge were given weight over the others
+> {ٱلْعَٰلَمِينَ}: the plural of thinking beings, for all worlds: {تَغْلِيب}.
+* مقول العباد | what the servants say
+* خص بالذكر | was singled out for mention
+* التغليب | letting one kind stand for both
+* المضمون | the content
+? Why is the Day of Judgment singled out? | No one else even seems to own then | It is the longest of all the days | It is the first of the days to come | No one had heard of it before | 40:16.
+? What does he supply at the start of al-Fātiḥah? | “Say” | “Read” | “Hear” | “Write” | {قُولُوا۟}.
+? What is {تَغْلِيب} in {ٱلْعَٰلَمِينَ}? | The knowing stand for all | The many stand for one | The living stand for the dead | The past stands for the future | Yāʾ and nūn.
+ex 1:1-7
+
+= Al-Baqarah 2–5 | Read a page by as-Suyūṭī.
+@jalalayn {ذلك} أي هذا {الكتاب} الذي يقرؤه محمد {لا ريب} لا شك {فيه} أنه من عند الله وجملة النفي خبر مبتدؤه ذلك والإشارة به للتعظيم | “That”, meaning this; “the Book” that Muḥammad reads; “no doubt”: no uncertainty “in it” that it is from Allah. The sentence of denial is a predicate whose subject is “that”; and pointing with it is for honoring
+@jalalayn {هدى} خبر ثان أي هاد {للمتقين} الصائرين إلى التقوى بامتثال الأوامر واجتناب النواهي | “a guidance”: a second predicate, that is, guiding; “for the mindful”: those who come to mindfulness by obeying commands and avoiding prohibitions
+> **Three sciences in two lines**: meaning ({أَىْ}), iʿrāb ({خَبَرٌ ثَانٍ}), rhetoric ({لِلتَّعْظِيمِ}).
+> **{هَادٍ}**: a verbal noun used for a participle.
+> **{ٱلصَّآئِرِينَ إِلَى ٱلتَّقْوَىٰ}**, “who are **on their way** to it”: he solves a puzzle in one word: how can it guide those who are **already** mindful? They are called by what they will become: {مَا يَؤُولُ إِلَيْهِ}, from the Bayān category.
+* الامتثال | obeying, carrying out
+* الاجتناب | avoiding
+* الصائرون إلى | those on their way to becoming
+* للتعظيم | for honoring
+? What puzzle does {ٱلصَّآئِرِينَ} solve? | Why guide those already guided | Why the Book is called “that” | Why the letters come at the start | Why “doubt” is left indefinite | Named by what they become.
+? How does he explain the far pointing word? | It honors the Book | It dates the Book | It measures the Book | It hides the Book | {لِلتَّعْظِيمِ}.
+? What does he make the sentence {لَا رَيْبَ فِيهِ}? | The predicate of {ذَٰلِكَ} | An adjective of {ٱلْكِتَٰب} | A state of {هُدًى} | The answer of an oath | Its iʿrāb.
+ex 2:1-5
+
+= Al-Kahf 1: the cave | Read the opening of al-Maḥallī’s part.
+@jalalayn {أم حسبت} أي ظننت {أن أصحاب الكهف} الغار في الجبل {والرقيم} اللوح المكتوب فيه أسماؤهم وأنسابهم | “Or do you think”: suppose; “that the people of the Cave”: the hollow in the mountain; “and ar-Raqīm”: the tablet on which their names and lineages are written
+@jalalayn أي كانوا عجبا دون باقي الآيات أو أعجبها ليس الأمر كذلك | that is: that they were a wonder and not the other signs, or the greatest of wonders? It is not so
+@jalalayn {فضربنا على آذانهم} أي أنمناهم | “so We struck over their ears”: that is, We made them sleep
+> **{أَمْ}** cut off: “rather, do you think …?”: a denial: the heavens and earth are a greater wonder than some sleepers.
+> **{أَحْصَىٰ}** (18:12): he says {أَفْعَلَ بِمَعْنَىٰ أَضْبَطَ}: a comparative, “more exact”. Others: a **past verb**, “has counted”. You can see the debate behind two words of his.
+@jalalayn {أحصى} أفعل بمعنى أضبط | “aḥṣā”: the form afʿal, in the sense of “more exact”
+* اللوح | a tablet
+* الغار | a hollow in a mountain
+* أنمناهم | We made them sleep
+* أفعل | the pattern of the comparative
+? What does {أَمْ حَسِبْتَ} deny? | That they were the greatest of wonders | That they had ever lived in the cave | That they were young when they fled | That anyone knew what they were called | Creation is greater.
+? What two parsings has {أَحْصَىٰ}? | Comparative, or past verb | Command, or verbal noun | Plural, or its singular | Name, or its adjective | 18:12.
+? What is {ٱلرَّقِيم}, for him? | A tablet with their names | A dog that guarded them | A town near the cave | A coin that they carried | One of several views.
+ex 18:9-12
+
+= Al-Kahf 2: “if Allah wills” | Read an exception explained.
+@jalalayn {ولا تقولن لشيء} أي لأجل شيء {إني فاعل ذلك غدا} أي فيما يستقبل من الزمان | “And never say of a thing”: about a thing, “I shall do that tomorrow”: in time to come
+@jalalayn {إلا أن يشاء الله} أي إلا ملتبسا بمشيئة الله تعالى بأن تقول إن شاء الله | “except that Allah will”: except joined with the will of Allah, by saying “if Allah wills”
+@jalalayn {المال والبنون زينة الحياة الدنيا} يتجمل بهما فيها | “Wealth and sons are the adornment of the life of this world”: one adorns oneself with them in it
+> **{غَدًا}**, “tomorrow” = any time to come: figure by part for whole.
+> **{إِلَّآ أَن يَشَآءَ}**: what is excepted from what? Not “do not say … unless Allah wills [that you say it]”. So he supplies: “except **joined with**”: a **state** excepted from all states.
+> {مُلْتَبِسًا بِـ}, “clothed in, joined with”: his favorite way to parse a bāʾ of company.
+* ملتبسا بـ | joined with
+* مشيئة | will
+* يتجمل | adorns oneself
+* فيما يستقبل | in time to come
+? What does “tomorrow” stand for in 18:23? | Any time to come | The very next day | The Day of Judgment | The end of the month | Wider than the word.
+? How does he parse {إِلَّآ أَن يَشَآءَ ٱللَّهُ}? | A state excepted from all states | A time excepted from all times | A person excepted from all people | A command excepted from all orders | {مُلْتَبِسًا}.
+? What does {مُلْتَبِسًا بِ} express in his notes? | Being joined with something | Being confused about something | Being dressed for something | Being near to something | The bāʾ of company.
+ex 18:23-24
+
+= Al-Kahf 3: the muddy spring | Read how he meets a question of fact.
+@jalalayn وغروبها في العين في رأي العين وإلا فهي أعظم من الدنيا | and its setting in the spring is as the eye sees it; for otherwise, it is greater than the world
+@jalalayn {فله جزاء الحسنى} أي الجنة والإضافة للبيان وفي قراءة بنصب جزاء وتنوينه | “his is the reward of the best”: that is, Paradise; and the iḍāfah is for making clear; and in a reading, with naṣb and tanwīn on “reward”
+> The sun setting in a spring? He does not hesitate: it is what Dhū al-Qarnayn **saw**: {وَجَدَهَا}, “he **found** it”, says the ayah, not “it was”. Knowledge of the world serves tafsīr, and the wording leaves the room for it.
+> A pun you may miss: {رَأْيِ ٱلْعَيْنِ}, “the sight of the **eye**”, next to {ٱلْعَيْنِ}, the **spring**.
+> **Two readings.** Rafʿ: {جَزَآءُ ٱلْحُسْنَىٰ}. Ḥafṣ has naṣb: {جَزَآءً ٱلْحُسْنَىٰ}: “the best [is his], **as a reward**”. He writes the text by Abū ʿAmr’s reading, or another, and gives Ḥafṣ as “in a reading”! So **do not be surprised** when his text differs from your copy.
+* رأي العين | what the eye sees
+* حمأة | black mud
+* الإضافة للبيان | an iḍāfah that makes clear
+* الحسنى | the best: Paradise
+? On what word does his explanation rest? | “He found it” | “It is setting” | “A people there” | “Until he came” | {وَجَدَهَا}.
+? Why may the text in this tafsīr differ from your copy? | He does not follow Ḥafṣ’s reading | He quotes the text from memory | His copyists made many mistakes | He shortens the ayahs he explains | Another canonical reading.
+? What is {جَزَآءً} in Ḥafṣ’s reading of 18:88? | “as a reward”, in naṣb | “a reward of”, in rafʿ | “for a reward”, in jarr | “he rewarded”, a verb | 18:88.
+ex 18:86-88
+
+= Al-Kahf 4: the last ayah | Read implied answers.
+@jalalayn {قل لو كان البحر} أي ماؤه {مدادا} هو ما يكتب به {لكلمات ربي} الدالة على حكمه وعجائبه | “Say: if the sea were”: its water; “ink”: what one writes with; “for the words of my Lord”: those that show His wisdom and His wonders
+@jalalayn {ولو جئنا بمثله} أي البحر {مددا} زيادة فيه لنفد ولم تفرغ هي ونصبه على التمييز | “even if We brought its like”, of the sea, “in supply”: as an addition to it, it would give out, and they would not end. And its naṣb is as a specification
+@jalalayn {ولا يشرك بعبادة ربه} أي فيها بأن يرائي {أحدا} | “and not associate in the worship of his Lord”: in it, by doing it for show, “anyone”
+> **He supplies the answer of {لَوْ}**: {لَنَفِدَ}.
+> **{ٱلْبَحْرُ}** = its water: place for what is in it.
+> **{شِرْك}** at the end of al-Kahf: not idols, but **showing off**. By a hadith, the “hidden shirk”.
+* المداد | ink
+* نفد | gave out, was used up
+* المراءاة | doing something for show
+* العجائب | wonders
+? What does he supply after {مَدَدًا}? | “it would give out” | “they would write” | “We would forgive” | “he would believe” | The answer of {لَوْ}.
+? What does he take the last “associating” to be? | Doing worship for show | Bowing to carved idols | Asking help of the kings | Adding words to the Book | {بِأَن يُرَآئِىَ}.
+? What is {مَدَدًا}? | A specification | A state | An adjective | A substitute | {تَمْيِيز}.
+ex 18:109-110
+
+= Dropped and extra | Learn where he says {زَآئِدَة}.
+@jalalayn {ليس كمثله شيء} الكاف زائدة لأنه تعالى لا مثل له | “Nothing is like Him”: the kāf is extra, for He, exalted, has no like
+@jalalayn مفعول ثان ليتخذوا والمفعول الثاني لحسب محذوف | a second object of “take”; and the second object of “think” is dropped
+@jalalayn كلا {إنا أعتدنا جهنم للكافرين} هؤلاء وغيرهم {نزلا} أي هي معدة لهم كالمنزل المعد للضيف | No! “We have prepared Hell for the deniers”, these and others, “as a welcome”: it is made ready for them, like a dwelling made ready for a guest
+> **42:11.** If the kāf were not extra, he reasons, it would say “nothing is like **His like**”, as if He had one. Others keep it as **emphasis**, or as Arab usage: “one like you does not lie” = you do not lie. “Extra” means: extra for the **grammar**, not for the meaning.
+> **18:102** {نُزُلًا}: he unfolds the irony by “like a dwelling made ready for a **guest**”.
+> So {زَآئِدَة} is a word to read with respect. Many writers prefer {صِلَة} or {لِلتَّوْكِيدِ} when speaking of the Quran.
+* زائدة | extra (for the grammar)
+* صلة | a polite word for an “extra” letter
+* معد | made ready
+* المثل | a like
+? What does “extra” mean of a letter in the Quran? | Extra in grammar, not in meaning | Added later by one who copied it | Found in some copies but not others | Left out when one recites aloud | It stresses.
+? Why does he call the kāf extra in 42:11? | Else it could suggest that He has a like | Else the ayah would have no predicate | Else the rhyme of the surah would break | Else two particles of jarr would meet | {لَا مِثْلَ لَهُۥ}.
+? What irony does he unfold in {نُزُلًا}? | Hell made ready as for a guest | Hell built as if for a king | Hell seen as if from a garden | Hell spoken of as if far away | 18:102.
+
+= Yūsuf: a story in the Jalālayn | Read the opening scene with as-Suyūṭī.
+@jalalayn {نحن نقص عليك أحسن القصص بما أوحينا} بإيحائنا {إليك هذا القرآن وإن} مخففة أي وأنه {كنت من قبله لمن الغافلين} | “We tell you the best of stories by what We have revealed”, by Our revealing, “to you this Quran; and in”: lightened, that is, “and truly it is so that” — “you were before it of those unaware”
+@jalalayn {يا أبت} بالكسر دلالة على ياء الإضافة المحذوفة والفتح دلالة على ألف محذوفة قلبت عن الياء | “O my father”: with kasrah, showing the dropped yāʾ of iḍāfah; and fatḥah, showing a dropped alif that was changed from the yāʾ
+@jalalayn {لي ساجدين} جمع بالياء والنون للوصف بالسجود الذي هو من صفات العقلاء | “bowing to me”: made plural with yāʾ and nūn, for their being described with bowing, which is a quality of those who have reason
+> **{بِإِيحَآئِنَا}**: so {مَا} in {بِمَآ} makes a **verbal noun**. One word settles the parsing.
+> **{وَإِن}**: “lightened”: not “if”.
+> **{سَٰجِدِينَ}** of stars, sun and moon! They act as persons, so they get the plural of persons. The dream already hints: they **are** persons: eleven brothers, a father and a mother.
+* مخففة | lightened (from {إِنَّ})
+* العقلاء | those who have reason
+* الإيحاء | revealing
+* ياء الإضافة | the yāʾ of “my”
+? Why {سَٰجِدِينَ} and not {سَاجِدَة} for the stars? | Bowing is an act of beings with reason | The stars are more than ten in number | The sun is feminine and the moon is not | The rhyme of the surah is in the letter nūn | Plural of persons.
+? What does {بِإِيحَآئِنَا} show about {مَآ}? | It makes a verbal noun | It is a word of denial | It is a word of question | It means “the one who” | {مَا ٱلْمَصْدَرِيَّة}.
+? How does he mark {وَإِن} in 12:3? | As lightened, not “if” | As a condition with no answer | As a denial, meaning “not” | As extra, for the sound | {مُخَفَّفَة}.
+ex 12:3-5
+
+= The Jalālayn and creed | Read with open eyes.
+@jalalayn {الرحمن الرحيم} أي ذي الرحمة وهي إرادة الخير لأهله | “the All-Merciful, the Most Merciful”: the One of mercy; and it is wanting good for those who deserve it
+> He explains mercy as **wanting** good. That is the way of the later Ashʿarīs: a quality that seems to have feeling in it is explained by will or act. Others hold: mercy is mercy, a real quality, as suits Him, and not “only” will.
+# Place | What some have noted
+- divine qualities | explained by the later Ashʿarī way
+- stories of prophets | a few weak reports slip in, such as at 38:21–24
+- law | by the Shāfiʿī school, often without saying so
+> **No tafsīr is above question, and none of these points makes the book less useful.** For six hundred years students have read it with a teacher, or with a gloss: that of al-Jamal, or aṣ-Ṣāwī. Know its angle, then profit from it.
+* إرادة الخير | wanting good
+* الحاشية | a gloss written on a book
+* الشافعي | of the school of ash-Shāfiʿī
+* الإسرائيليات | reports from Jewish and Christian lore
+? How does he explain Allah’s mercy? | As wanting good for its people | As a feeling like that of men | As a word whose sense is hidden | As a name of one of the gardens | {إِرَادَة ٱلْخَيْرِ}.
+? Which school of law does the book follow? | The Shāfiʿī | The Mālikī | The Ḥanafī | The Ḥanbalī | Often unsaid.
+? What is a {حَاشِيَة}? | A gloss on another book | A chain of narrators | A list of the readings | A summary for children | Like al-Jamal’s.
+! root 5
+
+= Expanding the Jalālayn | Turn one line into a paragraph.
+@jalalayn {إذا زلزلت الأرض} حركت لقيام الساعة {زلزالها} تحريكها الشديد المناسب لعظمتها | “When the earth is shaken”: moved, for the coming of the Hour; “with its shaking”: its hard moving that suits its greatness
+@jalalayn {وأخرجت الأرض أثقالها} كنوزها وموتاها فألقتها على ظهرها | “and the earth brings out its burdens”: its treasures and its dead, and throws them on its back
+@jalalayn {بأن} بسبب أن {ربك أوحى لها} أي أمرها بذلك | “because”: by reason of the fact that “your Lord has inspired it”: ordered it to do so
+> **Expand {زِلْزَالَهَا}.** Why “**its** shaking” and not “a shaking”? The iḍāfah says: the one **it** deserves, by its size; the one promised to it. He has said it in two words: {ٱلْمُنَاسِبِ لِعَظَمَتِهَا}.
+> **Exercise.** Write for each gloss: (1) which science it uses, (2) what question it answers, (3) what he left out. For {أَوْحَىٰ لَهَا}: usually {أَوْحَىٰ إِلَىٰ}; here lām, for closeness, and rhyme … he says nothing of it.
+* أثقال | burdens
+* الكنوز | treasures
+* المناسب لـ | that suits
+* الموتى | the dead
+? What does the iḍāfah in {زِلْزَالَهَا} add? | The shaking that befits its size | The shaking that it began by itself | The shaking that others gave to it | The shaking that is now over | “Its own.”
+? What are the earth’s “burdens”? | Its treasures and its dead | Its mountains and its seas | Its peoples and its towns | Its trees and its fruits | He joins two views.
+? What three things do you note for each gloss? | Science used, question answered, what is left out | Author’s name, his city, the year in which he died | Root of the word, its plural, the verse that proves it | Length of the gloss, its rhyme, how often it occurs | The exercise.
+ex 99:1-8
+
+= Al-Fajr: the soul at peace | Read two states and an occasion.
+@jalalayn {يا أيتها النفس المطمئنة} الآمنة وهي المؤمنة | “O soul at peace”: the safe one, and it is the one that believes
+@jalalayn {ارجعي إلى ربك} يقال لها ذلك عند الموت | “return to your Lord”: that is said to it at death
+@jalalayn أي جامعة بين الوصفين وهما حالان | that is, joining the two qualities; and both are states
+> {رَاضِيَةً مَّرْضِيَّةً}: **pleased**, with the reward; **pleasing**, to Allah. Active and passive of one verb: love that goes both ways. {رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ} (98:8).
+> {فَٱدْخُلِى فِى عِبَٰدِى} before {وَٱدْخُلِى جَنَّتِى}: company first, then the place.
+> Is it said at death, or on the Last Day? He gives the first, then adds: and on the Resurrection it is told “enter …”. Both fit.
+* المطمئنة | at peace
+* راضية | pleased
+* مرضية | found pleasing
+* جملة | the whole number of
+? How are {رَاضِيَة} and {مَّرْضِيَّة} related? | Active and passive of one verb | Singular and plural of one noun | Two different roots that rhyme | Two names for one of the gardens | {ر ض و}.
+? When is “return to your Lord” said, first of all? | At death | At birth | In prayer | In sleep | {عِندَ ٱلْمَوْتِ}.
+? What comes before Paradise in 89:29–30? | Good company | A great light | A long sleep | An old book | “Among My servants.”
+ex 89:27-30
+
+= Reading a full surah alone | Test yourself on ash-Sharḥ.
+> Read the surah. **Before** you look, write what you think he will say of: the question; {وِزْرَكَ}; {ذِكْرَكَ}; {فَٱنصَبْ}. Then compare.
+ex 94:1-8
+@jalalayn {ورفعنا لك ذكرك} بأن تذكر مع ذكري في الأذان والإقامة والتشهد والخطبة وغيرها | “and raised for you your mention”: in that you are mentioned with My mention, in the call to prayer, its second call, the testimony, the sermon and elsewhere
+@jalalayn {فإذا فرغت} من الصلاة {فانصب} اتعب في الدعاء {وإلى ربك فارغب} تضرع | “So when you are free” from prayer, “then labor”: tire yourself in supplication; “and to your Lord turn”: be humble
+> **What he leaves out**: that {ٱلْعُسْر} is definite both times and {يُسْر} indefinite: so, said the early scholars, one hardship and **two** eases. Now you see why one tafsīr is never enough.
+> {فَرَغْتَ} from what? He says prayer. Others: from your duties, from battle, from delivering the message. The verb has no object: let it be wide.
+* نصب | to toil, to be tired
+* تضرع | to beg humbly
+* الوزر | a burden
+* فرغ | was free, had finished
+? What does he leave out in 94:5–6? | One hardship, two eases | One day and two nights | One prayer, two bows | One surah, two halves | Definite, and indefinite.
+? How does he explain “raised your mention”? | Named beside Allah in the call to prayer | Known by all of the kings of the earth | Written at the top of each of the surahs | Spoken of by the people of the heavens | {ٱلْأَذَان}.
+? Why might {فَرَغْتَ} be read more widely? | It has no object | It has no doer | It has no root | It has no tense | Left open.
+
+= Your own Jalālayn | Write a woven commentary.
+> **The best way to understand this book is to write a page like it.** Take al-Qāriʿah or al-Humazah. Rules:
+# Rule | Reason
+- Keep every word of the text, in order | your gloss must fit **between** the words
+- The whole must read as one sentence | test it aloud
+- At most ten words after any phrase | choose
+- One iʿrāb where it decides the meaning | not everywhere
+- One other canonical reading, if it changes the sense | with {وَفِى قِرَاءَةٍ}
+> **A model**, 101:1–3, from his: {ٱلْقَارِعَةُ} the Resurrection, that strikes hearts with its terrors; {مَا ٱلْقَارِعَةُ} a question to make it great; the two are subject and predicate, and the whole the predicate of the first; {وَمَآ أَدْرَىٰكَ} has let you know …
+@jalalayn {هو الأبتر} المنقطع عن كل خير | “he is the one cut off”: cut off from all good
+> You have finished your first complete tafsīr in Arabic, in method if not in pages. **Read on by yourself**: one page a day will bring you to the end of the Quran in under two years.
+* الاختصار | being brief
+* المزج | weaving in
+* التهويل | making something seem great and dreadful
+* القارعة | the striking one: the Resurrection
+? What test shows that a woven gloss is good? | Text and gloss read as one sentence | Text and gloss have the same length | Text and gloss share the same rhyme | Text and gloss are in different ink | Read it aloud.
+? When should you add iʿrāb? | Where it decides the meaning | At each and every word | Only at the end of a surah | Never, in a short book | Choice.
+? What is {مَا ٱلْقَارِعَةُ} to {ٱلْقَارِعَةُ}? | Its predicate, a whole sentence | Its adjective, in the same state | Its substitute, with no pronoun | Its object, moved to the front | A major sentence.
+ex 101:1-5

@@ -1,0 +1,338 @@
+= The father of tafsīr | Read who aṭ-Ṭabarī was, and his wonder.
+> Muḥammad ibn Jarīr aṭ-Ṭabarī (224–310 AH), of Āmul by the Caspian, knew the Quran by heart at seven. He wrote, it is said, forty pages a day for forty years. His {جَامِع ٱلْبَيَان} is the oldest great tafsīr that we have whole.
+@tabari إني لأعجب ممن قرأ القرآن ولم يعلم تأويله، كيف يلتذ بقراءته | I do wonder at one who reads the Quran and does not know its interpretation: how can he delight in reading it?
+@tabari إن من أعظم نعم الله تعالى ذكره على عباده، وجسيم منته على خلقه، ما منحهم من فضل البيان | Truly, of the greatest blessings of Allah on His servants, and His vast favor to His creation, is the gift of clear speech that He bestowed on them
+> A story: he asked his students, “Have you energy for a tafsīr?” “How long?” “Thirty thousand pages.” “Lives would end before that!” So he shortened it to three thousand. “We belong to Allah: ambition has died.”
+> **Note**: he uses {تَأْوِيل} for {تَفْسِير}. {ٱلْقَوْلُ فِى تَأْوِيلِ قَوْلِهِ}: “the statement on the explanation of His word”.
+* التأويل | here: explanation
+* يلتذ | takes delight
+* المنة | a favor
+* جامع البيان | “the gatherer of clarity”, his tafsīr
+? What does {تَأْوِيل} mean in his book? | Explanation | Hidden meaning | Wrong meaning | Translation | The older use.
+? At what does he wonder? | Reading with no understanding | Writing with no teacher | Praying with no Arabic | Teaching with no reward | {كَيْفَ يَلْتَذُّ}.
+? Why is his book so valued? | It is the oldest great one we have whole | It is the shortest of all that were written | It is the only one that has no reports | It is the first one that was ever printed | 3rd–4th century.
+! root 5
+
+= Three kinds of knowledge | Read his map of interpretation.
+@tabari أحدها لا سبيل إلى الوصول إليه، وهو الذي استأثر الله بعلمه، وحجب علمه عن جميع خلقه | One of them there is no way to reach: it is that whose knowledge Allah has kept to Himself, and veiled from all His creation
+@tabari والوجه الثاني: ما خص الله بعلم تأويله نبيه صلى الله عليه وسلم دون سائر أمته | and the second kind: that whose explanation Allah made special to His Prophet, apart from the rest of his community
+@tabari والثالث منها: ما كان علمه عند أهل اللسان الذي نزل به القرآن، وذلك علم تأويل عربيته وإعرابه | and the third of them: that whose knowledge is with the people of the tongue in which the Quran came down; and that is the knowledge of the explanation of its Arabic and its iʿrāb
+# Kind | Example | Way
+- only Allah | the time of the Hour | silence
+- through the Prophet | how many units in each prayer | reports
+- through Arabic | {ثَجَّاجًا} | language, poetry
+* استأثر | kept for himself
+* حجب | veiled, kept from
+* أهل اللسان | the people of the language
+* لا سبيل إلى | there is no way to
+? By what way is the third kind known? | The Arabic language | The word of a prophet | A dream or a sign | No way at all | {أَهْل ٱللِّسَانِ}.
+? What is an example of the first kind? | The time of the Hour | The meaning of a rare word | The number of the prayers | The parsing of an oath | {ٱسْتَأْثَرَ ٱللَّهُ بِهِۦ}.
+? Why is this map useful? | It tells you where to look for each thing | It tells you which surah is the most useful | It tells you who may recite in the prayer | It tells you how long an ayah should be | Each question has its road.
+! kase NOM 4
+
+= Who is most right? | Read his conditions for a commentator.
+@tabari فأحق المفسرين بإصابة الحق … أوضحهم حجة فيما تأول وفسر | So the commentator with most right to hit the truth … is the one with the clearest proof for what he interprets and explains
+@tabari إما بالشواهد من أشعارهم السائرة، وإما من منطقهم ولغاتهم المستفيضة المعروفة | either by proof verses from their well-known poems, or from their speech and their widespread, known dialects
+@tabari بعد أن لا يكون خارجا تأويله وتفسيره ما تأول وفسر من ذلك، عن أقوال السلف من الصحابة والأئمة | as long as his interpretation and explanation of it do not go outside the views of the first generations, the Companions and the leaders
+> **Three tests**: sound report where a report is needed; **known** Arabic (not rare) where language is needed; and not **leaving** all that the first generations said.
+> The third is often misunderstood. You may choose **among** their views, combine them, or add what does not cancel them. You may not say that they all missed the meaning.
+* أوضحهم حجة | the one with the clearest proof
+* المستفيض | widespread
+* السلف | the first generations
+* الشواهد | proof verses
+? What kind of Arabic may serve as proof? | Widespread and known | Rare and forgotten | Modern and simple | Foreign and borrowed | {ٱلْمُسْتَفِيض}.
+? What may a later scholar not do? | Say that all early views missed the sense | Choose one early view over another one | Join two early views that fit together | Ask an early view for its proof | His third test.
+? What makes a commentator “most right”? | The clearest proof | The longest beard | The highest office | The largest book | {أَوْضَحُهُمْ حُجَّةً}.
+! root 5
+
+= The shape of a page | Learn his fixed steps.
+# Step | His formula
+- 1 the ayah | {ٱلْقَوْلُ فِى تَأْوِيلِ قَوْلِهِ تَعَالَىٰ}
+- 2 his meaning first | {قَالَ أَبُو جَعْفَرٍ: يَعْنِى تَعَالَىٰ ذِكْرُهُ بِذَٰلِكَ}
+- 3 dispute | {ٱخْتَلَفَ أَهْلُ ٱلتَّأْوِيلِ}
+- 4 each view with chains | {فَقَالَ بَعْضُهُمْ} … {ذِكْرُ مَنْ قَالَ ذَٰلِكَ} … {وَقَالَ آخَرُونَ}
+- 5 language | {فَقَالَ بَعْضُ نَحْوِيِّى ٱلْبَصْرَةِ}
+- 6 verdict | {وَأَوْلَى ٱلْأَقْوَالِ فِى ذَٰلِكَ بِٱلصَّوَابِ}
+- 7 reason | {وَإِنَّمَا قُلْنَا ذَٰلِكَ لِأَنَّ}
+@tabari قال أبو جعفر: اختلف أهل التأويل في تأويل قوله: (ويمدهم) | Abū Jaʿfar said: The people of interpretation differed on the interpretation of His word “and He extends them”
+@tabari وقال آخرون بما | and others said what follows
+> **How to read him fast.** Find step 2: his view in brief. Skip the chains of step 4, reading only the first word of each view. Jump to step 6. Then read step 7 slowly: there he teaches you to think.
+* أبو جعفر | aṭ-Ṭabarī’s own name in the book
+* أهل التأويل | the people of interpretation: early commentators
+* آخرون | others
+* الصواب | what is right
+? Who is Abū Jaʿfar? | Aṭ-Ṭabarī himself | A student of Mujāhid | A reader of Medina | The caliph of his time | He names himself.
+? Which step rewards slow reading most? | The reason for his verdict | The chains of the reports | The names of the narrators | The number of each report | Step 7.
+? What does {ذِكْرُ مَنْ قَالَ ذَٰلِكَ} introduce? | The reports for a view | The author’s own verdict | The ayah that comes next | The meaning in brief | “Mention of those who said that.”
+! root 5
+
+= The straight path | Read a full entry on 1:6.
+@tabari أجمعت الأمة من أهل التأويل جميعا على أن "الصراط المستقيم"، هو الطريق الواضح الذي لا اعوجاج فيه | The community of the people of interpretation all agree that “the straight path” is the clear road that has no crookedness in it
+@tabari وكذلك ذلك في لغة جميع العرب | and so it is in the language of all the Arabs
+@tabari ثم تستعير العرب "الصراط" فتستعمله في كل قول وعمل وصف باستقامة أو اعوجاج | Then the Arabs borrow “path”, and use it for every word and deed that is described as straight or crooked
+> **Order of proof**: (1) agreement; (2) language, with three lines of verse; (3) the figure: {تَسْتَعِيرُ}, “they **borrow**”: metaphor, a century and a half before al-Jurjānī.
+> Then the views: the Quran, Islam, the way of the Prophet. His choice: **success in what pleased Him from those whom He blessed**: because the next ayah says so: {صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ}, and 4:69. Context decides.
+* اعوجاج | crookedness
+* الاستقامة | being straight
+* أجمعت | agreed, all of them
+* تستعير | they borrow
+? What is his first proof here? | Agreement of the commentators | A line of verse by Jarīr | A dream that was told to him | A variant from Ibn Masʿūd | {أَجْمَعَتْ}.
+? What does {تَسْتَعِيرُ} show? | He knew metaphor as “borrowing” | He took this passage from another | He thought the word to be foreign | He had lent the book to a friend | The later term is {ٱسْتِعَارَة}.
+? What decides his choice between the views? | The ayah that follows | The length of the reports | The rhyme of the surah | The view of his teacher | Context.
+ex 1:6-7
+
+= The day of what? {يَوْمِ ٱلدِّينِ} | Read a word proved by verse, hadith and ayah.
+@tabari والدين في هذا الموضع، بتأويل الحساب والمجازاة بالأعمال | and “dīn” in this place has the interpretation of reckoning, and requital for deeds
+> **“In this place”** ({فِى هَٰذَا ٱلْمَوْضِعِ}): he knows that the word has other senses, and says so with two words. Then he brings verse; then {كَلَّا بَلْ تُكَذِّبُونَ بِٱلدِّينِ} (82:9): “the requital”; then {فَلَوْلَآ إِن كُنتُمْ غَيْرَ مَدِينِينَ} (56:86): “not to be requited”; then the early views, all of one mind.
+# Sense of {د ي ن} | Ayah
+- requital | {يَوْمِ ٱلدِّينِ} (1:4)
+- obedience | {وَلَهُ ٱلدِّينُ وَاصِبًا} (16:52)
+- religion | {إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلْإِسْلَٰمُ} (3:19)
+- law | {فِى دِينِ ٱلْمَلِكِ} (12:76)
+> One thread: **being bound**: a debtor to a debt ({دَيْن}), a subject to a rule, a servant to his Lord, a deed to its return.
+* المجازاة | requital
+* في هذا الموضع | in this place
+* واصب | constant
+* مدين | requited; under a debt
+? What does “in this place” show? | He knows that the word has other senses | He is not sure where the ayah belongs | He has moved the word from its place | He will explain it later in the book | Precision.
+? What sense has {دِين} in 1:4? | Requital | Obedience | Religion | Custom | {ٱلْمُجَازَاة}.
+? What thread joins the senses of {د ي ن}? | Being bound | Being near | Being old | Being clear | Debt, rule, faith, return.
+ex 82:17-19
+
+= Two meanings of {تَلَا} | Read how he opens a word.
+@tabari ولقول القائل:"هو يتلو كذا" في كلام العرب معنيان | And the saying “he yatlū such a thing” has, in the speech of the Arabs, two meanings
+@tabari أحدهما: الاتباع، كما يقال:"تلوت فلانا" إذا مشيت خلفه وتبعت أثره | One of them is following, as one says “talawtu so-and-so” when you walk behind him and follow his track
+@tabari والآخر: القراءة والدراسة | and the other is reading and studying
+> On {مَا تَتْلُوا۟ ٱلشَّيَٰطِينُ} (2:102): did the devils **recite** it, or **follow** it? His verdict there is itself a lesson: Allah has told us that they {تَلَوْا۟}, and has not said in which of the two senses. Either may be; no proof has come to cut the matter. **So he leaves it wide.**
+# Follow | Recite
+- {وَٱلْقَمَرِ إِذَا تَلَىٰهَا} (91:2) | {ٱتْلُ مَآ أُوحِىَ إِلَيْكَ} (29:45)
+> And {يَتْلُونَهُۥ حَقَّ تِلَاوَتِهِۦٓ} (2:121)? Many early scholars: “they **follow** it as it should be followed”.
+* تلا | followed; recited
+* الأثر | a track, a trace
+* الدراسة | studying
+* الاحتمال | being open to more than one sense
+? What does {تَلَىٰهَا} mean in 91:2? | The moon follows the sun | The moon recites to the sun | The moon hides the sun | The moon is like the sun | {ٱتَّبَعَ}.
+? What does he do when no proof decides between two senses? | He leaves the word wide | He takes the newer one | He asks for a new report | He drops the word altogether | Honest width.
+? How did many early scholars read 2:121? | They follow it as it deserves | They read it in a fine voice | They copy it with great care | They hide it from the others | {حَقَّ ٱتِّبَاعِهِ}.
+ex 91:1-4
+
+= What cannot be known, and need not | Read on the tree of Adam.
+@tabari ولا علم عندنا أي شجرة كانت على التعيين، لأن الله لم يضع لعباده دليلا على ذلك في القرآن، ولا في السنة الصحيحة | and we have no knowledge which tree it was exactly; for Allah has set for His servants no sign of it in the Quran, nor in the sound Sunnah
+@tabari وذلك علم، إذا علم لم ينفع العالم به علمه، وإن جهله جاهل لم يضره جهله به | and that is a knowledge which, if it is known, does not benefit the one who knows; and if someone does not know it, his not knowing does him no harm
+> Wheat? Grapes? Figs? He lists the views, and then this. A rule to carry through life: **ask if a proof exists; and if the answer would help.**
+> Look at the sentence: {إِذَا عُلِمَ لَمْ يَنفَعْ … وَإِنْ جَهِلَهُ … لَمْ يَضُرَّ}: a perfect facing of rows.
+> He applies it to the part of the cow (2:73), the number of coins paid for Joseph (12:20), the food on the table (5:114).
+* على التعيين | exactly, naming it
+* الدليل | a sign, a proof
+* النفع | benefit
+* الضرر | harm
+? What two questions does his rule ask? | Is there proof, and is there benefit? | Who said it, and when did he say it? | Is it long, and is it hard to learn? | Is it in verse, and is it well known? | Then leave the rest.
+? What figure is in the closing sentence? | Facing rows | Double sense | Broken plural | Hidden oath | {مُقَابَلَة}.
+? To what else does he apply the rule? | The coins paid for Joseph | The times of the prayers | The shares of an inheritance | The reward of the patient | Useless detail.
+ex 2:35
+
+= Rust on the heart | Read tafsīr by hadith, 2:7 and 83:14.
+@tabari والحق في ذلك عندي ما صح بنظيره الخبر عن رسول الله صلى الله عليه وسلم | and the truth in that, to me, is that the like of which has come in a sound report from the Messenger of Allah
+@tabari إن المؤمن إذا أذنب ذنبا كانت نكته سوداء في قلبه، فإن تاب ونزع واستغفر، صقلت قلبه، فإن زاد زادت حتى تغلق قلبه | When the believer commits a sin, there is a black spot on his heart; if he repents, leaves off and asks forgiveness, it polishes his heart; and if he does more, it grows until it closes his heart
+> **The question** (2:7): what is the “seal” on hearts? Some said: only a picture of their pride. He rejects that, and brings a hadith on 83:14, {كَلَّا بَلْ رَانَ عَلَىٰ قُلُوبِهِم}: sins follow each other until they close the heart; **then** comes the seal, and faith finds no way in.
+> So the seal is **earned**, step by step: rust, then seal, then lock ({أَقْفَالُهَآ}, 47:24). He orders three ayahs with one hadith.
+* نكتة | a spot, a dot
+* صقل | to polish
+* الران | the rust, the stain
+* نزع | left off (a sin)
+? What order does he find: rust, seal, lock? | From lighter to stronger | From older to younger | From outer to inner | From spoken to written | Step by step.
+? On what does he rest his view of the seal? | A sound hadith on 83:14 | A line of old poetry | A view of the grammarians | An agreement of readers | {ٱلْخَبَر}.
+? What polishes the heart? | Repentance and asking forgiveness | Much travel and seeing the ruins | Good company and an open house | Silence and living all by oneself | {صَقَلَتْ}.
+ex 83:13-14
+
+= Choosing by the course of the words | Read on trade and guidance, 2:16.
+@tabari والذي هو أولى عندي بتأويل الآية، ما روينا عن ابن عباس وابن مسعود من تأويلهما قوله: (اشتروا الضلالة بالهدى) : أخذوا الضلالة وتركوا الهدى | What I hold more fitting for interpreting the ayah is what we have passed on from Ibn ʿAbbās and Ibn Masʿūd, in their explaining of “they bought error with guidance”: they took error and left guidance
+@tabari وذلك أن كل كافر بالله فإنه مستبدل بالإيمان كفرا | and that is because everyone who denies Allah is exchanging faith for denial
+@tabari لأن كل مشتر شيئا فإنما يستبدل مكان الذي يؤخذ منه من البدل آخر بديلا منه | for everyone who buys a thing only takes, in place of the price that is taken from him, something else instead of it
+> **The puzzle**: how could hypocrites **sell** guidance if they never had it? Others said: they had believed first. He: buying is **exchanging**; and he brings a parallel: {وَمَن يَتَبَدَّلِ ٱلْكُفْرَ بِٱلْإِيمَٰنِ} (2:108).
+> **His habit in three moves**: a report; what the word means at root; an ayah that says it in other words.
+* مستبدل | one who exchanges
+* البدل | what is given in exchange
+* أولى | more fitting
+* روينا | we have passed on
+? How does he solve the puzzle of 2:16? | Buying means exchanging | Buying means selling | Buying means stealing | Buying means hoping | {ٱسْتِبْدَال}.
+? Which parallel does he bring? | 2:108 | 9:111 | 12:20 | 61:10 | “Whoever exchanges faith for denial.”
+? What are his three moves? | Report, root sense, parallel ayah | Rhyme, meter, and a line of verse | Name, date, and place of revelation | Question, silence, and then a guess | A method.
+! mood 4
+
+= Whoever narrows must prove | Read his rule of the general, 2:2.
+@tabari وذلك أن الله عز وجل وصفهم بالتقوى، فلم يحصر تقواهم إياه على بعض ما هو أهل له منهم دون بعض | and that is because Allah described them with mindfulness, and did not confine their mindfulness of Him to some of what is due to Him from them, apart from some
+@tabari فليس لأحد من الناس أن يحصر معنى ذلك … إلا بحجة يجب التسليم لها | so no one among people may confine the meaning of that … except by a proof to which one must submit
+> “The mindful”: those who avoid shirk? Who avoid great sins? Who do their duties? He says: the word is **general**; whoever limits it owes a **proof**.
+> **This is his most frequent rule**: {ٱلْعَامُّ عَلَىٰ عُمُومِهِ}: general words stay general until a proof limits them. You will study it in {أُصُول}, in Stage 11.
+> The same on {وَٱلْعَصْرِ}:
+@tabari ولم يخصص مما شمله هذا الاسم معنى دون معنى، فكل ما لزمه هذا الاسم، فداخل فيما أقسم به | and He did not single out, of what this name covers, one sense apart from another; so all to which this name belongs enters into that by which He swore
+* يحصر | confines, limits
+* العموم | being general
+* التخصيص | limiting
+* التسليم | submitting, accepting
+? Who owes a proof, by his rule? | The one who narrows a general word | The one who leaves a word general | The one who asks about a word | The one who reads a word aloud | {إِلَّا بِحُجَّةٍ}.
+? How does he read {وَٱلْعَصْرِ}? | All time that the name covers | The afternoon prayer, and no more | The last hour before sunset | The age of the Prophet alone | No narrowing.
+? What does {ٱلْعَامُّ عَلَىٰ عُمُومِهِ} mean? | General words stay general | General words are weak | General words need a verse | General words come first | Until proof.
+ex 2:2-3
+
+= Both readings are right | Read how he treats readings.
+@tabari قراءتان قد جاءت بهما الأمة وقرأت بهما القرأة، وليس في القراءة بإحداهما إبطال معنى الأخرى | two readings which the community has brought and the readers have read; and in reading with one of them there is no canceling of the meaning of the other
+@tabari لغتان معروفتان، وقراءتان مستفيضتان في أمصار الإسلام بمعنى واحد | two known dialects, and two readings widespread in the cities of Islam, with one meaning
+@tabari وغير جائز أن يقال في تأويل كتاب الله بما لا دلالة عليه | and it is not allowed to say, in interpreting the Book of Allah, that for which there is no evidence
+> The first is on {وَٰعَدْنَا} and {وَعَدْنَا} (2:51): “We made an appointment **with**” (Form III, two sides) and “We appointed” (Form I). He explains: if you set a meeting with someone who agrees, both are true at once.
+> **A caution.** At times he **prefers** one reading strongly, and even rejects one that later scholars count among the seven or ten. He lived just before Ibn Mujāhid fixed the seven (d. 324 AH). Read those pages as history, with later scholars’ answers beside them.
+* القرأة | the readers
+* الأمصار | the cities, garrison towns
+* إبطال | canceling
+* المواعدة | setting a meeting together
+? How are {وَٰعَدْنَا} and {وَعَدْنَا} both true? | An agreed meeting has two sides | One was to Moses, one to Aaron | One came first and replaced the other | One is for prose, and one for verse | Form III and I.
+? Why does he at times reject a canonical reading? | He wrote before the seven were fixed | He did not know the rules of iʿrāb | He used only a single teacher’s reading | He preferred the readings of poets | Historical context.
+? What does he forbid in the last quoted line? | Saying what has no evidence | Reading in two different ways | Asking about the unseen world | Using the speech of the Arabs | {بِمَا لَا دَلَالَةَ عَلَيْهِ}.
+! obj 4
+
+= “If someone says …” | Read his dialogues with an objector.
+@tabari فإن قال قائل: وكيف يجوز أن يسمى "قرآنا" بمعنى القراءة، وإنما هو مقروء؟ | If someone says: And how may it be called “qurʾān”, in the sense of reading, when it is only something read?
+@tabari قيل: كما جاز أن يسمى المكتوب "كتابا" | It is said: as it is allowed that what is written be called “a writing”
+> **{فَإِن قَالَ قَائِلٌ … قِيلَ}**: a dialogue on the page. The objector is always given his best words. Then the answer.
+> **What he teaches here**: a verbal noun may stand for the **object** of the act: {قُرْءَان} (reading) for {مَقْرُوء} (read); {كِتَاب} for {مَكْتُوب}. So also {خَلْق} for {مَخْلُوق} (31:11), {لَفْظ} for {مَلْفُوظ}.
+> He gives two views on the root: {قَرَأَ}, to **recite** (75:18), Ibn ʿAbbās; or to **join together**, Qatādah. He takes the first.
+* فإن قال قائل | “if someone says”
+* قيل له | it is said to him
+* المصدر بمعنى المفعول | a verbal noun in the sense of what is done
+* المعترض | the objector
+? What form does he use to meet an objection? | A dialogue: “if someone says … it is said” | A verse: with the reply in the second half | A list: with numbers beside each point | A letter: to a scholar in another town | Fair to the other side.
+? How can {قُرْءَان} mean “what is read”? | A verbal noun may stand for its object | A plural noun may stand for one thing | A participle may lose its first letter | A foreign word may keep its own sense | Like {كِتَاب}.
+? Which root sense does he prefer? | To recite | To gather | To shine | To call out | 75:18.
+ex 75:16-19
+
+= Iʿrāb in the service of sense | Read him on 3:7.
+@tabari والصواب عندنا في ذلك أنهم مرفوعون بجملة خبرهم بعدهم وهو:"يقولون" | What is right to us in that is that they are in rafʿ by the sentence that is their predicate after them, which is “they say”
+@tabari لما قد بينا قبل من أنهم لا يعلمون تأويل المتشابه | because of what we have made clear before, that they do not know the interpretation of the ambiguous
+@tabari وأما معنى"التأويل" في كلام العرب، فإنه التفسير والمرجع والمصير | and as for the meaning of “taʾwīl” in the speech of the Arabs, it is explanation, and that to which a thing returns, and where it ends up
+> **Kufan terms**: rafʿ “by the sentence of their **predicate**”: he learned from al-Farrāʾ’s book, which he uses constantly, mostly as “some of the people of Kufa”.
+> **Order**: first the **meaning** (they do not know), then the iʿrāb that serves it. Ibn Hishām’s rule, four centuries early.
+> Compare: al-Farrāʾ and he: stop after {ٱللَّهُ}. An-Naḥḥās: join. Now you have three early voices.
+* المرجع | that to which a thing returns
+* المصير | the end, where a thing ends up
+* المتشابه | the ambiguous
+* جملة خبرهم | the sentence that is their predicate
+? Where does he stop in 3:7? | After “but Allah” | After “in knowledge” | After “we believe” | He does not stop | Like al-Farrāʾ.
+? What marks his grammar as Kufan? | The predicate gives rafʿ | The beginning gives rafʿ | The verb is always last | The particle has no work | From al-Farrāʾ.
+? What three senses does he give {تَأْوِيل}? | Explanation, return, outcome | Dream, vision, and a sign | Reading, writing, and memory | Doubt, proof, and certainty | {ٱلْمَرْجِع}.
+ex 3:7
+
+= The view against a view | Read how he refuses one.
+# Ground for refusing | His words
+- against the plain sense | {خِلَافُ ظَاهِرِ ٱلتِّلَاوَةِ}
+- against agreement | {لِإِجْمَاعِ ٱلْحُجَّةِ عَلَىٰ خِلَافِهِۦ}
+- no evidence | {لَا دَلَالَةَ عَلَيْهِ}
+- unknown in the language | {غَيْرُ مَعْرُوفٍ فِى كَلَامِ ٱلْعَرَبِ}
+- the course of the words | {لِأَنَّهُ فِى سِيَاقِ ٱلْخَبَرِ عَنْهُمْ}
+@tabari ولا دلالة في ظاهر القرآن ولا في أثر عن الرسول ثابت، أي أصناف ذلك كان | and there is no evidence in the plain sense of the Quran, nor in a firm report from the Messenger, which of the kinds it was
+@tabari فالصواب من القول في ذلك أن يقال كما قال الله عز وجل | so what is right to say on it is to be said as Allah has said it
+@tabari غير أنه يغلب على النفس صحة ما قاله ابن زيد، للخبر الذي ذكرت | except that the soul is inclined to the soundness of what Ibn Zayd said, because of the report I have mentioned
+> 2:59, “a plague from heaven”: which kind? See the **degrees of certainty**: no proof → say what the text says → yet my mind leans to one. Three levels, clearly marked. That is scholarship.
+> {سِيَاق}, **context**, is his strongest and most frequent argument: do not cut an ayah from its neighbors without proof.
+* ظاهر التلاوة | the plain sense of the text
+* السياق | the context, the course of words
+* يغلب على النفس | the soul is inclined to
+* أثر ثابت | a firm report
+? How does he mark a mere leaning? | “The soul is inclined to it” | “The community is agreed on it” | “It is not allowed to say it” | “The Arabs do not know it” | Below proof.
+? What is his most frequent argument? | The context | The rhyme | The dream | The meter | {ٱلسِّيَاق}.
+? What does he say when there is no evidence on detail? | Say it as Allah has said it | Say what most people say | Say nothing of the ayah at all | Say what sounds the finest | Keep to the text.
+! root 5
+
+= Agreement and its weight | Read {إِجْمَاع} in his book.
+> For aṭ-Ṭabarī, when the {حُجَّة}, those whose word is proof, agree, the matter is closed, even if one or two differ. Others demand the agreement of **all**. So ask what an author **means** by “they agree”.
+@tabari ولا خبر بها من الحجة يقطع العذر | nor is there about it a report from those who are proof, that cuts off excuse
+> {ٱلْحُجَّة} in his usage: not “the argument” but **the people** whose transmission is binding.
+# Claim | Check
+- “All agree …” | Who counted? By what definition?
+- “No one denies …” | Look in al-Qurṭubī or Ibn ʿAṭiyyah
+- “Most say …” | Name three
+> Useful in every field: a claim of agreement is itself a **report**, and may be true or false.
+* الإجماع | agreement
+* الحجة | those whose word is proof (his usage)
+* يقطع العذر | cuts off excuse: is binding
+* الجمهور | the majority
+? What is special in his idea of agreement? | One or two who differ do not break it | It counts only when kings confirm it | It must be written down in one city | It holds for a hundred years at most | Others need all.
+? What does {ٱلْحُجَّة} often mean in his book? | Those whose word is binding | A long and difficult argument | The year when he wrote the book | A pilgrimage made on foot | People, not a proof.
+? How should one treat “all agree”? | As a report that must be checked | As a proof that ends all talk | As a mistake in every case | As a sign of a late book | Ask who counted.
+! kase GEN 4
+
+= The night journey of a word: {ٱلصَّلَوٰةِ ٱلْوُسْطَىٰ} | Follow a long dispute.
+@tabari يعني تعالى ذكره بذلك: واظبوا على الصلوات المكتوبات في أوقاتهن، وتعاهدوهن والزموهن، وعلى الصلاة الوسطى منهن | He, exalted, means by that: keep to the written prayers in their times, look after them and hold on to them, and to the middle prayer among them
+> 2:238. He gives over a hundred reports: ʿaṣr; noon; sunset; dawn; “one of the five, we do not know which”.
+# View | Main reason
+- ʿaṣr | sound hadith, day of the Trench: “They kept us from the middle prayer, the prayer of ʿaṣr”
+- noon | it falls in the middle of the day, and was hard on them
+- dawn | {وَقُومُوا۟ لِلَّهِ قَٰنِتِينَ} follows, taken as the standing prayer at dawn
+- unknown | hidden, so that people keep all five
+> **His verdict**: ʿaṣr, **because of the hadith**. The clever reasons for the others fall when a sound text speaks.
+> He also explains {وُسْطَىٰ}: between two and two; and hears {أَوْسَط} = best.
+* واظب | to keep to regularly
+* المكتوبات | the written, required (prayers)
+* تعاهد | to look after
+* القنوت | standing in devotion
+? What decides the dispute for him? | A sound hadith | A count of the reports | A rule of grammar | A view of the Kufans | The day of the Trench.
+? What wisdom is given by those who say “unknown”? | People will take care of all five | People will ask the learned more | People will pray at any time at all | People will not differ on it again | Hidden, like the Night of Decree.
+? Which prayer does he choose? | ʿAṣr | Noon | Dawn | Sunset | 2:238.
+ex 2:238
+
+= Aṭ-Ṭabarī and his heirs | Place him on the map.
+# Later book | What it took from him
+- Ibn Kathīr | reports, now graded
+- al-Qurṭubī | views, now for law
+- Ibn ʿAṭiyyah | choices, now pruned and discussed
+- as-Suyūṭī, {ٱلدُّرّ ٱلْمَنثُور} | reports without verdicts
+> **Limits to know.** (1) He gives chains and seldom judges them: “I have given you the chain; the check is yours.” (2) He quotes some Israelite lore with no warning. (3) He writes long sentences, with clauses inside clauses. For the last, use your brackets from Stage 7.
+@tabari القول في البيان عن اتفاق معاني آي القرآن، ومعاني منطق من نزل بلسانه القرآن من وجه البيان | The statement making clear the agreement between the meanings of the ayahs of the Quran and the meanings of the speech of those in whose tongue the Quran came down, in the way of clarity
+> **Parse that title**: {ٱلْقَوْلُ} [subject] {فِى ٱلْبَيَانِ} {عَنِ ٱتِّفَاقِ} {مَعَانِى} {ءَاىِ ٱلْقُرْءَانِ}: five nouns in a chain. The predicate? None: a title. A new reader drowns here; you do not.
+* الدر المنثور | “the scattered pearls”, as-Suyūṭī’s collection
+* العهدة على الناقل | the burden is on the one who passes it on
+* المنطق | speech
+* الإسناد | giving the chain
+? What must a reader do that aṭ-Ṭabarī often leaves undone? | Check the chains of his reports | Find the ayah he is explaining | Supply the verdict on each view | Translate the lines of poetry | He gives, seldom grades.
+? What does as-Suyūṭī’s {ٱلدُّرّ ٱلْمَنثُور} lack? | Verdicts | Reports | Names | Ayahs | A collection.
+? What helps with his long sentences? | Bracketing the parts | Reading only their ends | Skipping every report | Counting their words | Method for long ayahs.
+! root 5
+
+= Extended reading 1 | Work through a full paragraph.
+@tabari إن الله تعالى ذكره وتقدست أسماؤه أدب نبيه محمدا صلى الله عليه وسلم بتعليمه تقديم ذكر أسمائه الحسنى أمام جميع أفعاله | Allah — exalted is His mention and holy are His names — trained His Prophet Muḥammad by teaching him to put the mention of His beautiful names first, before all his acts
+@tabari وجعل ما أدبه به من ذلك وعلمه إياه، منه لجميع خلقه سنة يستنون بها، وسبيلا يتبعونه عليها | and made that in which He trained him, and which He taught him, a practice from Him for all His creation, that they practice, and a way that they follow
+@tabari فبه افتتاح أوائل منطقهم، وصدور رسائلهم وكتبهم وحاجاتهم | so with it is the opening of the beginnings of their speech, and the heads of their letters and books and needs
+# Question | Answer
+- the predicate of {إِنَّ}? | {أَدَّبَ}
+- what stands between? | two sentences of praise
+- the first and second object of {جَعَلَ}? | {مَا أَدَّبَهُ بِهِ}; {سُنَّةً}
+- {مِنْهُ}? | “from Him”, not “of it”
+- {إِيَّاهُ}? | a second object, a detached pronoun
+- why {فَبِهِ} first? | restriction, and focus
+> Read it aloud three times: once word by word, once by brackets, once as a whole. The third time you will hear a man speak.
+* أدب | to train in good manners
+* استن | to take as a practice
+* تقدست | is holy
+* الافتتاح | opening
+? What is the predicate of {إِنَّ} in the first line? | {أَدَّبَ} | {تَعَالَىٰ} | {تَقَدَّسَتْ} | {تَقْدِيمَ} | After two inserted sentences.
+? What are the two objects of {جَعَلَ}? | “that in which He trained him”, “a practice” | “His Prophet”, and “his beautiful names” | “all of His creation”, and “their letters” | “the opening”, and “the heads of books” | Find what the verb needs.
+? What do the inserted sentences do? | Praise Allah | Ask a question | Give a reason | Limit the sense | {جُمْلَة ٱعْتِرَاضِيَّة}.
+! mood 4
+
+= Extended reading 2 | Answer his questions yourself.
+@tabari عن جميع ما ذكر في أول الآية | about all that was mentioned at the start of the ayah
+> **2:62.** {إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًا فَلَهُمْ أَجْرُهُمْ}. Before his verdict, list the problems:
+# Problem | His way
+- “those who believe … **whoever believes**”: how can believers come to believe? | keeping firm in it, until death
+- {مَنْ} is singular, {فَلَهُمْ} plural | {مَنْ} is one in wording, many in sense
+- is it replaced by 3:85? | reported from Ibn ʿAbbās; he prefers: news of a promise, for those who believed in their time, and then in Muḥammad
+> His ground for keeping it wide is above: Allah did not single out some of His creation apart from others for the reward of good deeds with faith.
+> **Work.** Choose 2:219, 4:34 or 5:44. Write: his short meaning; the views in one line each; his verdict; his reason; and your question to him. If you can write the last, you are now talking with aṭ-Ṭabarī.
+* الناسخ | what replaces a ruling
+* باعتبار اللفظ | with regard to the wording
+* باعتبار المعنى | with regard to the sense
+* الوعد | a promise
+? How does he solve “those who believe … whoever believes”? | Believing on, firmly, until death | Believing again, after a denial | Believing in something quite new | Believing with others, not alone | {ٱلثَّبَات}.
+? Why is {فَلَهُمْ} plural after {مَنْ}? | {مَنْ} is many in sense | {مَنْ} is a plural in form | {مَنْ} is not the subject | {مَنْ} is an extra word | Wording and sense.
+? What is the best sign that you have understood him? | You can put a question to him | You can recite his whole page | You can name his narrators | You can copy out his words | A conversation.
+ex 2:62
