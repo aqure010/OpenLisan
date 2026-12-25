@@ -1,0 +1,329 @@
+= Why read old poetry? | Read ʿUmar’s question on the pulpit.
+> ʿUmar read {أَوْ يَأْخُذَهُمْ عَلَىٰ تَخَوُّفٍ} (16:47) from the pulpit and asked: what do you say of {تَخَوُّف}? All were silent. An old man of Hudhayl stood: “This is our word: {ٱلتَّخَوُّف} is **wearing away, little by little**.” — “Do the Arabs know that in their verse?” — “Yes.” And he recited:
+@qurtubi تخوف الرحل منها تامكا قردا … كما تخوف عود النبعة السفن | The saddle wore down, on her, a high thick hump, as the file wears down the wood of a bow tree
+@qurtubi عليكم بديوانكم شعر الجاهلية فإن فيه تفسير كتابكم ومعاني كلامكم | Hold to your register, the poetry of the time before Islam, for in it is the explanation of your Book and the meanings of your speech
+> So 16:47 may mean: He seizes them **bit by bit**: fewer lands, fewer people, till nothing is left. One verse opened an ayah.
+* التخوف | wearing away gradually; fear
+* الديوان | a register, a collected record
+* الجاهلية | the time before Islam
+* السفن | a file, a tool that scrapes
+? What did {تَخَوُّف} mean to the man of Hudhayl? | Wearing away little by little | Shaking with sudden fear | Hiding from an enemy | Falling from a high place | {تَنَقُّص}.
+? What did ʿUmar call the old poetry? | Your register | Your treasure | Your weapon | Your mirror | {دِيوَانكُم}.
+? What wears down the hump in the verse? | The saddle | The file | The rider | The road | Compared to a file on wood.
+ex 16:45-47
+
+= How a line is built | Read a {بَيْت} and its parts.
+> A line ({بَيْت}, “tent”) has two halves: {صَدْر} (front) and {عَجُز} (back). All lines of an ode share one **meter** ({بَحْر}) and one **rhyme letter** ({رَوِىّ}): so we say “the Lāmiyyah”, the ode in lām.
+# Meter | Beat (long – short) | Ode
+- {ٱلطَّوِيل} | {فَعُولُنْ مَفَاعِيلُنْ فَعُولُنْ مَفَاعِيلُنْ} | Imruʾ al-Qays, Ṭarafah, Zuhayr
+- {ٱلْكَامِل} | {مُتَفَاعِلُنْ مُتَفَاعِلُنْ مُتَفَاعِلُنْ} | Labīd, ʿAntarah
+- {ٱلْوَافِر} | {مُفَاعَلَتُنْ مُفَاعَلَتُنْ فَعُولُنْ} | ʿAmr ibn Kulthūm
+@zuzani قفا نبك من ذكرى حبيب ومنزل … بسقط اللوى بين الدخول فحومل | Stop, you two, let us weep at the memory of one loved and a dwelling, where the sands twist down between ad-Dakhūl and Ḥawmal
+> Clap it: {قِفَا نَبْ} · {كِ مِنْ ذِكْرَىٰ} · {حَبِيبٍ} · {وَمَنْزِلِ}.
+> Al-Khalīl described the meters. The Quran is **not** verse: {وَمَا عَلَّمْنَٰهُ ٱلشِّعْرَ} (36:69).
+* البيت | a line of verse
+* البحر | a meter
+* الروي | the rhyme letter
+* المعلقة | one of the famous long odes, “the hung”
+? What are the two halves of a line? | {صَدْر} and {عَجُز} | {بَيْت} and {بَحْر} | {رَوِىّ} and {قَافِيَة} | {فَعُولُنْ} and {فَاعِلُنْ} | Front and back.
+? Who first described the meters? | Al-Khalīl | Sībawayh | Imruʾ al-Qays | Az-Zawzanī | The dictionary maker too.
+? What does 36:69 deny? | That the Prophet was taught verse | That verse can ever be of use | That the Arabs had any poetry | That the Quran came in Arabic | {وَمَا يَنۢبَغِى لَهُۥٓ}.
+! impf 3MP;2MP 4
+
+= Opening at the ruins | Read the first lines of Imruʾ al-Qays.
+> Imruʾ al-Qays, a prince of Kindah who lost his father’s kingdom, died about 80 years before the Hijrah. We read with az-Zawzanī (d. 486 AH), who explains each line in four steps: words, forms, grammar, and {يَقُولُ}: “he says …”.
+@zuzani فتوضح فالمقراة لم يعف رسمها … لما نسجتها من جنوب وشمأل | then Tūḍiḥ, then al-Miqrāh: their trace has not been wiped out, for all the weaving over them of south wind and north
+@zuzani ترى بعر الأرآم في عرصاتها … وقيعانها كأنه حب فلفل | You see the droppings of white antelopes in their courts and hollows, as if they were peppercorns
+# Word | Link to the Quran
+- {قِفَا} | {وَقِفُوهُمْ إِنَّهُم مَّسْـُٔولُونَ} (37:24)
+- {لَمْ يَعْفُ} | {ع ف و}, to wipe away: {عَفَا ٱللَّهُ عَنكَ} (9:43)
+- {نَسَجَ} | to weave: the winds as two weavers
+> To **pardon** is, at root, to let the wind wipe out a trace.
+* عفا | was wiped out; pardoned
+* الرسم | the trace of a dwelling
+* الأطلال | ruins of a camp
+* الأرآم | white antelopes
+? What is the physical picture in {عَفَا}? | A trace that is wiped out | A door that is left open | A debt that is paid back | A wound that has healed | Then: pardon.
+? What do the two winds do in the line? | Weave over the sand | Sing in the empty tents | Carry off the last tent | Bring rain from the sea | {نَسَجَتْهَا}.
+? What are az-Zawzanī’s steps? | Words, forms, grammar, then “he says” | Story, moral, prayer, then the meter | Poet, tribe, date, then the opponent | Rhyme, beat, tune, then the singer | Learn the pattern.
+! root 5
+
+= A night like the sea | Read simile and metaphor in one line.
+@zuzani وليل كموج البحر أرخى سدوله … علي بأنواع الهموم ليبتلي | And many a night like a wave of the sea has let down its curtains on me, with every kind of care, to test me
+@zuzani أيها الليل الطويل ألا انجلي … بصبح وما الإصباح منك بأمثل | O long night, will you not clear away to a morning? Though the morning is no better than you
+> **Grammar you know.** {وَلَيْلٍ}: the wāw of {رُبَّ}, with jarr. {ٱنجَلِى}: a command (Form VII) that is a **wish**: the Talkhīṣ quotes this very line. {بِأَمْثَلِ}: an extra bāʾ after a denying {مَا}, as in {وَمَا رَبُّكَ بِظَلَّٰمٍ}.
+> **Meet the Quran.** {لِيَبْتَلِى}: {ب ل و}, as {لِيَبْلُوَكُمْ} (67:2). {ٱنجَلَىٰ}: {وَٱلنَّهَارِ إِذَا تَجَلَّىٰ} (92:2). {أَمْثَل}: {أَمْثَلُهُمْ طَرِيقَةً} (20:104). {مَوْج}: {فِى مَوْجٍ كَٱلْجِبَالِ} (11:42).
+* سدول | curtains
+* واو رب | the wāw meaning “many a”
+* انجلى | cleared away
+* الأمثل | the better, the best
+? Why is {لَيْلٍ} in jarr? | The wāw stands for {رُبَّ} | The wāw is one of an oath | It follows a dropped {فِى} | It is second in an iḍāfah | “Many a night.”
+? What is the sense of the command to the night? | A wish | A threat | A permission | A scorn | Night cannot obey.
+? Which word meets 20:104? | {أَمْثَل} | {سُدُول} | {مَوْج} | {هُمُوم} | “The best of them in way.”
+! vform 7;8 5
+
+= The horse and the storm | Read speed and size in words.
+@zuzani مكر مفر مقبل مدبر معا … كجلمود صخر حطه السيل من عل | Charging, fleeing, advancing, turning back, all at once, like a boulder of rock that a flood has sent down from on high
+@zuzani كأن ثبيرا في عرانين وبله … كبير أناس في بجاد مزمل | As if Mount Thabīr, in the first noses of its downpour, were the chief of a people, wrapped in a striped cloak
+> **A proof line!** {مُزَمَّلِ} describes {كَبِيرُ} (rafʿ), yet it is in **jarr**: by nearness to {بِجَادٍ}. Az-Zawzanī says so. This is the {جِوَار} you met with {وَأَرْجُلِكُمْ}: books on 5:6 quote this very line.
+> And {ٱلْمُزَّمِّلُ} (73:1), “the one wrapped up”, is the same root.
+# Paired forms | Pattern
+- {مِكَرّ}, {مِفَرّ} | {مِفْعَل}: as if a **tool** for charging
+- {مُقْبِل}, {مُدْبِر} | doers, Form IV: {وَلَّىٰ مُدْبِرًا} (27:10)
+* جلمود | a boulder
+* بجاد | a striped cloak
+* مزمل | wrapped up
+* الجر على الجوار | jarr by nearness
+? Why do books on 5:6 quote the line on Thabīr? | It shows jarr by nearness | It shows naṣb for praise | It names parts of the body | It speaks of water and washing | {مُزَمَّلِ}.
+? What surah shares a root with {مُزَمَّل}? | Surah 73 | Surah 74 | Surah 81 | Surah 100 | {ٱلْمُزَّمِّلُ}.
+? What does the pattern {مِفْعَل} suggest for the horse? | That he is a tool made for it | That he is a place made for it | That he was once made to do it | That he will do it one day | Intensive by tool.
+! root 5
+
+= Ṭarafah on death and money | Read a young man’s argument.
+> Ṭarafah ibn al-ʿAbd was killed, it is said, at twenty-six, carrying his own death warrant in a sealed letter.
+@zuzani لعمرك إن الموت ما أخطأ الفتى … لكالطول المرخى وثنياه باليد | By your life! Death, as long as it misses a young man, is like a loosened tether whose two ends are in the hand
+@zuzani فإن كنت لا تسطيع دفع منيتي … فدعني أبادرها بما ملكت يدي | So if you cannot push away my death, then let me run to meet it with what my hand owns
+> **Grammar.** {مَا أَخْطَأَ}: the {مَا} of **time**: “as long as”, as {مَا دُمْتُ حَيًّا} (19:31). {لَكَٱلطِّوَلِ}: a slid lām on the predicate. {تَسْطِيعُ}: short for {تَسْتَطِيع}, as {فَمَا ٱسْطَٰعُوٓا۟} (18:97).
+> **The Quran’s answer** to the same fact is different: {وَأَنفِقُوا۟ مِن مَّا رَزَقْنَٰكُم مِّن قَبْلِ أَن يَأْتِىَ أَحَدَكُمُ ٱلْمَوْتُ} (63:10): spend too — but **for** what comes after.
+* لعمرك | “by your life”: an oath
+* الطول المرخى | a tether let loose
+* المنية | death
+* أبادر | I hasten to
+? What is death like in Ṭarafah’s line? | A tether held in a hand | An arrow already in flight | A wolf that circles a flock | A guest who comes at night | Loosened, never let go.
+? What does {مَا} mean in {مَا أَخْطَأَ ٱلْفَتَىٰ}? | As long as | Did not | Whatever | How much | {مَا ٱلظَّرْفِيَّة}.
+? How does 63:10 differ from the poet? | It says to spend for the life to come | It says that spending is of no use | It says that death can be put off | It says that wealth is not one’s own | Same fact, another aim.
+ex 63:10-11
+
+= Ṭarafah’s proverbs | Read lines that became sayings.
+@zuzani ستبدي لك الأيام ما كنت جاهلا … ويأتيك بالأخبار من لم تزود | The days will show you what you did not know, and one whom you gave no provisions will bring you the news
+@zuzani وظلم ذوي القربى أشد مضاضة … على المرء من وقع الحسام المهند | And wrong from one’s own kin is more painful to a man than the blow of a sharp Indian sword
+@zuzani إذا القوم قالوا من فتى خلت أنني … عنيت فلم أكسل ولم أتبلد | When people say “Who is a man?”, I think that I am meant; and I am not lazy, nor dull
+> A report says the Prophet used to quote the second half of the first line, and once changed its order, so that it was no longer verse. {سَتُبْدِى} is {ب د و}: {وَإِن تُبْدُوا۟ مَا فِىٓ أَنفُسِكُمْ} (2:284). {تُزَوِّد}: {وَتَزَوَّدُوا۟} (2:197).
+> {ذَوِى ٱلْقُرْبَىٰ}: you parsed it in 2:177.
+* تزود | to give provisions
+* مضاضة | burning pain
+* المهند | of Indian steel
+* الحسام | a cutting sword
+? Who brings the news in Ṭarafah’s line? | One whom you did not send | One whom you had paid well | One whom you had feared most | One whom you never met again | {مَن لَّمْ تُزَوِّدِ}.
+? What hurts more than a sword, he says? | Wrong from one’s own kin | Praise from one’s enemy | Silence from one’s friend | Distance from one’s land | {ذَوِى ٱلْقُرْبَىٰ}.
+? With which ayah does {سَتُبْدِى} share a root? | {وَإِن تُبْدُوا۟} (2:284) | {يَبْدَؤُا۟ ٱلْخَلْقَ} (10:4) | {بَدِيعُ ٱلسَّمَٰوَٰتِ} (2:117) | {فَٱبْعَثُوٓا۟} (18:19) | {ب د و}, to show.
+! perf 3MP;3MS 4
+
+= Zuhayr the peacemaker | Read against war.
+> Zuhayr ibn Abī Sulmā praised two chiefs who ended the forty-year war of Dāḥis by paying the blood money themselves. He is said to have worked a year on one ode.
+@zuzani وما الحرب إلا ما علمتم وذقتم … وما هو عنها بالحديث المرجم | War is nothing but what you have known and tasted; and this is no talk about it by guesswork
+@zuzani تداركتما عبسا وذبيان بعدما … تفانوا ودقوا بينهم عطر منشم | You two reached ʿAbs and Dhubyān after they had destroyed each other and ground between them the perfume of Manshim
+> **{مَا … إِلَّا}**: restriction. **{ذُقْتُم}**: “tasted” war, as {ذُوقُوا۟ عَذَابَ ٱلْحَرِيقِ} (22:50). **{ٱلْمُرَجَّم}**: {رَجْمًۢا بِٱلْغَيْبِ} (18:22): stoning in the dark = guessing! The line explains the ayah.
+> {تَفَانَوْا}: Form VI, “destroyed **each other**”; {ف ن ي}: {كُلُّ مَنْ عَلَيْهَا فَانٍ} (55:26).
+* الحديث المرجم | talk thrown out by guess
+* تدارك | to reach in time and set right
+* تفانى | to destroy one another
+* الدية | blood money
+? What does {رَجْمًۢا بِٱلْغَيْبِ} in 18:22 mean, with this line’s help? | Guessing without knowing | Throwing stones at a cave | Punishing for a hidden sin | Speaking about the future | {ٱلْمُرَجَّم}.
+? What does Form VI say in {تَفَانَوْا}? | Each side destroyed the other | One side destroyed itself alone | Both sides asked to be spared | Neither side wanted to fight | {تَفَاعَلَ}.
+? For what did Zuhayr praise the two chiefs? | Ending a war at their own cost | Winning a war in a single day | Hiding the men who had killed | Building a wall around the tribe | Peace.
+ex 18:22
+
+= Zuhayr on God and the soul | Read a pre-Islamic belief in judgment.
+@zuzani فلا تكتمن الله ما في نفوسكم … ليخفي ومهما يكتم الله يعلم | So do not hide from Allah what is in your souls, that it be concealed; whatever is hidden from Allah, He knows
+@zuzani يؤخر فيوضع في كتاب فيدخر … ليوم الحساب أو يعجل فينقم | It is put off, and set down in a book, and stored for the Day of Reckoning; or it is hastened, and punished
+> A man who died before the Prophet’s call speaks of a **book** and a **day of reckoning**! Some of the Arabs, called {حُنَفَآء}, kept to the faith of Abraham, or knew Jews and Christians. (Some scholars doubt that these two lines are his.)
+> **Jazm to jazm.** {مَهْمَا يُكْتَمِ … يَعْلَمِ}: condition and answer; the kasrah is for the rhyme. {يُؤَخَّرْ}, {فَيُوضَعْ}, {فَيُدَّخَرْ}: all in jazm, all passive.
+> Set beside {وَإِن تُبْدُوا۟ مَا فِىٓ أَنفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُم بِهِ ٱللَّهُ} (2:284).
+* ادخر | to store up
+* يوم الحساب | the Day of Reckoning
+* نقم | to punish
+* الحنيف | one who turns to the true faith
+? What belief do these lines show? | In a book and a Day of Reckoning | In many gods who share the sky | In fate that has no one behind it | In spirits that live in the desert | Before Islam.
+? Why has {يَعْلَمِ} a kasrah? | Jazm, with a vowel for the rhyme | Jarr, after a hidden preposition | Naṣb, after a hidden {أَن} | Rafʿ, that has been made lighter | As in {لَمْ يَكُنِ ٱللَّهُ}.
+? What should you add when quoting these two lines? | That some doubt they are his | That they are a hadith as well | That they came after the Quran | That they were first in Greek | Honest quoting.
+! mood 5
+
+= Zuhayr’s wisdom | Read lines that begin with {مَنْ}.
+@zuzani سئمت تكاليف الحياة ومن يعش … ثمانين حولا لا أبا لك يسأم | I am weary of the burdens of life; and whoever lives eighty years — mercy on you! — grows weary
+@zuzani رأيت المنايا خبط عشواء من تصب … تمته ومن تخطئ يعمر فيهرم | I have seen the fates strike like a night-blind camel: whom they hit they kill, and whom they miss lives on and grows old
+@zuzani ومهما تكن عند امرئ من خليقة … وإن خالها تخفى على الناس تعلم | And whatever character a man has, though he think it hidden from people, it will be known
+> **A workshop for the condition.** {مَنْ يَعِشْ … يَسْأَمِ}: two verbs in jazm. {تُعْلَمِ}: passive.
+# In the poem | In the Quran
+- {سَئِمْتُ} | {وَهُمْ لَا يَسْـَٔمُونَ} (41:38)
+- {حَوْلًا} | {حَوْلَيْنِ كَامِلَيْنِ} (2:233)
+- {يُعَمَّرْ} | {وَمَا يُعَمَّرُ مِن مُّعَمَّرٍ} (35:11)
+> And the belief? Blind fate! The Quran answers: {وَمَا كَانَ لِنَفْسٍ أَن تَمُوتَ إِلَّا بِإِذْنِ ٱللَّهِ كِتَٰبًا مُّؤَجَّلًا} (3:145).
+* سئم | grew weary
+* الحول | a year
+* عشواء | a camel that cannot see at night
+* الخليقة | a trait of character
+? To what are the fates likened? | A camel that cannot see at night | A flood that comes from a mountain | An archer who never misses | A lion that hunts by day | {خَبْط عَشْوَآء}.
+? How does 3:145 answer the poet? | Death is by leave, at a set term | Death is by chance, and is blind | Death is by age, and then illness | Death is by war, and by hunger | {مُّؤَجَّلًا}.
+? What does {حَوْل} mean? | A year | A month | A turn | A power | Two of them in 2:233.
+! mood 5
+
+= More of Zuhayr | Read honor and strangers.
+@zuzani ومن يجعل المعروف من دون عرضه … يفره ومن لا يتق الشتم يشتم | Whoever puts kindness before his honor keeps it whole; and whoever does not guard against insult is insulted
+@zuzani ومن يغترب يحسب عدوا صديقه … ومن لم يكرم نفسه لم يكرم | Whoever goes among strangers thinks an enemy his friend; and whoever does not honor himself is not honored
+@zuzani ومن هاب أسباب المنايا ينلنه … وإن يرق أسباب السماء بسلم | Whoever fears the ways of death, they reach him, though he climb the ways of heaven by a ladder
+> **Quran beside poem.** {أَسْبَٰبَ ٱلسَّمَٰوَٰتِ} (40:37), in Pharaoh’s mouth; {أَوْ سُلَّمًا فِى ٱلسَّمَآءِ} (6:35); and {أَيْنَمَا تَكُونُوا۟ يُدْرِككُّمُ ٱلْمَوْتُ وَلَوْ كُنتُمْ فِى بُرُوجٍ مُّشَيَّدَةٍ} (4:78). An idea and its words that the first hearers already carried: and so the ayah struck home.
+> {يَتَّقِ ٱلشَّتْمَ}: {ٱتَّقَىٰ} in its plain sense: to put a guard between oneself and harm.
+* العرض | one’s honor
+* الأسباب | ropes; ways, means
+* سلم | a ladder
+* الشتم | insult
+? What does {أَسْبَاب ٱلسَّمَآءِ} mean? | The ways up to heaven | The reasons for the rain | The gates of the gardens | The clouds that gather | As in 40:37.
+? What plain sense has {يَتَّقِ} in the poem? | Guards himself against | Bows himself before | Turns himself toward | Reminds himself about | {و ق ي}.
+? What happens to one who fears death, he says? | It reaches him all the same | It leaves him to the very last | It forgets him for a long time | It comes to him as a friend | As in 4:78.
+ex 4:78
+
+= Labīd: from ruins to Islam | Read the oldest of the odes’ poets to believe.
+> Labīd ibn Rabīʿah lived to see Islam, believed, and is said to have made almost no verse after: “Allah gave me al-Baqarah and Āl ʿImrān in its place”.
+@zuzani عفت الديار محلها فمقامها … بمنى تأبد غولها فرجامها | The dwellings are wiped out, where they stopped and where they stayed, at Minā; Ghawl and Rijām have gone wild
+@zuzani وجلا السيول عن الطلول كأنها … زبر تجد متونها أقلامها | And the floods have laid bare the ruins, as if they were writings whose text pens renew
+@zuzani فاقنع بما قسم المليك فإنما … قسم الخلائق بيننا علامها | So be content with what the King has allotted; for the One who allotted characters among us is their All-Knower
+> **{زُبُر}**: writings: {وَإِنَّهُۥ لَفِى زُبُرِ ٱلْأَوَّلِينَ} (26:196). The ruin as a **page** that floods write again.
+> **{قَسَمَ ٱلْخَلَآئِقَ … عَلَّامُهَا}**: beside {نَحْنُ قَسَمْنَا بَيْنَهُم مَّعِيشَتَهُمْ} (43:32) and {عَلَّٰمُ ٱلْغُيُوبِ} (5:109). A hadith praises his half line: “Is not everything, apart from Allah, vain?”
+* الديار | dwellings
+* الزبر | writings, scriptures
+* قسم | to allot
+* المليك | the King
+? To what does Labīd liken the ruins laid bare? | To a text that pens go over again | To a face that has lost its color | To a sword drawn from its sheath | To a ship that a storm has broken | {زُبُر}.
+? What did Labīd do when he believed? | He all but gave up verse | He wrote only about war | He rewrote all his old odes | He taught poetry in Medina | The surahs in its place.
+? Which ayah uses {ز ب ر} for writings? | 26:196 | 18:96 | 23:53 | 54:52 | {زُبُرِ ٱلْأَوَّلِينَ}. In 18:96 it is iron.
+! root 6
+
+= ʿAmr and ʿAntarah: pride | Read figures you met in rhetoric.
+@zuzani ألا لا يجهلن أحد علينا … فنجهل فوق جهل الجاهلينا | Let no one act foolishly against us, or we shall act with more folly than the foolish
+@zuzani أي لا يسفهن أحد علينا فنسفه عليهم فوق سفههم | that is, let no one be rash against us, or we shall be rash against them beyond their rashness
+@zuzani هل غادر الشعراء من متردم … أم هل عرفت الدار بعد توهم | Have the poets left any place unpatched? Or did you know the dwelling, after guessing?
+> **ʿAmr**: the reply is called {جَهْل} only by company ({مُشَاكَلَة}). Az-Zawzanī himself adds: as in {ٱللَّهُ يَسْتَهْزِئُ بِهِمْ} and {وَمَكَرُوا۟ وَمَكَرَ ٱللَّهُ}. So a commentary on a **poem** teaches you an **ayah**.
+> {ٱلْجَهْل} here is not lack of knowledge, but **rashness**: {وَإِذَا خَاطَبَهُمُ ٱلْجَٰهِلُونَ قَالُوا۟ سَلَٰمًا} (25:63). The Quran turns ʿAmr’s boast upside down!
+> **ʿAntarah**, son of an Ethiopian slave woman, begins with a question of denial: the first left nothing for the last. ({غَادَرَ}: {لَا يُغَادِرُ صَغِيرَةً}, 18:49.)
+* الجهل | rashness; ignorance
+* غادر | to leave behind
+* متردم | a place to be patched
+* الحلم | calm self-control, the opposite of {جَهْل}
+? What is {جَهْل} in ʿAmr’s line? | Rash violence | Lack of books | Youth and play | Doubt in God | Opposite of {حِلْم}.
+? How does 25:63 answer his boast? | They meet the rash with “peace” | They meet the rash with more rashness | They leave the land of the rash | They teach the rash to read | {قَالُوا۟ سَلَٰمًا}.
+? What does ʿAntarah’s first question mean? | The poets have left nothing unsaid | The poets have all gone to their tents | The poets have never seen this place | The poets have not yet learned to sing | A question of denial.
+ex 25:63
+
+= Nāfiʿ and Ibn ʿAbbās | Read verse used as proof, at the Kaʿbah.
+> Nāfiʿ ibn al-Azraq, a Khārijī leader, came to Ibn ʿAbbās by the Kaʿbah with a friend, to test him. For each word he asks the meaning, and then: {وَهَلْ تَعْرِفُ ٱلْعَرَبُ ذَٰلِكَ}: “and do the Arabs know that?”
+@itqan قال: العزون: الحلق الرقاق، قال: وهل تعرف العرب ذلك؟ قال: نعم أما سمعت عبيد بن الأبرص | He said: “ʿizūn” are small circles of people. He said: and do the Arabs know that? He said: Yes. Have you not heard ʿAbīd ibn al-Abraṣ?
+@itqan الوسيلة الحاجة، قال: وهل تعرف العرب ذلك؟ قال: نعم أما سمعت عنترة | “Wasīlah” is a need. He said: and do the Arabs know that? He said: Yes. Have you not heard ʿAntarah?
+@itqan الشرعة: الدين، والمنهاج: الطريق | “Shirʿah” is the religion, and “minhāj” is the way
+@itqan فإذا خفي علينا الحرف من القرآن الذي أنزله الله بلغة العرب رجعنا إلى ديوانها | so when a word of the Quran, which Allah sent down in the language of the Arabs, is hidden from us, we go back to their register
+> **Use with care.** The list has grown to some two hundred questions, and its chains are weak; some verses in it look made up later. The **method** is sound; each single proof must be checked.
+* عزين | in separate groups (70:37)
+* الوسيلة | a means of coming near; a need
+* الشرعة | a law, a way
+* المصادقة | proof that confirms
+? What did Nāfiʿ ask after each answer? | “Do the Arabs know that?” | “Who was it that told you?” | “In which surah is it?” | “What is its opposite?” | He wanted a verse.
+? What is {عِزِينَ} (70:37)? | Scattered groups | Honored guests | Long journeys | Loud voices | {ٱلْحَلَق}.
+? How should one treat this list today? | Sound method, but check each proof | Sound chains, so take it all as it is | Weak method, so leave it all aside | New work, so it has no use for us | Balanced.
+ex 70:36-39
+
+= Is it a proof? | Learn the rules of quoting verse.
+# Rule | Reason
+- the poet lived before about 150 AH | after that, city speech changed the language
+- four layers: {جَاهِلِىّ}, {مُخَضْرَم}, {إِسْلَامِىّ}, {مُوَلَّد} | the first two are proof by agreement; the third by most; the fourth not
+- the speaker is known, or a trusted grammarian quotes him | so Sībawayh’s unnamed lines are accepted
+- not a forced form ({ضَرُورَة}) | meter may bend grammar
+> Sībawayh’s book has about a thousand lines; the poets of some fifty were not known, and still scholars relied on them, trusting him.
+@farra ألم يأتيك والأنباء تنمي … بما لاقت لبون بنى زياد | Has it not come to you, as news will spread, what the milk camels of Banū Ziyād met?
+@farra فأثبتت الياء في (يأتيك) وهي في موضع جزم | so the yāʾ was kept in “yaʾtīka”, though it is in the place of jazm
+> Al-Farrāʾ quotes it for a rare usage, not as a model. It should be {أَلَمْ يَأْتِكَ}. Compare the reading {إِنَّهُۥ مَن يَتَّقِى وَيَصْبِرْ} (12:90), by Qunbul from Ibn Kathīr.
+* الشاهد | a proof verse
+* المخضرم | a poet who lived before Islam and in it
+* المولد | a later poet, whose verse is no proof
+* الضرورة | what meter forces
+? Which poets are proof by agreement? | Those of before Islam, and who saw it begin | Those of Baghdad, and those of al-Andalus | Those who were teachers of the grammarians | Those whose collected verse is the longest | {جَاهِلِىّ}, {مُخَضْرَم}.
+? Why is al-Mutanabbī not used as proof? | He lived after the limit | He was not a Muslim | He wrote only in prose | He came from Basra | 4th century AH.
+? What is {ضَرُورَة}? | A form that the meter forces | A word that few people know | A line without a known poet | A poem that has lost its end | A bent rule.
+! mood 4
+
+= Proof verses in grammar | Read five famous {شَوَاهِد}.
+# Line (part) | Proof for
+- {فَإِنِّى وَقَيَّارٌ بِهَا لَغَرِيبُ} | rafʿ after {إِنَّ}, as in 5:69
+- {كَأَنَّ ثَبِيرًا … كَبِيرُ أُنَاسٍ فِى بِجَادٍ مُزَمَّلِ} | jarr by nearness
+- {أَلَمْ يَأْتِيكَ وَٱلْأَنبَآءُ تَنْمِى} | keeping a weak letter in jazm
+- {أَلَا أَيُّهَذَا ٱلزَّاجِرِى أَحْضُرَ ٱلْوَغَىٰ} (Ṭarafah) | {أَن} working though hidden
+- {لَا تَنْهَ عَنْ خُلُقٍ وَتَأْتِىَ مِثْلَهُ} | naṣb after the wāw of “together with”
+@farra وقيار. ليس هذا بحجة للكسائي | “and Qayyār”: this is no proof for al-Kisāʾī
+> Al-Farrāʾ quotes the first line while speaking about {وَٱلصَّٰبِـُٔونَ}, and then weighs whether it really proves the point: there the noun of {إِنَّ} is a **pronoun**, so the case is not the same. **A verse is an argument, not a trophy.** Ask: is it really the same construction?
+> The last line says: “Do not forbid a trait **while** you do the like of it”: compare {أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ} (2:44).
+* واو المعية | the wāw of “together with”
+* حجة | a proof
+* وجه الاستشهاد | the point a verse is quoted for
+* الوغى | battle
+? What does the line on Qayyār support? | The rafʿ in 5:69 | The jarr in 4:1 | The naṣb in 4:162 | The jazm in 63:10 | {وَٱلصَّٰبِـُٔونَ}.
+? Why does al-Farrāʾ hesitate over it? | The noun of {إِنَّ} there is a pronoun | The poet is not known to anyone at all | The line has two different meters in it | The word Qayyār is the name of a horse | Not the same case.
+? Which ayah stands near “do not forbid a trait …”? | 2:44 | 2:255 | 5:69 | 12:18 | On those who preach and forget.
+ex 2:44
+
+= Proof verses in tafsīr | Watch commentators use poetry.
+# Ayah | Word | Verse says
+- 16:47 | {تَخَوُّفٍ} | the saddle wears down the hump
+- 18:22 | {رَجْمًۢا بِٱلْغَيْبِ} | “talk thrown by guess” (Zuhayr)
+- 2:15 | {يَسْتَهْزِئُ} | folly beyond folly (ʿAmr)
+- 25:63 | {ٱلْجَٰهِلُونَ} | rashness, not lack of learning
+- 81:4 | {ٱلْعِشَارُ} | the camels every poet praises
+> **Three questions before you accept it.** (1) Is the verse older than the Quran, or by one whose Arabic is trusted? (2) Is the word used in the **same** sense there? (3) Does the ayah’s context welcome it?
+> **And one warning.** The Quran is not measured by poetry. Where usage in the Quran is clear, that comes first. Poetry helps when a word is rare, or its sense is disputed. That is how aṭ-Ṭabarī uses it, line after line; you will read him in Stage 10.
+@itqan إذا سألتموني عن غريب القرآن فالتمسوه في الشعر | When you ask me about a rare word of the Quran, look for it in poetry
+* الاستشهاد | quoting as proof
+* المعنى المختلف فيه | a disputed sense
+* الاحتجاج | using as an argument
+* السليقة | native, untaught feel for the language
+? What comes before poetry in explaining a word? | The Quran’s own usage | A modern dictionary | The view of one’s teacher | A word in a sister tongue | Then hadith, then verse.
+? When is a verse most needed? | When a word is rare or disputed | When an ayah is long and detailed | When a surah has many stories | When a ruling is agreed upon | Not for the obvious.
+? What is the second question to ask of a proof verse? | Is it the same sense there? | Is it the same meter there? | Is it the same tribe there? | Is it the same length there? | Else it proves nothing.
+! root 5
+
+= Al-Bāqillānī reads Imruʾ al-Qays | Compare poem and Quran as he did.
+@baqillani ونذكر وجه فوت نظم القرآن محلها، على وجه يؤخذ باليد، ويتناول من كثب | and we mention the way in which the arrangement of the Quran passes beyond its place, in a manner that can be taken by hand and reached from close by
+> Al-Bāqillānī (d. 403 AH) takes the most admired ode of the Arabs and goes through it line by line, asking: where is it even? Where does it sink? He finds four place names in two lines, words that fill the meter, high lines beside low ones. Then he turns to the Quran: law, story, threat, proof; and the level never drops.
+> **Be fair.** Lovers of poetry have answered that he is hard on the poet. The place names are not padding: they are the map of a lost world. You need not despise the poem to feel the difference.
+# What the poets do | What the Quran does
+- excel in one theme each (horses, wine, fear, praise) | moves over all themes
+- have fine lines and weak ones | is even throughout
+- say what they do not do (26:226) | speaks truth
+* التفاوت | unevenness
+* الحشو | words that fill the meter
+* الموازنة | comparison
+* الإنصاف | fairness
+? What does al-Bāqillānī look for in the ode? | Where it is uneven | Who first wrote it | When it was hung up | Which tribe it praises | {ٱلتَّفَاوُت}.
+? What reply can lovers of poetry give? | The place names map a lost world | The ode was never meant for reading | The poet was the first to use rhyme | The Quran itself praises the ode | He is severe.
+? How did critics rank the old poets? | Each was best in one theme | All were equal in all themes | None was good in any theme | The latest was always the best | Horses, wine, fear, praise.
+! root 5
+
+= Poets in the Quran, and after | Read 26:221–227 closely.
+ex 26:221-227
+> **Three charges and an exception.** Only the astray follow them; they wander in every {وَاد}, valley (every subject, true or false); they say what they do not do. **Except** those who believe, do good, remember Allah much, and defend themselves after being wronged.
+> So the Prophet had a poet: Ḥassān ibn Thābit. He told him to answer Quraysh, “and the Spirit of Holiness is with you”. Kaʿb ibn Zuhayr, son of the Zuhayr you have read, came in fear of his life and recited {بَانَتْ سُعَادُ}. By the well-known report, the Prophet gave him his cloak: hence “The Burdah”.
+@amthal إن من البيان لسحرا | Truly, some eloquence is magic
+> Said by the Prophet after hearing two men speak. Is it praise, or blame? Scholars took it both ways. Magic moves the heart, and can also deceive it.
+* الغاوون | those who are astray
+* يهيمون | they wander without aim
+* البردة | the cloak
+* الهجاء | verse that attacks
+? What do the poets of 26:225 do? | Wander in every valley | Live in high towers | Travel with the winds | Hide in dark caves | {فِى كُلِّ وَادٍ يَهِيمُونَ}.
+? Whom does 26:227 except? | Those who believe and do good | Those who write only short poems | Those who are poor and humble | Those who lived before Islam | With two more conditions.
+? Who was Kaʿb, the poet of the cloak? | The son of Zuhayr | The brother of Labīd | The uncle of ʿAntarah | The teacher of Ḥassān | {بَانَتْ سُعَادُ}.
+
+= Your own proof verse | Do the full work on one line.
+> Take Ṭarafah: {سَتُبْدِى لَكَ ٱلْأَيَّامُ مَا كُنتَ جَاهِلًا … وَيَأْتِيكَ بِٱلْأَخْبَارِ مَن لَّمْ تُزَوِّدِ}.
+# Step | Work
+- 1 vocabulary | {أَبْدَىٰ}, Form IV: to show; {زَوَّدَ}, II: to give provisions
+- 2 iʿrāb | {ٱلْأَيَّامُ} doer; {مَا} object; the verb of the clause has a dropped pronoun: {جَاهِلًا بِهِۦ}; {مَنْ} doer of {يَأْتِيكَ}
+- 3 rhetoric | days that “show”: figurative attribution, by time; the surprise of the unsent messenger
+- 4 Quran | {وَسَيَعْلَمُ ٱلَّذِينَ ظَلَمُوٓا۟} (26:227); {وَلَتَعْلَمُنَّ نَبَأَهُۥ بَعْدَ حِينٍۭ} (38:88)
+- 5 what it proves | {جَهِلَ} with “not to know”; {ز و د} for travel provisions
+> Now choose a line from this category, and do the same. Then put it away for a week, and see what you still remember. In an oral culture, a line kept is a tool kept.
+@zuzani ستطلعك الأيام على ما تغفل عنه وسينقل إليك الأخبار من لم تزوده | “The days will make you see what you are heedless of, and one to whom you gave no provisions will carry the news to you”
+* أبدى | to show, reveal
+* الإسناد المجازي | figurative attribution
+* الحفظ | keeping by heart
+* الشرح | explanation
+? What figure is in “the days will show you”? | An act given to its time | An act given to its place | An act given to its tool | An act given to its cause | {مَجَاز عَقْلِىّ}.
+? What is dropped after {جَاهِلًا}? | “of it” | “with me” | “for you” | “in them” | The link of the relative clause.
+? What does az-Zawzanī do in the quoted line? | Puts the verse into plain prose | Tells who the poet’s father was | Lists the readings of the verse | Finds a mistake in its meter | {يَقُولُ}.
+! vform 2;4 5

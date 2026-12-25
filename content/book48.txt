@@ -1,0 +1,338 @@
+= Why open a dictionary? | Learn when a translation is not enough.
+> You now read with a store of over 1,800 word families. From here on, the question changes: not “what does it mean?” but “**how do we know**, and what does it carry with it?”
+@itqan كنت لا أدري ما فاطر السموات حتى أتاني أعرابيان يختصمان في بئر فقال أحدهما: أنا فطرتها، يقول: أنا ابتدأتها | I did not know what “fāṭir of the heavens” is, until two desert Arabs came to me quarreling over a well, and one of them said: I “faṭara” it, meaning: I began it
+> That is Ibn ʿAbbās. The best of early commentators learned a word from two men at a well. **Usage is the judge.**
+# Tool | Gives
+- {مَقَايِيس ٱللُّغَة} | the root’s core idea
+- {لِسَان ٱلْعَرَب} | every use, with verses as proof
+- {ٱلْمُفْرَدَات} | the word inside the Quran
+- {تَفْسِير غَرِيب ٱلْقُرْءَانِ} | a quick gloss, surah by surah
+* المعجم | a dictionary
+* المادة | an entry, a root
+* الاستعمال | usage
+* فاطر | originator, one who begins
+? How did Ibn ʿAbbās learn the sense of {فَاطِر}? | From two men quarreling over a well | From a poem that his teacher recited | From a scholar who had come from Syria | From a list that he had once been given | “I began it.”
+? What judges the meaning of a word? | The usage of the Arabs | The number of its letters | The place where it is written | The view of the latest scholar | {ٱلِٱسْتِعْمَال}.
+? Which book gives a root’s core idea? | {مَقَايِيس ٱللُّغَة} | {لِسَان ٱلْعَرَب} | {ٱلْمُفْرَدَات} | {ٱلْإِتْقَان} | By Ibn Fāris.
+! root 8
+
+= Finding a word | Learn three ways of ordering.
+# Order | Dictionary | Look for {ك ت ب} under
+- by place in the mouth, and by turning letters around | {كِتَاب ٱلْعَيْن}, al-Khalīl (d. c. 170 AH) | the letter that is deepest in the throat of the three
+- by **last** letter, then the first | {ٱلصِّحَاح}, {لِسَان ٱلْعَرَب}, {ٱلْقَامُوس} | chapter bāʾ, section kāf
+- by **first** letter | {أَسَاس ٱلْبَلَاغَة}, {ٱلْمُفْرَدَات}, modern works | kāf, tāʾ, bāʾ
+> Ibn Fāris is by first letter too, but with a turn: after kāf he begins with the letter that **follows** kāf, and goes around.
+> **Always take the word to its root first**: {ٱسْتَقَامُوا۟} → {ق و م}; {تَقْوَىٰ} → {و ق ي}; {مِيزَان} → {و ز ن}; {ٱتِّخَاذ} → {أ خ ذ}.
+> Why by last letter? A poet looking for a rhyme, and a reader unsure of the first radical, both profit: weak first letters change most.
+* ترتيب المعاجم | the ordering of dictionaries
+* الباب | chapter (the last letter in Lisān)
+* الفصل | section (the first letter in Lisān)
+* الأصول | the root letters
+? In {لِسَان ٱلْعَرَبِ}, where is {ع ل م}? | Chapter mīm, section ʿayn | Chapter ʿayn, section lām | Chapter lām, section mīm | Chapter ʿayn, section mīm | Last, then first.
+? Under what root is {مِيزَان}? | {و ز ن} | {م ز ن} | {م ي ز} | {ز ي ن} | Instrument pattern.
+? By what did al-Khalīl order his letters? | By where they come from in the mouth | By how often they are used in speech | By how they are written on the page | By which ones are found in the Quran | From the throat outward.
+! root 8
+
+= Ibn Fāris’s idea | Read the preface of the Maqāyīs.
+@maqayis إن للغة العرب مقاييس صحيحة، وأصولا تتفرع منها فروع | The language of the Arabs has sound measures, and roots from which branches grow
+@maqayis وقد ألف الناس في جوامع اللغة ما ألفوا، ولم يعربوا في شيء من ذلك عن مقياس من تلك المقاييس، ولا أصل من الأصول | People have written what they have written in collections of the language, and have not made clear, in any of it, one of those measures, nor one of the roots
+@maqayis وقد صدرنا كل فصل بأصله الذي يتفرع منه مسائله | and we have headed each section with its root idea, from which its matters branch
+> Ibn Fāris (d. 395 AH) reads each root and asks: is there **one** idea under all its words? Often one; sometimes two or three; and sometimes he says honestly: these words do not go back to a root.
+> The first line of each entry has a fixed form: **letters + {أَصْلٌ صَحِيحٌ} + {يَدُلُّ عَلَىٰ} + the idea.**
+* مقياس | a measure
+* أصل | a root idea
+* فرع | a branch
+* يدل على | points to
+? What was new in Ibn Fāris’s book? | It names a core idea for each root | It is the first to use the alphabet | It leaves out all verses of poetry | It explains only words of the Quran | {ٱلْأَصْل}.
+? What does he do when a root has no single idea? | He says so, or names two or three | He leaves it out of his book at once | He makes one up to fit all the words | He sends the reader to another work | Honest work.
+? What comes first in each of his entries? | The core idea | A line of verse | The plural | An ayah | {وَقَدْ صَدَّرْنَا}.
+! root 6
+
+= {ك ف ر} and {ج ن ن} | Read two entries on covering.
+@maqayis الكاف والفاء والراء أصل صحيح يدل على معنى واحد، وهو الستر والتغطية | Kāf, fāʾ, rāʾ: a sound root that points to one meaning, and that is hiding and covering
+@maqayis ويقال للزارع كافر، لأنه يغطي الحب بتراب الأرض | and a farmer is called kāfir, because he covers the seed with the soil of the earth
+@maqayis فالجنة ما يصير إليه المسلمون في الآخرة، وهو ثواب مستور عنهم اليوم | so “Paradise” is what the Muslims come to in the next life, and it is a reward hidden from them today
+# {ك ف ر} | {ج ن ن}
+- {كَفَرَ}: covers the truth or a favor | {جَنَّ عَلَيْهِ ٱلَّيْلُ} (6:76): night covered him
+- {كَفَّرَ عَنْهُمْ سَيِّـَٔاتِهِمْ} (47:2): covered their bad deeds | {جَنِين}: a child hidden in the womb
+- {كَفَّارَة}: what covers a fault | {جِنّ}: hidden beings
+- {أَعْجَبَ ٱلْكُفَّارَ نَبَاتُهُۥ} (57:20): the **farmers** | {جُنَّة}: a shield; {مَجْنُون}: his mind is veiled
+> With “one core”, {كَفَرَ} (I) and {كَفَّرَ} (II) stand face to face: man covers the truth; Allah covers his sins.
+* الستر | hiding
+* التغطية | covering
+* الزارع | the farmer
+* الجنين | a child in the womb
+? What is the core of {ك ف ر}? | Covering | Breaking | Refusing | Cutting | {ٱلسَّتْر}.
+? Who are {ٱلْكُفَّار} in 57:20, by one view? | Farmers, who cover seed | Kings, who cover land | Sailors, who cross seas | Traders, who hide goods | Ibn Fāris quotes this ayah.
+? What do {جَنَّة}, {جِنّ} and {جَنِين} share? | Being hidden from sight | Being green and full of life | Being made out of light | Being close to the heart | {ج ن ن}.
+! root 5
+
+= {ر ح م}, {س ل م} and {أ م ن} | Read entries for three great words.
+@maqayis الراء والحاء والميم أصل واحد يدل على الرقة والعطف والرأفة | Rāʾ, ḥāʾ, mīm: one root that points to tenderness, affection and compassion
+@maqayis السين واللام والميم معظم بابه من الصحة والعافية | Sīn, lām, mīm: most of its chapter is from soundness and well-being
+@maqayis ومن الباب أيضا الإسلام، وهو الانقياد ; لأنه يسلم من الإباء والامتناع | and from the chapter also is “Islam”, which is yielding; for it is free from refusing and holding back
+@maqayis أحدهما الأمانة التي هي ضد الخيانة، ومعناها سكون القلب، والآخر التصديق | one of them is trust, the opposite of betrayal, and its meaning is stillness of heart; and the other is holding to be true
+> {رَحِم}, the womb, and {صِلَة ٱلرَّحِمِ}, ties of kin, are of the same root as {ٱلرَّحْمَٰن}. {إِيمَان} joins both senses of {أ م ن}: the heart holds it true, **and** rests.
+> Note his method with {س ل م}: “**most** of its chapter”. A few words escape, and he says so.
+* الرقة | tenderness
+* الانقياد | yielding, submission
+* سكون القلب | stillness of heart
+* التصديق | holding to be true
+? What two ideas does he give for {أ م ن}? | Trust, and holding as true | Fear, and safety after it | Speech, and silence after it | Giving, and taking it back | Close to each other, he says.
+? How does he derive “Islam”? | Yielding, free of refusal | Greeting, given to all | Peace, after a long war | Health, after an illness | {ٱلِٱنقِيَاد}.
+? What does “most of its chapter” show? | He admits that some words do not fit | He has not yet read the whole of it | He copied it from al-Khalīl’s book | He prefers short entries to long ones | Honest limits.
+! root 8
+
+= {ظ ل م} and {ك ت ب} | Compare two dictionaries on one word.
+@maqayis أصلان صحيحان، أحدهما خلاف الضياء والنور، والآخر وضع الشيء غير موضعه تعديا | two sound roots: one is the opposite of light and brightness, and the other is putting a thing where it does not belong, going beyond bounds
+@mufradat وضع الشيء في غير موضعه المختص به، إما بنقصان أو بزيادة، وإما بعدول عن وقته أو مكانه | putting a thing in other than the place that is its own: by taking away or by adding, or by turning from its time or place
+> Ar-Rāghib goes further than Ibn Fāris: wrong can be in **amount, time or place**. He even gives a homely example: to take milk from the skin before its time is {ظَلَمْتُ ٱلسِّقَآءَ}.
+> So {إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌ} (31:13): worship put where it does not belong. And {كِلْتَا ٱلْجَنَّتَيْنِ ءَاتَتْ أُكُلَهَا وَلَمْ تَظْلِم مِّنْهُ شَيْـًٔا} (18:33): the gardens “**did no wrong** of it”: held nothing back.
+@maqayis أصل صحيح واحد يدل على جمع شيء إلى شيء | one sound root that points to gathering a thing to a thing
+> That is {ك ت ب}: letters gathered = writing; soldiers gathered = {كَتِيبَة}, a troop; and {كُتِبَ عَلَيْكُمُ}: made binding.
+* وضع الشيء في غير موضعه | putting a thing where it does not belong
+* التعدي | going beyond bounds
+* العدول | turning from
+* الجمع | gathering
+? What does {لَمْ تَظْلِم} mean in 18:33? | The gardens held nothing back | The gardens did not grow dark | The gardens belonged to others | The gardens were not watered | Less than its due is {ظُلْم}.
+? What does ar-Rāghib add to the definition? | It can be in amount, time or place | It can be done only by rulers | It can be done only with words | It can be hidden, or in the open | Fuller.
+? Why is {شِرْك} called {ظُلْم}? | Worship is put where it does not belong | Worship is done in the darkness of night | Worship is left out by those who forget | Worship is made longer than it should be | 31:13.
+! root 6
+
+= {ع ب د} and {ف ط ر} | Read entries that say “opposites”.
+@maqayis أصلان صحيحان، كأنهما متضادان | two sound roots, as if they were opposites
+@maqayis يدل على لين وذل، والآخر على شدة وغلظ | points to softness and lowliness, and the other to strength and roughness
+@maqayis إلا أن العامة اجتمعوا على تفرقة ما بين عباد الله والعبيد المملوكين | except that people agreed on telling apart the “ʿibād” of Allah and the “ʿabīd” who are owned
+> Test his remark in the Quran: {وَعِبَادُ ٱلرَّحْمَٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا} (25:63); {وَمَا رَبُّكَ بِظَلَّٰمٍ لِّلْعَبِيدِ} (41:46). {عَبِيد} comes five times, each time in “not unjust to {ٱلْعَبِيد}”. {عِبَاد} is the word for honor, most often — but not only (24:32).
+@maqayis أصل صحيح يدل على فتح شيء وإبرازه | a sound root that points to opening a thing and bringing it out
+> {ف ط ر}: breaking the fast; {إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ} (82:1): the sky splits; {فَاطِر}: who opened up creation; {فِطْرَة}: the first nature.
+* متضادان | two opposites
+* لين | softness
+* إبراز | bringing out
+* الفطرة | the nature one is born with
+? In what phrase does {ٱلْعَبِيد} always come? | “Not unjust to the servants” | “Servants of the All-Merciful” | “Your servants and handmaids” | “O My servants who believed” | Five times.
+? What is the core of {ف ط ر}? | Opening and bringing out | Eating and then drinking | Building and holding up | Closing and keeping safe | The sky, the fast, creation.
+? What does he say about the two roots of {ع ب د}? | They are as if opposites | They are one and the same | They are both from Persian | They are both rarely used | Soft, and strong.
+! root 5
+
+= {ق ر ي}, {ح ق ق}, {ب ر ر} | Weigh one core against several.
+@maqayis أصل صحيح يدل على جمع واجتماع. من ذلك القرية، سميت قرية لاجتماع الناس فيها | a sound root that points to gathering and coming together. From it is “town”: it was called so for the gathering of people in it
+@maqayis فالحق نقيض الباطل، ثم يرجع كل فرع إليه بجودة الاستخراج | so “truth” is the opposite of falsehood; then every branch goes back to it by good drawing out
+@maqayis أربعة أصول: الصدق، وحكاية صوت، وخلاف البحر، ونبت | four roots: truthfulness, the copying of a sound, the opposite of sea, and a plant
+> {ب ر ر} has **four** cores: {بِرّ}, true goodness; {بَرْبَرَ}, babble; {بَرّ}, dry land; {بُرّ}, wheat. Ibn Fāris does not force them into one.
+> **A lesson for you.** Popular speech makers love to say “{بِرّ} is from {بَرّ}, for goodness is wide as the land”. Perhaps; ar-Rāghib does say it! But Ibn Fāris keeps them apart. When scholars differ on a derivation, say so.
+* الاستخراج | drawing out, inferring
+* نقيض | the opposite of
+* حكاية صوت | copying a sound
+* نبت | a plant
+? How many cores does he give {ب ر ر}? | Four | One | Two | Three | True, sound, land, wheat.
+? How does he explain {قَرْيَة}? | People gather in it | People travel to it | Water runs by it | Walls stand around it | {ٱجْتِمَاع}.
+? What should you do when scholars differ on a root? | Say that they differ | Choose the prettiest one | Join them all into one | Leave the word alone | Honesty.
+! root 6
+
+= {لِسَان ٱلْعَرَبِ}: a sea | Read Ibn Manẓūr’s modest preface.
+@lisan ورأيت علماءها بين رجلين: أما من أحسن جمعه فإنه لم يحسن وضعه، وأما من أجاد وضعه فإنه لم يجد جمعه | I saw its scholars to be two men: he who collected well did not arrange well, and he who arranged well did not collect well
+@lisan وليس لي في هذا الكتاب فضيلة أمت بها … سوى أني جمعت فيه ما تفرق في تلك الكتب من العلوم | I have in this book no merit to claim … except that I gathered in it what was scattered in those books
+@lisan فمن وقف فيه على صواب أو زلل، أو صحة أو خلل، فعهدته على المصنف الأول | so whoever finds in it what is right or a slip, soundness or a flaw, the responsibility is on the first author
+> Ibn Manẓūr (d. 711 AH) poured **five** books into one. When you quote the {لِسَان}, you are really quoting al-Azharī, al-Jawharī, Ibn Sīdah, Ibn Barrī, or Ibn al-Athīr. A careful student writes **which**.
+* الجمع | collecting
+* الوضع | arranging
+* العهدة | responsibility
+* الأمانة | faithfulness in passing on
+? How many books did Ibn Manẓūr combine? | Five | Two | Nine | Twelve | He names them.
+? What merit does he claim? | Only that he gathered what was scattered | That he had corrected all their mistakes | That he had found words no one had known | That he had put all of them into verse | Modesty, and accuracy.
+? Whom should you name when quoting the {لِسَان}? | The older author he quotes | The printer of your copy | The caliph of his time | The poet of the verse only | The source of the source.
+! root 5
+
+= Inside a long entry | Learn to move through many pages.
+> An entry may run ten pages. Do not read from start to end. Look for signposts.
+# Signpost | What follows
+- {وَٱلْجَمْعُ} | the plural
+- {قَالَ ٱللَّهُ تَعَالَىٰ} / {وَفِى ٱلتَّنْزِيلِ} | use in the Quran
+- {وَفِى ٱلْحَدِيثِ} | use in hadith (from Ibn al-Athīr)
+- {قَالَ ٱلْأَزْهَرِىُّ} | from the {تَهْذِيب}
+- {ٱبْنُ سِيدَهْ} | from the {مُحْكَم}
+- {ٱلْجَوْهَرِىُّ} | from the {صِحَاح}
+- {وَأَنشَدَ} | a verse as proof
+- {مَجَازٌ} | a figurative use
+> **Your task sheet:** (1) The physical sense: what could you see or touch? (2) Its uses in the Quran. (3) The oldest verse. (4) The figurative uses. (5) Who disagrees?
+> The **physical sense** is a good key. {عَقْل}, reason: {عِقَال} is the cord that ties a camel’s leg. {تَقْوَىٰ}: {وِقَايَة} is a cover against harm. {غَيْظ}, {غَفَرَ} ({مِغْفَر}: a helmet that covers the head), {صَبَرَ} (to tie up, hold back).
+* أنشد | he recited a verse
+* وفي التنزيل | “and in the Revelation”
+* المعنى الحسي | the physical sense
+* الشاهد | a proof quotation
+? What does {وَأَنشَدَ} introduce? | A verse as proof | A plural form | An ayah | A rare reading | Poetry follows.
+? What is a {مِغْفَر}? | A helmet that covers | A rope that ties | A cup for water | A door in a wall | Hence {غَفَرَ}.
+? What physical thing lies under {عَقْل}? | A cord that ties a camel | A lamp in a dark tent | A seed under the soil | A sword in its sheath | It holds one back.
+! root 6
+
+= Ar-Rāghib and the {مُفْرَدَات} | Read why Quran words are special.
+@mufradat ألفاظ القرآن هي لب كلام العرب وزبدته، وواسطته وكرائمه | the words of the Quran are the heart of the speech of the Arabs and its cream, its center jewel and its noblest
+@mufradat وعليها اعتماد الفقهاء والحكماء في أحكامهم وحكمهم | and on them jurists and the wise rely in their rulings and their wisdom
+@mufradat وما عداها … بالإضافة إليها كالقشور والنوى بالإضافة إلى أطايب الثمرة | and what is other than them is, beside them, like peels and stones beside the best of the fruit
+> Ar-Rāghib al-Iṣfahānī (d. early 5th century AH, or later) orders roots by first letter, and thinks like a philosopher: he defines, divides, and shows how one use grows from another. Later {تَفْسِير} is full of him, often without his name.
+* لب | the heart, the kernel
+* زبدة | the cream
+* القشور | peels
+* المفردات | single words
+? To what does he compare other words beside those of the Quran? | Peels and stones beside the fruit | Stars and planets beside the moon | Rivers and springs beside the sea | Sand and stones beside the gold | {كَٱلْقُشُورِ}.
+? How is his book ordered? | By first letter of the root | By last letter of the root | By order of the surahs | By length of the words | Easy to use.
+? What marks his way of working? | Defining, dividing, linking uses | Listing readers and their chains | Telling when each ayah came down | Counting how often a word returns | A thinker’s dictionary.
+! root 6
+
+= Definitions in the {مُفْرَدَات} 1 | Read guidance and trial.
+@mufradat الهداية دلالة بلطف، ومنه: الهدية، وهوادي الوحش | “Guidance” is pointing the way with gentleness, and from it are “gift” and the leaders of a herd
+> A gift, too, is led gently from one heart to another. Then he asks: but how, when the Quran says {فَٱهْدُوهُمْ إِلَىٰ صِرَٰطِ ٱلْجَحِيمِ} (37:23)? His answer: in mockery, as in {فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ}.
+@mufradat أصل الفتن: إدخال الذهب النار لتظهر جودته من رداءته | the origin of “fatn” is putting gold into fire, so that its good quality appears from its bad
+# From gold in fire, to | Ayah
+- burning | {يَوْمَ هُمْ عَلَى ٱلنَّارِ يُفْتَنُونَ} (51:13)
+- testing | {وَفَتَنَّٰكَ فُتُونًا} (20:40)
+- wealth and children as a test | {إِنَّمَآ أَمْوَٰلُكُمْ وَأَوْلَٰدُكُمْ فِتْنَةٌ} (64:15)
+- persecution | {وَٱلْفِتْنَةُ أَشَدُّ مِنَ ٱلْقَتْلِ} (2:191)
+> So a test in the Quran is not meant to destroy gold, but to show it.
+* دلالة بلطف | pointing the way gently
+* الهدية | a gift
+* الفتنة | a trial; at root, gold in fire
+* الجودة | good quality
+? What is guidance, by his definition? | Pointing with gentleness | Leading by strong force | Teaching with many words | Walking ahead in silence | {دَلَالَة بِلُطْفٍ}.
+? What is the first sense of {فَتَنَ}? | To put gold in the fire | To cut wood for a fire | To light a lamp at night | To cook bread in an oven | To know its quality.
+? How does he explain 37:23? | As mockery | As mercy | As a mistake | As a question | “Guide them to Hell.”
+! kase GEN;ACC 4
+
+= Definitions in the {مُفْرَدَات} 2 | Read fear, mercy and doubt.
+@mufradat الخشية: خوف يشوبه تعظيم، وأكثر ما يكون ذلك عن علم بما يخشى منه | “Khashyah” is fear mixed with reverence, and that is mostly from knowledge of what is feared
+@mufradat الرحمة رقة تقتضي الإحسان إلى المرحوم | mercy is a tenderness that calls for doing good to the one shown mercy
+@mufradat الريب: أن تتوهم بالشيء أمرا ما، فينكشف عما تتوهمه | “Rayb” is that you suspect something of a thing, and then it turns out otherwise
+> **Khashyah** and knowledge: so {إِنَّمَا يَخْشَى ٱللَّهَ مِنْ عِبَادِهِ ٱلْعُلَمَٰٓؤُا۟} (35:28).
+> **Mercy**: of people, tenderness; of Allah, he says, only the doing of good, without the feeling. Others affirm mercy as His real quality, in a way that suits Him, with no likeness to ours. You know this divide by now.
+> **Rayb** is lighter than {شَكّ}: a baseless unease. So {لَا رَيْبَ فِيهِ}: not even a reason for unease.
+* يشوبه تعظيم | with reverence mixed in
+* الإحسان | doing good
+* الارتياب | suspecting, uneasy doubt
+* المرحوم | one shown mercy
+? What makes {خَشْيَة} more than {خَوْف}? | Reverence that comes from knowing | Trembling that comes from weakness | Silence that comes from great shame | Running that comes from a danger | {عَنْ عِلْمٍ}.
+? Who has {خَشْيَة} in 35:28? | Those who know | Those who travel | Those who are poor | Those who are old | {ٱلْعُلَمَٰٓؤُا۟}.
+? What is {رَيْب}, for ar-Rāghib? | An unease that proves baseless | A strong proof against a thing | A question that has two answers | A lie that is told on purpose | {تَوَهُّم}.
+! def 5
+
+= Definitions in the {مُفْرَدَات} 3 | Read covering, and the burning heart.
+@mufradat الكفر في اللغة: ستر الشيء، ووصف الليل بالكافر لستره الأشخاص | “Kufr” in the language is hiding a thing; and night was called “kāfir” for its hiding of forms
+@mufradat وكفر النعمة وكفرانها: سترها بترك أداء شكرها | and kufr of a favor is hiding it by not giving thanks for it
+@mufradat أصل الجن: ستر الشيء عن الحاسة | the origin of “jann” is hiding a thing from the senses
+@mufradat الفؤاد كالقلب لكن يقال له: فؤاد إذا اعتبر فيه معنى التفؤد، أي: التوقد | “Fuʾād” is like “heart”, but it is called fuʾād when one has in mind its burning, that is, its being alight
+> {فَأَدْتُ ٱللَّحْمَ}: I roasted the meat. So where the heart **burns**, the Quran may say {فُؤَاد}: {وَأَصْبَحَ فُؤَادُ أُمِّ مُوسَىٰ فَٰرِغًا} (28:10), and then, in the same ayah, {لَوْلَآ أَن رَّبَطْنَا عَلَىٰ قَلْبِهَا}: “had We not bound firm her {قَلْب}”. Two words in one line: the burning one, then the steadied one.
+* التوقد | being alight, burning
+* الحاسة | the senses
+* كفر النعمة | ingratitude
+* الفؤاد | the heart, as it burns
+? When is the heart called {فُؤَاد}, for him? | When its burning is in mind | When its beating is in mind | When its hardness is in mind | When its shape is in mind | {ٱلتَّوَقُّد}.
+? Where do both words for heart come in one ayah? | 28:10, on the mother of Moses | 2:7, on those with sealed hearts | 26:89, on a sound heart | 33:4, on two hearts in a chest | {فُؤَاد}, then {قَلْب}.
+? What is {كُفْر} of a favor? | Hiding it by not giving thanks | Wishing for a greater favor | Giving it away to someone else | Asking for it more than once | Opposite of {شُكْر}.
+ex 28:10
+
+= The difference scholars make | Compare three books on {ق ل ب}, {ص د ر} and {ف أ د}.
+# Word | Used of the heart as | Ayah
+- {صَدْر} | the wide outer space, where faith enters | {أَفَمَن شَرَحَ ٱللَّهُ صَدْرَهُۥ لِلْإِسْلَٰمِ} (39:22)
+- {قَلْب} | what turns and changes ({تَقَلُّب}) | {رَبَّنَا لَا تُزِغْ قُلُوبَنَا} (3:8)
+- {فُؤَاد} | burning, or seeing | {مَا كَذَبَ ٱلْفُؤَادُ مَا رَأَىٰٓ} (53:11)
+- {لُبّ} | the pure kernel, reason without husk | {أُو۟لِى ٱلْأَلْبَٰبِ} (3:190)
+@furuq أن القلب إسم للجارحة وسمي بذلك لانه وضع في موضعه من الجوف مقلوبا | that “qalb” is a name for the organ, and it was called so because it was set in its place inside the body upside down
+> Others: because it **turns** so much. Two derivations; both agree on {ق ل ب}.
+> **Do not build walls between these words.** Classical authors offer such differences as **tendencies**. In 22:46 the {قُلُوب} are in the {صُدُور}: {وَلَٰكِن تَعْمَى ٱلْقُلُوبُ ٱلَّتِى فِى ٱلصُّدُورِ}: here the picture is clear: one inside the other.
+* الجارحة | an organ of the body
+* التقلب | turning about
+* اللب | the kernel; pure reason
+* الصدر | the chest
+? Which two explanations are given for {قَلْب}? | It is set upside down; or it turns much | It is red; or it is near the left side | It beats; or it stops at a great fear | It is hidden; or it is easily broken | Both from turning.
+? How does 22:46 relate two of these words? | Hearts are inside chests | Chests are inside hearts | Hearts are above chests | Chests are without hearts | A clear picture.
+? How firm are such differences? | They are tendencies, not walls | They are laws without exception | They are inventions of our time | They are found only in poetry | Test each by context.
+ex 22:46
+
+= Same word, new life | Read words that Islam gave a new sense.
+> Before the Quran, {صَلَاة} was a prayer or blessing; {زَكَاة}, growth and purity; {صَوْم}, holding back, even of a horse from food; {حَجّ}, going again and again to a great place; {كَافِر}, one who covers; {مُنَافِق} is from {نَافِقَآء}, a jerboa’s hidden exit hole.
+# Word | Old sense | New sense
+- {ٱلصَّلَوٰة} | calling, blessing | the prayer with its acts
+- {ٱلزَّكَوٰة} | growth, purity | a set share for the poor
+- {ٱلتَّيَمُّم} | aiming at | cleansing with earth: {فَتَيَمَّمُوا۟ صَعِيدًا} (4:43)
+- {ٱلْفِسْق} | a date slipping out of its skin | leaving obedience: {فَفَسَقَ عَنْ أَمْرِ رَبِّهِۦٓ} (18:50)
+> When a word has a **religious** sense and a **language** sense, the religious comes first in the Quran’s law, unless a clue says otherwise. Clue in 9:103: {وَصَلِّ عَلَيْهِمْ}: “and **pray for** them”: the old sense, as {عَلَىٰ} and the context show.
+@nuzhat الصلاة في اللغة: الدعاء | “Ṣalāh”, in the language, is supplication
+* الحقيقة الشرعية | the sense that Islamic law gives
+* الحقيقة اللغوية | the sense in the language
+* النفاق | hypocrisy: from a hidden exit
+* الفسق | leaving obedience
+? What does {وَصَلِّ عَلَيْهِمْ} mean in 9:103? | Pray for them | Lead them in prayer | Turn away from them | Build for them | {ٱلدُّعَآء}.
+? What animal stands behind {نِفَاق}? | A jerboa with a hidden exit | A lizard that changes color | A camel that hides its thirst | A snake that sheds its skin | {نَافِقَآء}.
+? Which sense comes first in the Quran’s rulings? | The religious one, unless a clue differs | The language one, unless a poem differs | The oldest one, whatever the clue may be | The rarest one, for it is the hardest | A rule of {أُصُول}.
+! root 6
+
+= When the first generation did not know | Read honesty about rare words.
+@itqan هذه الفاكهة قد عرفناها فما الأب؟ ثم رجع إلى نفسه فقال: إن هذا لهو الكلف يا عمر | “This fruit we know. But what is ‘abb’?” Then he came back to himself and said: “This is indeed burdening yourself, ʿUmar!”
+@itqan أي سماء تظلني أو أي أرض تقلني إن أنا قلت في كتاب الله ما لا أعلم | What sky would shade me, and what earth would carry me, if I said about the Book of Allah what I do not know?
+> The first is ʿUmar, on the pulpit, over {وَفَٰكِهَةً وَأَبًّا} (80:31). The second is Abū Bakr on the same word. {أَبّ}: what cattle eat, as the next ayah hints: {مَّتَٰعًا لَّكُمْ وَلِأَنْعَٰمِكُمْ}: fruit for **you**, {أَبّ} for your **cattle**.
+@itqan كل القرآن أعلمه إلا أربعا | All of the Quran I know except four
+> So said Ibn ʿAbbās by one report, and he named {غِسْلِين}, {حَنَانًا}, {أَوَّٰه} and {ٱلرَّقِيم}. Other reports give his explanation of some. He learned as he lived.
+* الكلف | burdening oneself
+* الأب | pasture, what grazing animals eat
+* الغريب | the rare word
+* لا أدري | “I do not know”: half of knowledge
+? What hint in the text explains {أَبّ}? | “For you, and for your cattle” | “And olives, and palm trees” | “We poured the water down” | “Let man look at his food” | Fruit for people.
+? What did ʿUmar say of his own question? | That it was burdening himself | That it was the best of questions | That it must be asked in Syria | That it had been answered before | The general sense was enough.
+? What does Abū Bakr’s saying teach? | Do not speak on the Book without knowledge | Do not ask about the words of the Book | Do not write down what you have learned | Do not recite where no one can hear you | Fear of guessing.
+ex 80:24-32
+
+= Reading the {غَرِيب}: Ibn Qutaybah | Read a master of short glosses.
+@gharib وكتابنا هذا مستنبط من كتب المفسرين، وكتب أصحاب اللغة العالمين | This book of ours is drawn from the books of commentators, and the books of the learned in language
+@gharib بعد اختيارنا في الحرف أولى الأقاويل في اللغة، وأشبهها بقصة الآية | after our choosing, for each word, the view most fit in language, and most like the story of the ayah
+@gharib وأن لا نحشو كتابنا بالنحو وبالحديث والأسانيد | and that we do not stuff our book with grammar, reports and chains
+> Two tests in one line: fit in **language**, and fit in **context**. Use both, always.
+# Word | His gloss
+- {قَسْوَرَةٍ} (74:51) | the lion, from {قَسْر}, overpowering; others: archers
+- {عَسْعَسَ} (81:17) | night: when its dark **comes**; others: when it **goes**
+- {بِضَنِينٍ} (81:24) | stingy; and in the reading {بِظَنِينٍ}: suspected
+* الغريب | rare words
+* مستنبط | drawn out from
+* قسورة | a lion; or archers
+* عسعس | came on, or withdrew (of night)
+? What two tests does Ibn Qutaybah name? | Fit in language, and fit in context | Fit in rhyme, and fit in meter | Fit in law, and fit in history | Fit in length, and fit in sound | {أَشْبَهُهَا بِقِصَّةِ ٱلْآيَةِ}.
+? What are the two views on {قَسْوَرَة}? | A lion, or archers | A cave, or a trap | A storm, or a flood | A king, or his guard | Donkeys flee from it.
+? What is special about {عَسْعَسَ}? | It can mean two opposites | It has no root in Arabic | It is only used for animals | It is found many times over | Coming or going.
+ex 74:49-51
+ex 81:15-19
+
+= Words of opposite sense | Read {ٱلْأَضْدَاد}.
+> A few Arabic words can carry a sense **and its opposite**. Context decides.
+# Word | One sense | The other
+- {ظَنَّ} | thinks: {إِن نَّظُنُّ إِلَّا ظَنًّا} (45:32) | is sure: {ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ رَبِّهِمْ} (2:46)
+- {شَرَىٰ} | sold: {وَشَرَوْهُ بِثَمَنٍۭ بَخْسٍ} (12:20) | bought (elsewhere)
+- {وَرَآءَ} | behind | in front: {وَكَانَ وَرَآءَهُم مَّلِكٌ} (18:79)
+- {قُرْء} | the period | the clean time
+- {أَسَرَّ} | hid | showed: {وَأَسَرُّوا۟ ٱلنَّدَامَةَ} (10:54), in one view
+> Why? Often one core lies below both. {قُرْء}: gathering, or a set **time**; {وَرَآء}: what is **hidden** from you, before or behind; {ظَنّ}: from a guess up to near certainty.
+> **Caution.** Before you call a word {ضِدّ}, try the plain sense. In 2:46 some keep “think” and say: they expect to meet Him at any moment.
+* الأضداد | words with opposite senses
+* القرينة | the clue that decides
+* بخس | too low (of a price)
+* الندامة | regret
+? What does {يَظُنُّونَ} mean in 2:46, for most? | Are certain | Have doubts | Hope a little | Used to deny | Praise of the humble.
+? What does {شَرَوْهُ} mean in 12:20? | They sold him | They bought him | They freed him | They lost him | For a low price.
+? What decides between the two senses? | The context | The length | The vowel | The reader | {ٱلْقَرِينَة}.
+! root 6
+
+= Your own word study | Do a full study of {ش ك ر}.
+> **Step 1. The physical sense.** The Maqāyīs and Lisān tell of a beast that is {شَكُور}: a little fodder is enough for it, and its fatness **shows**; and {شَكِرَتِ ٱلشَّجَرَةُ}: shoots came out. So: a favor that **shows** on the one who got it.
+> **Step 2. The opposite.** {كُفْر}, covering. Thanks uncovers: {وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ} (93:11).
+# Step 3. Its uses | Ayah
+- of people | {ٱعْمَلُوٓا۟ ءَالَ دَاوُۥدَ شُكْرًا} (34:13): **work**, as thanks
+- of Allah | {إِنَّ رَبَّنَا لَغَفُورٌ شَكُورٌ} (35:34): He gives much for little
+- rare among men | {وَقَلِيلٌ مِّنْ عِبَادِىَ ٱلشَّكُورُ} (34:13)
+@furuq أن الشكر هو الاعتراف بالنعمة على جهة التعظيم للمنعم | that thanks is admitting the favor, by way of honoring the one who gave it
+> **Step 4. Neighbors.** {حَمْد} is praise by the tongue, for a favor or not; {شُكْر} is only for a favor, but by heart, tongue **and** limbs.
+> **Step 5. One sentence.** “{شُكْر}: to let a favor show, in heart, word and deed.” Now do the same with {ص ب ر}, {ذ ك ر} or {ح ل م}.
+* الاعتراف | admitting
+* المنعم | the giver of a favor
+* الجوارح | the limbs
+* الشكور | one who gives thanks much; one who gives much for little
+? What is the opposite of {شُكْر}, and why? | {كُفْر}: it covers the favor | {جَهْل}: it forgets the favor | {بُخْل}: it keeps the favor | {كِبْر}: it refuses the favor | Uncover, cover.
+? What does 34:13 show about thanks? | It is something done | It is something said | It is something felt | It is something owed | {ٱعْمَلُوا۟}.
+? How do {حَمْد} and {شُكْر} differ? | {شُكْر} is for favors, and by deeds too | {حَمْد} is for favors, and by deeds too | {شُكْر} is by the tongue and nothing else | {حَمْد} is never said of Allah Himself | Each is wider in one way.

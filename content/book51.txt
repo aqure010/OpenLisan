@@ -1,0 +1,342 @@
+= The Prophet’s Arabic | Read a hadith with its parts.
+> A hadith has a **chain** ({سَنَد}): who heard it from whom; and a **text** ({مَتْن}). We read an-Nawawī’s Forty (d. 676 AH). For language: short, clear sentences; familiar words; images from daily life. The Prophet said he was given {جَوَامِع ٱلْكَلِمِ}: much sense in few words.
+@nawawi إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى | Deeds are only by intentions, and each man has only what he intended
+@nawawi فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله | so whoever’s migration was to Allah and His Messenger, his migration is to Allah and His Messenger
+@nawawi ومن كانت هجرته لدنيا يصيبها أو امرأة ينكحها فهجرته إلى ما هاجر إليه | and whoever’s migration was for some worldly thing to gain, or a woman to marry, his migration is to what he migrated to
+> **Rhetoric.** {إِنَّمَا}: restriction. “By intentions”: supply “are **valid**” or “are **complete**”: schools of law differ here. In the second sentence condition and answer are the **same words**: enough honor! In the third: “to what he migrated to”: not worth naming again.
+* السند | the chain of narrators
+* المتن | the text of a report
+* النية | intention
+* جوامع الكلم | words of wide meaning
+? Why is the aim named twice in the good case, but not in the other? | To honor it, and to pass over the other | To make both halves the same in length | To show that the first happened earlier | To help the listener keep it by heart | Repetition as praise.
+? What do jurists dispute in the first sentence? | Which word is to be supplied | Which people it is meant for | Which verb is in the passive | Which day it was spoken on | “Valid”, or “complete”.
+? What is {مَتْن}? | The text itself | The chain of names | The place of speaking | The book it is in | Against {سَنَد}.
+! kase NOM;GEN 4
+
+= Gabriel’s questions 1 | Read a scene with every detail.
+@nawawi إذ طلع علينا رجل شديد بياض الثياب شديد سواد الشعر | when there appeared before us a man with clothes of intense white, and hair of intense black
+@nawawi لا يرى عليه أثر السفر ولا يعرفه منا أحد | no mark of travel was seen on him, and none of us knew him
+@nawawi الإسلام أن تشهد أن لا إله إلا الله وأن محمدا رسول الله، وتقيم الصلاة، وتؤتي الزكاة، وتصوم رمضان، وتحج البيت إن استطعت إليه سبيلا | Islam is that you testify that there is no god but Allah and that Muḥammad is the Messenger of Allah, that you establish prayer, give zakāh, fast Ramaḍān, and make pilgrimage to the House if you are able to find a way to it
+> **{شَدِيد بَيَاضِ ٱلثِّيَابِ}**: the “unreal” iḍāfah: “intense **of** the white of clothes”. **{إِذْ}** of surprise after {بَيْنَمَا}. Two facts that do not fit: no dust, so he lives here; no one knows him, so he does not. The listener asks: who is he?
+> **{تُقِيمَ}**, {تُؤْتِىَ}: naṣb, all joined to {أَن تَشْهَدَ}.
+* بينما | while
+* أثر السفر | the mark of travel
+* الإضافة اللفظية | the iḍāfah of wording only
+* الاستطاعة | being able
+? What two facts about the man do not fit together? | No mark of travel, yet no one knows him | White clothes, yet his hair is not white | He sits close, yet he does not say a word | He asks questions, yet he will not listen | A puzzle.
+? What is {إِذْ} after {بَيْنَمَا}? | “when suddenly” | “because” | “if ever” | “after which” | Of surprise.
+? Why is {وَتَصُومَ} in naṣb? | It is joined to a verb after {أَن} | It is the answer of a condition | It follows the denial with {لَمْ} | It is a state of the one asked | {أَنْ تَشْهَدَ}.
+! mood 4
+
+= Gabriel’s questions 2 | Read faith, excellence and the Hour.
+@nawawi أن تؤمن بالله وملائكته وكتبه ورسله واليوم الآخر، وتؤمن بالقدر خيره وشره | that you believe in Allah, His angels, His books, His messengers and the Last Day, and believe in the decree, its good and its bad
+@nawawi أن تعبد الله كأنك تراه، فإن لم تكن تراه فإنه يراك | that you worship Allah as if you saw Him; and if you do not see Him, He sees you
+@nawawi ما المسئول عنها بأعلم من السائل | the one asked about it knows no more than the one asking
+@nawawi أن تلد الأمة ربتها، وأن ترى الحفاة العراة العالة رعاء الشاء يتطاولون في البنيان | that a slave girl bears her mistress; and that you see the barefoot, naked, needy herdsmen of sheep compete in tall building
+> {خَيْرِهِۦ وَشَرِّهِۦ}: a substitute. {مَا … بِأَعْلَمَ}: the {مَا} of Ḥijāz and an extra bāʾ. How gentle: not “I do not know”, but “we are equal in this”, a lesson for all who are asked.
+> {يَتَطَاوَلُونَ}: Form VI: vying in tallness.
+> At the end: {فَإِنَّهُ جِبْرِيلُ أَتَاكُمْ يُعَلِّمُكُمْ دِينَكُمْ}. Who taught? The one who **asked**. A good question is teaching.
+* الإحسان | excellence; doing what is beautiful
+* القدر | the divine decree
+* الأمارات | signs, marks
+* التطاول | competing in height
+? What does the answer about the Hour teach? | To admit what one does not know | To answer each question with another | To speak only of what lies far ahead | To keep some knowledge to oneself | “No more than the one asking.”
+? What role has {خَيْرِهِۦ وَشَرِّهِۦ}? | A substitute for “the decree” | An adjective of “the Last Day” | A state of the one who believes | An object of the verb “believe” | {بَدَل}.
+? What does Form VI add in {يَتَطَاوَلُونَ}? | Competing with one another | Pretending to be asleep | Doing it little by little | Asking others to do it | {تَفَاعَلَ}.
+! vform 6;8 4
+
+= Built on five | Read images of building.
+@nawawi بني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمدا رسول الله، وإقام الصلاة، وإيتاء الزكاة، وحج البيت، وصوم رمضان | Islam is built on five: the testimony that there is no god but Allah and that Muḥammad is the Messenger of Allah, establishing prayer, giving zakāh, pilgrimage to the House, and the fast of Ramaḍān
+@nawawi رأس الأمر الإسلام، وعموده الصلاة، وذروة سنامه الجهاد | the head of the matter is Islam, its pole is prayer, and the top of its hump is striving
+@nawawi وهل يكب الناس في النار على وجوههم - أو قال على مناخرهم - إلا حصائد ألسنتهم | and does anything throw people into the Fire on their faces — or he said, on their noses — except the harvests of their tongues?
+# Image | Figure
+- a house on five supports | hidden image: {بُنِىَ} is its mark
+- a tent pole; a camel’s hump | metaphors from the desert
+- {حَصَآئِد}: what the tongue mows | the tongue as a **sickle**
+> “**Or he said**”: a narrator who is not sure between two words tells you so. That care is what makes hadith a science.
+> {خَمْسٍ}: no tāʾ: five {دَعَآئِم} or {خِصَال} (feminine). Another version has {خَمْسَةٍ}: {أَرْكَان}.
+* الدعائم | supports of a house
+* ذروة | the top
+* السنام | a camel’s hump
+* الحصائد | what is mown, harvests
+? To what is the tongue likened? | A sickle that mows | A fire that spreads | A sword that is drawn | A rope that ties | {حَصَآئِد}.
+? What does “or he said” show? | The narrator’s care for exact words | The narrator’s doubt in the message | The narrator’s wish to add a point | The narrator’s dislike of the word | {شَكّ ٱلرَّاوِى}.
+? What hidden image is in {بُنِىَ ٱلْإِسْلَٰمُ}? | A house | A ship | A tree | A road | Building.
+! pass 4
+
+= Lawful and unlawful, and the heart | Read parallel structure.
+@nawawi الحلال بين وإن الحرام بين وبينهما أمور مشتبهات لا يعلمهن كثير من الناس | The lawful is clear, and the unlawful is clear, and between them are doubtful matters that many people do not know
+@nawawi كالراعي يرعى حول الحمى يوشك أن يرتع فيه | like a shepherd who grazes around a protected pasture, and is about to graze in it
+@nawawi ألا وإن في الجسد مضغة إذا صلحت صلح الجسد كله وإذا فسدت فسد الجسد كله ألا وهي القلب | Truly, in the body is a morsel of flesh: when it is sound, all the body is sound, and when it is corrupt, all the body is corrupt. Truly, it is the heart
+> **Sound play.** {بَيِّنٌ} … {بَيِّنٌ} … {وَبَيْنَهُمَا}: complete likeness, nearly.
+> **Unclear, then clear.** “A morsel” … what is it? You wait, through two sentences … “the heart”. As in {ٱشْرَحْ لِى صَدْرِى}.
+> **{أَلَا}** four times: wakes the hearer. **{مُضْغَة}**: the word of 23:14: so small, and it rules all.
+> {يُوشِكُ أَنْ}: a verb of nearness.
+* مشتبهات | doubtful matters
+* الحمى | protected pasture
+* يوشك | is about to
+* المضغة | a morsel of flesh
+? Why is “the heart” kept to the end? | To make the hearer wait for it | To keep it a secret from some | To agree with the rhyme before | To show that it matters least | {ٱلْإِيضَاح بَعْدَ ٱلْإِبْهَامِ}.
+? What is the shepherd likened to? | One who enters doubtful matters | One who leaves what is doubtful | One who does what is forbidden | One who knows all the rulings | On the edge.
+? What does {يُوشِكُ} mean? | Is about to | Is afraid to | Is able to | Is told to | Nearness.
+! root 5
+
+= Sincerity, and loving for others | Read three very short hadiths.
+@nawawi الدين النصيحة. قلنا: لمن؟ قال لله، ولكتابه، ولرسوله، ولأئمة المسلمين وعامتهم | “Religion is sincerity.” We said: “To whom?” He said: “To Allah, His Book, His Messenger, the leaders of the Muslims, and their common people”
+@nawawi لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه | None of you believes until he loves for his brother what he loves for himself
+@nawawi من حسن إسلام المرء تركه ما لا يعنيه | From the beauty of a man’s Islam is his leaving what does not concern him
+> **{ٱلدِّينُ ٱلنَّصِيحَةُ}**: both definite: restriction by heightening, like {ٱلْحَجُّ عَرَفَةُ}: “the ḥajj is ʿArafah”: its greatest part. {نَصَحَ}: at root, to sew up a tear; or honey free of wax ({نَاصِح}).
+> **{لَا يُؤْمِنُ}**: denies the **perfection** of faith, say most, not faith itself. Knowing this figure keeps one from calling others unbelievers.
+> **The third.** Predicate first: {مِنْ حُسْنِ …}; subject last: {تَرْكُهُ}, a verbal noun that governs its object {مَا}.
+* النصيحة | sincerity, sincere advice
+* نفي الكمال | denying the perfection of a thing
+* لا يعنيه | does not concern him
+* عامتهم | their common people
+? What do most say {لَا يُؤْمِنُ} denies here? | Complete faith | All faith | Past faith | Hidden faith | {نَفْى ٱلْكَمَالِ}.
+? What does {ٱلدِّينُ ٱلنَّصِيحَةُ} share with {ٱلْحَجُّ عَرَفَةُ}? | The greatest part stands for the whole | The place stands for the act done in it | The act stands for the one who does it | The tool stands for the work it does | Heightening.
+? What is the subject in the third hadith? | {تَرْكُهُ} | {حُسْنِ} | {ٱلْمَرْءِ} | {يَعْنِيهِ} | Placed last.
+! kase NOM 4
+
+= Speak well or be silent | Read conditions with commands.
+@nawawi من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت | Whoever believes in Allah and the Last Day, let him say good or be silent
+@nawawi ومن كان يؤمن بالله واليوم الآخر فليكرم جاره | and whoever believes in Allah and the Last Day, let him honor his neighbor
+@nawawi لا تغضب فردد مرارا، قال لا تغضب | “Do not get angry.” He repeated it several times. He said: “Do not get angry”
+@nawawi البر حسن الخلق، والإثم ما حاك في نفسك وكرهت أن يطلع عليه الناس | Goodness is good character; and sin is what stirs in your soul, and what you would hate people to learn of
+> **The same condition, three times** (speech, neighbor, guest): each stands alone; none is a mere addition.
+> **{فَلْيَقُلْ}**: after fāʾ the lām of command is still. **{لَا تَغْضَبْ}**: anger comes by itself; so what is forbidden? What **leads** to it, and what it leads to.
+> **{حَاكَ}**: to weave; to scratch in the chest. A definition of sin that needs no book.
+* ليصمت | let him be silent
+* حاك | stirred, scratched (in the chest)
+* البر | goodness
+* الإثم | sin
+? What is really forbidden by “do not get angry”? | What leads to it and follows from it | The feeling that comes with no choice | Anger at oneself for one’s own faults | Speaking about it to other people | One cannot forbid a feeling.
+? What are the two marks of sin in the hadith? | It stirs in you, and you hide it from people | It is pleasant, and it is over very quickly | It is common, and it is found in all lands | It is written, and it is read by the angels | An inner measure.
+? Why is the condition repeated three times? | So that each duty stands by itself | So that the rhyme be kept the same | So that the listener may join in | So that the last one be weakest | Repetition with a point.
+! mood 4
+
+= “O My servants” 1 | Read a {حَدِيث قُدْسِىّ}.
+> In a {حَدِيث قُدْسِىّ} the Prophet passes on words from his Lord. It is not Quran: it is not recited in prayer, nor was it passed on by the same mass of readers.
+@nawawi إني حرمت الظلم على نفسي وجعلته بينكم محرما فلا تظالموا | I have forbidden wrong to Myself, and made it forbidden among you; so do not wrong one another
+@nawawi يا عبادي، كلكم ضال إلا من هديته فاستهدوني أهدكم | O My servants, all of you are astray except one whom I have guided; so ask Me for guidance, I will guide you
+@nawawi يا عبادي، كلكم جائع إلا من أطعمته فاستطعموني أطعمكم | O My servants, all of you are hungry except one whom I have fed; so ask Me for food, I will feed you
+> **Form X as prayer**: {ٱسْتَهْدُونِى}, {ٱسْتَطْعِمُونِى}, {ٱسْتَكْسُونِى}, {ٱسْتَغْفِرُونِى}: ask Me for … And each has its answer in **jazm**: {أَهْدِكُمْ}, {أُطْعِمْكُمْ}, {أَكْسُكُمْ}, {أَغْفِرْ}.
+> {لَا تَظَالَمُوا۟}: Form VI, with one tāʾ dropped.
+> Four times the same form, moving from soul to body to soul.
+* الحديث القدسي | a hadith with words from Allah
+* التظالم | wronging one another
+* استهدى | to ask for guidance
+* استطعم | to ask for food
+? What does Form X mean in {ٱسْتَهْدُونِى}? | Ask for it | Pretend it | Return it | Keep it | {ٱسْتَفْعَلَ} of asking.
+? Why is {أَهْدِكُمْ} in jazm? | It answers a command | It follows a denial | It is itself a command | It follows a hidden {أَن} | {جَوَاب ٱلطَّلَبِ}.
+? How does a {حَدِيث قُدْسِىّ} differ from Quran? | It is not recited in prayer as Quran | It has no chain of narrators at all | It was told by the angels to people | It is only about the life to come | And its wording is not a challenge.
+! vform 10 5
+
+= “O My servants” 2 | Read a vast image at the end.
+@nawawi لو أن أولكم وآخركم وإنسكم وجنكم كانوا على أتقى قلب رجل واحد منكم ما زاد ذلك في ملكي شيئا | were the first of you and the last of you, your men and your jinn, to be like the most mindful heart of any one man among you, that would add nothing to My dominion
+@nawawi ما نقص ذلك مما عندي إلا كما ينقص المخيط إذا أدخل البحر | that would not lessen what I have, except as a needle lessens the sea when it is dipped in
+@nawawi إنما هي أعمالكم أحصيها لكم ثم أوفيكم إياها فمن وجد خيرا فليحمد الله ومن وجد غير ذلك فلا يلومن إلا نفسه | They are only your deeds; I count them for you, then pay you them in full. So whoever finds good, let him praise Allah; and whoever finds other than that, let him blame none but himself
+> **Courtesy again.** “Whoever finds **good**, let him praise Allah; whoever finds **other than that** …”: evil is not even named.
+> **The needle.** Does a needle lessen the sea? As good as not at all. Praise that looks like an exception.
+> **{فَلَا يَلُومَنَّ}**: the heavy nūn of emphasis.
+> Abū Idrīs al-Khawlānī, it is told, went down on his knees whenever he recited this hadith.
+* المخيط | a needle
+* أحصى | to count
+* وفى | to pay in full
+* اللوم | blame
+? What does the needle in the sea express? | That nothing is lessened | That a little is lessened | That the sea can run dry | That needles are of iron | An image of zero.
+? What courtesy closes the hadith? | “Other than that”, for evil | “As you know”, for reward | “If He wills”, for mercy | “By your life”, for truth | Evil unnamed.
+? What does the nūn in {يَلُومَنَّ} do? | Emphasizes | Makes plural | Makes dual | Shows naṣb | {نُون ٱلتَّوْكِيد}.
+! part لا/PRO;إِلَّا/RES 5
+
+= Advice to a boy | Read balance and jazm.
+@nawawi إحفظ الله يحفظك، إحفظ الله تجده تجاهك | Guard Allah, He will guard you; guard Allah, you will find Him before you
+@nawawi إذا سألت فاسأل الله، وإذا استعنت فاستعن بالله | when you ask, ask Allah; and when you seek help, seek help of Allah
+@nawawi رفعت الأقلام وجفت الصحف | the pens have been lifted, and the pages have dried
+@nawawi كن في الدنيا كأنك غريب أو عابر سبيل | Be in this world as if you were a stranger, or one passing on the road
+> The boy was Ibn ʿAbbās, riding behind the Prophet; you have met him since as a master.
+> **{ٱحْفَظِ ٱللَّهَ}**: “guard **Allah**”: supply: His limits, His commands. **{مُشَاكَلَة}** too: guard … He guards.
+> **{رُفِعَتِ ٱلْأَقْلَامُ وَجَفَّتِ ٱلصُّحُفُ}**: allusion: all is settled. Wet ink can be changed; dry ink, no.
+> **“Or”** in the last is a step up: even a stranger may settle; one passing on does not.
+* تجاهك | before you, facing you
+* جفت الصحف | the pages have dried
+* عابر سبيل | one passing on the road
+* حفظ الحدود | guarding the limits
+? What do dry pages point to? | What is decreed is settled | What is written is now lost | What is learned is forgotten | What is hidden is made known | {كِنَايَة}.
+? What is to be supplied in “guard Allah”? | His limits and commands | His angels and books | His house and city | His servants and lands | {عَلَىٰ حَذْفِ مُضَافٍ}.
+? What does “or” do in “a stranger, or one passing on”? | It rises to a stronger image | It leaves the choice to the hearer | It shows that the narrator doubts | It corrects a mistake just made | {بَلْ}, in sense.
+! mood 4
+
+= Relief for relief | Read the reward that mirrors the deed.
+@nawawi من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة | Whoever relieves a believer of one of the griefs of this world, Allah relieves him of one of the griefs of the Day of Resurrection
+@nawawi والله في عون العبد ما كان العبد في عون أخيه | and Allah is in the help of the servant as long as the servant is in the help of his brother
+@nawawi وما اجتمع قوم في بيت من بيوت الله يتلون كتاب الله ويتدارسونه بينهم إلا نزلت عليهم السكينة وغشيتهم الرحمة | and no people gather in one of the houses of Allah, reciting the Book of Allah and studying it among themselves, but calm comes down on them and mercy covers them
+@nawawi ومن بطأ به عمله لم يسرع به نسبه | and whoever’s deeds slow him down, his lineage will not speed him up
+> **{ٱلْجَزَآءُ مِن جِنْسِ ٱلْعَمَلِ}**: “the reward is of the kind of the deed”: said in the **grammar**: same verb in condition and answer.
+> {نَفَّسَ}: from {نَفَس}, breath: to let someone **breathe** again.
+> {يَتَدَارَسُونَهُ}: Form VI: with each other. That is what this course hopes to lead to.
+* كربة | a grief, a distress
+* نفس عنه | gave him relief
+* السكينة | calm
+* التدارس | studying together
+? What picture is inside {نَفَّسَ}? | Letting one breathe | Lifting a stone | Opening a door | Giving a drink | {نَفَس}.
+? How does the grammar show “like for like”? | One verb in condition and answer | One noun in the first and last place | One letter at the start of each word | One pronoun for giver and taker | {نَفَّسَ … نَفَّسَ}.
+? What does the last sentence say? | Lineage cannot make up for deeds | Lineage is better than any deed | Deeds are slower than one’s words | Deeds are judged by one’s fathers | A warning to the proud.
+! root 5
+
+= Brothers, not rivals | Read a chain of prohibitions.
+@nawawi لا تحاسدوا، ولا تناجشوا ولا تباغضوا، ولا تدابروا، ولا يبع بعضكم على بيع بعض، وكونوا عباد الله إخوانا | Do not envy one another, do not bid up prices against one another, do not hate one another, do not turn your backs on one another, and let none of you sell over the sale of another; and be, servants of Allah, brothers
+@nawawi المسلم أخو المسلم لا يظلمه ولا يخذله ولا يكذبه ولا يحقره | A Muslim is the brother of a Muslim: he does not wrong him, nor let him down, nor lie to him, nor look down on him
+@nawawi بحسب امرئ من الشر أن يحقر أخاه المسلم | It is evil enough for a man to look down on his Muslim brother
+> **Form VI, four times**, each with a tāʾ dropped: {لَا تَتَحَاسَدُوا۟} → {لَا تَحَاسَدُوا۟}. Mutual acts need mutual repair.
+> {تَدَابَرُوا۟}: from {دُبُر}, back: each shows the other his back. A whole quarrel in one word.
+> **{عِبَادَ ٱللَّهِ}**: a call set in between, or the predicate; {إِخْوَانًا} the predicate, or a second one.
+> {بِحَسْبِ}: an extra bāʾ on a subject; its predicate is the clause with {أَن}.
+* التناجش | bidding up a price falsely
+* التدابر | turning backs on each other
+* الخذلان | letting down in need
+* الاحتقار | looking down on
+? What picture is in {تَدَابَرُوا۟}? | Two who show each other their backs | Two who pull at the ends of one rope | Two who shout from opposite houses | Two who hide behind the same wall | {دُبُر}.
+? What was dropped in {لَا تَحَاسَدُوا۟}? | A tāʾ | A nūn | An alif | A wāw | Form VI.
+? What is enough evil for a man? | Looking down on his brother | Selling at a high price | Forgetting an old promise | Speaking before he thinks | The last quoted line.
+! vform 6 5
+
+= The Farewell Sermon | Read a speech to a whole people.
+@jahiz أيها الناس أسمعوا مني أبين لكم، فإني لا أدري، لعلي لا ألقاكم بعد عامي هذا في موقفي هذا | O people, listen to me, I will make it clear to you; for I do not know: perhaps I shall not meet you after this year of mine, in this place of mine
+@jahiz إن دماءكم وأموالكم حرام عليكم إلى أن تلقوا ربكم، كحرمة يومكم هذا في شهركم هذا في بلدكم هذا | Your blood and your property are sacred to you until you meet your Lord, as this day of yours is sacred, in this month of yours, in this town of yours
+@jahiz ألا هل بلغت؟ اللهم أشهد | Have I delivered? O Allah, bear witness!
+@jahiz أيها الناس إن لنسائكم عليكم حقا، ولكم عليهن حق | O people, your women have a right over you, and you have a right over them
+> **A simile from what they hold most sacred**: day, month, town: all three felt around them as he spoke.
+> **A refrain**: “Have I delivered?” They answer, he calls Allah to witness. The crowd becomes part of the speech.
+> The text is al-Jāḥiẓ’s, in {ٱلْبَيَان وَٱلتَّبْيِين}. The sermon’s parts are found in the books of hadith with differing words.
+* حرام | sacred, not to be touched
+* بلغت | I have delivered
+* الموقف | a place of standing
+* الحرمة | sacredness
+? To what does he liken the sacredness of life? | This day, this month, this town | This prayer, this fast, this pilgrimage | This book, this people, this language | This sun, this moon, these stars | What they could feel.
+? What does the refrain do? | It makes the people witnesses | It shows that he had forgotten | It gives the people time to rest | It counts the parts of the speech | “Have I delivered?”
+? What did {لَعَلِّى لَا أَلْقَاكُمْ} hint at? | That his death was near | That he would travel far | That they would not listen | That the place would change | He died within months.
+! part ما/SUB;لا/NEG 4
+
+= Quss at ʿUkāẓ | Read prose from before Islam.
+> At the fair of ʿUkāẓ, Quss ibn Sāʿidah of Iyād preached from a red camel. The Prophet is reported to have seen him in his youth.
+@jahiz من عاش مات، ومن مات فات، وكل ما هو آت | Whoever lives dies, and whoever dies is gone, and all that is to come [will come]
+@jahiz ما لي أرى الناس يموتون ولا يرجعون، أرضوا فأقاموا، أم حبسوا فناموا | Why do I see people die and not come back? Were they pleased, and so stayed? Or were they held back, and so slept?
+@jahiz يا معشر إياد، أين ثمود وعاد، وأين الآباء والأجداد | O people of Iyād, where are Thamūd and ʿĀd? And where are the fathers and grandfathers?
+> **{سَجْع}**: short phrases, one rhyme: {مَاتَ}, {فَاتَ}, {آتٍ}. Beautiful, and quickly tiring: each pair pulls the next. Set Qāf or an-Najm beside it: the length varies, the rhyme serves, the thought moves.
+> **{أَيْنَ}**: a question of regret and reminder. The theme “where are they?” lives in the Quran: {أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ} (89:6).
+> Reports of his speech reach us late, with weak chains. Read them as samples of a **style**.
+* السجع | rhymed prose
+* الخطابة | public speech
+* فات | is gone, past
+* المعشر | a people, a group
+? What does the question “Were they pleased, and so stayed?” aim at? | Making listeners think of death | Learning the names of the dead | Finding the graves of the kings | Mocking those who had lived | A preacher’s question.
+? How does Quranic rhyme differ from this {سَجْع}? | Its length varies, and sense leads | Its length is fixed, and sound leads | It has no two endings that are alike | It has only one ending in each surah | Compare Qāf.
+? How should we treat these texts? | As samples of a style, with weak chains | As proof for a ruling, with sure chains | As a part of the oldest books of verse | As a work made by al-Jāḥiẓ to amuse us | Honest use.
+! root 5
+
+= ʿUmar’s letter to a judge | Read the prose of justice.
+@jahiz أما بعد فإن القضاء فريضة محكمة، وسنة متبعة | To proceed: judging is a firm duty, and a practice to be followed
+@jahiz آس بين الناس في مجلسك ووجهك، حتى لا يطمع شريف في حيفك، ولا يخاف ضعيف من جورك | Be equal between people in your sitting and your face, so that no noble hopes for your bias, and no weak one fears your injustice
+@jahiz البينة على من ادعى واليمين على من أنكر | Proof is on the one who claims, and the oath is on the one who denies
+@jahiz ولا يمنعك قضاء قضيته بالأمس فراجعت فيه نفسك، وهديت فيه لرشدك، أن ترجع عنه إلى الحق | and let no judgment that you gave yesterday, and then thought over and were guided to what is right in it, keep you from going back from it to the truth
+> **{ءَاسِ … فِى … وَجْهِكَ}**: even your **face** must be fair. {مُقَابَلَة}: noble – weak; hopes – fears.
+> **Grammar.** {قَضَآءٌ} is the doer of {يَمْنَعُ}; three clauses describe it; then its object clause {أَنْ تَرْجِعَ}. A long sentence, perfectly clear.
+> Now he teaches {قِيَاس}: “Know the likes and the similar, and measure matters by them.”
+* البينة | clear proof, evidence
+* اليمين | an oath
+* الحيف | bias
+* التمادي | going on and on in something
+? What must be equal, besides the seat? | The judge’s face | The judge’s pay | The judge’s age | The judge’s dress | {وَوَجْهِكَ}.
+? On whom is the burden of proof? | On the one who claims | On the one who denies | On the judge who sits | On the witness who saw | A rule still in use.
+? What should a judge do about yesterday’s mistake? | Go back to the truth | Keep it for the sake of order | Pass it to another judge | Hide it from both sides | “Truth is old.”
+! obj 4
+
+= Al-Ḥasan al-Baṣrī preaches | Read the prose of the heart.
+@jahiz يا ابن آدم، بع دنياك بآخرتك تربحهما جميعا، ولا تبع آخرتك بدنياك فتخسرهما جميعا | Son of Adam, sell your this-life for your next: you will gain both together. And do not sell your next for your this-life, for you would lose them both together
+@jahiz الثواء ها هنا قليل، والبقاء هناك طويل | The stay here is short, and the lasting there is long
+@jahiz أنتم تسوقون الناس والساعة تسوقكم | You drive people on, and the Hour drives you
+> **Al-Ḥasan** (d. 110 AH) grew up among the Companions in Medina. People said his speech was like the speech of prophets.
+> **Sale** as an image comes from the Quran: {إِنَّ ٱللَّهَ ٱشْتَرَىٰ مِنَ ٱلْمُؤْمِنِينَ أَنفُسَهُمْ} (9:111). **Turning around** ({ٱلْعَكْس}): this for next; next for this.
+> **Two moods in one sentence.** {تَرْبَحْهُمَا}: jazm, answer of a command. {فَتَخْسَرَهُمَا}: naṣb, after fāʾ and a prohibition. You learned both rules in one line of prose.
+* الثواء | a stay
+* الربح | gain
+* الخسران | loss
+* الموعظة | a sermon that moves the heart
+? Why is {فَتَخْسَرَهُمَا} in naṣb? | After fāʾ, answering a prohibition | After {أَن}, as object of “sell” | After {لَن}, denying the future | After {حَتَّىٰ}, giving an aim | A hidden {أَن}.
+? Which ayah stands behind his image of sale? | 9:111 | 2:282 | 12:20 | 62:9 | Allah has bought.
+? What does the last sentence say? | You urge others while time urges you | You lead others while no one leads you | You wait for others while time waits | You drive others and will be repaid | {تَسُوقُكُمْ}.
+! mood 4
+
+= Al-Ḥajjāj and the power of words | Read a speech of fear.
+@jahiz أنا ابن جلا وطلاع الثنايا … متى اضع العمامة تعرفوني | I am the son of one well known, a climber of mountain passes; when I put down the turban, you will know me
+@jahiz وإني لأرى رؤوسا قد أينعت وحان قطافها، وإني لصاحبها | and I do see heads that have ripened, and whose picking has come; and I am the one to do it
+> He came into the mosque of Kūfah with his face wrapped, sat silent so long that they thought him dumb, then stood, and said **this**.
+> **Heads as fruit**: a hidden image, carried on: ripened, picking, owner. {يَنَعَ}: {ٱنظُرُوٓا۟ إِلَىٰ ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَيَنْعِهِۦٓ} (6:99). A word of blessing in the Quran, a word of terror here.
+> {ٱبْن جَلَا}: the Talkhīṣ quotes this line for a dropped noun: “the son of [a man who] cleared things”.
+> **Eloquence is a tool.** It served al-Ḥasan and al-Ḥajjāj in one city and one age. Judge the aim, as well as the art.
+* العمامة | a turban
+* الثنايا | mountain passes
+* أينع | ripened
+* القطاف | picking, harvest
+? What image does he use for his enemies’ heads? | Ripe fruit | Tall palms | Dry wood | Lost sheep | {أَيْنَعَتْ}.
+? What is dropped in {ٱبْن جَلَا}? | “a man who” | “a day when” | “a land where” | “a word that” | The noun described.
+? What does the comparison with al-Ḥasan teach? | Judge the aim as well as the art | Judge a speech only by its length | Judge a speaker only by his tribe | Judge no one by what he has said | One tool, two uses.
+! root 5
+
+= Proverbs and their stories | Read {مَجْمَع ٱلْأَمْثَالِ}.
+> Al-Maydānī (d. 518 AH) gathered some six thousand proverbs, with their stories. A proverb keeps its wording forever, even its old grammar.
+@amthal الصيف ضيعت اللبن | In the summer you wasted the milk
+@amthal والتاء من"ضيعت" مكسور في كل حال إذا خوطب به المذكر والمؤنث والاثنان والجمع؛ لأن المثل في الأصل خوطبت به امرأة | and the tāʾ of “you wasted” has kasrah in every case, whether a man is spoken to, or a woman, or two, or many; for the proverb was in origin said to a woman
+@amthal بلغ السيل الزبى | The flood has reached the lion pits
+@amthal إنك لا تجني من الشوك العنب | You do not pick grapes from thorns
+> **The first**: a woman left an old, rich husband in summer; in the hungry winter she sent to him for milk. Said of one who asks for a thing after losing the chance.
+> **The second**: pits for lions are dug on hilltops, where no water comes. If the flood is **there** …
+> **{لَا تُغَيَّرُ ٱلْأَمْثَالُ}**: remember why from the Bayān category.
+* المثل | a proverb
+* المورد | the occasion on which it was first said
+* المضرب | the occasion on which it is used
+* الزبى | lion pits on high ground
+? Why does a man, too, hear {ضَيَّعْتِ} with kasrah? | Proverbs keep their first wording | Proverbs are always in the feminine | Proverbs have no iʿrāb of their own | Proverbs are read as one likes | Said first to a woman.
+? When is “the flood has reached the lion pits” used? | When things pass all bounds | When rain comes after drought | When a hunter is caught himself | When a friend arrives too late | High ground.
+? What are {مَوْرِد} and {مَضْرِب}? | First occasion, and later use | First speaker, and later writer | First word, and then the last | First meaning, and its opposite | For every proverb.
+! root 5
+
+= More proverbs, and proverbs in the Quran | Match sayings with ayahs.
+@amthal كما تدين تدان | As you treat, so you will be treated
+@amthal خير الأمور أوساطها | The best of matters are the middle ones
+@amthal رب عجلة تهب ريثا | Many a haste gives birth to delay
+@amthal رب أخ لك لم تلده أمك | Many a brother you have whom your mother did not bear
+# Saying | An ayah with a like sense
+- as you treat … | {هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ} (55:60)
+- the middle … | {وَلَا تَجْعَلْ يَدَكَ مَغْلُولَةً إِلَىٰ عُنُقِكَ وَلَا تَبْسُطْهَا} (17:29)
+- haste … | {خُلِقَ ٱلْإِنسَٰنُ مِنْ عَجَلٍ} (21:37)
+> **Phrases of the Quran that people use as proverbs**: {وَلَا يُنَبِّئُكَ مِثْلُ خَبِيرٍ} (35:14); {كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ} (23:53); {قُضِىَ ٱلْأَمْرُ ٱلَّذِى فِيهِ تَسْتَفْتِيَانِ} (12:41); {ٱلْـَٰٔنَ حَصْحَصَ ٱلْحَقُّ} (12:51).
+> {كَمَا تَدِينُ}: {دَانَ} here is “to treat, requite”: the sense in {يَوْمِ ٱلدِّينِ}. “As you **do**” is called “requiting” by company.
+* تدان | you will be requited
+* الأوساط | the middle ones
+* الريث | slowness, delay
+* حصحص | has come to light
+? Which sense of {د ي ن} is in {كَمَا تَدِينُ تُدَانُ}? | Requital | Religion | Debt | Custom | As in 1:4.
+? What does {رُبَّ أَخٍ …} say? | A friend may be a brother | A brother may be a rival | A mother loves all alike | A stranger must be watched | Many such.
+? Who says {ٱلْـَٰٔنَ حَصْحَصَ ٱلْحَقُّ}? | The ruler’s wife | The king of Egypt | Joseph in prison | The eldest brother | 12:51.
+! root 5
+
+= One voice among others | Compare Quran, hadith, verse and prose on one theme.
+> **Theme: what lasts of a man.**
+# Source | Text
+- pre-Islamic verse | {ظُلْم ذَوِى ٱلْقُرْبَىٰ …}; {وَمَنْ يَعِشْ ثَمَانِينَ حَوْلًا … يَسْأَمِ}: weariness, fame
+- pre-Islamic prose | {مَنْ عَاشَ مَاتَ وَمَنْ مَاتَ فَاتَ}: a rhyme, a sigh
+- hadith | {كُلُّ ٱلنَّاسِ يَغْدُو}: “everyone goes out in the morning …”
+- sermon | {بِعْ دُنْيَاكَ بِآخِرَتِكَ}
+- Quran | {ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا} (18:46)
+@nawawi كل الناس يغدو: فبائع نفسه فمعتقها أو موبقها | Everyone goes out in the morning, and sells himself: he sets himself free, or destroys himself
+@nawawi والصلاة نور، والصدقة برهان، والصبر ضياء، والقرآن حجة لك أو عليك | Prayer is light, charity is a proof, patience is brightness, and the Quran is an argument for you or against you
+> **Now you can hear it.** The hadith is brief and warm, a man speaking. The sermon urges. The verse feels. The Quran speaks from **above**: “with **your Lord**”: weighing, not sighing. Your ear, trained on all four, knows which is which within a line. That was the aim of Stage 9.
+* الباقيات الصالحات | the good deeds that last
+* موبق | one who destroys
+* البرهان | a proof
+* النبرة | tone of voice
+? What two outcomes has the morning trade in the hadith? | Freeing oneself, or destroying oneself | Gaining much, or losing just a little | Going far off, or staying in one’s home | Selling dear, or selling at a low price | {مُعْتِقُهَا أَوْ مُوبِقُهَا}.
+? What does the Quran’s tone do that the sigh of Quss does not? | It weighs from above, with a promise | It rhymes in each of its phrases | It asks where the dead have gone to | It speaks as one man to his people | “With your Lord.”
+? What are {ٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ}? | Good deeds that last | Children who are pious | Lands that are watered | Books that are copied | Against wealth and sons.
+ex 18:46

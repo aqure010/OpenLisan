@@ -19,7 +19,8 @@ A free, open-source site for learning languages. The home page lists every langu
 | Stage 6, The classical grammar texts (categories 32–37): 120 lessons on al-Ājurrūmiyyah, Qaṭr an-Nadā and the Alfiyyah with Ibn ʿAqīl, read in Arabic | Ready |
 | Stage 7, Complete iʿrāb (categories 38–41): 80 lessons on parsing whole surahs and long ayahs, Mughnī al-Labīb, and disputed parsings | Ready |
 | Stage 8, Rhetoric (categories 42–47): 120 lessons on maʿānī, bayān and badīʿ with the Talkhīṣ, al-Jurjānī’s Dalāʾil and Asrār, and whole surahs | Ready |
-| Stages 9–11 (categories 48–64) | Planned week by week in `content/plan.mjs`, lessons not written |
+| Stage 9, The language behind the text (categories 48–51): 80 lessons on the classical dictionaries, rare words and near-synonyms, early poetry, hadith and early prose | Ready |
+| Stages 10–11 (categories 52–64) | Planned week by week in `content/plan.mjs`, lessons not written |
 
 Nothing after category 3 opens until the reading fluency gate is passed.
 
