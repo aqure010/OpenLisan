@@ -1,0 +1,353 @@
+= The scholar of the Zaytūnah | Meet Ibn ʿĀshūr and the modern library.
+> Muḥammad aṭ-Ṭāhir ibn ʿĀshūr (1879–1973), of Tunis, taught and led at the Zaytūnah mosque. He worked on his tafsīr for about thirty-nine years: thirty volumes, known as {ٱلتَّحْرِير وَٱلتَّنْوِير}. It is under copyright in many countries, so this month **describes** his work and quotes the classical authors he builds upon.
+> The long title says his aim: to set free the sound meaning, and give light to the new mind. He says he will not only repeat the older masters, nor tear them down.
+# Modern tafsīr | Its mark
+- Al-Ālūsī (d. 1270 AH) | a vast collection, with Ṣūfī remarks
+- Rashīd Riḍā, with ʿAbduh (al-Manār) | reform of society; stops in surah 12
+- As-Saʿdī (d. 1376 AH) | short, clear, for guidance
+- Ash-Shinqīṭī (d. 1393 AH) | the Quran explained by the Quran
+- Ibn ʿĀshūr (d. 1393 AH) | eloquence, and the aims of the law
+* التحرير | setting free; exact statement
+* التنوير | giving light
+* المقاصد | aims, purposes
+* المقدمة | an introduction
+? What marks Ibn ʿĀshūr’s tafsīr? | Eloquence and the aims of the law | Only chains of transmission | Short notes for beginners | A poem on the ten readings | He also wrote a book on the aims of the law.
+? Which modern work explains the Quran chiefly by the Quran? | Ash-Shinqīṭī’s | Riḍā’s al-Manār | Al-Ālūsī’s | As-Saʿdī’s | Aḍwāʾ al-Bayān.
+? Why does this month quote older books, not his? | His text is still under copyright | His text has been lost to us | His text is not in Arabic | His text has no introductions | He is described, not copied.
+! root 6
+
+= Introduction 1: is tafsīr a science? | Learn the definitions he starts from.
+@itqan التفسير علم يبحث فيه عن كيفية النطق بألفاظ القرآن ومدلولاتها وأحكامها الإفرادية والتركيبية | Tafsīr is a science that looks into how the words of the Quran are pronounced, what they point to, and their rules singly and in combination
+@burhan التفسير علم يعرف به فهم كتاب الله المنزل على نبيه محمد صلى الله عليه وسلم وبيان معانيه واستخراج أحكامه وحكمه | Tafsīr is a science by which is known the understanding of the Book of Allah sent down on His prophet Muhammad, peace be upon him, the clarifying of its meanings, and the drawing out of its rulings and wisdoms
+@itqan والتأويل أصله من الأول وهو الرجوع | and {تَأْوِيل}: its origin is from {ٱلْأَوْل}, which is returning
+> The first is Abū Ḥayyān’s, the second az-Zarkashī’s. Compare: one starts from the **word**, the other from the **aim**.
+> Ibn ʿĀshūr’s question: a science has general rules; tafsīr explains single passages. So is it a “science”? He lists reasons for calling it one, and says its place among the sciences of the religion is first.
+* التفسير | explanation, uncovering
+* التأويل | returning a word to its meaning
+* الإفرادية | of words taken singly
+* التركيبية | of words in combination
+? From where does az-Zarkashī’s definition start? | The aim: to understand the Book | The mouth: to say the letters | The chain: to know the narrator | The page: to copy the script | “By which is known the understanding …”
+? What is the root idea of {تَأْوِيل}? | Returning | Hiding | Cutting | Rising | {ٱلرُّجُوع}.
+? Why might one doubt that tafsīr is a “science”? | It explains single passages, not general rules | It is written in a language few can read | It was begun only in modern times | It has no use for other sciences | Then he answers the doubt.
+! def 3
+
+= Introduction 2: what feeds tafsīr | Know the tools again, as one list.
+@itqan اللغة لأن بها يعرف شرح مفردات الألفاظ ومدلولاتها بحسب الوضع | language: for by it is known the explanation of single words, and what they point to by convention
+@itqan النحو لأن المعنى يتغير ويختلف باختلاف الإعراب | syntax: for the meaning changes and differs as the iʿrāb differs
+@itqan التصريف لأن به تعرف الأبنية والصيغ | word-formation: for by it are known the patterns and forms
+@itqan الاشتقاق لأن الاسم إذا كان اشتقاقه من مادتين مختلفتين اختلف المعنى باختلافهما | derivation: for if a noun may derive from two different roots, the meaning differs with them
+> Ibn ʿĀshūr’s word is {ٱسْتِمْدَاد}: from what does a science **draw**? His list is short: Arabic (with rhetoric at its heart), transmitted reports, the history and usage of the Arabs, and the principles of law. He adds: law itself is **not** a source of tafsīr; it is its fruit.
+> Az-Zamakhsharī’s joke, told in the same chapter: some read 17:71 {بِإِمَٰمِهِمْ} as “by their **mothers**”, making {إِمَام} a plural of {أُمّ}. It is not one of its plurals.
+* الاستمداد | what a science draws upon
+* الوضع | convention, setting of a word
+* الأبنية | patterns, structures
+* المادة | a root, material
+? Why must an exegete know {ٱلتَّصْرِيف}? | It shows patterns and forms | It shows chains and men | It shows dates and places | It shows pauses and starts | {ٱلْأَبْنِيَة وَٱلصِّيَغ}.
+? What is law to tafsīr, for Ibn ʿĀshūr? | Its fruit, not its source | Its source, not its fruit | Its rival in every age | Its name in older books | Rulings come out of it.
+? What error made “imām” into “mothers”? | Ignorance of plural patterns | Ignorance of the ten readers | Ignorance of the Prophet’s life | Ignorance of the lunar months | {جَهْل بِٱلتَّصْرِيف}.
+! root 5
+
+= Introduction 3: may one explain by opinion? | Settle what “opinion” means.
+@itqan من تكلم في القرآن برأيه، فأصاب فقد أخطأ | Whoever speaks about the Quran by his opinion and is right has still erred
+@itqan الرأي الذي يغلب من غير دليل قام عليه، وأما الذي يسنده برهان، فالقول به جائز | the opinion that prevails with no proof standing for it; as for one that a proof supports, to hold it is allowed
+@qurtubi فإن القائل على هذه الصفة ليس قائلا بمجرد رأيه | for one who speaks in this way is not speaking by his mere opinion
+> The first is a hadith (Abū Dāwūd, at-Tirmidhī) whose chain is discussed; the second is al-Bayhaqī’s reading of it; the third Ibn ʿAṭiyyah’s, of scholars who work by the laws of their field.
+> Ibn ʿĀshūr presses the point: if only transmitted words were allowed, tafsīr would be a few pages; the Companions themselves differed and reasoned. What is blamed: a passing thought with no tool; a school that bends the text; clinging to the surface of a word and missing how Arabs use it.
+* الرأي | opinion
+* البرهان | proof
+* مجرد | mere, stripped
+* يسنده | supports it
+? What kind of opinion is blamed? | One with no proof behind it | One that a jurist has reached | One that differs from another | One written after the Companions | {مِنْ غَيْرِ دَلِيل}.
+? Why did “right” still count as an error? | The road was wrong | The answer was late | The words were few | The hearer was absent | He reached it without the tools.
+? What shows that the Companions reasoned? | They differed in explaining | They agreed on every word | They refused all questions | They wrote long books | Not everything was a report.
+! mood 4
+
+= Introduction 4: what should a tafsīr aim at? | Learn eight aims.
+> Ask of any commentary: **what is it for?** Ibn ʿĀshūr says the exegete must first know what the Quran came to do. He finds eight main aims by reading it through.
+# Aim | An ayah to hold it
+- to set beliefs right | 112:1
+- to refine character | 68:4
+- to give laws | 5:48
+- to guide the community as one | 3:103
+- stories of past nations, to learn from | 12:111
+- teaching fit for the age of its hearers | 2:269
+- counsel, warning and good news | 17:9
+- its inimitability, a sign of truth | 17:88
+ex 17:9
+> A note that does not serve one of these is an extra. That is his answer to ar-Rāzī’s long digressions, and to lists of grammar for their own sake.
+@ibntaymiyya العلم إما نقل مصدق وإما استدلال محقق | Knowledge is either a transmission confirmed as true, or a reasoning made sound
+* إصلاح الاعتقاد | setting belief right
+* تهذيب الأخلاق | refining character
+* التشريع | giving laws
+* سياسة الأمة | guiding the community
+? Which aim does 3:103 hold? | The unity of the community | The details of inheritance | The story of a past nation | The challenge to bring a surah | “And do not be divided.”
+? How did he find these aims? | By reading the Quran through | By asking the rulers of his day | By counting its letters | By translating older lists | {ٱسْتِقْرَآء}: induction.
+? What does he do with a note that serves no aim? | He treats it as an extra | He puts it first | He makes it a law | He calls it a miracle | It may be useful, but not tafsīr.
+! idafa 3
+
+= Introduction 5: occasions of revelation | See when a story helps and when it harms.
+@itqan معرفة سبب النزول يعين على فهم الآية فإن العلم بالسبب يورث العلم بالمسبب | Knowing the occasion of revelation helps in understanding the ayah: for knowledge of the cause gives knowledge of the effect
+@itqan لا يمكن تفسير الآية دون الوقوف على قصتها وبيان نزولها | It is not possible to explain the ayah without coming to know its story and how it was sent down
+> The first is Ibn Taymiyyah’s, the second al-Wāḥidī’s. The second is strong: is it true of **every** ayah? Most have no reported occasion at all.
+> Ibn ʿĀshūr warns: people grew fond of such stories, and weak ones filled the books, until a reader thinks no ayah came except for an event. He sorts them: some without which the ayah cannot be understood (58:1); some that gave a law for a case and for all like it; some where the narrator only means “this too is included”.
+* السبب | the cause, occasion
+* المسبب | the effect
+* يورث | gives, leaves as inheritance
+* الوقوف على | coming to know
+? Which kind of report must one know? | One without which the ayah is unclear | One that fills a page with names | One told by a late storyteller | One that agrees with a poem | As in 58:1.
+? What harm came from love of such stories? | Readers think every ayah needs one | Readers forget the surahs’ names | Readers stop reciting aloud | Readers leave the grammar books | The meaning shrinks to an event.
+? Does every ayah have a reported occasion? | No, most have none | Yes, each has just one | Yes, each has several | No, not one of them has | Read the ayah first.
+ex 58:1
+
+= Introductions 6–8: readings, stories, names | Take three short topics.
+@itqan في كل موضع زيادة شيء لم يذكر في الذي قبله أو إبدال كلمة بأخرى لنكتة وهذه عادة البلغاء | in every place there is an added thing not mentioned in the one before, or a word exchanged for another for a fine point; and this is the way of the eloquent
+@itqan ترتيب الآيات توقيفي لا شبهة في ذلك | the order of the ayahs is fixed by instruction: there is no doubt about it
+# Introduction | His main point
+- Six: the readings | some differ only in sound; others in meaning, and those concern tafsīr; both meanings count
+- Seven: the stories | not for pastime: each place takes what it needs from the story
+- Eight: names and order | the order of ayahs was taught by the Prophet; at the head of each surah he gives its names, place, order of coming, count and aims
+> So he opens every surah with a fixed page. Make one yourself for al-ʿAṣr: names, Makkan, three ayahs, its aim: who escapes loss?
+* توقيفي | fixed by instruction
+* النكتة | a fine point
+* الإبدال | exchanging
+* الأغراض | aims
+? Why does a story come more than once? | Each place takes what it needs from it | The writers had forgotten the first | Each surah had a different author | The story had no fixed ending | Something is added each time.
+? Which readings concern tafsīr most? | Those that change the meaning | Those that change a tone | Those that lengthen a vowel | Those that soften a hamzah | Both meanings count.
+? What does {تَوْقِيفِيّ} say of the ayahs’ order? | It was taught, not chosen | It was chosen, not taught | It was changed, then kept | It was lost, then found | {لَا شُبْهَةَ فِى ذَٰلِكَ}.
+ex 103:1-3
+
+= Introduction 9: many meanings at once | Learn his boldest rule.
+> When a phrase of the Quran can carry two or more meanings, and Arabic allows it, and nothing in the context or the law forbids it, **take them all**. Speech so dense, he says, is itself part of its inimitability.
+> Not a free pass. Three gates: (1) Arabic allows it; (2) the passage allows it; (3) no firm text is broken.
+# Words | Meanings held together
+- 2:2 {لَا رَيْبَ ۛ فِيهِ ۛ هُدًى} | “no doubt in it” and “in it is guidance”
+- 81:17 {عَسْعَسَ} | the night comes on; the night departs
+- 2:228 {قُرُوٓءٍ} | not both! purity or menses: a law needs one
+@itqan قد يكون اللفظ مشتركا وهو يعلم أحد المعنيين والمراد الآخر | the word may be shared by meanings, and he knows one of the two while the other is meant
+> Others object: a speaker means one thing. The debate over whether a shared word may carry all its senses is old, in uṣūl al-fiqh (you will meet it in three months).
+* المشترك | a word shared by several meanings
+* الاحتمال | what is possible in a phrase
+* السياق | the context
+* المراد | what is meant
+? When does he take all the meanings? | When language and context allow them all | When two scholars dislike each other | When the word is found only once | When the reader cannot decide | Three gates.
+? Why not take both senses at 2:228? | A waiting period needs one measure | The word is not an Arabic one | The ayah has been abrogated | The ten readers differ on it | A law must be acted on.
+? What does he see in such density? | A part of the inimitability | A fault of the copyists | A sign of late editing | A reason for silence | Few words, many meanings.
+ex 81:17-18
+
+= Introduction 10: inimitability and habits | Learn “the habits of the Quran”.
+@itqan ما سمى الله المطر في القرآن إلا عذابا وتسميه العرب الغيث | Allah has not named {مَطَر} in the Quran except as punishment; and the Arabs call it {غَيْث}
+@itqan استثني من ذلك: {إن كان بكم أذى من مطر} ، فإن المراد به الغيث قطعا | an exception to that is: “if you are troubled by rain” (4:102): what is meant there is plain rain for certain
+> The first is Sufyān ibn ʿUyaynah, in al-Bukhārī; the second as-Suyūṭī’s correction. So test every “always”.
+> Ibn ʿĀshūr collects such {عَادَات ٱلْقُرْءَان}, its habits of usage, and adds his own: {هَٰٓؤُلَآءِ}, “these”, with nobody named before, tends to point to the idolaters of Makkah (43:29).
+> He also lists what the Quran **began** in Arabic: it is neither verse nor oratory; it opens its topics in new ways; it moves from subject to subject to keep the hearer awake; it leaves out what the mind can fill.
+* العادة | a habit
+* الغيث | rain that brings relief
+* المطر | rain; in the Quran, mostly of punishment
+* الاستثناء | an exception
+? What did as-Suyūṭī do with the claim about {مَطَر}? | He found an exception | He denied the whole claim | He repeated it as it was | He changed the ayah’s order | 4:102.
+? To whom does {هَٰٓؤُلَآءِ} often point? | The idolaters of Makkah | The angels of the Throne | The people of Paradise | The scholars of Madīnah | By his count.
+? What makes a “habit” claim trustworthy? | Checking every place in the text | Hearing it from a famous man | Finding it in one ayah | Liking the lesson it gives | Search, then speak.
+ex 43:29
+
+= Selected ayahs: 2:143 | Compare old and new on one word.
+% 2:143 جَعَلْنَٰكُمْ | فعل وفاعل ومفعول به أول | We made you: verb, doer, first object
+% 2:143 أُمَّةً | مفعول به ثانٍ | a community: second object
+% 2:143 وَسَطًا | نعت منصوب | middle, best: a describing word
+@zajjaj قال بعضهم وسطا: عدلا، وقال بعضهم: أخيارا، واللفظان مختلفان والمعنى واحد، لأن العدل خير والخير عدل | Some said {وَسَطًا} is “just”, and some “the best”; the two wordings differ and the meaning is one: for justice is goodness and goodness is justice
+@razi الخط المتوسط بين طرفي الإفراط والتفريط | the middle line between the two ends: excess and neglect
+> Az-Zajjāj reads **language**: the middle of a thing is its best. Ar-Rāzī reads **ethics**: the mean between two extremes. Ibn ʿĀshūr joins them and moves on to **history**: such a community is fit to be a witness, and from here he argues for the weight of its agreement ({ٱلْإِجْمَاع}).
+* الوسط | the middle; the best
+* العدل | just; justice
+* الإفراط | excess
+* التفريط | neglect
+? How does az-Zajjāj join “just” and “best”? | Each of them is the other | One came before the other | One is for men, one for women | One is right and one is wrong | “The meaning is one.”
+? What are the two ends in ar-Rāzī’s line? | Excess and neglect | East and west | Fear and hope | Speech and silence | {ٱلْإِفْرَاط وَٱلتَّفْرِيط}.
+? What does the new commentator add here? | What the word means for a community | A new root for the word {وَسَط} | A reading with another vowel | A story about its first hearer | Witness, and agreement.
+ex 2:143
+
+= Selected ayahs: 2:256 | Read a famous line in its place.
+@kashshaf لم يجر الله أمر الإيمان على الإجبار والقسر، ولكن على التمكين والاختيار | Allah has not made the matter of faith run on forcing and compelling, but on enabling and choice
+% 2:256 لَآ | نافية للجنس | no: denies the whole kind
+% 2:256 إِكْرَاهَ | اسم لا مبني على الفتح | compulsion: noun of the {لَا}
+% 2:256 تَّبَيَّنَ | فعل ماضٍ | has become clear: a past verb
+% 2:256 ٱلرُّشْدُ | فاعل مرفوع | right guidance: the doer
+> {لَآ إِكْرَاهَ}: news or command? As news: faith **cannot** be forced, for it is in the heart. As command: **do not** force. Az-Zamakhsharī takes the first; many take the second. By introduction 9, a modern reader can hold both.
+> The reason is given in the ayah: {قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ}: a clear road needs no whip.
+> Older books discuss whether it was abrogated, or special to the People of the Book. Ibn ʿĀshūr argues it is general and stands.
+* الإكراه | compulsion
+* القسر | force
+* الاختيار | choice
+* الرشد | right guidance
+? What reason does the ayah itself give? | The right way has become clear | The people are few in number | The month is a sacred one | The city has been opened | {قَد تَّبَيَّنَ ٱلرُّشْدُ}.
+? As a command, what would the line mean? | Do not force anyone | Do not doubt anyone | Do not follow anyone | Do not blame anyone | News with the sense of a command.
+? What does the {لَا} deny? | Every kind of compulsion | One kind of compulsion | One man’s compulsion | Yesterday’s compulsion | {نَافِيَة لِلْجِنْسِ}.
+! negp 3
+
+= Selected ayahs: 16:90 | Read an ayah of aims.
+@qurtubi هذه أجمع آية في القرآن لخير يمتثل، ولشر يجتنب | This is the most gathering ayah in the Quran for any good to be done and any evil to be avoided
+@kashshaf العدل هو الواجب | {ٱلْعَدْل}, justice, is what is required
+@kashshaf والإحسان الندب | and {ٱلْإِحْسَٰن} is what is recommended
+> The first is Ibn Masʿūd’s. Now see three ways to read one pair of words.
+# Reader | {ٱلْعَدْل} … {ٱلْإِحْسَٰن}
+- Ibn ʿAbbās, reported | “no god but Allah” … performing what is due
+- az-Zamakhsharī | the required … the extra that mends its gaps
+- the reader of aims | giving each his right … giving more than his right: the base of society, and its beauty
+> Note the shape: three commands, three prohibitions. {ٱلْقُرْبَىٰ} after {ٱلْإِحْسَٰن}: the special after the general. {ٱلْبَغْى} after {ٱلْمُنكَر}: again.
+* الواجب | what is required
+* الندب | what is recommended
+* يجتنب | is avoided
+* البغي | wrong done to others
+? How did Ibn Masʿūd describe 16:90? | The most gathering ayah for good and evil | The last ayah sent down in Madīnah | The longest ayah on matters of debt | The first ayah written by the scribes | {أَجْمَعُ ءَايَة}.
+? What is {إِحْسَان} beside justice? | Giving more than is due | Giving less than is due | Giving only what is due | Giving after a delay | Beauty beyond the base.
+? What figure is {ٱلْبَغْى} after {ٱلْمُنكَر}? | Special after general | Question after answer | Part after its whole | Effect after its cause | It is named for its weight.
+ex 16:90
+
+= The science of links | Learn {ٱلْمُنَاسَبَة}.
+@burhan واعلم أن المناسبة علم شريف تحزر به العقول ويعرف به قدر القائل فيما يقول | Know that {ٱلْمُنَاسَبَة}, the science of links, is a noble science: by it minds are measured, and the worth of a speaker is known in what he says
+@burhan جعل أجزاء الكلام بعضها آخذا بأعناق بعض فيقوى بذلك الارتباط | to make the parts of speech take hold of each other’s necks, and so the bond grows strong
+@burhan ويصير التأليف حاله حال البناء المحكم المتلائم الأجزاء | and the composition comes to be like a firm building whose parts fit together
+@itqan ارتباط آي القرآن بعضها ببعض حتى تكون كالكلمة الواحدة | the binding of the ayahs of the Quran to each other, until they are like a single word
+> The last is Ibn al-ʿArabī, who says that he found no one to carry this science, so he sealed it up between himself and Allah.
+> Great names: Abū Bakr an-Naysābūrī in Baghdad, ar-Rāzī, al-Biqāʿī (d. 885 AH), who wrote a whole tafsīr on links; in modern times al-Farāhī and Iṣlāḥī in India and Pakistan, and Draz in Egypt.
+* المناسبة | a link, fitness
+* الارتباط | bond
+* المحكم | firm, well made
+* متلائم | fitting together
+? To what is a well-linked text compared? | A firm building | A running river | A sharp sword | A bright lamp | {ٱلْبِنَآء ٱلْمُحْكَم}.
+? What did Ibn al-ʿArabī do with this science? | He sealed it, finding no one for it | He taught it in every mosque | He sold it to a rich ruler | He proved that it was false | He found no carriers.
+? Who wrote a whole tafsīr on links? | Al-Biqāʿī | Al-Farrāʾ | Al-Jāḥiẓ | Al-Mutanabbī | {نَظْم ٱلدُّرَر}.
+! root 5
+
+= The objection to links | Read the other side fairly.
+@burhan ومن ربط ذلك فهو متكلف بما لا يقدر عليه إلا برباط ركيك | and whoever ties that together burdens himself with what he can do only by a feeble tie
+@burhan فإن القرآن نزل في نيف وعشرين سنة في أحكام مختلفة ولأسباب مختلفة | for the Quran came down over twenty-odd years, on different rulings and for different causes
+@burhan وفصل الخطاب أنها على حسب الوقائع تنزيلا وعلى حسب الحكمة ترتيبا | and the decisive word is that they follow **events** in their coming down, and follow **wisdom** in their ordering
+> The first two are ʿIzz ad-Dīn ibn ʿAbd as-Salām’s; ash-Shawkānī later said much the same. The third is the reply of a teacher of az-Zarkashī.
+> **The reply works** because order and time are two things: a builder buys stones on many days, and sets them by one plan.
+> **But keep the warning**: a feeble tie is worse than none. If you cannot find the link, say so.
+* متكلف | one who burdens himself, forces
+* ركيك | feeble
+* الوقائع | events
+* فصل الخطاب | the decisive word
+? What was ʿIzz ad-Dīn’s reason? | The ayahs came over many years for many causes | The ayahs had been put in order by the poets | The links had all been found before his time | The science of links came from another nation | {نَيِّف وَعِشْرِينَ سَنَة}.
+? How is he answered? | Time of coming is not order on the page | The Quran came down in one single night | The rulings were in truth all the same | The causes had in truth never happened | {تَنْزِيلًا … تَرْتِيبًا}.
+? What should you keep from his warning? | Do not force a feeble tie | Do not read whole surahs | Do not ask about order | Do not trust any scholar | “I do not know” is an answer.
+! kase GEN 4
+
+= How to find a link | Use a method of four steps.
+@itqan تنظر إلى الغرض الذي سيقت له السورة | you look at the aim for which the surah was brought
+@itqan وتنظر ما يحتاج إليه ذلك الغرض من المقدمات | and you look at what introductions that aim needs
+@itqan وتنظر إلى مراتب تلك المقدمات في القرب والبعد من المطلوب | and you look at the ranks of those introductions, near to what is sought or far from it
+@itqan فإذا فعلته تبين لك وجه النظم مفصلا بين كل آية وآية في كل سورة | and when you have done it, the way of the arrangement becomes clear to you in detail, between ayah and ayah, in every surah
+> So: **aim first**, ayahs after. Never start from two ayahs side by side.
+# Kind of link | Example
+- {ٱلتَّنْظِير}: likeness | 8:4 → 8:5 {كَمَآ أَخْرَجَكَ}
+- {ٱلْمُضَادَّة}: contrast | believers 2:2–5 → deniers 2:6
+- {ٱلِٱسْتِطْرَاد}: a step aside | the garment of taqwā, 7:26
+- {حُسْن ٱلتَّخَلُّص}: a smooth passing on | from stories to the Prophet, end of 7:156–157
+* الغرض | the aim
+* التنظير | linking by likeness
+* المضادة | linking by contrast
+* الاستطراد | a step aside
+? What do you look for first? | The aim of the surah | The rarest word in it | The nearest ayah to it | The number of its letters | {ٱلْغَرَض}.
+? What links 2:6 to 2:2–5? | Contrast | Likeness | A question | An oath | “By their opposites things are made clear.”
+? What is 7:26 on the garment of taqwā? | A step aside from the story | The end of the whole surah | An oath by a garment | A law about trade | {ٱسْتِطْرَاد}.
+ex 7:26
+
+= The hardest link: 75:16 | Watch scholars at work on a puzzle.
+ex 75:14-21
+@itqan وجه مناسبتها لأول السورة وآخرها عسر جدا فإن السورة كلها في أحوال القيامة | the way it is linked with the start and end of the surah is very difficult: for the whole surah is on the states of the Resurrection
+@itqan وهو الإصغاء إلى الوحي وتفهم ما يرد منه | and that is listening to the revelation, and understanding what comes of it
+> Four ayahs tell the Prophet not to move his tongue in haste. Around them: the Last Day. Three answers:
+# Answer | Weigh it
+- the words are said to the sinner as he reads his record (al-Qaffāl) | neat, but against the sound report of Ibn ʿAbbās
+- {ٱلْعَاجِلَة}: people love haste (75:20), and here even haste in **good** is slowed | the word itself links them
+- after the record of deeds comes the record of guidance, as in al-Kahf 18:49, 54 | a habit of the Quran
+> Ibn ʿĀshūr’s way: the event happened **while** this very surah was coming down, and the words were set where they fell, like a teacher who stops to say “listen first”, then goes on.
+* العاجلة | the hasty world, what is near
+* الإصغاء | listening closely
+* عسر | difficult
+* التلقي | receiving
+? Why is al-Qaffāl’s answer not taken by most? | It goes against a sound report | It goes against a rule of grammar | It makes the surah too short | It was said by a later poet | The cause is reported in the Ṣaḥīḥ.
+? Which word links the four ayahs to what follows? | {ٱلْعَاجِلَةَ} | {بَنَانَهُۥ} | {ٱلْقَمَرُ} | {نَّاضِرَةٌ} | Haste, 75:20.
+? What does this puzzle teach? | A link may be hard and still worth seeking | A link must be found within a day | A hard link proves that a line is lost | A surah may have only one topic | “Very difficult”, he admits.
+! drills 75:16-20
+
+= Beginnings, ends and neighbors | Look at a surah from outside.
+@itqan وانظر إلى سورة القصص كيف بدئت بأمر موسى ونصرته | Look at Sūrat al-Qaṣaṣ: how it was begun with the affair of Moses and his being helped
+@itqan وقد جعل الله فاتحة سورة {قد أفلح المؤمنون} وأورد في خاتمتها {إنه لا يفلح الكافرون} فشتان ما بين الفاتحة والخاتمة | Allah made the opening of the surah “The believers have succeeded”, and brought at its close “the deniers do not succeed”: what a distance between opening and close!
+@razi أهلك الله أصحاب الفيل لتبقى قريش، وما قد ألفوا من رحلة الشتاء والصيف | Allah destroyed the people of the elephant so that Quraysh might remain, with what they were used to of the journey of winter and summer
+> The third links **two surahs**: the {لِ} of {لِإِيلَٰفِ} (106:1) hangs on the end of al-Fīl. Not all agree: others hang it on {فَلْيَعْبُدُوا۟}.
+# Pair | Link
+- 23:1 and 23:117 | who succeeds, who does not
+- 28:7 and 28:85 | “We will return him”; “will return you”
+- 105 and 106 | safety, then thanks
+* الفاتحة | the opening
+* الخاتمة | the close
+* شتان | what a distance!
+* الإيلاف | being accustomed; a safe pact
+? What echoes 28:7 “We will return him to you”? | 28:85 “will surely return you” | 28:88 “everything will perish” | 28:77 “do good to others” | 28:26 “hire him, father” | Moses’ return, and the Prophet’s.
+? What success does surah 23 close by denying? | That of the deniers | That of the patient | That of the traders | That of the angels | {لَا يُفْلِحُ ٱلْكَٰفِرُونَ}.
+? On what does {لِإِيلَٰفِ} hang in the first view? | The end of the surah before | The start of the surah after | The middle of the same surah | A line in al-Baqarah | {فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ}.
+ex 106:1-4
+
+= The map of a long surah | Draw al-Baqarah in one page.
+> Draz, in his book on the Great News, takes the longest surah as his test: so many rulings, stories and years; is it **one**? He finds a call, a law and a crown. Others draw a ring, with the change of qiblah and “a middle community” at the center (ayah 143 of 286).
+# Part | Ayahs | What it does
+- opening | 2:1–20 | three answers to guidance
+- the call to all | 2:21–39 | worship; Adam; the covenant
+- one nation’s record | 2:40–123 | a trust, and how it was broken
+- Abraham and the House | 2:124–152 | the trust passes on; the qiblah
+- the law of the new community | 2:153–283 | patience, fasting, family, spending, debt
+- close | 2:284–286 | hearing, obeying, a prayer
+> **Test the map**: does the end answer the start? {يُؤْمِنُونَ بِٱلْغَيْبِ} (2:3) … {ءَامَنَ ٱلرَّسُولُ} (2:285). Yes.
+> **Beware**: a ring is easy to draw if you choose your own borders. Set the borders by signs in the text (a new address, a change of rhyme, a repeated formula) **before** you look for symmetry.
+* الوحدة الموضوعية | unity of subject
+* المقطع | a section
+* المحور | an axis, center
+* الحدود | borders
+? What should set the borders of a section? | Signs in the text itself | The number of printed pages | The taste of the reader | The wish for symmetry | Address, rhyme, formula.
+? What stands near the middle of the surah? | The change of the qiblah | The ayah on writing debt | The story of the spider | The list of the prophets’ sons | 2:142–152.
+? How does the close answer the opening? | “They believe” becomes “the Messenger has believed” | “They fast” becomes “the nation has fasted” | “They traveled” becomes “they have returned” | “They asked” becomes “they were refused” | 2:3 and 2:285.
+ex 2:285
+
+= Old and new on “science” | Compare 21:30 across time.
+ex 21:30
+> Heavens and earth were {رَتْقًا}, joined, and He {فَتَقْنَٰهُمَا}, split them apart. Early views, in aṭ-Ṭabarī: they were one mass, and He parted them; or each was shut, and He opened the sky with **rain** and the earth with **plants**. He prefers the rain: for the next words are {وَجَعَلْنَا مِنَ ٱلْمَآءِ}, “and We made from water”.
+> Some modern writers read the birth of the universe here. Weigh it with the tools you have:
+# Question | Use
+- Does the word allow it? | {رَتْق}: joined; perhaps
+- Did the first hearers have a meaning? | yes: “have they not **seen**?”
+- Is the theory fixed? | theories change; the text does not
+- Is it needed for the argument? | no: the point is, One made them
+> Ibn ʿĀshūr allows a remark from science when the words bear it without strain, and it helps in the lesson; he does not make the ayah **depend** on it.
+@razi أكثر لطائف القرآن مودعة في الترتيبات والروابط | most of the subtleties of the Quran are laid up in the orderings and links
+* الرتق | joined, closed up
+* الفتق | splitting, opening
+* التفسير العلمي | tafsīr by natural science
+* التكلف | strain, forcing
+? What clue supports “rain and plants”? | The next words speak of water | The last words speak of mountains | The surah is named after rain | The verb is in the present | {وَجَعَلْنَا مِنَ ٱلْمَآءِ}.
+? What is the danger of tying an ayah to a theory? | Theories change | Theories are long | Theories are foreign | Theories are written | The text would seem to fall with it.
+? When does he allow a remark from science? | When the words bear it without strain | When the theory is the newest one | When no older view can be found | When the reader has asked for it | It must not be the base.
+! wroot naqis 3
+
+= Comparing five books | Finish with a table of your own.
+> Take one short surah and pass it through five books. Here al-ʿAṣr, on the first word.
+@kashshaf أقسم بصلاة العصر لفضلها | He swears by the ʿaṣr prayer, for its excellence
+@kashshaf أو أقسم بالزمان لما في مروره من أصناف العجائب | or He swears by time, for what is in its passing of all kinds of wonders
+# Book | What it would give you on 103:1
+- aṭ-Ṭabarī | the reports, and his choice: time in general
+- az-Zamakhsharī | three senses, each with a reason
+- ar-Rāzī | the same, with arguments for each, and a link to 102
+- al-Qurṭubī | what follows if one **swears** “by the ʿaṣr”
+- Ibn ʿĀshūr | the senses held together, and why **this** oath fits loss
+> **Method for any ayah**: (1) read it with no book; (2) aṭ-Ṭabarī for reports; (3) az-Zamakhsharī for eloquence; (4) Abū Ḥayyān or as-Samīn for grammar; (5) al-Qurṭubī for law; (6) Ibn ʿĀshūr for the whole; (7) write **three lines** of your own.
+> Next month: the sciences behind all of this: how the Quran was sent down, gathered, and studied.
+* العصر | time; late afternoon; its prayer
+* القسم | an oath
+* العجائب | wonders
+* الموازنة | weighing side by side
+? Which book asks what follows from swearing by it? | Al-Qurṭubī’s | Aṭ-Ṭabarī’s | Ar-Rāzī’s | As-Suyūṭī’s | The jurist’s question.
+? What comes before you open any book? | Reading the ayah on your own | Reading the longest book first | Asking which book is newest | Copying another man’s notes | Step one.
+? Why does time fit the topic of loss? | Our capital melts away in it | Our enemies sleep in it | Our prayers are long in it | Our names are kept in it | Each hour spent is gone.
+! drills 103:1-3
