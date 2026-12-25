@@ -11,26 +11,28 @@ for (const x of Q.words) {
   x.main = x.sg.filter(s => !s.A.includes('PREF') && !s.A.includes('SUFF'));
   x.pre = x.sg.filter(s => s.A.includes('PREF')); x.suf = x.sg.filter(s => s.A.includes('SUFF'));
 }
-const W = Q.words.filter(x => x.sg && x.main.length === 1);
-const has = (x, t) => x.main[0].A.includes(t);
-const per = x => x.main[0].A.find(t => /^[123][MF]?[SDP]$/.test(t));
+export const W = Q.words.filter(x => x.sg && x.main.length === 1);
+export const has = (x, t) => x.main[0].A.includes(t);
+export const per = x => x.main[0].A.find(t => /^[123][MF]?[SDP]$/.test(t));
 
 // ---- vocabulary ----
-export const gloss = rd('../content/glossary.txt').trim().split('\n').map(l => { const [k, d, g] = l.split('|'), [lem, p] = nfc(k).split('/'); return { id: nfc(k), lem, p, d: d || lem, g, n: 0, ex: [] }; });
-const byId = Object.fromEntries(gloss.map(g => [g.id, g]));
+export const gloss = rd('../content/glossary.txt').trim().split('\n').map(l => { return entry(l.split('|')); });
+const extra = rd('../content/glossary3.txt').trim().split('\n').map(l => { const [c, ...r] = l.split('|'); return { ...entry(r), c: +c }; });
+function entry([k, d, g]) { const [lem, p] = nfc(k).split('/'); return { id: nfc(k), lem, p, d: d || lem, g, n: 0, ex: [] }; }
+const all = [...gloss, ...extra], byId = Object.fromEntries(all.map(g => [g.id, g]));
 let total = 0;
 for (const a of morph) for (const w of a ?? []) for (const s of w.split('~')) { const [, p, ...t] = s.split('/'), A = t.join('/').split('|'); if (A.includes('PREF') || A.includes('SUFF')) continue; total++; const g = byId[`${nfc(A.find(z => z.startsWith('LEM:'))?.slice(4) ?? '')}/${p}`]; if (g) g.n++; }
 for (const x of Q.words) for (const s of x.main ?? []) { const g = byId[`${s.lem}/${s.p}`]; if (g) { if (x.main.length === 1 && !x.last && x.pre.length <= 1 && !x.suf.length) g.ex.push(x); } }
-for (const g of gloss) { if (!g.n) throw new Error('No occurrences: ' + g.id); if (g.ex.length < 2) for (const x of W) if (x.main[0].lem === g.lem && x.main[0].p === g.p) g.ex.push(x); const base = g.d.split(' / ').map(flat), exact = x => (base.includes(flat(x.w)) ? 0 : base.some(b => flat(x.w).replace(/^ال/, '') === b) ? 1 : 2) + (x.main[0].A.includes('PASS') ? 3 : 0); g.ex.sort((a, b) => exact(a) - exact(b) || (a.y.s < 50) - (b.y.s < 50) || a.sk.length - b.sk.length || a.y.g - b.y.g); }
+for (const g of all) { if (!g.n) throw new Error('No occurrences: ' + g.id); if (g.ex.length < 2) for (const x of W) if (x.main[0].lem === g.lem && x.main[0].p === g.p) g.ex.push(x); const base = g.d.split(' / ').map(flat), forms = g.d.split(' / ').map(nfc), exact = x => (forms.length > 1 && forms.includes(nfc(x.w)) ? -1 : base.includes(flat(x.w)) ? 0 : base.some(b => flat(x.w).replace(/^ال/, '') === b) ? 1 : 2) + (x.main[0].A.includes('PASS') ? 3 : 0); g.ex.sort((a, b) => exact(a) - exact(b) || (a.y.s < 50) - (b.y.s < 50) || a.sk.length - b.sk.length || a.y.g - b.y.g); }
 gloss.sort((a, b) => b.n - a.n);
 // Two glosses that share a main word are never offered against each other.
 const sense = g => g.g.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 2 && !['the', 'one', 'who', 'and', 'all', 'most', 'ever', 'very', 'past', 'verb', 'before', 'future', 'with'].includes(w));
 const twins = [['indeed', 'certainly'], ['mercy', 'compassionate'], ['merciful', 'mercy'], ['forgive', 'forgiving'], ['people', 'nation'], ['which', 'whoever'], ['that', 'which'], ['last', 'lasting']];
 const close = (a, b) => { const A = sense(a), B = sense(b); return A.some(w => B.includes(w)) || twins.some(([x, y]) => (A.includes(x) && B.includes(y)) || (A.includes(y) && B.includes(x))); };
-export const coverage = gloss.reduce((s, g) => s + g.n, 0) / total;
+export const coverage = all.reduce((s, g) => s + g.n, 0) / total;
 const nouns = gloss.filter(g => g.p !== 'V'), verbs = gloss.filter(g => g.p === 'V');
-export const vocabFor = (cat, i) => { const [pool, first] = cat <= 6 ? [nouns, 4] : [verbs, 7], slots = cat <= 6 ? 60 : 40, k = (cat - first) * 20 + i; return pool.slice(Math.round(k * pool.length / slots), Math.round((k + 1) * pool.length / slots)); };
-export const known = (cat, i) => { const out = []; for (let c = 4; c <= cat; c++) for (let l = 0; l < 20; l++) if (c < cat || l <= i) out.push(...vocabFor(c, l)); return out; };
+export const vocabFor = (cat, i) => { if (cat > 8) { const p = extra.filter(g => g.c === cat); return p.slice(Math.round(i * p.length / 20), Math.round((i + 1) * p.length / 20)); } const [pool, first] = cat <= 6 ? [nouns, 4] : [verbs, 7], slots = cat <= 6 ? 60 : 40, k = (cat - first) * 20 + i; return pool.slice(Math.round(k * pool.length / slots), Math.round((k + 1) * pool.length / slots)); };
+export const known = (cat, i) => { const out = []; for (let c = 4; c <= Math.min(cat, 15); c++) for (let l = 0; l < 20; l++) if (c < cat || l <= i) out.push(...vocabFor(c, l)); return out; };
 export const vocabItem = g => ({ d: g.d, g: g.g, n: g.n, ex: g.ex[0].w, au: Q.clip(g.ex[0].y, g.ex[0].i), r: Q.ref(g.ex[0].y) });
 
 // ---- phrases ----
@@ -41,6 +43,7 @@ export const phrases = rd('../content/phrases.txt').trim().split('\n').map(l => 
   throw new Error('Phrase not found: ' + a);
 });
 
+const like = (a, b) => (a.d.includes(' / ') === b.d.includes(' / ') ? 1 : 0) + (a.p === b.p ? 2 : 0);
 export function makeGrammar({ shuffle, ar, uniq, addMeaning }) {
   const easy = x => x.sk.length >= 2 && x.sk.length <= 8;
   const take = (list, n0, key = x => x.sk) => { const n = Math.ceil(n0); const s = new Set(), c = list.filter(x => easy(x) && !s.has(key(x)) && s.add(key(x))); const a = shuffle(c.filter(x => x.y.s >= 50)), b = shuffle(c.filter(x => x.y.s < 50)); const o = [...a, ...b].slice(0, n); if (o.length < Math.min(n, 4)) throw new Error('Too few examples: ' + o.length + '/' + n); return o; };
@@ -80,7 +83,7 @@ export function makeGrammar({ shuffle, ar, uniq, addMeaning }) {
       const all = uniq(Object.values(T).map(t => t[0])); return Object.keys(T).flatMap(k => takeP(L[k], Math.max(2, Math.ceil(n / 5))).map(p => pairQ(p, 'negp', 'nahw', 'What does the first word do to the verb here?', T[k][0], shuffle(all.filter(z => z !== T[k][0])).slice(0, 3), undefined))).map(z => (delete z.why, z)); },
     vocab(cat, i) {
       const now = vocabFor(cat, i), old = shuffle(known(cat, i).filter(g => !now.includes(g))).slice(0, 5), pool = known(cat, i).length > 12 ? known(cat, i) : gloss.slice(0, 40), out = [];
-      const wrong = g => { const s = new Set([g.g]); return shuffle(pool.filter(z => (z.p === 'V') === (g.p === 'V') && z !== g)).concat(shuffle(pool.filter(z => z !== g)), shuffle(gloss.filter(z => (z.p === 'V') === (g.p === 'V')))).filter(z => z.d !== g.d && !close(z, g) && !s.has(z.g) && s.add(z.g)).slice(0, 3); };
+      const wrong = g => { const s = new Set([g.g]); return shuffle(pool.filter(z => (z.p === 'V') === (g.p === 'V') && z !== g)).concat(shuffle(pool.filter(z => z !== g)), shuffle(gloss.filter(z => (z.p === 'V') === (g.p === 'V')))).filter(z => z.d !== g.d && !close(z, g) && !s.has(z.g) && s.add(z.g)).slice(0, 40).sort((a, b) => like(b, g) - like(a, g)).slice(0, 3); };
       for (const g of now) {
         const x = g.ex[Math.min(1, g.ex.length - 1)];
         out.push({ f: 'mean', s: 'vocabulary', q: 'What does this word mean?', ar: g.d, o: [g.g, ...wrong(g).map(z => z.g)] });
@@ -92,8 +95,10 @@ export function makeGrammar({ shuffle, ar, uniq, addMeaning }) {
     },
     phrase(cat, i) {
       const mine = phrases.filter(p => p.c === cat), upto = mine.filter((_, k) => Math.floor(k * 20 / mine.length) <= i), set = shuffle(upto).slice(0, 4), before = shuffle(phrases.filter(p => p.c < cat)).slice(0, 2);
-      return [...set, ...before].map(p => ({ f: 'phrase', s: 'comprehension', q: 'What does this mean?', ar: p.w, o: [p.g, ...shuffle(phrases.filter(z => z.g !== p.g && Math.abs(z.g.length - p.g.length) < 45)).slice(0, 3).map(z => z.g)], pl: { au: p.au } }));
+      return [...set, ...before].map(p => ({ f: 'phrase', s: 'comprehension', q: 'What does this mean?', ar: p.w, o: [p.g, ...shuffle(phrases.filter(z => z.g !== p.g && z.c <= Math.max(8, cat) && Math.abs(z.g.length - p.g.length) < 45)).slice(0, 3).map(z => z.g)], pl: { au: p.au } }));
     },
     phraseBlock: (cat, i) => { const mine = phrases.filter(p => p.c === cat); return mine.filter((_, k) => Math.floor(k * 20 / mine.length) === i); },
   };
 }
+
+export const words = { core: gloss.length, all: all.length };

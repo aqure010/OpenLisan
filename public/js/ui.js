@@ -1,6 +1,6 @@
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 // Inline text: **bold** and {arabic}
-export const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\{([^}]*)\}/g, '<span class="ar" lang="ar">$1</span>');
+export const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\{([^}]*)\}/g, (_, a) => `<span class="ar${a.length > 24 ? ' long' : ''}" lang="ar">${a}</span>`);
 // Wraps bare Arabic letters in plain text so they use the Quran font.
 export const auto = s => esc(s).replace(/[\u0600-\u06ff]+(?:[ ][\u0600-\u06ff]+)*/g, m => `<span class="ar" lang="ar">${m}</span>`);
 export const $ = (s, r = document) => r.querySelector(s);

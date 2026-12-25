@@ -1,7 +1,7 @@
 import { verifyGoogle } from './auth.js';
 import { mark, parseExam, TERMS_VERSION } from '../public/js/rules.js';
 
-const SESSION_DAYS = 60, MAX_ITEMS = 60, MAX_DAILY = 300, COURSES = new Set(['quranic-arabic']);
+const SESSION_DAYS = 60, MAX_ITEMS = 600, MAX_DAILY = 300, COURSES = new Set(['quranic-arabic']);
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, google_sub TEXT NOT NULL UNIQUE, name TEXT NOT NULL, created_at INTEGER NOT NULL, terms_version TEXT NOT NULL, terms_at INTEGER NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS sessions (token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, expires_at INTEGER NOT NULL)`,
@@ -33,7 +33,7 @@ async function currentUser(req, env) {
 export function cleanAttempt(a, now = Date.now()) {
   if (!a || typeof a !== 'object' || !COURSES.has(a.course) || typeof a.exam !== 'string' || !parseExam(a.exam) || typeof a.id !== 'string' || !/^[0-9a-f-]{36}$/.test(a.id)) return null;
   const cat = parseExam(a.exam).cat; if (cat > 64) return null;
-  if (!Array.isArray(a.items) || !a.items.length || a.items.length > MAX_ITEMS) return null;
+  if (!Array.isArray(a.items) || !a.items.length || a.items.length > (a.exam === 'P' ? MAX_ITEMS : 60)) return null;
   const items = [], seen = new Set();
   for (const x of a.items) {
     if (!Array.isArray(x) || !/^[0-9a-f]{8}$/.test(x[0]) || !/^[a-z]{2,16}$/.test(x[1]) || !/^\d{1,2}-\d{1,2}$/.test(x[2]) || seen.has(x[0])) return null;

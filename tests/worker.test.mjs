@@ -30,6 +30,7 @@ test('scores are marked again on the server', async () => {
 });
 test('learners only see their own results', async () => { const c = await signIn('other'); assert.equal((await (await call('/api/attempts?course=quranic-arabic', 'GET', null, c)).json()).recent.length, 0); });
 test('requests from other sites and signed-out requests are refused', async () => { const c = await signIn(); assert.equal((await call('/api/account', 'DELETE', null, c, 'https://evil.test')).status, 403); assert.equal((await call('/api/account', 'DELETE', null, c, null)).status, 403); assert.equal((await call('/api/attempts?course=quranic-arabic')).status, 401); });
+test('a long placement exam is accepted, but other exams stay short', () => { const i = [...Array(116)].map((_, n) => [String(n).padStart(8, '0'), 'sarf', '9-1', 1]); assert.ok(cleanAttempt(attempt({ exam: 'P', items: i }))); assert.equal(cleanAttempt(attempt({ exam: 'L:1-1', items: i })), null); });
 test('malformed results are refused', () => { for (const o of [{ exam: 'Z' }, { items: [] }, { items: [['x', 'letters', '1-1', 1]] }, { course: 'x' }, { id: '1' }, { items: Array(99).fill(['00000001', 'letters', '1-1', 1]) }]) assert.equal(cleanAttempt(attempt(o)), null); });
 test('signing out and deleting the account really end access', async () => {
   const c = await signIn(); await call('/api/auth/logout', 'POST', {}, c); assert.equal((await (await call('/api/me', 'GET', null, c)).json()).user, null);

@@ -38,9 +38,11 @@ export async function compose(id, getCat, opt = {}) {
 }
 // Placement asks for skills, never for names of rules.
 const PLACE = { 1: [['glyph', 3], ['hearletter', 3], ['firstletter', 3], ['whichplace', 3]], 2: [['read', 6], ['hearword', 2], ['inword', 2], ['wordaudio', 2]], 3: [['waqf', 3], ['nun', 3], ['follow', 3], ['mim', 1], ['ra', 1], ['allah', 1]] };
-const LATER = [['mean', 3], ['incontext', 3], ['phrase', 2]], GRAMMAR = { 4: ['pos', 'def', 'gender', 'root'], 5: ['pron', 'idafa', 'kase', 'def'], 6: ['kase', 'number', 'idafa', 'gender'], 7: ['perf', 'obj', 'pass', 'tense'], 8: ['impf', 'negp', 'pass', 'tense'] };
-for (let c = GATE_CATEGORY + 1; c <= LAST_WRITTEN; c++) PLACE[c] = [...LATER, ...GRAMMAR[c].map(f => [f, 1])];
-async function placementPart(c, getCat) { const { pool } = await getCat(c), all = Object.entries(pool).flatMap(([l, qs]) => tag(qs, l)); const seen = new Set(); return PLACE[c].flatMap(([f, n]) => shuffle(all.filter(q => q.f === f)).filter(q => !seen.has(q.i) && seen.add(q.i)).slice(0, n)); }
+const LATER = [['mean', 3], ['incontext', 3], ['phrase', 2]], GRAMMAR = { 4: ['pos', 'def', 'gender', 'root'], 5: ['pron', 'idafa', 'kase', 'def'], 6: ['kase', 'number', 'idafa', 'gender'], 7: ['perf', 'obj', 'pass', 'tense'], 8: ['impf', 'negp', 'pass', 'tense'],
+  9: ['wazn', 'who', 'time', 'voice'], 10: ['vform', 'vform', 'ptype', 'voice'], 11: ['vform', 'vform', 'ptype', 'wazn'], 12: ['rkind', 'wroot', 'who', 'voice'], 13: ['rkind', 'wroot', 'who', 'voice'], 14: ['ptype', 'ptype', 'wazn', 'wazn2'], 15: ['sing', 'sing', 'wazn', 'rkind'] };
+for (let c = GATE_CATEGORY + 1; c <= LAST_WRITTEN; c++) PLACE[c] = [...(c <= 8 ? LATER : [['mean', 3], ['phrase', 1]]), ...[...new Set(GRAMMAR[c])].map(f => [f, GRAMMAR[c].filter(x => x === f).length])];
+const LATER_MAX = Array.from({ length: LAST_WRITTEN - GATE_CATEGORY }, (_, i) => PLACE[GATE_CATEGORY + 1 + i]).flat().reduce((n, x) => n + x[1], 0);
+async function placementPart(c, getCat, asked = []) { const { pool } = await getCat(c), all = Object.entries(pool).flatMap(([l, qs]) => tag(qs, l)); const seen = new Set(asked.map(q => q.i)); return PLACE[c].flatMap(([f, n]) => shuffle(all.filter(q => q.f === f)).filter(q => !seen.has(q.i) && seen.add(q.i)).slice(0, n)); }
 
 export async function runExam(view, id, { getCat, title, course, opt = {}, onDone }) {
   const e = parseExam(id), instant = ['lesson', 'check', 'practice'].includes(e.kind);
@@ -50,7 +52,7 @@ export async function runExam(view, id, { getCat, title, course, opt = {}, onDon
   const answers = [], items = []; let n = 0, clock = 0, alive = true;
   const leave = ev => { ev.preventDefault(); ev.returnValue = ''; };
   const quit = () => { alive = false; cancelAnimationFrame(clock); stop(); removeEventListener('beforeunload', leave); document.removeEventListener('keydown', keys); };
-  const intro = { lesson: '10 questions. You see the answer after each one.', check: '15 questions from this week’s five lessons. You see the answer after each one.', cat: '30 questions from the whole category. Answers are shown at the end.', gate: `${qs.length} questions, then three passages to read aloud. Six questions are timed. Answers are shown at the end.`, placement: later ? 'Up to 60 questions on words, grammar and meaning, one category at a time. It stops when it finds your level, so stopping early is normal.' : 'Up to 36 questions in three parts: letters, marked words, and fluent reading. It stops when it finds your level, so stopping early is normal.', practice: 'Questions you missed, and others from your weaker lessons. These do not change your grades.' }[e.kind];
+  const intro = { lesson: '10 questions. You see the answer after each one.', check: '15 questions from this week’s five lessons. You see the answer after each one.', cat: '30 questions from the whole category. Answers are shown at the end.', gate: `${qs.length} questions, then three passages to read aloud. Six questions are timed. Answers are shown at the end.`, placement: later ? `Up to ${LATER_MAX} questions on words, grammar and meaning, one category at a time. It stops when it finds your level, so most people answer far fewer.` : 'Up to 36 questions in three parts: letters, marked words, and fluent reading. It stops when it finds your level, so stopping early is normal.', practice: 'Questions you missed, and others from your weaker lessons. These do not change your grades.' }[e.kind];
   view.innerHTML = `<div class="exam stack"><h1>${esc(title)}</h1><p>${intro}</p>${e.kind === 'practice' || e.kind === 'placement' ? '' : `<p>You need <strong>${PASS}%</strong> to pass. You can retake it as often as you like, with different questions.</p>`}<p>Some questions play audio, so turn your sound on.</p>${e.kind === 'gate' ? '<label class="agree"><input type="checkbox" id="xt"><span>Give me double time on the timed questions</span></label>' : ''}${needKey() ? key() : ''}<div class="row"><button class="btn" id="go">Start</button><a class="btn alt" href="#/c/${course.id}/course">Not now</a></div></div>`;
   function needKey() { return e.kind === 'placement' || e.kind === 'gate' || e.cat === 2 || e.cat === 3; }
   $('#go').onclick = () => { extraTime = !!$('#xt')?.checked; addEventListener('beforeunload', leave); document.addEventListener('keydown', keys); show(); };
@@ -84,7 +86,7 @@ ${q.k === 'follow' ? `<div class="follow" lang="ar">${q.w.map((w, i) => `<button
   async function next() {
     if (!alive) return; n++;
     if (n < qs.length) return show();
-    if (e.kind === 'placement' && placeFrom(items) > part && part < lastPart) { part++; qs = [...qs, ...await placementPart(part, getCat)]; return show(); }
+    if (e.kind === 'placement' && placeFrom(items) > part && part < lastPart) { part++; qs = [...qs, ...await placementPart(part, getCat, qs)]; return show(); }
     if (e.kind === 'gate' && mark(id, items, { aloud: 3 }).passed) return readAloud();
     finish();
   }

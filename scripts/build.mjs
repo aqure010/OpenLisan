@@ -4,9 +4,10 @@ import { createHash } from 'node:crypto';
 import * as Q from './quran.mjs';
 import { letters, byChar, near, look, places, areas, sifat } from '../content/letters.mjs';
 import { stages, planned, skills } from '../content/plan.mjs';
-import cat1 from '../content/cat1.mjs'; import cat2 from '../content/cat2.mjs'; import cat3 from '../content/cat3.mjs';
-import cat4 from '../content/cat4.mjs'; import cat5 from '../content/cat5.mjs'; import cat6 from '../content/cat6.mjs'; import cat7 from '../content/cat7.mjs'; import cat8 from '../content/cat8.mjs';
-import { makeGrammar, vocabFor, vocabItem, coverage, gloss } from './grammar.mjs';
+import { existsSync } from 'node:fs';
+import { LAST_WRITTEN } from '../public/js/rules.js';
+import { makeSarf } from './sarf.mjs';
+import { makeGrammar, vocabFor, vocabItem, coverage, words as allWords, W, has, per } from './grammar.mjs';
 const OUT = new URL('../public/courses/quranic-arabic/', import.meta.url);
 const V = { a: Q.F, i: Q.K, u: Q.D };
 const md5 = s => createHash('md5').update(s).digest('hex');
@@ -177,16 +178,17 @@ function block(b) {
 
 // ---- assemble ----
 const M = makeGrammar({ shuffle, ar, uniq }); Object.assign(G, Object.fromEntries(['pos', 'def', 'gender', 'number', 'kase', 'pron', 'obj', 'perf', 'impf', 'tense', 'pass', 'root', 'idafa', 'negp'].map(k => [k, M[k]])));
-const cats = [cat1, cat2, cat3, cat4, cat5, cat6, cat7, cat8]; let total = 0; const credits = {};
+Object.assign(G, makeSarf({ shuffle, ar, uniq, W, has, per }));
+const cats = []; for (let n = 1; existsSync(new URL(`../content/cat${n}.mjs`, import.meta.url)); n++) cats.push((await import(`../content/cat${n}.mjs`)).default); let total = 0; const credits = {};
 const meta = { id: 'quranic-arabic', language: 'Quranic Arabic', dir: 'rtl', pass: 80, skills, stages, categories: [] };
 for (const c of cats) {
   const pool = {};
   const lessons = c.lessons.map((l, i) => {
     const id = `${c.id}-${i + 1}`, qs = [];
-    for (const [q, ok, ...r0] of l.qs) { const r = [...r0], s = c.stage > 1 && !skills[r[r.length - 1]] ? 'nahw' : r.pop(), why = r.pop(); qs.push({ f: 'concept', s, q, o: [ok, ...r], why, oa: [ok, ...r].every(x => /^\{[^}]*\}$/.test(x)) ? 1 : 0 }); }
+    for (const [q, ok, ...r0] of l.qs) { const r = [...r0], s = c.stage > 1 && !skills[r[r.length - 1]] ? c.stage === 3 ? 'sarf' : 'nahw' : r.pop(), why = r.pop(); qs.push({ f: 'concept', s, q, o: [ok, ...r], why, oa: [ok, ...r].every(x => /^\{[^}]*\}$/.test(x)) ? 1 : 0 }); }
     for (const [g, ...a] of l.gen) qs.push(...G[g](...a));
     const intro = [], outro = [];
-    if (c.stage === 2) {
+    if (c.stage === 2 || c.stage === 3) {
       qs.push(...M.vocab(c.id, i), ...M.phrase(c.id, i));
       intro.push({ t: 'vocab', x: vocabFor(c.id, i).map(vocabItem) });
       const ph = M.phraseBlock(c.id, i); if (ph.length) outro.push({ t: 'phrases', x: ph.map(({ w, g, au, r }) => ({ w, g, au, r })) });
@@ -196,16 +198,18 @@ for (const c of cats) {
     for (const q of pool[id]) { if (q.k === 'mc') { if (new Set(q.o).size !== q.o.length || q.o.some(x => !x) || q.o.length < 2) throw new Error(`Bad options in ${id}: ${q.q} ${q.o}`); } if (!skills[q.s]) throw new Error(`Bad skill ${q.s} in ${id}`); }
     if (pool[id].length < 14) throw new Error(`${id} has only ${pool[id].length} questions`);
     total += pool[id].length;
-    return { id, title: l.title, goal: l.goal, body: [...intro, ...l.body.map(block), ...outro] };
+    const plain = t => t.replace(/[{}]/g, '');
+    return { id, title: plain(l.title), goal: plain(l.goal), body: [...intro, ...l.body.map(block), ...outro] };
   });
   if (lessons.length !== 20) throw new Error(`Category ${c.id} has ${lessons.length} lessons`);
   writeFileSync(new URL(`cat-${c.id}.json`, OUT), JSON.stringify({ id: c.id, lessons, pool }));
   meta.categories.push({ id: c.id, stage: c.stage, title: c.title, about: c.about, weeks: c.weeks, gate: !!c.gate, ready: true, lessons: lessons.map(({ id, title, goal }) => ({ id, title, goal })) });
   console.log(`Category ${c.id}: ${lessons.length} lessons, ${Object.values(pool).flat().length} questions`);
 }
-planned.forEach((p, i) => meta.categories.push({ id: cats.length + 1 + i, ...p, ready: false }));
-meta.core = { words: gloss.length, share: Math.floor(coverage * 100) };
+planned.slice(cats.length - 8).forEach((p, i) => meta.categories.push({ id: cats.length + 1 + i, ...p, ready: false }));
+meta.core = { words: allWords.all, share: Math.floor(coverage * 100) };
 writeFileSync(new URL('course.json', OUT), JSON.stringify(meta));
 writeFileSync(new URL('letters.json', OUT), JSON.stringify({ places, areas, letters: letters.map(l => ({ ...l, audio: commons(l.audio[0]), by: l.audio[1], lic: l.audio[2], page: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(l.audio[0].replace(/ /g, '_')), heavy: sifat.istila.includes(l.c) })) }));
 writeFileSync(new URL('../index.json', OUT), JSON.stringify([{ id: 'quranic-arabic', title: 'Quranic Arabic', native: 'العربية', about: 'Learn to read the Quran and understand it in Arabic, from the first letter to classical commentary.', categories: meta.categories.length, written: cats.length, lessons: cats.length * 20 }]));
-console.log(`${total} questions in all; ${meta.categories.length} categories; ${gloss.length} core words cover ${(coverage * 100).toFixed(1)}% of the text`);
+if (LAST_WRITTEN !== cats.length) throw new Error(`Set LAST_WRITTEN to ${cats.length} in public/js/rules.js`);
+console.log(`${total} questions in all; ${meta.categories.length} categories; ${allWords.all} words cover ${(coverage * 100).toFixed(1)}% of the text`);

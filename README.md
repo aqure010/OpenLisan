@@ -10,10 +10,11 @@ A free, open-source site for learning languages. The home page lists every langu
 |---|---|
 | Stage 1, Reading (categories 1–3): 60 lessons | Ready |
 | Stage 2, Foundations (categories 4–8): 100 lessons, 336 core words, basic grammar | Ready |
+| Stage 3, Word science or ṣarf (categories 9–15): 140 lessons, 560 more words | Ready |
 | Placement exam, lesson tests, weekly checkpoints, category exams, fluency gate | Ready |
 | Grade book with strengths and weak spots, practice from missed questions | Ready |
 | Google sign-in, terms, privacy, data download, account deletion | Ready once a client ID is added |
-| Stages 3–11 (categories 9–64) | Planned week by week in `content/plan.mjs`, lessons not written |
+| Stages 4–11 (categories 16–64) | Planned week by week in `content/plan.mjs`, lessons not written |
 
 Nothing after category 3 opens until the reading fluency gate is passed.
 

@@ -1,0 +1,560 @@
+9|عَقَلُ/V|عَقَلَ / يَعْقِلُ|to understand, use reason
+9|مَلَكَتْ/V|مَلَكَ / يَمْلِكُ|to own, have power over
+9|يَحْزُن/V|حَزِنَ / يَحْزَنُ|to grieve
+9|حَشَرَ/V|حَشَرَ / يَحْشُرُ|to gather, assemble
+9|لَبِثَ/V|لَبِثَ / يَلْبَثُ|to remain, stay
+9|يَشْعُرُ/V|شَعَرَ / يَشْعُرُ|to perceive, sense
+9|قَدَرَ/V|قَدَرَ / يَقْدِرُ|to be able; to restrict
+9|لَعَنَ/V|لَعَنَ / يَلْعَنُ|to curse
+9|فَتَنُ/V|فَتَنَ / يَفْتِنُ|to test, put on trial
+9|مَكَرَ/V|مَكَرَ / يَمْكُرُ|to plot, scheme
+9|كَتَمَ/V|كَتَمَ / يَكْتُمُ|to conceal
+9|سَبَقَ/V|سَبَقَ / يَسْبِقُ|to go before, outrun
+9|نَفَخَ/V|نَفَخَ / يَنفُخُ|to blow, breathe into
+9|يَفْقَهُ/V|فَقِهَ / يَفْقَهُ|to comprehend deeply
+9|كَرِهَ/V|كَرِهَ / يَكْرَهُ|to dislike, hate
+9|فَتَحَ/V|فَتَحَ / يَفْتَحُ|to open, grant victory
+9|بَسَطَ/V|بَسَطَ / يَبْسُطُ|to spread, extend
+9|فَرِحَ/V|فَرِحَ / يَفْرَحُ|to rejoice
+9|خَسِرَ/V|خَسِرَ / يَخْسَرُ|to lose, suffer loss
+9|سَكَنَ/V|سَكَنَ / يَسْكُنُ|to dwell, find rest
+9|شَرِبَ/V|شَرِبَ / يَشْرَبُ|to drink
+9|صَدَقَ/V|صَدَقَ / يَصْدُقُ|to be truthful
+9|صَنَعُ/V|صَنَعَ / يَصْنَعُ|to craft, make
+9|نَكَحَ/V|نَكَحَ / يَنكِحُ|to marry
+9|غَلَبُ/V|غَلَبَ / يَغْلِبُ|to overcome, defeat
+9|صَرَفَ/V|صَرَفَ / يَصْرِفُ|to turn away, avert
+9|عَدَلَ/V|عَدَلَ / يَعْدِلُ|to be just; to set as equal
+9|كَشَفَ/V|كَشَفَ / يَكْشِفُ|to remove, uncover
+9|زَعَمَ/V|زَعَمَ / يَزْعُمُ|to claim, allege
+9|قُطِعَ/V|قَطَعَ / يَقْطَعُ|to cut
+9|مَنَعَ/V|مَنَعَ / يَمْنَعُ|to prevent, withhold
+9|حَبِطَ/V|حَبِطَ / يَحْبَطُ|to come to nothing (of deeds)
+9|يَحْذَرُ/V|حَذِرَ / يَحْذَرُ|to beware, be cautious
+9|قَعَدَ/V|قَعَدَ / يَقْعُدُ|to sit
+9|حَلَفْ/V|حَلَفَ / يَحْلِفُ|to swear an oath
+9|جَحَدُ/V|جَحَدَ / يَجْحَدُ|to reject knowingly
+9|سَلَكَ/V|سَلَكَ / يَسْلُكُ|to insert, make go along
+9|كَذَبَ/V|كَذَبَ / يَكْذِبُ|to lie
+9|عَرَضَ/V|عَرَضَ / يَعْرِضُ|to present, display
+9|يَقْرَبُ/V|قَرِبَ / يَقْرَبُ|to approach
+9|لَبَسْ/V|لَبَسَ / يَلْبِسُ|to mix, make obscure
+9|سَخِرَ/V|سَخِرَ / يَسْخَرُ|to ridicule
+9|طَبَعَ/V|طَبَعَ / يَطْبَعُ|to seal, stamp
+9|فَسَقَ/V|فَسَقَ / يَفْسُقُ|to defy, go beyond bounds
+9|نَبَذَ/V|نَبَذَ / يَنبِذُ|to throw, cast off
+9|نَزَعَ/V|نَزَعَ / يَنزِعُ|to pull out, strip away
+9|بَخِلَ/V|بَخِلَ / يَبْخَلُ|to be stingy
+9|فَطَرَ/V|فَطَرَ / يَفْطُرُ|to originate, bring into being
+9|ظَهَرَ/V|ظَهَرَ / يَظْهَرُ|to appear, prevail
+9|تَبِعَ/V|تَبِعَ / يَتْبَعُ|to follow
+9|يَقْبَلُ/V|قَبِلَ / يَقْبَلُ|to accept
+9|فَرَضَ/V|فَرَضَ / يَفْرِضُ|to ordain, make obligatory
+9|يَلْعَبْ/V|لَعِبَ / يَلْعَبُ|to play
+9|رَكِبَ/V|رَكِبَ / يَرْكَبُ|to ride, board
+9|قَذَفَ/V|قَذَفَ / يَقْذِفُ|to hurl
+9|يَنطِقُ/V|نَطَقَ / يَنطِقُ|to speak, utter
+9|يَهْبِطُ/V|هَبَطَ / يَهْبِطُ|to descend
+9|يَطْمَعُ/V|طَمِعَ / يَطْمَعُ|to hope eagerly, covet
+9|كَبُرَ/V|كَبُرَ / يَكْبُرُ|to be great, grievous
+9|نَفَرَ/V|نَفَرَ / يَنفِرُ|to go forth, march out
+9|عَجِبُ/V|عَجِبَ / يَعْجَبُ|to wonder, be amazed
+9|خَسَفَ/V|خَسَفَ / يَخْسِفُ|to make the earth swallow
+9|يَعْمَهُ/V|عَمِهَ / يَعْمَهُ|to wander blindly
+9|حَضَرَ/V|حَضَرَ / يَحْضُرُ|to be present
+9|حَفِظَ/V|حَفِظَ / يَحْفَظُ|to guard, preserve
+9|يُنقَصُ/V|نَقَصَ / يَنقُصُ|to decrease, reduce
+9|ضَحِكَتْ/V|ضَحِكَ / يَضْحَكُ|to laugh
+9|نَقَضَتْ/V|نَقَضَ / يَنقُضُ|to break (a covenant)
+9|يَصْفَحُ/V|صَفَحَ / يَصْفَحُ|to overlook a wrong
+9|غَضِبَ/V|غَضِبَ / يَغْضَبُ|to be angry
+9|نَكَثَ/V|نَكَثَ / يَنكُثُ|to break one's word
+9|نَزَلَ/V|نَزَلَ / يَنزِلُ|to come down
+9|خَتَمَ/V|خَتَمَ / يَخْتِمُ|to set a seal on
+9|يَرْكَعُ/V|رَكَعَ / يَرْكَعُ|to bow
+9|ذُبِحَ/V|ذَبَحَ / يَذْبَحُ|to slaughter
+9|قَبَضْ/V|قَبَضَ / يَقْبِضُ|to grasp, withhold
+9|يَشْفَعُ/V|شَفَعَ / يَشْفَعُ|to intercede
+9|دَفَعْ/V|دَفَعَ / يَدْفَعُ|to repel, hand over
+9|هَلَكَ/V|هَلَكَ / يَهْلِكُ|to perish
+9|شَرَحَ/V|شَرَحَ / يَشْرَحُ|to open up, expand
+10|نَبَّأَ/V||to inform
+10|أُدْخِلَ/V|أَدْخَلَ|to admit, make enter
+10|عَذَّبَ/V||to punish
+10|أَرَيْ/V|أَرَىٰ|to show
+10|حَرَّمَ/V||to forbid, make sacred
+10|بُشِّرَ/V|بَشَّرَ|to give good news
+10|نَجَّى/V|نَجَّىٰ|to rescue
+10|بَيَّنُ/V|بَيَّنَ|to make clear
+10|أَعْرَضَ/V||to turn away from
+10|وَلَّى/V|وَلَّىٰ|to turn (the face), turn back
+10|أَبْصَرَ/V||to see, perceive with the eye
+10|أَصْلَحَ/V||to set right, reconcile
+10|أَغْنَتْ/V|أَغْنَىٰ|to enrich, be of use
+10|أَصْبَحَ/V||to become (by morning)
+10|قَدَّمَ/V||to send ahead
+10|أَفْلَحَ/V||to succeed
+10|جاهَدَ/V|جَاهَدَ|to strive hard
+10|زَيَّنَ/V||to adorn, make attractive
+10|جادَلُ/V|جَادَلَ|to argue, dispute
+10|أَنجَى/V|أَنجَىٰ|to deliver from danger
+10|بَدَّلَ/V||to exchange, alter
+10|أَسْلَمَ/V||to submit
+10|أَذاقَ/V|أَذَاقَ|to make taste
+10|سَخَّرَ/V||to make subservient
+10|أَماتَ/V|أَمَاتَ|to cause to die
+10|أَحْسَنَ/V||to do good, do well
+10|أَعَدَّ/V||to prepare
+10|كَلَّمَ/V||to speak to
+10|أَحَلَّ/V||to make lawful
+10|أَقْسَمُ/V|أَقْسَمَ|to swear, take an oath
+10|أَنشَأَ/V||to bring into being, raise up
+10|أَوْفَى/V|أَوْفَىٰ|to fulfil (a promise), give in full
+10|أَسَرَّ/V||to keep secret, confide
+10|مَتَّعْ/V|مَتَّعَ|to let enjoy
+10|أَمْسَكَ/V||to hold back, retain
+10|أُخْفِيَ/V|أَخْفَىٰ|to hide
+10|وَفَّى/V|وَفَّىٰ|to pay in full
+10|ذُكِّرَ/V|ذَكَّرَ|to remind
+10|أُعِيدُ/V|أَعَادَ|to return, do again
+10|أَنْعَمَ/V||to bless, bestow favor
+10|فَضَّلَ/V||to favor, prefer
+10|أُغْرِقُ/V|أَغْرَقَ|to drown (someone)
+10|أَحاطَ/V|أَحَاطَ|to encompass
+10|فَصَّلَ/V||to explain in detail
+10|أَدْرَى/V|أَدْرَىٰ|to make known
+10|أَنۢبَتَ/V|أَنبَتَ|to make grow
+10|أَتَمَّ/V||to complete, perfect
+10|هاجَرَ/V|هَاجَرَ|to emigrate
+10|قَدَّرَ/V||to measure out, determine
+10|أَفْسَدُ/V|أَفْسَدَ|to spread corruption
+10|يُبْدِيَ/V|أَبْدَىٰ|to reveal, disclose
+10|أَتْبَعَ/V||to pursue, make follow
+10|أُوذِيَ/V|ءَاذَىٰ|to hurt, harm
+10|أَخَّرَ/V||to delay, put off
+10|أَخْلَفُ/V|أَخْلَفَ|to break a promise
+10|كَفَّرَ/V||to remit, wipe away sins
+10|سَوَّى/V|سَوَّىٰ|to proportion, make level
+10|أَطْعَمَ/V||to feed
+10|مَكَّ/V|مَكَّنَ|to establish, give power
+10|أَسْمَعَ/V||to make hear
+10|يُوقِنُ/V|أَيْقَنَ|to be certain
+10|حاجَّ/V|حَاجَّ|to dispute with
+10|أَعْلَن/V|أَعْلَنَ|to declare openly
+10|زَكَّى/V|زَكَّىٰ|to purify
+10|يُنظَرُ/V|أَنظَرَ|to give respite
+10|صَلَّى/V|صَلَّىٰ|to pray; to bless
+10|أَخْزَيْ/V|أَخْزَىٰ|to disgrace
+10|قَطَّعَ/V||to cut to pieces
+10|أَوْرَثَ/V||to give as inheritance
+10|عاهَدَ/V|عَاهَدَ|to make a covenant
+10|وَصَّى/V|وَصَّىٰ|to enjoin, charge
+10|أَعْجَبَ/V||to please, impress
+10|أَذْهَبَ/V||to remove, take away
+10|أَنابَ/V|أَنَابَ|to turn back (to Allah)
+10|يَسَّرَ/V||to make easy
+10|أَضاعُ/V|أَضَاعَ|to waste, neglect
+10|ثَبَّتْ/V|ثَبَّتَ|to make firm
+10|أَحْصَى/V|أَحْصَىٰ|to count, record
+10|يُضاعِفُ/V|ضَاعَفَ|to multiply
+10|يُسارِعُ/V|سَارَعَ|to hasten
+11|افْتَرَى/V|ٱفْتَرَىٰ|to invent (a lie)
+11|اسْتَوَى/V|ٱسْتَوَىٰ|to be equal; to rise over
+11|اخْتَلَفَ/V|ٱخْتَلَفَ|to differ
+11|ابْتَغَى/V|ٱبْتَغَىٰ|to seek
+11|اسْتَجابَ/V|ٱسْتَجَابَ|to respond, answer
+11|تَوَفَّى/V|تَوَفَّىٰ|to take (the soul) at death
+11|اسْتُهْزِئَ/V|ٱسْتَهْزَأَ|to mock
+11|اشْتَرَى/V|ٱشْتَرَىٰ|to buy, trade
+11|اسْتَعْجَلَ/V|ٱسْتَعْجَلَ|to seek to hasten
+11|تَبَيَّنَ/V||to become clear
+11|انقَلَبَ/V|ٱنقَلَبَ|to turn around, return
+11|يَتَفَكَّرُ/V|تَفَكَّرَ|to reflect
+11|انتَهَى/V|ٱنتَهَىٰ|to stop, desist
+11|اسْتَمَعَ/V|ٱسْتَمَعَ|to listen attentively
+11|اعْتَدَى/V|ٱعْتَدَىٰ|to transgress
+11|تَعالَى/V|تَعَالَىٰ|to be exalted; come!
+11|تَرَبَّصْ/V|تَرَبَّصَ|to wait, watch for
+11|اصْطَفَى/V|ٱصْطَفَىٰ|to choose, select
+11|اسْتَأْذَنَ/V|ٱسْتَأْذَنَ|to ask permission
+11|تَمَتَّعَ/V||to enjoy oneself
+11|تَقَبَّلَ/V||to accept graciously
+11|اجْتَبَى/V|ٱجْتَبَىٰ|to choose for oneself
+11|اسْتَقامُ/V|ٱسْتَقَامَ|to be upright, steadfast
+11|ارْتابَ/V|ٱرْتَابَ|to have doubts
+11|يَتَساءَلُ/V|تَسَاءَلَ|to ask one another
+11|اجْتَنَبُ/V|ٱجْتَنَبَ|to avoid, keep away from
+11|تَبارَكَ/V|تَبَارَكَ|to be blessed
+11|انطَلَقَ/V|ٱنطَلَقَ|to set off, set out
+11|ابْتَلَى/V|ٱبْتَلَىٰ|to test, try
+11|ارْتَدَّ/V|ٱرْتَدَّ|to turn back, renounce
+11|اخْتَصَمُ/V|ٱخْتَصَمَ|to quarrel
+11|ازْدادُ/V|ٱزْدَادَ|to increase (oneself)
+11|تَفَرَّقَ/V||to become divided
+11|يَنتَظِرُ/V|ٱنتَظَرَ|to wait
+11|اسْتَضْعَفُ/V|ٱسْتَضْعَفَ|to treat as weak, oppress
+11|اشْتَهَتْ/V|ٱشْتَهَىٰ|to desire
+11|تَزَكَّى/V|تَزَكَّىٰ|to purify oneself
+11|اضْطُرَّ/V|ٱضْطَرَّ|to force, compel
+11|اعْتَزَلَ/V|ٱعْتَزَلَ|to withdraw from
+11|افْتَدَى/V|ٱفْتَدَىٰ|to ransom oneself
+11|الْتَقَى/V|ٱلْتَقَىٰ|to meet one another
+11|تَنازَعُ/V|تَنَازَعَ|to dispute together
+11|يَسْتَبْشِرُ/V|ٱسْتَبْشَرَ|to rejoice at good news
+11|تَنَزَّلَتْ/V|تَنَزَّلَ|to come down in stages
+11|انتَصَرَ/V|ٱنتَصَرَ|to defend oneself, retaliate
+11|تَصَدَّقَ/V||to give charity
+11|اسْتَمْتَعَ/V|ٱسْتَمْتَعَ|to make use of, enjoy
+11|انتَقَمْ/V|ٱنتَقَمَ|to take retribution
+11|يَسْتَأْخِرُ/V|ٱسْتَأْخَرَ|to lag, seek to delay
+11|يَنۢبَغِي/V|ٱنۢبَغَىٰ|to be fitting
+11|اسْتَبَقَ/V|ٱسْتَبَقَ|to race one another
+11|تَبَرَّأَ/V||to disown
+11|تَطَهَّرْ/V|تَطَهَّرَ|to cleanse oneself
+11|اكْتَسَبَ/V|ٱكْتَسَبَ|to acquire, earn
+11|اعْتَصَمُ/V|ٱعْتَصَمَ|to hold fast
+11|يَسْتَفْتُ/V|ٱسْتَفْتَىٰ|to ask for a ruling
+11|يَمْتَرُ/V|ٱمْتَرَىٰ|to dispute out of doubt
+11|اسْتَخْلَفَ/V|ٱسْتَخْلَفَ|to make a successor
+11|اقْتَرَبَ/V|ٱقْتَرَبَ|to draw near
+11|يَعْتَذِرُ/V|ٱعْتَذَرَ|to make excuses
+11|انشَقَّ/V|ٱنشَقَّ|to split apart
+11|تَواصَ/V|تَوَاصَىٰ|to urge one another
+11|اسْتَعِينُ/V|ٱسْتَعَانَ|to seek help
+11|تَلَقَّى/V|تَلَقَّىٰ|to receive
+11|تَشابَهَ/V|تَشَابَهَ|to resemble one another
+11|اقْتَتَلَ/V|ٱقْتَتَلَ|to fight one another
+11|يَتَدَبَّرُ/V|تَدَبَّرَ|to ponder deeply
+11|اقْتَرَفْ/V|ٱقْتَرَفَ|to commit
+11|اخْتارَ/V|ٱخْتَارَ|to pick, choose
+11|اسْتَعِذْ/V|ٱسْتَعَاذَ|to seek refuge
+11|اسْتَغاثَ/V|ٱسْتَغَاثَ|to cry for help
+11|اسْتَحَبُّ/V|ٱسْتَحَبَّ|to love more, prefer
+11|يَتَكَلَّمُ/V|تَكَلَّمَ|to speak
+11|اسْتَخْرَجَ/V|ٱسْتَخْرَجَ|to bring out, extract
+11|اهْتَزَّتْ/V|ٱهْتَزَّ|to stir, quiver
+11|اسْتَغْنَى/V|ٱسْتَغْنَىٰ|to be free of need
+11|يَسْتَبْدِلْ/V|ٱسْتَبْدَلَ|to take in exchange
+11|اسْتَمْسَكَ/V|ٱسْتَمْسَكَ|to cling firmly
+11|ابْيَضَّتْ/V|ٱبْيَضَّ|to turn white
+11|انفَضُّ/V|ٱنفَضَّ|to disperse
+12|يَذَرَ/V|يَذَرُ|to leave (present only)
+12|صَدَّ/V|صَدَّ / يَصُدُّ|to hinder, turn away
+12|رَدَّ/V|رَدَّ / يَرُدُّ|to return, send back
+12|ذاقُ/V|ذَاقَ / يَذُوقُ|to taste
+12|ساءَ/V|سَاءَ / يَسُوءُ|to be evil, grieve
+12|كادَ/V|كَادَ / يَكَادُ|to be on the point of
+12|أَذِنَ/V|أَذِنَ / يَأْذَنُ|to permit
+12|وَضَعَ/V|وَضَعَ / يَضَعُ|to put down, give birth
+12|أَمِنَ/V|أَمِنَ / يَأْمَنُ|to feel safe, trust
+12|قَصَّ/V|قَصَّ / يَقُصُّ|to relate (a story)
+12|حَقَّ/V|حَقَّ / يَحِقُّ|to be due, prove true
+12|يَضُرَّ/V|ضَرَّ / يَضُرُّ|to harm
+12|عادَ/V|عَادَ / يَعُودُ|to go back, return
+12|وَدَّ/V|وَدَّ / يَوَدُّ|to wish, love
+12|سارَ/V|سَارَ / يَسِيرُ|to travel
+12|مَنَّ/V|مَنَّ / يَمُنُّ|to do a favor, remind of favors
+12|أُفِكَ/V|أَفَكَ / يَأْفِكُ|to turn from truth, falsify
+12|قَرَأَ/V|قَرَأَ / يَقْرَأُ|to read, recite
+12|وَعَظْ/V|وَعَظَ / يَعِظُ|to admonish, counsel
+12|غَرَّ/V|غَرَّ / يَغُرُّ|to delude
+12|حَلَلْ/V|حَلَّ / يَحِلُّ|to be lawful; to descend on
+12|مَدَّ/V|مَدَّ / يَمُدُّ|to stretch out
+12|وَرِثَ/V|وَرِثَ / يَرِثُ|to inherit
+12|يَصِفُ/V|وَصَفَ / يَصِفُ|to describe, attribute
+12|وَقَعَ/V|وَقَعَ / يَقَعُ|to fall, happen
+12|بَدَأَ/V|بَدَأَ / يَبْدَأُ|to begin, originate
+12|خَرَّ/V|خَرَّ / يَخِرُّ|to fall down (in prostration)
+12|هادُ/V|هَادَ / يَهُودُ|to be Jewish
+12|يَنالُ/V|نَالَ / يَنَالُ|to reach, attain
+12|يَصِلُ/V|وَصَلَ / يَصِلُ|to join, connect
+12|عُذْ/V|عَاذَ / يَعُوذُ|to take refuge
+12|مَرَّ/V|مَرَّ / يَمُرُّ|to pass by
+12|حاقَ/V|حَاقَ / يَحِيقُ|to surround, overwhelm
+12|خاضُ/V|خَاضَ / يَخُوضُ|to plunge into (vain talk)
+12|وَلَدَ/V|وَلَدَ / يَلِدُ|to beget, give birth to
+12|ظَلَّ/V|ظَلَّ / يَظَلُّ|to go on, stay (all day)
+12|زالَت/V|زَالَ / يَزَالُ|to cease
+12|هَمَّ/V|هَمَّ / يَهُمُّ|to intend, be about to
+12|كَفَّ/V|كَفَّ / يَكُفُّ|to restrain
+12|يَئِسَ/V|يَئِسَ / يَيْـَٔسُ|to despair
+12|كِيدُ/V|كَادَ / يَكِيدُ|to plan against
+12|طافَ/V|طَافَ / يَطُوفُ|to go around
+12|دامُ/V|دَامَ / يَدُومُ|to last, continue
+12|يَزِرُ/V|وَزَرَ / يَزِرُ|to bear a burden
+12|دَلَّ/V|دَلَّ / يَدُلُّ|to point out, show the way
+12|سِيقَ/V|سَاقَ / يَسُوقُ|to drive (along)
+12|ضاقَ/V|ضَاقَ / يَضِيقُ|to be narrow, distressed
+12|عَدَّ/V|عَدَّ / يَعُدُّ|to count
+12|باءَ/V|بَاءَ / يَبُوءُ|to incur, come back with
+12|وَسِعَ/V|وَسِعَ / يَسَعُ|to embrace, have room for
+12|ذَرَأَ/V|ذَرَأَ / يَذْرَأُ|to scatter, multiply creation
+12|مُلِئَتْ/V|مَلَأَ / يَمْلَأُ|to fill
+12|زاغَ/V|زَاغَ / يَزِيغُ|to swerve, deviate
+12|شَدَدْ/V|شَدَّ / يَشُدُّ|to strengthen, tie tight
+12|فَرَّتْ/V|فَرَّ / يَفِرُّ|to flee
+12|بَثَّ/V|بَثَّ / يَبُثُّ|to spread abroad
+12|وَهَنَ/V|وَهَنَ / يَهِنُ|to weaken, lose heart
+12|غَلَّ/V|غَلَّ / يَغُلُّ|to shackle; to defraud
+12|خانُ/V|خَانَ / يَخُونُ|to betray
+12|تَقَرَّ/V|قَرَّ / يَقَرُّ|to be comforted, settle
+12|يَسُومُ/V|سَامَ / يَسُومُ|to inflict on
+12|يَدْرَؤُا۟/V|دَرَأَ / يَدْرَأُ|to avert, ward off
+12|تَمَّ/V|تَمَّ / يَتِمُّ|to be complete
+12|خابَ/V|خَابَ / يَخِيبُ|to fail, be disappointed
+12|صَبَّ/V|صَبَّ / يَصُبُّ|to pour
+12|يَغُضُّ/V|غَضَّ / يَغُضُّ|to lower (gaze, voice)
+12|يَسْأَمُ/V|سَئِمَ / يَسْـَٔمُ|to grow weary
+12|فاتَ/V|فَاتَ / يَفُوتُ|to escape, be missed
+12|فازَ/V|فَازَ / يَفُوزُ|to triumph
+12|طابَ/V|طَابَ / يَطِيبُ|to be good, pleasing
+12|يَمِيلُ/V|مَالَ / يَمِيلُ|to lean, incline
+12|يَأْلَمُ/V|أَلِمَ / يَأْلَمُ|to feel pain
+12|وُقِفُ/V|وَقَفَ / يَقِفُ|to stop, make stand
+12|أَفَلَ/V|أَفَلَ / يَأْفُلُ|to set (of a star)
+12|خَفَّتْ/V|خَفَّ / يَخِفُّ|to be light
+12|يَلِجَ/V|وَلَجَ / يَلِجُ|to pass into, enter
+12|وَجِلَتْ/V|وَجِلَ / يَوْجَلُ|to tremble with fear
+12|حالَ/V|حَالَ / يَحُولُ|to come between
+12|فارَ/V|فَارَ / يَفُورُ|to boil, gush
+12|وَزَنُ/V|وَزَنَ / يَزِنُ|to weigh
+13|كَفَى/V|كَفَىٰ / يَكْفِى|to suffice
+13|عَسَى/V|عَسَىٰ|perhaps, it may be that
+13|عَفا/V|عَفَا / يَعْفُوا۟|to pardon
+13|عَصا/V|عَصَىٰ / يَعْصِى|to disobey
+13|خَلا/V|خَلَا / يَخْلُوا۟|to pass away; to be alone
+13|بَغَى/V|بَغَىٰ / يَبْغِى|to oppress; to desire
+13|يَرْجُوا۟/V|رَجَا / يَرْجُوا۟|to hope for, expect
+13|مَشَ/V|مَشَىٰ / يَمْشِى|to walk
+13|بَلَوْ/V|بَلَا / يَبْلُوا۟|to test (by good or ill)
+13|وَقَى/V|وَقَىٰ / يَقِى|to protect
+13|لَقُ/V|لَقِىَ / يَلْقَىٰ|to meet, encounter
+13|أَبَى/V|أَبَىٰ / يَأْبَىٰ|to refuse
+13|غَشِيَ/V|غَشِىَ / يَغْشَىٰ|to cover, overwhelm
+13|يَصْلَى/V|صَلِىَ / يَصْلَىٰ|to burn in (the Fire)
+13|تَدْرِي/V|دَرَىٰ / يَدْرِى|to know, be aware
+13|طَغَى/V|طَغَىٰ / يَطْغَىٰ|to exceed all limits
+13|سَقَى/V|سَقَىٰ / يَسْقِى|to give drink, water
+13|بَدا/V|بَدَا / يَبْدُوا۟|to become apparent
+13|بَنَى/V|بَنَىٰ / يَبْنِى|to build
+13|رَمَى/V|رَمَىٰ / يَرْمِى|to throw; to accuse
+13|هَوَى/V|هَوَىٰ / يَهْوِى|to fall, go down; to desire
+13|عَمِيَ/V|عَمِىَ / يَعْمَىٰ|to be blind
+13|حَىَّ/V|حَىَّ / يَحْيَىٰ|to live
+13|يَخْفَى/V|خَفِىَ / يَخْفَىٰ|to be hidden
+13|عَلا/V|عَلَا / يَعْلُوا۟|to be high; to be haughty
+13|تَعْثَ/V|عَثَا / يَعْثَىٰ|to do mischief
+13|عَتَ/V|عَتَا / يَعْتُوا۟|to be insolent, defy
+13|بَكَتْ/V|بَكَىٰ / يَبْكِى|to weep
+13|أَوَى/V|أَوَىٰ / يَأْوِى|to take shelter
+13|شَرَ/V|شَرَىٰ / يَشْرِى|to sell
+13|تَأْسَ/V|أَسِىَ / يَأْسَىٰ|to be sorry for
+13|مَضَى/V|مَضَىٰ / يَمْضِى|to go by, proceed
+13|شَقُ/V|شَقِىَ / يَشْقَىٰ|to be wretched
+13|رَبَتْ/V|رَبَا / يَرْبُوا۟|to grow, swell
+13|قَسَتْ/V|قَسَا / يَقْسُوا۟|to become hard (of hearts)
+13|كَسَوْ/V|كَسَا / يَكْسُوا۟|to clothe
+13|بَقِيَ/V|بَقِىَ / يَبْقَىٰ|to remain, last
+13|غَدَ/V|غَدَا / يَغْدُوا۟|to go out in the morning
+13|يَعْدُ/V|عَدَا / يَعْدُوا۟|to pass beyond bounds
+13|نَأَى/V|نَـَٔا / يَنْـَٔىٰ|to move far away
+13|مَحَوْ/V|مَحَا / يَمْحُوا۟|to erase
+13|غَوَى/V|غَوَىٰ / يَغْوِى|to err, be deluded
+13|تَمَنَّى/V|تَمَنَّىٰ|to wish, long for
+13|تَغْلُو/V|غَلَا / يَغْلُوا۟|to go to excess
+13|تَجَلَّى/V|تَجَلَّىٰ|to reveal itself in glory
+13|يَشْفِ/V|شَفَىٰ / يَشْفِى|to heal
+13|نَجا/V|نَجَا / يَنجُوا۟|to be saved
+13|رَعَ/V|رَعَىٰ / يَرْعَىٰ|to tend, observe
+13|يَزْنُ/V|زَنَىٰ / يَزْنِى|to commit adultery
+13|أَيّ/N||which, any
+13|أَعْلَم/N||more knowing
+13|إِذْن/N||permission
+13|مَيِّت/N||dead
+13|ضَلال/N|ضَلَال|error, being astray
+13|سُلْطان/N|سُلْطَان|authority, proof
+13|أَحْسَن/N||best, more beautiful
+13|مَتاع/N|مَتَاع|enjoyment, provision
+13|نَصِير/N||supporter
+13|حَرام/N|حَرَام|forbidden, sacred
+13|نَعَم/N|أَنْعَام|livestock
+13|عاقِبَة/N|عَاقِبَة|outcome, final end
+13|أَشَدّ/N|أَشَدُّ|stronger, more severe
+13|مَلَأ/N||chiefs, assembly of leaders
+13|حُكْم/N||judgment, wisdom
+13|جُند/N|جُنُود|troops
+13|مَصِير/N||destination
+13|سَواء/N|سَوَاء|equal, alike
+13|جَحِيم/N||blazing fire
+13|شَهادَة/N|شَهَادَة|testimony; what is seen
+13|امْرَأَت/N|ٱمْرَأَة|woman, wife
+13|كَيْد/N||strategy, plot
+13|مِيثاق/N|مِيثَاق|solemn pledge
+13|جُناح/N|جُنَاح|blame, sin
+13|بَأْس/N||might, violence
+13|وَراء/N|وَرَاء|behind, beyond
+13|أُنثَى/N|أُنثَىٰ|female
+13|طائِفَة/N|طَآئِفَة|party, group
+13|وَكِيل/N||trustee, guardian
+13|ظُلُمَة/N|ظُلُمَات|darkness, layers of dark
+13|فُلْك/N||ship
+14|مُتَّقي/N|مُتَّقِين|mindful of Allah (people)
+14|مُشْرِك/N||one who associates others with Allah
+14|مُسْلِم/N||one who submits
+14|مَعْرُوف/N||what is recognized as right
+14|فاسِق/N|فَاسِق|defiantly disobedient
+14|مُرْسَل/N||one sent as messenger
+14|خاسِر/N|خَاسِر|loser
+14|كاذِب/N|كَاذِب|liar
+14|غافِل/N|غَافِل|heedless
+14|مُنافِق/N|مُنَافِق|hypocrite
+14|لِقاء/N|لِقَاء|meeting
+14|ساجِد/N|سَاجِد|one who prostrates
+14|ساحِر/N|سَاحِر|magician
+14|مُفْسِد/N||one who spreads corruption
+14|مُسَمًّى/N||named, appointed (term)
+14|شاهِد/N|شَاهِد|witness present
+14|مُكَذِّب/N||one who denies the truth
+14|صابِر/N|صَابِر|patient
+14|مُصَدِّق/N||one who confirms
+14|مُعْرِض/N||one who turns away
+14|مُنكَر/N||what is rejected as wrong
+14|عالِم/N|عَالِم|knower
+14|مُهْتَدي/N|مُهْتَدِين|rightly guided
+14|تَأْوِيل/N||interpretation, outcome
+14|قائِم/N|قَآئِم|standing, established
+14|مُنذِر/N||warner
+14|مُسْرِف/N||one who goes to excess
+14|تَنزِيل/N||revelation, sending down
+14|ضالّ/N|ضَآلّ|one who has strayed
+14|خاشِع/N|خَاشِع|humbled in awe
+14|مُهِين/N||humiliating
+14|شاكِر/N|شَاكِر|thankful
+14|ابْتِغاء/N|ٱبْتِغَاء|seeking (noun)
+14|قادِر/N|قَادِر|able, powerful
+14|مُفْلِح/N||successful
+14|غالِب/N|غَالِب|victor
+14|حافِظ/N|حَافِظ|keeper, protector
+14|تَوّاب/N|تَوَّاب|ever accepting of repentance
+14|إِحْسان/N|إِحْسَان|excellence, doing good
+14|عامِل/N|عَامِل|worker, doer
+14|خالِق/N|خَالِق|creator
+14|مُعْجِز/N||one who frustrates or escapes
+14|عابِد/N|عَابِد|worshiper
+14|مُخْلِص/N||sincere, devoted
+14|ناصِر/N|نَاصِر|helper
+14|مَعْلُوم/N||known, fixed
+14|مَجْنُون/N||possessed, insane
+14|مُسْتَقَرّ/N||resting place, settled abode
+14|جاهِل/N|جَاهِل|ignorant
+14|مُصِيبَة/N||calamity
+14|قَتْل/N||killing
+14|مُقِيم/N||lasting, one who establishes
+14|مُخْتَلِف/N||differing, varied
+14|رَواسِي/N|رَوَاسِى|firm mountains
+14|طُغْيان/N|طُغْيَان|overstepping, tyranny
+14|مُحِيط/N||encompassing
+14|واسِع/N|وَاسِع|vast, all-embracing
+14|مُبَشِّر/N||bringer of good news
+14|مَبْعُوث/N||raised (from the dead)
+14|تَذْكِرَة/N||a reminder
+14|إِسْلام/N|إِسْلَام|submission (to Allah)
+14|مُقَرَّب/N||brought near
+14|مُبارَك/N|مُبَارَك|blessed
+14|ظاهِر/N|ظَاهِر|apparent, outward
+14|مُدْبِر/N||one turning his back
+14|عاكِف/N|عَاكِف|one who stays devoted
+14|شِقاق/N|شِقَاق|opposition, split
+14|اخْتِلاف/N|ٱخْتِلَاف|difference, alternation
+14|سائِل/N|سَآئِل|one who asks, beggar
+14|إِصْلاح/N|إِصْلَاح|setting right (noun)
+14|وارِث/N|وَارِث|heir
+14|مَفْعُول/N||done, carried out
+14|مُهاجِر/N|مُهَاجِر|emigrant
+14|كارِه/N|كَارِه|unwilling
+14|سابِق/N|سَابِق|foremost, one who outstrips
+14|أَقْرَب/N||nearer
+14|أَظْلَم/N||more unjust
+14|عِقاب/N|عِقَاب|penalty
+14|مَرْجِع/N||return, place of return
+14|مَأْوَى/N|مَأْوَىٰ|refuge, home
+15|آباء/N|آبَاء|fathers, forefathers
+15|رِجال/N|رِجَال|men
+15|قَرْن/N|قُرُون|generations
+15|ذِكْرَى/N|ذِكْرَىٰ|remembrance, reminder
+15|خَلْف/N||behind; successors
+15|بَرّ/N||land (not sea); kind
+15|جِنّ/N||jinn
+15|أَعْمَى/N|أَعْمَىٰ|blind (person)
+15|نَصِيب/N||share, portion
+15|حِزْب/N|أَحْزَاب|parties, allies
+15|حَمِيم/N||scalding water; close friend
+15|زِينَة/N||adornment
+15|مَكْر/N||scheme
+15|دابَّة/N|دَآبَّة|moving creature
+15|دَرَجَة/N||rank, degree
+15|مَوْلَى/N|مَوْلَىٰ|protector, patron
+15|ذَكَر/N||male
+15|دُبُر/N|أَدْبَار|backs, rear
+15|إِنس/N||human beings (not jinn)
+15|حَوْل/N||around
+15|ثَمَرَة/N|ثَمَرَات|fruits, produce
+15|أَهْواء/N|أَهْوَاء|whims, desires
+15|بَطْن/N|بُطُون|bellies
+15|رَأْس/N|رُءُوس|heads
+15|تَقْوَى/N|تَقْوَىٰ|mindfulness of Allah
+15|تُراب/N|تُرَاب|dust, soil
+15|حَمِيد/N||praiseworthy
+15|فاحِشَة/N|فَوَاحِش|indecencies
+15|بِنْت/N|بَنَات|daughters
+15|حُسْنَى/N|حُسْنَىٰ|the finest, best reward
+15|نَعِيم/N||bliss
+15|قُرْبَى/N|قُرْبَىٰ|kinship
+15|أَلْباب/N|أَلْبَاب|minds, understanding
+15|سُنَّة/N||established practice
+15|سَعِير/N||raging blaze
+15|فُؤاد/N|أَفْـِٔدَة|hearts, inner feelings
+15|مِيزان/N|مِيزَان|balance, scale
+15|صَبْر/N||patience
+15|بُشْرَى/N|بُشْرَىٰ|glad tidings
+15|ظَهْر/N|ظُهُور|backs, surfaces
+15|مِلَّة/N||creed, way of belief
+15|حَلِيم/N||forbearing
+15|مَلِك/N|مُلُوك|kings
+15|قِسْط/N||justice, fairness
+15|بَلاغ/N|بَلَاغ|conveying (the message)
+15|يَسِير/N||small, not difficult
+15|حَرَج/N||hardship, constraint
+15|شَكّ/N||doubt
+15|رِجْل/N|أَرْجُل|feet, legs
+15|غَضَب/N||wrath, anger
+15|بَلَد/N|بِلَاد|towns, lands
+15|حُدُود/N||limits
+15|ظِلّ/N|ظِلَال|shades
+15|صِدْق/N||truthfulness
+15|مَدِينَة/N|مَدَائِن|cities
+15|مَرَض/N||disease
+15|شَفاعَة/N|شَفَاعَة|intercession
+15|صَدَقَة/N|صَدَقَات|charitable gifts
+15|عِظام/N|عِظَام|bones
+15|غُلام/N|غُلَام|boy, youth
+15|ثَواب/N|ثَوَاب|recompense
+15|نَجْم/N|نُجُوم|stars
+15|صَيْحَة/N||a blast, a cry
+15|إِمام/N|أَئِمَّة|leaders, models
+15|لَحْم/N||meat, flesh
+15|فَقِير/N|فُقَرَاء|the needy
+15|طِين/N||clay
+15|أَفْواه/N|أَفْوَاه|mouths
+15|وِزْر/N|أَوْزَار|burdens
+15|كَفُور/N||very ungrateful
+15|مَوْعِد/N||appointed time or place
+15|نُطْفَة/N||a drop (of fluid)
+15|ثَمَن/N||price
+15|سَحاب/N|سَحَاب|clouds
+15|لَوْن/N|أَلْوَان|colors
+15|جِدار/N|جُدُر|walls
+15|عَرَبِيّ/N||Arabic
+15|عُنُق/N|أَعْنَاق|necks
+15|كَوْكَب/N|كَوَاكِب|planets, bright stars
+15|زُخْرُف/N||gold, ornament
