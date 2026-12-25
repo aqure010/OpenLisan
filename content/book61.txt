@@ -1,0 +1,378 @@
+= Law as a science of language | Meet ash-Shāfiʿī and {ٱلرِّسَالَة}.
+> Muḥammad ibn Idrīs ash-Shāfiʿī (150–204 AH) grew up among the tribe of Hudhayl, learned their poetry, then studied with Mālik. His {ٱلرِّسَالَة}, “the Letter”, is the first book we have on the **principles** of law: {أُصُول ٱلْفِقْه}. And it opens with language.
+@risala ومن جماع علم كتاب الله: العلم بأن جميع كتاب الله إنما نزل بلسان العرب | and from what sums up the knowledge of the Book of Allah: to know that all of the Book of Allah came down only in the tongue of the Arabs
+@risala لا يعلم من إيضاح جمل علم الكتاب أحد، جهل سعة لسان العرب، وكثرة وجوهه، وجماع معانيه، وتفرقها | no one will know how to make clear the sum of the knowledge of the Book who is ignorant of the breadth of the Arabs’ tongue, the many ways it has, and how its meanings gather and part
+> This month you learn how the jurists **read**. It is not a course in rulings: for your own practice, ask a qualified scholar.
+* أصول الفقه | the principles of law
+* البيان | making clear
+* السعة | breadth
+* الوجوه | ways, senses
+? What must one know to explain the Book, for ash-Shāfiʿī? | The breadth of the Arabic tongue | The names of all the caliphs | The number of its letters | The roads to every city | {سَعَة لِسَان ٱلْعَرَب}.
+? What is his book the first we have on? | The principles of law | The lives of the poets | The rules of recitation | The meters of verse | {أُصُول ٱلْفِقْه}.
+? What does this month teach? | How jurists read a text | What you must do in each case | Which school is the best | How courts are organized | A way of reading.
+! root 5
+
+= The program in one paragraph | Read the lines that founded a science.
+@risala فإنما خاطب الله بكتابه العرب … بلسانها، على ما تعرف من معانيها | for Allah addressed the Arabs by His Book only in their tongue, by what they know of its meanings
+@risala وأن فطرته أن يخاطب بالشيء منه عاما، ظاهرا، يراد به العام، الظاهر | and that it is its nature to address by a thing of it that is general, plain, by which the general, plain sense is meant
+@risala وعاما ظاهرا يراد به العام، ويدخله الخاص | and general, plain, by which the general is meant, and the special enters into it
+@risala وعاما ظاهرا، يراد به الخاص | and general, plain, by which the special is meant
+@risala وظاهرا يعرف في سياقه أنه يراد به غير ظاهره | and plain, yet it is known from its **context** that something other than its plain sense is meant
+> Four boxes. The whole month grows from them. Note {سِيَاق}, “context”, already in the second century.
+# Box | Example he gives
+- general, meant generally | “Allah is the Creator of **everything**”, 39:62
+- general, some excepted | 9:120: those who are able
+- general, special meant | “**the people** said to them”, 3:173
+- plain, other sense meant | “ask the **town**”, 12:82
+* العام | general
+* الخاص | special
+* الظاهر | the plain sense
+* السياق | the context
+? How do we know that a plain sense is not meant? | From the context | From the rhyme | From the script | From the length | {يُعْرَفُ فِى سِيَاقِهِۦ}.
+? Which box holds “ask the town”? | Plain, but another sense is meant | General, and meant generally | General, with some excepted | Special, and meant specially | Towns do not answer.
+? Whom did the Quran first address, he says? | The Arabs, by what they knew | The scholars, by what they wrote | The kings, by what they feared | The angels, by what they recite | In their own tongue.
+! kase NOM;ACC 4
+
+= General: what it is, what carries it | Learn the forms of {ٱلْعَام}.
+@itqan العام لفظ يستغرق الصالح له من غير حصر | {ٱلْعَام} is a word that takes in all that fits it, without limit
+# Form | Example
+- {كُلّ} | 55:26 {كُلُّ مَنْ عَلَيْهَا فَانٍ}
+- {ٱلَّذِى}, {ٱلَّذِينَ} | 2:277
+- {مَن}, {مَا}, {أَيّ} | 4:123 {مَن يَعْمَلْ سُوٓءًا يُجْزَ بِهِۦ}
+- a plural or class noun with {ٱلْ} | 23:1; 103:2 {ٱلْإِنسَٰنَ}
+- a noun in iḍāfah | 24:63 {عَنْ أَمْرِهِۦٓ}: **every** command of his
+- an indefinite after “no” or “not” | 2:256 {لَآ إِكْرَاهَ}
+> You know each of these from grammar. The jurist asks of each: **does it take in all?**
+> **Not general**: an indefinite in a positive sentence: “free **a** slave”: any one will do. That is {مُطْلَق}, unrestricted: one, but not which.
+* يستغرق | takes in fully
+* الحصر | a limit
+* المطلق | unrestricted
+* الصيغة | a form
+? Which form is general? | An indefinite after “no” | An indefinite after “yes” | A proper name after “O” | A number with its noun | {لَآ إِكْرَاهَ}.
+? What does {ٱلْ} do to {إِنسَٰن} in 103:2? | Makes it take in every human | Points to one man you both know | Makes it a name for Adam alone | Turns it into a description | So 103:3 can make an exception.
+? What does “free a slave” ask for? | Any one | Every one | A known one | The best one | {مُطْلَق}.
+! idafa 4
+
+= “The people said: the people …” | Read a general word with a special meaning, 3:173.
+ex 3:173
+% 3:173 ٱلَّذِينَ | اسم موصول بدل أو نعت | those who: relative
+% 3:173 ٱلنَّاسُ | فاعل قال | the people: doer of “said”
+% 3:173 جَمَعُوا۟ | فعل ماضٍ وفاعل خبر إن | have gathered: predicate of {إِنَّ}
+@risala فالدلالة بينة مما وصفت من أنه إنما جمع لهم بعض الناس دون بعض | so the proof is clear, from what I have described, that only some of the people gathered against them, not others
+@risala والعلم يحيط أن من لم يجمع لهم الناس كلهم، ولم يخبرهم الناس كلهم، ولم يكونوا هم الناس كلهم | and knowledge is complete that not all people gathered against them, nor did all people tell them, nor were they themselves all people
+@risala كان صحيحا في لسان العرب أن يقال | it was right in the tongue of the Arabs that it be said
+> Three groups in one ayah, each called {ٱلنَّاس}, or among them: the tellers, the army, those told. The tellers were four, he says.
+> **Lesson**: “general” is about the **form**; what is meant is asked separately.
+* يراد به | is meant by it
+* الدلالة | proof, what points to
+* بعض | some
+* دون | not, apart from
+? How many tellers were there, in ash-Shāfiʿī’s report? | Four | Forty | One hundred | All people | {أَرْبَعَة نَفَر}.
+? What proves that not everyone is meant? | The hearers were people too | The verb is in the past tense | The surah is a Madinan one | The word has no plural form | Each group leaves out the others.
+? What are the two separate questions? | The form, and what is meant | The root, and the measure | The writer, and the reader | The rhyme, and the meter | General in form; special in sense.
+! perf 3MP;3MS 3
+
+= What limits a general word? | Learn attached and separate limits.
+@itqan المتصل خمسة وقعت في القرآن | The attached are five, found in the Quran
+@itqan {وأحل الله البيع} خص منه البيوع الفاسدة وهي كثيرة بالسنة | “Allah has allowed trade”: from it unsound sales are excepted, and they are many, by the Sunnah
+# Attached to the sentence | Example
+- exception | 24:4–5 “except those who repent”
+- description | 4:23 “your wives **with whom you have lain**”
+- condition | 24:33 “**if** you know good in them”
+- limit | 2:222 “**until** they are pure”
+- part for whole | 3:97 “the people … **whoever is able**”
+> **Separate**: another ayah; a hadith; agreement; analogy. Ash-Shāfiʿī on 5:38: “the thief” is general; the Sunnah limits it to a guarded thing worth a quarter dinar.
+@risala ولولا الاستدلال بالسنة، وحكمنا بالظاهر … قطعنا من لزمه اسم سرقة | were it not for the proof from the Sunnah, and had we judged by the plain sense, we would cut whoever the name of theft applies to
+* التخصيص | limiting the general
+* المتصل | attached
+* المنفصل | separate
+* الاستثناء | exception
+? What limits 5:38 for ash-Shāfiʿī? | The Sunnah | A poem | The script | A dream | A quarter dinar, from a guarded place.
+? Which kind of limit is in 3:97? | Part for whole | A plain oath | A question | A second object | {مَنِ ٱسْتَطَاعَ}: {بَدَل}.
+? What would happen if we judged by the bare general word? | We would punish cases not meant | We would forget the whole ayah | We would change its grammar | We would lose its rhyme | The name fits more than the ruling.
+ex 3:97
+
+= Unrestricted and restricted | Decide when one ayah limits another.
+@itqan المطلق الدال على الماهية بلا قيد وهو مع المقيد كالعام مع الخاص | {ٱلْمُطْلَق} is what points to the thing itself with no restriction; and it is, beside {ٱلْمُقَيَّد}, like the general beside the special
+@itqan متى وجد دليل على تقييد المطلق صير إليه وإلا فلا | whenever a proof is found for restricting the unrestricted, it is turned to; and if not, no
+# Case | Unrestricted | Restricted | Result
+- blood | 5:3 “blood” | 6:145 “blood **poured out**” | restrict: one subject, one ruling
+- freeing a slave | 58:3 “a slave” | 4:92 “a **believing** slave” | debated: one ruling, two causes
+- witnesses | 2:282 | 65:2 “two **just** ones” | restrict
+- hands | 5:38 cutting | 5:6 “to the elbows” | no: two rulings, two causes
+> The jurists’ grid: same **ruling**? same **cause**? Both same: restrict. Both different: leave. One same: they differ.
+* المطلق | unrestricted
+* المقيد | restricted
+* الماهية | the thing itself, its essence
+* القيد | a restriction
+? Why is “blood” in 5:3 limited by 6:145? | Same subject and same ruling | Same rhyme and same length | Same surah and same year | Same number and same gender | Both match.
+? Which case is debated? | One ruling, two causes | One cause, one ruling | Two causes, two rulings | No cause, no ruling | Freeing a slave.
+? What does {مُطْلَق} point to? | The thing with no restriction | All things with no exception | One thing that both know | A thing that is now forbidden | One, unspecified.
+ex 6:145
+
+= The command | Ask what {ٱفْعَلْ} asks for.
+@itqan الأمر وهو طلب فعل غير كف وصيغته"افعل"و"ليفعل"وهي حقيقة في الإيجاب | The command: asking for an act, not a holding back; and its form is “do!” and “let him do!”; and it is literal for making a duty
+@qurtubi الأمر يقتضي الوجوب بمطلقه من غير قرينة | the command calls for obligation by itself, with no clue
+@qurtubi لأن الذم علق على ترك الأمر المطلق | for blame was hung upon leaving the unqualified command
+> The second and third are on 7:12: Iblīs was asked: “What kept you from bowing **when I commanded you**?” No clue but the command itself; and he was blamed.
+# View | A bare command means
+- most | duty, until a clue shows less
+- some | recommended, until a clue shows more
+- some theologians | wait: it could be either
+> So the debate is not on the clue, but on **where you start** when there is none.
+* الأمر | the command
+* الإيجاب | making a duty
+* القرينة | a clue
+* الذم | blame
+? What proof is taken from 7:12? | Iblīs was blamed for leaving a bare command | Iblīs was asked to give two witnesses | Iblīs was told the reason first | Iblīs was given time to think | {إِذْ أَمَرْتُكَ}.
+? Where do most scholars start with a bare command? | At duty | At advice | At permission | At doubt | {ٱلْوُجُوب}.
+? Which is a form of command? | {لِيَفْعَلْ} | {لَمْ يَفْعَلْ} | {قَدْ فَعَلَ} | {مَا فَعَلَ} | “Let him do.”
+ex 7:12
+
+= Many uses of one form | Tell a duty from a dare.
+@itqan والتهديد نحو: {اعملوا ما شئتم} إذ ليس المراد الأمر بكل عمل شاءوا | and threat, as in “do what you will” (41:40): for a command to do every deed they wish is not what is meant
+@itqan والتعجيز نحو: {فأتوا بسورة من مثله} إذ ليس المراد طلب ذلك منهم بل إظهار عجزهم | and showing inability, as in “bring a surah like it” (2:23): for asking it of them is not what is meant, but making their inability plain
+# Use | Example
+- duty | 2:43 “establish prayer”
+- recommended | 7:204 “listen to it”, outside prayer
+- permission | 5:2 “when you are free of iḥrām, **hunt**”
+- prayer | 7:151 “forgive me”
+- guidance in worldly things | 2:282 “call witnesses when you trade”
+- insult | 44:49 “Taste! You are the mighty, the noble!”
+- making equal | 52:16 “be patient or do not”
+- creating | 36:82 “Be!”
+> You met most of these in month 43 as **rhetoric**. Here the same list decides **law**.
+* التهديد | a threat
+* التعجيز | showing inability
+* الإباحة | permission
+* الإرشاد | guidance
+? What is “do what you will” in 41:40? | A threat | A gift | A prayer | A permission | The rest: “He sees what you do.”
+? What is “hunt” in 5:2? | A permission | A duty | A threat | A prayer | After a ban.
+? What decides which use is meant? | Clues in the passage and outside it | The number of letters in the verb | The first letter of the surah | The wish of the reader | {ٱلْقَرِينَة}.
+! wroot naqis 3
+
+= After a ban, and again and again | Work on two hard questions.
+@razi الأمر الوارد عقيب … ليس إلا للإباحة | the command that comes after a ban is only for permission
+@razi قالوا إنما تركنا الظاهر وعرفنا كون هذا الأمر للإباحة بالإجماع | they said: we left the plain sense, and knew that this command is for permission, only by agreement
+> On 2:187 “so **now** lie with them”. The two sides reach **one** ruling by two roads: the first has a rule (“after a ban: permission”); the second keeps “command = duty”, and needs a special proof here.
+# Ban | Then the command | Sense
+- 5:1 no hunting in iḥrām | 5:2 “hunt” | permission
+- 62:9 leave trade | 62:10 “spread through the land” | permission
+- 9:5 the sacred months | “then fight …” | back to what it was
+> A finer view: the command after a ban returns the thing to its state **before** the ban.
+> **Second question**: does “do it” mean **once**? Most: it asks for the act itself; once is enough unless a clue repeats it: “prayer at the sun’s decline” (17:78) comes with each day.
+* الحظر | a ban
+* عقيب | right after
+* الإجماع | agreement
+* التكرار | repetition
+? How do the two sides differ on 2:187? | In the road, not in the ruling | In the ruling, not in the road | In the reading of its first word | In the year when it came down | Both say: permission.
+? What does the finer view say? | The act goes back to its state before | The act becomes a duty for all | The act is banned a second time | The act is left to the judge | As it was.
+? How often does a bare command ask? | Once is enough | Every day | Three times | Without end | Unless a clue repeats.
+ex 62:9-10
+
+= The prohibition | Ask what {لَا تَفْعَلْ} does.
+@itqan النهي وهو طلب الكف عن فعل وصيغته"لا تفعل"وهي حقيقة في التحريم | the prohibition: asking to hold back from an act; its form is “do not do”; and it is literal for forbidding
+@risala وما نهى عنه رسول الله فهو على التحريم، حتى تأتي دلالة عنه على أنه أراد به غير التحريم | and what the Messenger of Allah forbade is taken as unlawful, until a proof comes from him that he meant by it something other than that
+@razi لأن النهي يدل على الفساد | since the prohibition points to unsoundness
+# Use | Example
+- unlawful | 17:32 “do not go near …”
+- disliked | 17:37 “do not walk in pride”, in as-Suyūṭī’s list
+- prayer | 3:8 “do not let our hearts swerve”
+- guidance | 5:101 “do not ask about things …”
+- outcome | 3:169 “do not think them dead”
+> **Unsound?** If someone **does** the forbidden act, does it count? A sale at the Friday call: sinful, says all; void, say some; valid, say others, for the ban is on the **delay**, not on the sale itself.
+* النهي | prohibition
+* التحريم | making unlawful
+* الفساد | unsoundness, being void
+* الكف | holding back
+? What is ash-Shāfiʿī’s starting point for a prohibition? | It is unlawful, until a proof shows less | It is disliked, until a proof shows more | It is advice, whatever the proof may show | It is unclear, and has to be left alone | {عَلَى ٱلتَّحْرِيم}.
+? What is 3:8 “do not let our hearts swerve”? | A prayer | A ban | A threat | An outcome | From servant to Lord.
+? Why do some hold a sale at the Friday call valid? | The ban is on the delay, not on the sale | The ban had been lifted by a later ayah | The ban was for the people of Madīnah | The ban is only a piece of friendly advice | Outside the act itself.
+ex 5:101
+
+= Spoken and understood | Draw the map of {ٱلدَّلَالَة}.
+@itqan المنطوق ما دل عليه اللفظ في محل النطق | {ٱلْمَنْطُوق}, the spoken, is what the word points to in the place of utterance
+@itqan فإن أفاد معنى لا يحتمل غيره فالنص | and if it gives a meaning that bears no other, it is {ٱلنَّص}
+@itqan أو مع احتمال غيره احتمالا مرجوحا فالظاهر | or with another being possible, but weaker: then it is {ٱلظَّاهِر}
+@itqan فإن حمل على المرجوح لدليل فهو تأويل | and if it is taken in the weaker sense because of a proof, that is {تَأْوِيل}
+# Grade | Example
+- {نَصّ}: one sense | 2:196 “that is **ten** in all”
+- {ظَاهِر}: a strong and a weak sense | 2:222 “until they are pure”
+- {مُؤَوَّل}: the weak sense, by proof | 17:24 “the wing of humbleness”
+- {مُجْمَل}: no sense stands out | 2:228 {قُرُوٓءٍ}
+> {مَنْطُوق} is what is said; {مَفْهُوم} is what follows from it, in the place of silence.
+* المنطوق | what is spoken
+* المفهوم | what is understood
+* النص | a text with one sense
+* المجمل | a text not yet clear
+? What makes “ten in all” a {نَصّ}? | It bears one meaning only | It has a number and an oath | It comes at the end of a page | It was explained by a poet | {لَا يَحْتَمِلُ غَيْرَهُۥ}.
+? What turns a {ظَاهِر} into a {مُؤَوَّل}? | A proof for the weaker sense | A wish for the easier sense | A change in the script | A pause in recitation | {لِدَلِيل}.
+? Why is {قُرُوٓءٍ} {مُجْمَل}? | It is shared by two opposed senses | It is a word taken from Persian | It is a plural with no singular | It is written in two ways | Purity, menses.
+ex 2:196
+
+= “Do not say uff”: more so | Learn {فَحْوَى ٱلْخِطَاب}.
+% 17:23 فَلَا | الفاء رابطة ولا ناهية | then do not: fāʾ of answer and a prohibition
+% 17:23 تَقُل | فعل مضارع مجزوم | say: a jazm verb
+% 17:23 أُفٍّ | اسم فعل مضارع بمعنى أتضجر | uff: a verb-noun, “I am annoyed”
+@itqan فحوى الخطاب كدلالة {فلا تقل لهما أف} على تحريم الضرب لأنه أشد | the drift of the words, as “do not say uff to them” points to striking being forbidden, since that is worse
+@risala فأقوى القياس أن يحرم الله في كتابه أو يحرم رسول الله القليل من الشيء، فيعلم أن قليله إذا حرم كان كثيره مثل قليله في التحريم أو أكثر | and the strongest analogy is that Allah in His Book, or the Messenger of Allah, forbids a little of a thing; so it is known that when its little is forbidden, its much is like its little in being forbidden, or more
+> Is it **language** or **analogy**? Ash-Shāfiʿī calls it the strongest analogy, and says that some refuse the name: “this is the very meaning of what was said”.
+# Silent case | Named case | Relation
+- striking parents | saying uff | worse: {فَحْوَىٰ}
+- burning an orphan’s goods | eating them, 4:10 | equal: {لَحْن}
+- a mountain of good | an atom of good, 99:7 | more so
+* الفحوى | the drift, what is all the more meant
+* لحن الخطاب | the equal case
+* المسكوت عنه | what is passed over in silence
+* الأولى | what is more fitting
+? Why is striking covered by 17:23? | It is worse than what is named | It is named in the next ayah | It is a word of the same root | It is found in an old law | {لِأَنَّهُۥٓ أَشَدّ}.
+? How does burning an orphan’s goods stand to eating them? | Equal: both destroy them | Lighter: the goods are not used | Unlike: one is done in anger | Better: nobody gains from it | {لَحْن ٱلْخِطَاب}.
+? What does ash-Shāfiʿī call this inference? | The strongest analogy | The weakest analogy | A kind of abrogation | A slip of the tongue | {أَقْوَى ٱلْقِيَاس}.
+ex 17:23
+
+= The opposite, understood | Learn {مَفْهُوم ٱلْمُخَالَفَة} and its limits.
+@itqan {إن جاءكم فاسق بنبأ فتبينوا} مفهومه أن غير الفاسق لا يجب التبين في خبره | “If a sinner brings you news, find out” (49:6): what is understood is that finding out is not a duty for the news of one who is not a sinner
+@itqan والأصح في الجملة أنها كلها حجة بشروط | and the sounder view, on the whole, is that all of them are proof, on conditions
+@itqan ومن ثم لم يعتبر الأكثرون مفهوم قوله: {وربائبكم اللاتي في حجوركم} | and hence most gave no weight to what is understood from “your step-daughters **who are in your care**” (4:23)
+# Kind | Example | Opposite
+- description | 49:6 “a sinner” | a trusted one: accept
+- condition | 65:6 “**if** they are pregnant, spend” | if not: debated
+- limit | 2:230 “**until** she marries another” | after that, allowed
+- number | 24:4 “eighty” | not less, not more
+- restriction | 1:5 “You **alone**” | none else
+> **When it fails**: the detail is only what is **usual** (4:23); or it answers a question; or it stresses how ugly an act is: 3:130 “do not take usury **doubled and redoubled**” does not allow a little.
+> Abū Ḥanīfah’s school does not count most of these as proof: silence, they say, is silence.
+* مفهوم المخالفة | the opposite, understood
+* الحجة | a proof
+* خرج مخرج الغالب | said by what is usual
+* الشرط | a condition
+? Why does “in your care” set no limit? | It names only what is usual | It was abrogated by 4:24 | It is a reading of few men | It is a noun in the plural | {خَرَجَ لِلْغَالِبِ}.
+? What does 3:130 not mean? | That a little usury is allowed | That much usury is forbidden | That the ban is a strong one | That trade is something else | The detail shows ugliness.
+? What do the Ḥanafīs say of most such opposites? | They are not proof | They are the best proof | They are proof in trade only | They are proof in poetry | Silence is silence.
+ex 49:6
+
+= Hints and needs | Read two finer kinds of pointing.
+> A text can point in two more ways. {ٱلِٱقْتِضَاء}: the words **need** something unsaid to be true or sound. {ٱلْإِشَارَة}: the words **show** something that they were not brought to say.
+# Kind | Text | What is drawn
+- need | 12:82 “ask the town” | its **people**
+- need | 4:23 “forbidden to you: your mothers” | **marrying** them
+- hint | 2:187 “until dawn” | one may wake at dawn still needing a bath, and the fast is sound
+- hint | 46:15 with 2:233 | thirty months less twenty-four: a child may be born at **six months**
+@risala إنما يخاطبون أباهم بمسألة أهل القرية وأهل العير، لأن القرية والعير لا ينبئان عن صدقهم | they are only telling their father to ask the people of the town and the people of the caravan; for the town and the caravan do not inform of their truthfulness
+> The six-months proof is told of ʿAlī (or Ibn ʿAbbās), and it saved a woman from punishment. A subtraction, and a life.
+* الاقتضاء | what the words need
+* الإشارة | what the words hint at
+* العير | a caravan
+* المقدر | understood, unsaid
+? What does “your mothers are forbidden” need? | The word “marrying” | The word “visiting” | The word “naming” | The word “helping” | An act, not a person.
+? What do 46:15 and 2:233 show together? | A birth at six months is possible | A fast of six months is a duty | A journey takes six months | A loan runs for six months | 30 − 24 = 6.
+? What marks a “hint”? | The text was not brought to say it | The text says it two times over | The text says it with an oath | The text denies it in plain words | A side light.
+ex 46:15
+
+= The Sunnah as {بَيَان} | Read how one text explains another.
+@risala وسنن رسول الله مع كتاب الله وجهان: أحدهما: نص كتاب، فاتبعه رسول الله كما أنزل الله، والآخر: جملة | and the practices of the Messenger of Allah with the Book of Allah are of two ways: one: a clear text of the Book, which the Messenger of Allah followed as Allah sent it down; and the other: a general statement
+@risala بين رسول الله فيه عن الله معنى ما أراد بالجملة | in which the Messenger of Allah made clear, from Allah, the meaning of what He intended by that statement
+@risala والوجه الثالث: ما سن رسول الله فيما ليس فيه نص كتاب | and the third way: what the Messenger of Allah set as practice in that on which there is no text of the Book
+# Statement in the Quran | Made clear by the Sunnah
+- “establish prayer” | five; their units and times
+- “give zakāh” | on what; how much
+- “complete the ḥajj” | its steps
+- 4:11 “your children” | not a killer; not across two faiths
+> “Take your rites from me”; “pray as you have seen me pray.” So a commentary with no hadith cannot give the law of a single ayah of command.
+* السنة | practice of the Prophet
+* الجملة | a general, brief statement
+* بين | made clear
+* سن | set as practice
+? What is the Sunnah to “establish prayer”? | Its explanation | Its abrogation | Its translation | Its exception | Times, units, acts.
+? On which way is there most debate? | Practice with no text in the Book | Practice that repeats the Book | Practice that explains the Book | Practice done before the Book | The third.
+? Who does not inherit under 4:11, by the Sunnah? | One who killed the parent | One who lives far away | One who is still unborn | One who has no brothers | The general is limited.
+ex 4:11
+
+= Literal and figurative | Define both with Ibn Jinnī.
+@khasais الحقيقة : ما أقر في الاستعمال على أصل وضعه في اللغة . والمجاز : ما كان بضد ذلك | The literal is what is kept in use on its first setting in the language; and the figurative is what is the opposite of that
+@khasais وإنما يقع المجاز ويعدل إليه عن الحقيقة لمعان ثلاثة ، وهي : الاتساع ، والتوكيد ، والتشبيه | the figurative occurs, and one turns to it from the literal, only for three things: widening, stress, and likening
+@burhan لا خلاف أن كتاب الله يشتمل على الحقائق وهي كل كلام بقي على موضوعه | there is no disagreement that the Book of Allah holds literal speech, which is all speech that stays in its setting
+> Jurists add **three** kinds of literal:
+# Kind | Example
+- of language ({لُغَوِيَّة}) | {صَلَاة}: a prayer, asking
+- of the law ({شَرْعِيَّة}) | {صَلَاة}: the known acts
+- of custom ({عُرْفِيَّة}) | {دَابَّة}: a riding beast, though first “what crawls”
+> **Order** for a legal text: the sense of the law first, then of custom, then of language. So at 9:103 “{صَلِّ عَلَيْهِمْ}”, a clue takes you back to language: “pray **for** them”.
+* الحقيقة | the literal
+* المجاز | the figurative
+* الوضع | the setting of a word
+* العرف | custom
+? In a legal text, which sense of a word comes first? | That of the law | That of language | That of poetry | That of custom | Then custom, then language.
+? What are Ibn Jinnī’s three gains of figure? | Widening, stress, likeness | Rhyme, meter, length | Order, number, gender | Doubt, haste, silence | {ٱلِٱتِّسَاع وَٱلتَّوْكِيد وَٱلتَّشْبِيه}.
+? What does {صَلِّ} mean in 9:103? | Pray for them | Lead them in rows | Bow before them | Turn from them | The first sense, by a clue.
+ex 9:103
+
+= Is there figure in the Quran? | Report a real dispute fairly.
+@itqan وأما المجاز فالجمهور أيضا على وقوعه فيه وأنكره جماعة منهم الظاهرية | and as for the figurative, most also hold that it is found in it; and a group denied it, among them the Ẓāhirīs
+@itqan وشبهتهم أن المجاز أخو الكذب والقرآن منزه عنه | and their doubt is that the figurative is the brother of lying, and the Quran is far above it
+@itqan ولو سقط المجاز من القرآن سقط منه شطر الحسن | and were the figurative to fall away from the Quran, half of its beauty would fall
+# Side | Says
+- most | it occurs; Arabic is full of it; a figure with a clue is no lie
+- Ẓāhirīs, some others | it can be denied (“he is not a lion”), and nothing in the Quran may be denied
+- Ibn Taymiyyah | the division itself is late: words mean what they mean **in their use**; “ask the town” is plain to every hearer
+> Watch what hangs on it: ayahs about Allah’s attributes. Those who feared that “figure” would be used to empty them closed the door; others kept the door and asked for **strong clues**.
+> Often two sides agree on the **meaning** of 12:82, and differ on its **name**.
+* الجمهور | most scholars
+* الشبهة | a doubtful argument
+* منزه | far above
+* شطر | half
+? What did the deniers fear in the word “figure”? | That it is near to lying | That it is hard to spell | That it comes from Persian | That it makes ayahs longer | {أَخُو ٱلْكَذِب}.
+? What is the reply about lying? | A figure comes with a clue | A figure is found in every tongue | A figure is shorter than a lie | A figure is always in verse | The hearer is not deceived.
+? What did Ibn Taymiyyah doubt? | The division into two kinds | The beauty of the text | The use of dictionaries | The value of Arabic | Meaning lives in use.
+ex 12:82
+
+= When to leave the plain sense | Set the rule of clues.
+> **Rule**: speech is taken as literal until a proof moves it. Who claims a figure must bring: (1) a **bar**: why not the plain sense? (2) a **link** ({عَلَاقَة}) between the two senses; (3) a **use** of it by the Arabs.
+@risala دل على أنه إنما أراد أهل القرية؛ لأن القرية لا تكون عادية، ولا فاسقة | it shows that He meant only the people of the town; for a town does not transgress, nor is it sinful
+# Text | Claim | Test
+- 7:163 “the town … they transgress” | its people | passes: the bar is in the words
+- 17:24 “the wing of humbleness” | gentle care | passes
+- 18:77 “a wall that **wants** to fall” | is about to | passes; some say: literal, in its own way
+- 2:260 “four birds … on each mountain a part” as the powers of the soul | hidden sense | fails: no bar, no use
+> The last kind is called {تَأْوِيل بَعِيد}, far-fetched: beautiful at times, never the meaning of the ayah.
+* العلاقة | the link of two senses
+* المانع | a bar
+* البعيد | far-fetched
+* الأصل | the default
+? Who must bring the proof? | He who claims a figure | He who keeps the plain sense | He who recites the ayah | He who asks the question | The plain sense is the default.
+? What is the bar in 7:163? | A town cannot transgress | A town cannot be seen | A town has no plural | A town is far from the sea | Read the verb.
+? What are the three tests? | A bar, a link, a use | A rhyme, a root, a rule | A chain, a date, a name | A noun, a verb, a letter | {مَانِع وَعَلَاقَة وَٱسْتِعْمَال}.
+ex 7:163
+
+= When two texts seem to clash | Take three steps, in order.
+@itqan إذا تعارضت الآي وتعذر فيها الترتيب والجمع طلب التاريخ وترك المتقدم بالمتأخر ويكون ذلك نسخا | When ayahs clash, and it is not possible to order or join them, the date is sought, and the earlier is left for the later; and that is abrogation
+@itqan ولا يوجد في القرآن آيتان متعارضتان تخلوان عن هذين الوضعين | and there are not found in the Quran two clashing ayahs free of these two cases
+> So: (1) **join** them; (2) if you cannot, seek the **date**; (3) if no date, look to what the community acted on.
+# Seeming clash | Joined
+- 55:39 “none is asked about his sin” / 37:24 “they are to be asked” | two moments of a long day; or: not asked to **learn**, but to **rebuke**
+- 4:3 “be just” / 4:129 “you will never be able to” | just in what you give; not able in what the heart feels
+- 23:101 “no kinship … nor will they ask” / 37:27 “they turn, asking” | before and after
+> A clash needs **one** subject, **one** time, **one** sense. Most “contradictions” people quote fall at one of the three.
+* التعارض | a clash
+* الجمع | joining
+* المتقدم | the earlier
+* المتأخر | the later
+? What is the first step before two clashing texts? | To join them | To date them | To drop one | To count votes | {ٱلْجَمْع}.
+? How are 4:3 and 4:129 joined? | One is of giving, one of feeling | One is for men, one for women | One is Makkan, one is Madinan | One is a prayer, one is an oath | Two kinds of justice.
+? What makes a real clash? | One subject, time and sense | One surah, page and line | One root, form and vowel | One reader, school and city | All three must match.
+ex 4:129
+
+= Reasoning, with manners | Close with a jurist’s ethics.
+@risala ولا يكون لأحد أن يقيس حتى يكون عالما بما مضى قبله من السنن، وأقاويل السلف، وإجماع الناس، واختلافهم، ولسان العرب | No one may reason by analogy until he knows the practices that passed before him, the sayings of the early generations, what people agree on and differ on, and the tongue of the Arabs
+@risala ولا يمتنع من الاستماع ممن خالفه، لأنه قد يتنبه بالاستماع لترك الغفلة | and he does not refuse to listen to one who differs with him, for by listening he may wake from carelessness
+@risala وعليه في ذلك بلوغ غاية جهده، والإنصاف من نفسه، حتى يعرف من أين قال ما يقول، وترك ما يترك | and upon him in that is to reach the end of his effort, and to be fair against himself, until he knows from where he said what he says, and left what he leaves
+@risala من تكلف ما جهل، وما لم تثبته معرفته: كانت موافقته للصواب - إن وافقه من حيث لا يعرفه - غير محمودة | whoever takes on what he does not know, and what his knowledge has not made firm: his being right, if he is right from where he does not know, is not praised
+> **Capstone.** Take 5:6 and write one line for each: general or special words; commands and their force; a restriction; a need or a hint; the reading that changes the law. Then write what you do **not** know about it.
+* القياس | analogy
+* الإنصاف | fairness
+* الغفلة | carelessness
+* غاية الجهد | the end of one’s effort
+? Why listen to one who differs? | He may wake you from carelessness | He may give up his own view | He may praise you before others | He may be older than you are | {يَتَنَبَّه بِٱلِٱسْتِمَاع}.
+? What of one who is right by luck? | He is not praised for it | He is praised above others | He is made a judge at once | He is asked to teach it | “From where he does not know.”
+? What must you know about your own view? | From where you took it | How many people hold it | How long it takes to say | Who will dislike hearing it | And why you left the other.
+! def 3

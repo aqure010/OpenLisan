@@ -1,0 +1,359 @@
+= One Quran, many readings | Separate two words: Quran and {قِرَآءَة}.
+@burhan القرآن والقراءات حقيقتان متغايرتان | the Quran and the readings are two different realities
+@burhan فالقرآن هو الوحي المنزل على محمد صلى الله عليه وسلم للبيان والإعجاز | for the Quran is the revelation sent down on Muhammad, peace be upon him, for making clear and for inimitability
+@burhan والقراءات هي اختلاف ألفاظ الوحي المذكور في كتبة الحروف أو كيفيتها من تخفيف وتثقيل وغيرهما | and the readings are the variation in the words of that revelation, in the writing of letters or in their manner: lightening, doubling and other things
+> So a reading is a **way** the Quran is recited, handed down by chain. Later scholars answered az-Zarkashī: every sound reading **is** Quran; so the two overlap, and are not strangers. Keep both halves.
+> What you have learned for five years is one of them: the reading of ʿĀṣim, as told by his student **Ḥafṣ**. Most of the Muslim world recites it now; much of North and West Africa recites **Warsh** from Nāfiʿ.
+* القراءة | a reading
+* متغايرتان | two different things
+* التخفيف | lightening
+* التثقيل | doubling, making heavy
+? Which reading has this course taught? | Ḥafṣ from ʿĀṣim | Warsh from Nāfiʿ | Qālūn from Nāfiʿ | Shuʿbah from ʿĀṣim | The most common one now.
+? What makes a reading different from an opinion? | It is handed down by chain | It is written in a poem | It is chosen by the reader | It is agreed by a vote | It is received, not made.
+? Where is Warsh widely recited? | In North and West Africa | In India and in Pakistan | In China and in Korea | In Turkey and in Iran | Also taught elsewhere.
+! root 5
+
+= Ten suns | Read the poem that names them.
+> Ibn al-Jazarī (d. 833 AH) put the ten readings into about a thousand lines of rajaz: {طَيِّبَة ٱلنَّشْر}.
+@nashr ومنهم عشر شموس ظهرا … ضياؤهم وفي الأنام انتشرا | and among them ten suns whose light appeared, and spread among mankind
+@nashr حتى استمد نور كل بدر … منهم وعنهم كل نجم دري | until from them each full moon took its light, and from those, each shining star
+@nashr وها همو يذكرهمو بياني … كل إمام عنه راويان | and here they are, my words now name them: each imam, from him two narrators
+> Suns, moons, stars: imam, narrator, and the ways after them.
+# Imam | City | Two narrators
+- Nāfiʿ (169 AH) | Madīnah | Qālūn, Warsh
+- Ibn Kathīr (120) | Makkah | al-Bazzī, Qunbul
+- Abū ʿAmr (154) | Basra | ad-Dūrī, as-Sūsī
+- Ibn ʿĀmir (118) | Damascus | Hishām, Ibn Dhakwān
+- ʿĀṣim (127) | Kūfah | Shuʿbah, Ḥafṣ
+- Ḥamzah (156) | Kūfah | Khalaf, Khallād
+- al-Kisāʾī (189) | Kūfah | Abū al-Ḥārith, ad-Dūrī
+* الإمام | here, a master reader
+* الراوي | a narrator
+* البدر | the full moon
+* الأنام | mankind
+? Who are the “moons” in the image? | The narrators | The imams | The angels | The surahs | Light taken from the suns.
+? Which reader taught in Damascus? | Ibn ʿĀmir | Ibn Kathīr | Al-Kisāʾī | Abū ʿAmr | {ٱلدِّمَشْقِىّ}.
+? Who are ʿĀṣim’s two narrators? | Shuʿbah and Ḥafṣ | Qālūn and Warsh | Hishām and Khallād | Al-Bazzī and Qunbul | {شُعْبَة وَحَفْص}.
+! idafa 3
+
+= From seven to ten | Learn how the number was fixed.
+> Hundreds of masters taught. Ibn Mujāhid (d. 324 AH), in Baghdad, chose **seven**: one for each great city, three for Kūfah. Ash-Shāṭibī (d. 590 AH) set them in a famous poem. Ibn al-Jazarī showed that **three** more stand on the same ground:
+# Imam | City | Two narrators
+- Abū Jaʿfar (130) | Madīnah | ʿĪsā ibn Wardān, Ibn Jammāz
+- Yaʿqūb (205) | Basra | Ruways, Rawḥ
+- Khalaf (229) | Kūfah | Isḥāq, Idrīs
+@itqan من ظن أن قراءة هؤلاء القراء كنافع وعاصم هي الأحرف السبعة التي في الحديث فقد غلط غلطا عظيما | Whoever thinks that the reading of these readers, like Nāfiʿ and ʿĀṣim, is the “seven letters” of the hadith has made a very great mistake
+@itqan أول من صنف في القراءات أبو عبيد القاسم بن سلام | the first to write a book on the readings was Abū ʿUbayd al-Qāsim ibn Sallām
+> **Two sevens**: “seven {أَحْرُف}” is in the hadith; “seven {قِرَآءَات}” is Ibn Mujāhid’s choice, three hundred years later. That the numbers match is chance, and it has misled many.
+* الأحرف السبعة | the seven letters of the hadith
+* القراءات السبع | the seven readings
+* صنف | he wrote a book
+* غلط | made a mistake
+? Who chose the seven readers? | Ibn Mujāhid | Ibn ʿAbbās | Ibn al-Jazarī | Ibn Khaldūn | In the fourth century.
+? What “great mistake” is meant? | Taking the seven readers for the seven letters | Taking the ten readers for prophets | Taking the seven days for seven years | Taking a poem for a hadith | Two different sevens.
+? What did Ibn al-Jazarī add? | Three more readers | Three more surahs | Three more letters | Three more vowels | Seven to ten.
+! number 3
+
+= Three pillars | Learn the test of a sound reading.
+@nashr فكل ما وافق وجه نحو … وكان للرسم احتمالا يحوي | so all that agrees with some way of grammar, and that the script can hold, even by possibility
+@nashr وصح إسنادا هو القرآن … فهذه الثلاثة الأركان | and is sound in chain, is the Quran: these are the three pillars
+@nashr وحيثما يختل ركن أثبت … شذوذه لو أنه في السبعة | and wherever a pillar is broken, declare it irregular, even if it is among the seven
+@itqan وصح سندها فهي القراءة الصحيحة التي لا يجوز ردها ولا يحل إنكارها | and its chain is sound: that is the sound reading, which may not be refused, nor is it lawful to deny it
+# Pillar | “Even by …”
+- agrees with Arabic | even by **one** way, eloquent or more eloquent
+- agrees with one of ʿUthmān’s copies | even by possibility: {مَٰلِكِ} without a written alif
+- a sound chain | no “even”: widely known and received
+> Notice the last line: the **test** rules, not the famous name.
+* الركن | a pillar
+* الرسم | the script of the ʿUthmānic copies
+* الإسناد | the chain
+* الشاذ | irregular
+? Which pillar has no “even”? | The sound chain | The script | The grammar | The meaning | The chain must be sound.
+? What if one of the seven lacks a pillar? | It is still called irregular | It is accepted for his fame | It is moved to another man | It is recited in prayer only | {لَوْ أَنَّهُۥ فِى ٱلسَّبْعَة}.
+? How does {مَٰلِك} agree with the script? | By possibility: the alif is left unwritten | By a later correction made in the margin | By a second dot added over the letter | By a hamzah that is written above it | Alif is often omitted.
+! kase NOM;GEN 4
+
+= Kinds by strength | Place a reading on the ladder.
+@itqan المتواتر وهو ما نقله جمع لا يمكن تواطؤهم على الكذب عن مثلهم إلى منتهاه وغالب القراءات كذلك | {ٱلْمُتَوَاتِر}: what is handed down by a group who could not have agreed on a lie, from the like of them, to its end; and most of the readings are so
+@itqan المشهور وهو ما صح سنده ولم يبلغ درجة التواتر ووافق العربية والرسم واشتهر عن القراء | {ٱلْمَشْهُور}: what has a sound chain, but does not reach that degree, agrees with Arabic and the script, and is well known from the readers
+@itqan الآحاد وهو ما صح سنده وخالف الرسم أو العربية أو لم يشتهر الاشتهار المذكور ولا يقرأ به | {ٱلْآحَاد}: what has a sound chain, but goes against the script or Arabic, or is not known as was said; and it is not recited
+> Then: the {شَاذّ}, whose chain is not sound; the {مَوْضُوع}, forged; and the {مُدْرَج}, a word of **explanation** that slipped in.
+> **Use of a non-recited reading**: it can explain. For 5:38, Ibn Masʿūd’s “their **right** hands” is not recited, but it tells which hand. Abū ʿUbayd: the aim of such a reading is to explain the well-known one.
+* المتواتر | handed down by so many that error is excluded
+* المشهور | well known
+* الآحاد | by single narrators
+* المدرج | an inserted explanation
+? Can a reading that breaks the script be recited? | No, though it may explain | Yes, if a poet has used it | Yes, on certain nights | No, nor may it be studied | {وَلَا يُقْرَأُ بِهِۦ}.
+? What is a {مُدْرَج} reading? | A comment taken for text | A line that a poet made up | A text read by a crowd | A word with an odd plural | An inserted explanation.
+? Of what kind are most readings? | {ٱلْمُتَوَاتِر} | {ٱلشَّاذّ} | {ٱلْمُدْرَج} | {ٱلْمَوْضُوع} | {غَالِب ٱلْقِرَآءَات}.
+! def 3
+
+= The seven letters | Meet a hadith with some forty explanations.
+@itqan فهذه خمسة وثلاثون قولا لأهل العلم واللغة في معنى إنزال القرآن على سبعة أحرف | So these are thirty-five views of the people of knowledge and language on the meaning of the Quran being sent down on seven letters
+@itqan وهي أقاويل يشبه بعضها بعضا وكلها محتملة وتحتمل غيرها | and they are sayings some of which resemble others; all are possible, and it may bear others
+> That is Ibn Ḥibbān’s count. The hadith itself is agreed upon: twenty-one Companions tell it, says as-Suyūṭī. ʿUmar once dragged Hishām ibn Ḥakīm to the Prophet over al-Furqān; he heard **both** and said of each: “So it was sent down.”
+# Strong views | In a word
+- seven **dialects** of the Arabs | tribes
+- seven words of **one meaning**, like {أَقْبِلْ، تَعَالَ، هَلُمَّ} | synonyms
+- seven **kinds** of difference | number, iʿrāb, order, …
+> Whatever the sense, the **purpose** is agreed: ease for a people who could not read. And the hadith sets a border: “so long as you do not end an ayah of punishment with mercy”.
+* الحرف | a letter; an edge; a way
+* الأقاويل | sayings
+* محتملة | possible
+* التهوين | making easy
+? What is agreed about the seven letters? | Their purpose was ease | Their number was symbolic | Their names were written | Their time was after ʿUmar | {ٱلتَّهْوِين}.
+? What did the Prophet say to ʿUmar and Hishām? | Both had recited rightly | Both had made a mistake | Only ʿUmar had been right | Only Hishām had been right | “So it was sent down.”
+? What do some of the seven words of “one meaning” look like? | “Come!”, said in several ways | “No!”, said by several men | “Rain”, in several months | “King”, in several lands | {أَقْبِلْ، تَعَالَ}.
+! vform 4;6 4
+
+= Kinds of difference | Sort any variant you meet.
+> A scholar’s first step with a variant: **what kind is it?**
+# Kind | Example | Meaning
+- sound only | {مُوسَىٰ} with a leaning vowel; {مُؤْمِن} without hamzah | same
+- form of a word | {فَتَبَيَّنُوا۟} / {فَتَثَبَّتُوا۟} 49:6 | near
+- iʿrāb | 2:37: who received from whom? | same event, two views
+- person or number | {يَعْلَمُونَ} / {تَعْلَمُونَ} | same, turned to the hearer
+- a letter more or less | {وَقَالُوا۟} / {قَالُوا۟} 2:116 | same
+@itqan ما كان ثابتا في بعضها دون بعض كقراءة ابن عامر | what is fixed in some of them and not in others, like the reading of Ibn ʿĀmir
+@itqan وكقراءة ابن كثير: {تجري من تحتها الأنهار} في آخر براءة بزيادة "من" | and like the reading of Ibn Kathīr, “rivers flow beneath it”, at the end of Barāʾah, with {مِن} added
+> The copies sent to the cities differed in a few small letters **on purpose**: the copy of Shām had 2:116 without the wāw; that of Makkah had {مِن تَحْتِهَا} in 9:100.
+* الأصول | general rules of a reading
+* الفرش | single words, spread through the surahs
+* الإمالة | leaning the vowel a toward i
+* الإشمام | giving a hint of a sound
+? Which kind changes no meaning at all? | A leaning vowel | A change of the doer | A second root | A new pronoun | Sound only.
+? What does Ibn Kathīr add in 9:100? | {مِن} | {وَ} | {هُوَ} | {قَدْ} | {مِن تَحْتِهَا}, as in the Makkan copy.
+? How does {فَتَثَبَّتُوا۟} stand beside {فَتَبَيَّنُوا۟}? | Near to it in meaning | Opposite to it in meaning | A copying slip for it | A plural form of it | Wait until sure; find out.
+! impf 3MP;2MP 4
+
+= One meaning in two robes | Read aṭ-Ṭabarī as judge.
+ex 49:6
+@tabari والقول عندنا في ذلك أنهما قراءتان معروفتان مستفيضتان | and what we say on this is that they are two readings, known and widespread
+@tabari لأن"المتثبت" متبين، و"المتبين" متثبت، فبأي القراءتين قرأ القارئ، فمصيب صواب القراءة في ذلك | for one who makes sure finds out, and one who finds out makes sure: so with whichever of the two the reader reads, he is right in it
+@farra تقول للرجل: لا تعجل بإقامة حتى تتبين وتتثبت | You say to a man: do not hurry to settle, until you find out and make sure
+> On paper the two differ only in **dots**: {ب ي ن} and {ث ب ت} have the same bare shape. The script, undotted, held both.
+> Al-Farrāʾ, a century before aṭ-Ṭabarī, calls them {مُتَقَارِبَتَانِ}: near to each other.
+* المستفيض | widespread
+* المتثبت | one who makes sure
+* المتبين | one who finds out
+* مصيب | one who is right
+? Why could one script hold both words? | It was written without dots | It was written without lines | It was written in two colors | It was written by two scribes | The bare shape is one.
+? How does aṭ-Ṭabarī judge between them? | Both are right | Neither is right | The first is right | The second is right | {فَمُصِيب}.
+? How are the two acts related? | Each leads to the other | Each cancels the other | One is for war, one for trade | One is old, the other is new | One makes sure **by** finding out.
+! root 4
+
+= Two meanings, one truth: 81:24 | Weigh {بِضَنِينٍ} and {بِظَنِينٍ}.
+% 81:24 وَمَا | ما الحجازية | and not: works like {لَيْسَ}
+% 81:24 هُوَ | اسمها | he: its noun
+% 81:24 بِضَنِينٍ | الباء زائدة، والخبر مجرور لفظًا | stingy: predicate, with an extra bāʾ
+@zajjaj فمن قرأ (بظنين) فمعناه ما هو على الغيب بمتهم وهو الثقة فيما أداه عن الله | Whoever reads with ẓāʾ, the meaning is: he is not under suspicion over the unseen; he is the trusted one in what he conveyed from Allah
+@zajjaj ومن قرأ (بضنين) فمعناه ما هو على الغيب ببخيل | and whoever reads with ḍād, the meaning is: he is not stingy with the unseen
+@farra وقرأ عاصم وأهل الحجاز وزيد بن ثابت (بضنين) وهو حسن | and ʿĀṣim, the people of the Ḥijāz and Zayd ibn Thābit read with ḍād, and that is good
+> Together they are a full praise of a messenger: he **adds nothing** (not suspected), and **hides nothing** (not stingy). As-Suyūṭī: two readings with two meanings stand like **two ayahs**.
+> Here even the **letter** differs, not the dots alone; the copies carried ḍād, and the ẓāʾ was close to it in shape.
+* ضنين | stingy
+* ظنين | under suspicion
+* متهم | accused
+* الثقة | one who is trusted
+? What does the reading with ẓāʾ deny? | That he is suspected | That he is stingy | That he is forgetful | That he is alone | {بِمُتَّهَمٍ}.
+? What do both together say of him? | He adds nothing and hides nothing | He sees all and tells of nothing | He asks much and answers little | He fears no man and loves no wealth | Two halves of trust.
+? How do two such readings count, for as-Suyūṭī? | Like two ayahs | Like two errors | Like two poems | Like two scripts | {بِمَنْزِلَة ءَايَتَيْنِ}.
+! drills 81:22-25
+
+= Bones raised, bones brought to life | See two readings picture one act.
+% 2:259 كَيْفَ | اسم استفهام في محل نصب حال | how: a state
+% 2:259 نُنشِزُهَا | فعل مضارع والفاعل نحن والهاء مفعول به | We raise them: verb, hidden “We”, object
+% 2:259 نَكْسُوهَا | فعل مضارع ومفعول به أول | We clothe them: verb and first object
+% 2:259 لَحْمًا | مفعول به ثانٍ | with flesh: second object
+@farra والإنشاز نقلها إلى موضعها | {ٱلْإِنشَاز} is moving them to their place
+@farra وقرأها ابن عباس «ننشرها» . إنشارها: إحياؤها | and Ibn ʿAbbās read it with rāʾ: {إِنشَار} of them is bringing them to life
+> With **zāy** (Ibn ʿĀmir, ʿĀṣim, Ḥamzah, al-Kisāʾī, Khalaf): the bones **rise** and join. With **rāʾ** (the others): they **live**. One dot; one scene; two moments.
+> Compare 80:22 {ثُمَّ إِذَا شَآءَ أَنشَرَهُۥ}, which Ibn ʿAbbās brought as proof.
+* الإنشاز | raising up, moving into place
+* الإنشار | bringing back to life
+* نكسوها | We clothe them
+* النشر | spreading out; resurrection
+? Which reading does 80:22 support? | The one with rāʾ | The one with zāy | Both to one degree | Neither one of them | {أَنشَرَهُۥ}.
+? What do the bones do with zāy? | Rise and join | Break and fall | Shine and burn | Speak and weep | {نَقْلهَا إِلَىٰ مَوْضِعهَا}.
+? What is the flesh in the grammar of “We clothe them”? | A second object | A describing word | The doer of the verb | A state of the bones | {كَسَا} takes two.
+ex 2:259
+
+= A science of reasons | Learn {تَوْجِيه ٱلْقِرَآءَات}.
+@burhan وهو فن جليل وبه تعرف جلالة المعاني وجزالتها | and it is a noble art, by which are known the greatness of meanings and their strength
+@burhan قد ترجح إحدى القراءتين على الأخرى ترجيحا يكاد يسقط القراءة الأخرى وهذا غير مرضي لأن كلتيهما متواترة | one of two readings may be preferred over the other so strongly that it nearly drops the other; and this is not to be approved, for both are handed down by multitudes
+@burhan إذا اختلف الإعراب في القرآن عن السبعة لم أفضل إعرابا على إعراب في القرآن فإذا خرجت إلى الكلام كلام الناس فضلت الأقوى | When the iʿrāb differs in the Quran among the Seven, I do not place one iʿrāb above another in the Quran; but when I go out to speech, the speech of people, I prefer the stronger
+> The last is **Thaʿlab**, a master of Kūfan grammar. He would judge poets, but not readers.
+> Books: al-Fārisī’s {ٱلْحُجَّة} on the seven; Ibn Jinnī’s {ٱلْمُحْتَسَب} on the irregular; Makkī’s {ٱلْكَشْف}. Each asks: **on what way of Arabic does this stand?**
+* التوجيه | giving the grammatical reason
+* الجزالة | strength of style
+* الترجيح | preferring
+* المحتسب | Ibn Jinnī’s book on irregular readings
+? What does az-Zarkashī not approve? | Preferring one until the other nearly falls | Reading two of them in a single lesson | Asking which grammar a reading stands on | Writing a book on irregular readings | Both are established.
+? Where did Thaʿlab prefer the stronger form? | In the speech of people | In the speech of Allah | In the reading of Ḥamzah | In the reading of Nāfiʿ | {كَلَام ٱلنَّاس}.
+? Which book treats the irregular readings? | {ٱلْمُحْتَسَب} | {ٱلْحُجَّة} | {ٱلْإِتْقَان} | {ٱلْكِتَاب} | By Ibn Jinnī.
+! why adj;prep;inna 4
+
+= Feet: washed or wiped? 5:6 | Parse two readings of one word.
+% 5:6 وُجُوهَكُمْ | مفعول به منصوب | your faces: object of “wash”
+% 5:6 بِرُءُوسِكُمْ | جار ومجرور | your heads: with {بِ}
+% 5:6 وَأَرْجُلَكُمْ | معطوف على وجوهكم | and your feet: coupled to “your faces”
+@zajjaj فمن قرأ بالنصب فالمعنى: فاغسلوا وجوهكم وأيديكم إلى المرافق وأرجلكم إلى الكعبين، وامسحوا برؤوسكم على التقديم والتأخير | Whoever reads with naṣb, the meaning is: wash your faces and your hands to the elbows, and your feet to the ankles, and wipe your heads: by a change of order
+@zajjaj ومن قرأ: وأرجلكم - بالجر عطف على الرؤوس | and whoever reads with jarr has coupled it to the heads
+@itqan منزلا لغسل الرجل والمسح على الخف واللفظ الواحد لكن باختلاف إعرابه | sent down for washing the foot **and** wiping over the sock, by one word, yet with its iʿrāb differing
+# Reading | Who | Taken as
+- naṣb {أَرْجُلَكُمْ} | Nāfiʿ, Ibn ʿĀmir, Ḥafṣ, al-Kisāʾī, Yaʿqūb | wash
+- jarr {أَرْجُلِكُمْ} | the others | wiping leather socks; or light washing; or jarr by nearness
+> The Sunnah of washing is firm for the four schools; the Imāmī Shīʿah hold to wiping, by the jarr. Az-Zajjāj notes “**to** the ankles”: a limit fits washing; and he refuses “jarr by nearness” in the Quran.
+* الغسل | washing
+* المسح | wiping
+* الخف | a leather sock
+* الجوار | nearness
+? With naṣb, to what are the feet coupled? | The faces | The heads | The elbows | The ankles | Objects of “wash”.
+? How can both readings be used, in as-Suyūṭī’s line? | Bare feet washed, socks wiped | Right foot washed, left one wiped | Men wash them, women wipe them | Washed in summer, wiped in winter | Two cases.
+? What explanation does az-Zajjāj refuse here? | Jarr by nearness | A change of order | A coupled noun | A verb left out | {ٱلْخَفْض عَلَى ٱلْجِوَار}.
+ex 5:6
+
+= {وَٱلْأَرْحَامَ}: grammar against a reader | Study a famous quarrel, 4:1.
+% 4:1 وَٱتَّقُوا۟ | فعل أمر وفاعل | and be mindful of: command and doer
+% 4:1 ٱللَّهَ | مفعول به | Allah: object
+% 4:1 وَٱلْأَرْحَامَ | معطوف على لفظ الجلالة | and the ties of kinship: coupled to Allah’s name
+@nahhas فأما البصريون فقال رؤساؤهم: هو لحن لا تحل القراءة به | As for the Basrans, their leaders said: it is an error; to read with it is not lawful
+@nahhas وأما الكوفيون فقالوا: هو قبيح ولم يزيدوا على هذا | and as for the Kūfans, they said: it is ugly, and did not add to this
+@bahr ولسنا متعبدين بقول نحاة البصرة ولا غيرهم ممن خالفهم | and we are not bound in worship to the word of the grammarians of Basra, nor of others who differed with them
+> Ḥamzah read {وَٱلْأَرْحَامِ} with jarr: “by whom you ask one another, **and by the wombs**”. The Basran rule: you may not couple a noun to an attached pronoun of jarr ({بِهِۦ}) unless you repeat the preposition.
+> Abū Ḥayyān’s answer: it **is** heard in poetry and prose; the Kūfans allow it later; and a sound chain **makes** grammar. A rule built on part of the language cannot judge the whole.
+* اللحن | an error in language
+* الأرحام | wombs; ties of kinship
+* متعبدين | bound in worship
+* المضمر | a pronoun
+? Which reader has jarr in 4:1? | Ḥamzah | Nāfiʿ | Abū ʿAmr | Ibn Kathīr | Of Kūfah.
+? What Basran rule does it break? | Repeat the preposition with a pronoun | Never begin with a verb of command | Never couple two names by a wāw | Put the object after its doer | {بِهِۦ وَبِـ}.
+? What is Abū Ḥayyān’s principle? | A sound chain is proof for grammar | A grammarian may correct a chain | A poet’s line outweighs a reader | A rare form should be dropped | Usage comes before the rule.
+ex 4:1
+
+= Ibn ʿĀmir and az-Zamakhsharī | See a scholar go too far, 6:137.
+> Most: {زَيَّنَ … قَتْلَ أَوْلَٰدِهِمْ شُرَكَآؤُهُمْ}: “their partners made attractive the killing of their children”. Ibn ʿĀmir: {زُيِّنَ … قَتْلُ أَوْلَٰدَهُمْ شُرَكَآئِهِمْ}: the **object** stands between {قَتْلُ} and its {مُضَاف إِلَيْهِ}.
+@kashshaf فشيء لو كان في مكان الضرورات وهو الشعر، لكان سمجا مردودا | this is a thing which, were it in the place of need, which is poetry, would be ugly and refused
+@bahr وأعجب لعجمي ضعيف في النحو يرد على عربي صريح محض قراءة متواترة موجود نظيرها في لسان العرب في غير ما بيت | and I wonder at a non-Arab, weak in grammar, who throws back at a pure, clear Arab a reading handed down by multitudes, whose like is found in the tongue of the Arabs in more than one verse
+@itqan وكم من قراءة أنكرها بعض أهل النحو أو كثير منهم ولم يعتبر إنكارهم | and how many a reading was denied by some of the grammarians, or many of them, and their denial was given no weight
+> Abū Ḥayyān is right in the point, and harsh to the man: az-Zamakhsharī was **not** weak in grammar. Take the argument; leave the insult.
+> The lines of Ibn al-Jazarī answer both: {وَجْه نَحْو}, “**some** way of grammar”, is enough.
+* الفصل | separating
+* المتضايفان | the two parts of an iḍāfah
+* الضرورة | need, license in poetry
+* سمج | ugly
+? What stands between the two parts of the iḍāfah? | The object | The doer | An oath | A question | {أَوْلَٰدَهُمْ}.
+? What was az-Zamakhsharī’s error of method? | He judged a sound reading by his rule | He read a page without its title | He quoted a poem from memory | He followed a reader without proof | The chain should judge the rule.
+? What should you leave of Abū Ḥayyān’s reply? | The insult | The proof | The verses | The chain | “Weak in grammar” is unjust.
+! pass 3
+
+= {إِنْ هَٰذَٰنِ لَسَٰحِرَٰنِ} | Work through the hardest ayah of iʿrāb, 20:63.
+ex 20:63
+@zajjaj وهذا الحرف من كتاب الله عز وجل مشكل على أهل اللغة، وقد كثر اختلافهم في تفسيره | and this word of the Book of Allah, mighty and exalted, is difficult for the people of language, and their differing in explaining it has been much
+@zajjaj أنها لغة لكنانة، يجعلون ألف الاثنين في الرفع والنصب والخفض على لفظ واحد | that it is a dialect of Kinānah: they make the alif of the dual, in rafʿ, naṣb and jarr, one in wording
+# Reading | Who | Reason
+- {إِنْ هَٰذَٰنِ} | Ḥafṣ, Ibn Kathīr | {إِنْ} lightened, does not govern; or “not … but”
+- {إِنَّ هَٰذَٰنِ} | most | a dialect with a fixed dual; or {إِنَّ} = “yes”; or a hidden {هُ}
+- {إِنَّ هَٰذَيْنِ} | Abū ʿAmr | the plain rule; but the copies have no yāʾ
+> Az-Zajjāj’s own choice: {إِنَّ} in the place of {نَعَمْ}: “Yes, these two are sorcerers”; al-Mubarrad liked it.
+> A report that a **scribe erred** here is quoted by some old books. Later scholars reject it: its chain is weak, and the text never rested on a page alone: thousands recited it.
+* مشكل | difficult
+* لغة | here, a dialect
+* المخففة | the lightened {إِنَّ}
+* لام الفارقة | the lam that tells {إِنْ} from “not”
+? With Ḥafṣ’s reading, why is there no yāʾ of naṣb? | {إِنْ} here does not govern | {هَٰذَٰنِ} is not a dual word | The verb has been left out | The word is in a state of jarr | Lightened.
+? What did the dialect of Kinānah do? | Kept the dual with alif in every case | Dropped the final nūn in every case | Changed the alif to wāw in the plural | Added a hamzah before each noun | One form for three cases.
+? What meets the claim of a scribe’s error? | The text also lived in recitation | The scribes had signed each page | The script had dots from the start | The word is not found in poetry | And the chain is weak.
+! kase NOM;ACC;GEN 4
+
+= Script: the first writing | Learn why old spelling was kept.
+@itqan القاعدة العربية أن اللفظ يكتب بحروف هجائية مع مراعاة الابتداء والوقوف عليه | The rule in Arabic is that a word is written by letters of the alphabet, minding how one begins with it and stops on it
+@itqan وقد خالفها في بعض الحروف خط المصحف الإمام | and the script of the first copy went against it in some letters
+@itqan هل يكتب المصحف على ما أحدثه الناس من الهجاء؟ فقال: لا إلا على الكتبة الأولى | Is the {مُصْحَف} written by the spelling people have newly made? He said: No, only by the first writing
+> The answer is **Mālik’s**. Aḥmad said the same. ʿIzz ad-Dīn ibn ʿAbd as-Salām feared that common people would misread and allowed new spelling; in time a middle way won: keep the old skeleton, and add small signs.
+> That is the script of this site: big letters from the seventh century, small signs from the eighth and after.
+* الرسم العثماني | the ʿUthmānic script
+* الهجاء | spelling
+* الكتبة الأولى | the first way of writing
+* الإمام | here, the mother copy
+? What did Mālik hold? | Keep the first spelling | Follow the new spelling | Write it without lines | Write it in two scripts | {ٱلْكَتْبَة ٱلْأُولَىٰ}.
+? What is the general rule of Arabic spelling? | Write as you begin and as you stop | Write as the oldest poet has written | Write each vowel with its own letter | Write only what the ear does not hear | So {ة} is written for a stop on h.
+? What was the middle way? | Old letters with small added signs | New letters with large old signs | Two copies, one old and one new | A copy without any vowel at all | What you now read.
+! def 3
+
+= Six rules of the script | Learn them with examples.
+@itqan في الحذف والزيادة والهمز والبدل والفصل، وما فيه قراءتان فكتب على إحداهما | in leaving out, adding, hamzah, exchanging, joining and parting, and where there are two readings, written by one of them
+# Rule | Example | Modern
+- leaving out | {ٱلْعَٰلَمِينَ}, {ٱلرَّحْمَٰنِ} | العالمين
+- adding | {لِشَا۟ىْءٍ} 18:23; {لَأَا۟ذْبَحَنَّهُۥٓ} 27:21 | لشيء ، لأذبحنه
+- hamzah | {ٱلضُّعَفَٰٓؤُا۟} 14:21 | الضعفاء
+- exchanging | {ٱلصَّلَوٰةَ}, {ٱلزَّكَوٰةَ}, {ٱلرِّبَوٰا۟} | الصلاة
+- joining, parting | {أَلَّا} / {أَن لَّا} | mostly {ألا}
+- two readings, one form | {مَٰلِكِ} 1:4 | مالك
+@itqan ويكتب بالواو للتفخيم ألف الصلوة، والزكوة، والحيوة | and the alif of {ٱلصَّلَوٰة}, {ٱلزَّكَوٰة} and {ٱلْحَيَوٰة} is written with wāw, for fullness of sound
+> **Why it matters to a reciter**: where the words are joined you may not stop between them; and a {ت} left open (2:218 {رَحْمَتَ}) is stopped on as **t** by most readers, not as h.
+* الحذف | leaving out
+* الزيادة | adding
+* البدل | exchanging
+* التفخيم | a full, heavy sound
+? Which rule explains {ٱلصَّلَوٰةَ}? | Exchanging | Adding | Joining | Parting | Wāw for alif.
+? What does an open {ت} in {رَحْمَتَ} change for Ḥafṣ? | The way you stop on it | The meaning of the noun | The number of the ayah | The length of its first vowel | Stop with t.
+? In {لَأَا۟ذْبَحَنَّهُۥٓ}, how is the extra alif read? | It is not read at all | It is read as a long ā | It is read as a hamzah | It is read as a nūn | An added letter.
+ex 27:21
+
+= Does the spelling mean something? | Weigh a beautiful theory.
+@burhan إنما كتبت {بأييد} بياءين فرقا بين الأيد الذي هو القوة وبين الأيدي جمع يد | {بِأَيْي۟دٍ} was written with two yāʾs only to part {ٱلْأَيْد}, which is strength, from {ٱلْأَيْدِى}, the plural of hand
+@burhan حذفت منه الواو علامة على سرعة الحق وقبول الباطل له بسرعة | the wāw was left out of it as a sign of the speed of the truth, and of falsehood’s quick giving way to it
+> The words are of Abū al-ʿAbbās al-Marrākushī (d. 721 AH), who read a meaning into every odd spelling. The first is on 51:47, the second on 42:24 {وَيَمْحُ ٱللَّهُ}.
+# View | Says
+- al-Marrākushī and others | each odd spelling has a hidden wisdom
+- Ibn Khaldūn | early scribes were new to the craft: do not search for secrets
+- many scholars of script | it follows older habits of writing; sound before a pause or a link
+> For 42:24 a plain reason: the wāw is **not pronounced** before {ٱللَّهُ}, so it was not written; the same at 17:11, 54:6 and 96:18.
+> **What to do**: enjoy such remarks as reflections, never as proofs.
+* الأيد | strength
+* الأيدي | hands
+* العلامة | a sign
+* الباطل | falsehood
+? What is {ٱلْأَيْد} in 51:47, in this view? | Strength | Hands | Helpers | Signs | Not the plural of {يَد}.
+? What plain reason covers the missing wāw in 42:24? | It is not heard before the next word | It is a letter foreign to the Arabs | It is written in the margin instead | It is hidden to test the readers | Written by sound.
+? How should such remarks be used? | As reflections, not proofs | As proofs, not reflections | As rulings for the courts | As errors to be erased | Beautiful, not binding.
+ex 51:47
+
+= Dots, vowels and who added them | Follow the page as it grows.
+@itqan أول من فعل ذلك أبو الأسود الدؤلي بأمر عبد الملك بن مروان، وقيل: الحسن البصري ويحيى بن يعمر، وقيل: نصر بن عاصم الليثي | the first to do that was Abū al-Aswad ad-Duʾalī, by order of ʿAbd al-Malik ibn Marwān; and it is said: al-Ḥasan al-Baṣrī and Yaḥyā ibn Yaʿmar; and it is said: Naṣr ibn ʿĀṣim al-Laythī
+@itqan كان الشكل في الصدر الأول نقطا فالفتحة نقطة على أول الحرف، والضمة على آخره، والكسرة تحت أوله | Vowel marks in the first age were dots: fatḥah a dot over the start of the letter, ḍammah at its end, and kasrah under its start
+@itqan وأول من وضع الهمز والتشديد والروم والإشمام الخليل | and the first to set the signs of hamzah, doubling, {رَوْم} and {إِشْمَام} was al-Khalīl
+@itqan جردوا القرآن ولا تخلطوه بشيء | Strip the Quran bare, and do not mix it with anything
+> The last is Ibn Masʿūd’s. So at first people disliked every added mark. Then the need of learners won, and vowel dots were put in **red**, so that no one take them for the text.
+# Step | Who | Sign
+- vowels | Abū al-Aswad | colored dots
+- letter dots | Naṣr, Yaḥyā | ب ت ث apart
+- today’s shapes | al-Khalīl | small alif, wāw, yāʾ; {شَدَّة}; hamzah
+* النقط | dotting
+* الشكل | vowel marks
+* الصدر الأول | the first age
+* جردوا | strip bare
+? What did the first vowel signs look like? | Colored dots | Small letters | Long lines | Numbers | {نُقَط}.
+? Who gave the vowel signs their present shapes? | Al-Khalīl | Mālik | Ḥafṣ | Al-Bukhārī | The maker of the first dictionary.
+? Why were the marks put in another color? | To keep them apart from the text | To please the rulers of the day | To save the scribes black ink | To show which words are rare | The skeleton stays clear.
+! wroot ajwaf 3
+
+= A page with its variants | Finish with al-Fātiḥah in ten readings.
+ex 1:1-7
+# Word | Variants among the ten
+- 1:1 | an ayah of the surah for Makkah and Kūfah; not counted so by others
+- 1:4 {مَٰلِكِ} | with alif: ʿĀṣim, al-Kisāʾī, Yaʿqūb, Khalaf; {مَلِكِ}: the rest
+- 1:6 {ٱلصِّرَٰطَ} | with ṣād: most; with {س}: Qunbul, Ruways; between ṣād and zāy: Ḥamzah
+- 1:7 {عَلَيْهِمْ} | {عَلَيْهُمْ}: Ḥamzah, Yaʿqūb; {عَلَيْهِمُو}: Ibn Kathīr, Abū Jaʿfar
+@ibnkathir وكلاهما صحيح متواتر في السبع | and both are sound, handed down by multitudes among the Seven
+@itqan فقراءة الحذف توافقه تحقيقا وقراءة الألف توافقه تقديرا لحذفها في الخط اختصارا | so the reading without it agrees with the script in fact, and the reading with alif agrees by supposing, since it is left out in writing for brevity
+> **A report on any variant** has five lines: (1) the word and ayah; (2) who reads what; (3) kind of difference; (4) grammar of each; (5) meaning of each, and how they fit together. Write one for 2:37: most read {ءَادَمُ … كَلِمَٰتٍ}, “Adam received words”; Ibn Kathīr {ءَادَمَ … كَلِمَٰتٌ}, “words **reached** Adam”.
+> Do not recite in a mix of readings for show: learn one from a teacher, by chain.
+* تحقيقا | in fact
+* تقديرا | by supposing
+* اختصارا | for brevity
+* البسملة | the words of 1:1
+? In 2:37, what is the doer in Ibn Kathīr’s reading? | The words | Adam | The Lord | The tree | {كَلِمَٰتٌ} with rafʿ.
+? Who reads {ٱلصِّرَٰط} with a sound between ṣād and zāy? | Ḥamzah | Ḥafṣ | Warsh | Hishām | {إِشْمَام}.
+? What is the last line of your report? | How the meanings fit together | How the scribes were chosen | How the poets used the word | How the chain was first broken | Meaning is the goal.

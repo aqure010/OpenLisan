@@ -84,7 +84,7 @@ export const planned = [
     ['ʿUlūm al-Qurʾān', 'The sciences of the Quran, with al-Itqān.', 'Revelation and collection', 'Occasions of revelation', 'Clear and ambiguous', 'Abrogation'],
     ['Readings and script', 'The canonical readings and the Uthmanic script.', 'The ten readers', 'How readings differ', 'Grammar of the readings', 'The script'],
     ['Language in uṣūl al-fiqh', 'How jurists draw meaning from words.', 'General and specific', 'Command and prohibition', 'Explicit and implied', 'Literal and figurative'],
-    ['Principles of tafsīr', 'Uṣūl at-tafsīr and choosing between interpretations.', 'Ibn Taymiyyah’s introduction', 'Rules of preference', 'Kinds of disagreement', 'Common errors'],
+    ['Principles of tafsīr', 'Uṣūl at-tafsīr and choosing between interpretations.', 'Ibn Taymiyyah’s introduction', 'Kinds of disagreement', 'Reports and rules of preference', 'Common errors'],
     ['Iʿjāz and comparative study', 'The scholars on what makes the Quran inimitable.', 'Al-Khaṭṭābī and ar-Rummānī', 'Al-Bāqillānī', 'Similar ayahs compared', 'Modern discussions'],
     ['Research and capstone', 'Your own study of a passage, written from Arabic sources.', 'Choosing a question', 'Gathering sources', 'Writing the study', 'Defending your conclusions'],
   ]),

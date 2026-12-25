@@ -1,7 +1,7 @@
 // Exam and unlocking rules. Used by both the browser and the server, so they always agree.
 export const PASS = 80;
 export const TERMS_VERSION = '2026-12-24';
-export const LAST_WRITTEN = 58;        // the newest category with lessons
+export const LAST_WRITTEN = 64;        // the newest category with lessons
 export const GATE_CATEGORY = 3;       // nothing after this opens until its exam is passed
 export const ALOUD_NEEDED = 3;        // read-aloud passages in the fluency gate
 export const SIZES = { lesson: 10, check: 15, cat: 30, gate: 36, placement: 60, practice: 10 };

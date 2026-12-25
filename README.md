@@ -21,7 +21,7 @@ A free, open-source site for learning languages. The home page lists every langu
 | Stage 8, Rhetoric (categories 42–47): 120 lessons on maʿānī, bayān and badīʿ with the Talkhīṣ, al-Jurjānī’s Dalāʾil and Asrār, and whole surahs | Ready |
 | Stage 9, The language behind the text (categories 48–51): 80 lessons on the classical dictionaries, rare words and near-synonyms, early poetry, hadith and early prose | Ready |
 | Stage 10, Reading the commentaries (categories 52–58): 140 lessons on al-Jalālayn, Ibn Kathīr, aṭ-Ṭabarī, al-Qurṭubī, al-Kashshāf with al-Bayḍāwī, ar-Rāzī with Abū Ḥayyān, and modern tafsīr | Ready |
-| Stage 11, Research (categories 59–64) | Planned week by week in `content/plan.mjs`, lessons not written |
+| Stage 11, Research (categories 59–64): 120 lessons on ʿulūm al-Qurʾān, the readings and script, the language of uṣūl al-fiqh, principles of tafsīr, iʿjāz, and a guided research study | Ready |
 
 Nothing after category 3 opens until the reading fluency gate is passed.
 

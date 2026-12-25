@@ -1,0 +1,356 @@
+= A short book of principles | Meet {مُقَدِّمَة فِى أُصُول ٱلتَّفْسِير}.
+> Aḥmad ibn ʿAbd al-Ḥalīm ibn Taymiyyah (661–728 AH), of Damascus, was asked by some brothers for a set of principles by which to understand tafsīr. He wrote this “Introduction” from memory. His student’s student Ibn Kathīr copied much of it into the front of his own tafsīr: you have read parts already.
+@ibntaymiyya يجب أن يعلم أن النبي صلى الله عليه وسلم بين لأصحابه معاني القرآن كما بين لهم ألفاظه | It must be known that the Prophet, peace be upon him, made clear to his Companions the **meanings** of the Quran, as he made clear to them its words
+@ibntaymiyya ومن المعلوم أن كل كلام فالمقصود منه فهم معانيه دون مجرد ألفاظه، فالقرآن أولى بذلك | and it is known that with all speech, what is intended is understanding its meanings, not its mere words; and the Quran is worthier of that
+> He is a strong and debated figure: warm followers, sharp critics. Here you read him on method, where even critics borrow from him.
+* الأصول | principles, roots
+* المقصود | what is intended
+* مجرد | mere
+* أولى | worthier
+? What did the Prophet make clear, besides the words? | Their meanings | Their number | Their order of letters | Their translation | {مَعَانِى ٱلْقُرْءَان}.
+? What proves it, from ordinary speech? | People speak to be understood | People speak to be admired | People speak from habit alone | People speak in every tongue | {ٱلْمَقْصُود مِنْهُ فَهْم مَعَانِيهِ}.
+? Which commentator copied much of this book? | Ibn Kathīr | Aṭ-Ṭabarī | Az-Zamakhsharī | Al-Farrāʾ | In his introduction.
+! root 5
+
+= Ten ayahs at a time | Learn how the first students learned.
+@ibntaymiyya أنهم كانوا إذا تعلموا من النبي صلى الله عليه وسلم عشر آيات لم يجاوزوها حتى يتعلموا ما فيها من العلم والعمل | that when they learned ten ayahs from the Prophet, peace be upon him, they did not go beyond them until they learned what was in them of knowledge and action
+@ibntaymiyya قالوا: فتعلمنا القرآن والعلم والعمل جميعا | They said: so we learned the Quran, knowledge and action, all together
+@ibntaymiyya فالعادة تمنع أن يقرآ قوم كتابا في فن من العلم كالطب والحساب ولا يستشرحوه | custom rules out that people read a book in some field of knowledge, like medicine or arithmetic, and do not ask for it to be explained
+@ibntaymiyya عرضت المصحف على ابن عباس أوقفه عند كل آية منه وأسأله عنها | I went through the {مُصْحَف} with Ibn ʿAbbās, stopping him at each ayah of it and asking him about it
+> The last is **Mujāhid**. So there is a living chain of explanation: Prophet, Companions, their students. That chain is the first thing a new view must face.
+> A measure for you: **ten ayahs**, word, grammar, meaning, and one thing to do.
+* جاوز | went beyond
+* العمل | action
+* الطب | medicine
+* الحساب | arithmetic
+? What came with each ten ayahs? | Knowledge and action | A test in handwriting | A gift from the teacher | A poem on the same topic | {ٱلْعِلْم وَٱلْعَمَل}.
+? What did Mujāhid do at each ayah? | He stopped Ibn ʿAbbās and asked | He wrote a poem and read it out | He closed the book and slept | He argued until the evening | {أُوقِفُهُۥ … وَأَسْأَلُهُۥ}.
+? What is the argument from medicine? | People ask to have books explained | People forget what they once read | People trust only written books | People prefer to study alone | All the more with the Book of Allah.
+! impf 3MP;2MP 4
+
+= The best ways, in order | Put the four sources in a ladder.
+@ibntaymiyya أصح الطرق في ذلك أن يفسر القرآن بالقرآن، فما أجمل في مكان فإنه قد فسر في موضع آخر | the soundest of ways in that is that the Quran be explained by the Quran: for what is brief in one place has been explained in another
+@ibntaymiyya فإن أعياك ذلك فعليك بالسنة، فإنها شارحة للقرآن وموضحة له | and if that is too hard for you, then hold to the Sunnah, for it explains the Quran and makes it clear
+@ibntaymiyya إذا لم تجد التفسير في القرآن ولا في السنة، ولا وجدته عن الصحابة، فقد رجع كثير من الأئمة في ذلك إلى أقوال التابعين | If you do not find the explanation in the Quran, nor in the Sunnah, nor find it from the Companions, many of the masters have gone back in that to the sayings of the Successors
+# Step | Example
+- Quran by Quran | 2:37 “words” → 7:23 “Our Lord, we have wronged ourselves”
+- Quran by Sunnah | 6:82 “wrong” → {شِرْك}, with 31:13
+- a Companion | Ibn ʿAbbās on surah 110: the Prophet’s end is near
+- a Successor | Mujāhid, Qatādah, al-Ḥasan
+> Then language. And where the Successors **agree**, it is proof; where they differ, none binds the other, and one goes back to language and the whole.
+* أصح | soundest
+* أعيا | was too hard for
+* الشارحة | that which explains
+* التابعون | the Successors
+? What explains “words” in 2:37? | 7:23 | 2:282 | 12:4 | 96:1 | Adam’s prayer.
+? What comes after the Quran itself? | The Sunnah | The dictionaries | The Successors | The poets | {عَلَيْكَ بِٱلسُّنَّة}.
+? When are the Successors a proof? | When they agree | When they differ | When they are many | When they are old | Else go back to language.
+ex 7:23
+
+= Little disagreement, much variety | Learn his key distinction.
+@ibntaymiyya الخلاف بين السلف في التفسير قليل، وخلافهم في الأحكام أكثر من خلافهم في التفسير | disagreement among the early generations in tafsīr is little, and their disagreement in rulings is more than in tafsīr
+@ibntaymiyya وغالب ما يصح عنهم من الخلاف يرجع إلى اختلاف تنوع لا اختلاف تضاد | and most of what is soundly reported from them of disagreement goes back to a difference of **variety**, not of **contradiction**
+@ibntaymiyya أن يعبر كل واحد منهم عن المراد بعبارة غير عبارة صاحبه، تدل على معنى في المسمى غير المعنى الآخر مع اتحاد المسمى | that each of them expresses what is meant in words other than his fellow’s, which point to a meaning in the thing named other than the other meaning, while the thing named is one
+> **1:6, the straight path**: the Quran; Islam; the Sunnah and the community; the way of servanthood; obeying Allah and His Messenger. Five answers, **one road**: each names it by one of its qualities.
+> His image: the sword. {ٱلصَّارِم}, “the cutter”; {ٱلْمُهَنَّد}, “the Indian”. Two names, two qualities, one blade.
+* اختلاف تنوع | difference of variety
+* اختلاف تضاد | difference of contradiction
+* العبارة | an expression
+* المسمى | the thing named
+? How do the five answers on 1:6 stand? | One road by five qualities | Five roads to five places | Four errors and one truth | Five readings of the word | {ٱتِّحَاد ٱلْمُسَمَّىٰ}.
+? What does the image of the sword teach? | Two names may share one thing | Two swords may share one name | One name may hide two things | One blade may have two edges | {ٱلصَّارِم وَٱلْمُهَنَّد}.
+? In what did the early generations differ more? | Rulings | Tafsīr | Beliefs | Recitation | {ٱلْأَحْكَام}.
+! kase NOM;GEN 4
+
+= Part named for the whole | Read the example of the loaf.
+@ibntaymiyya أن يذكر كل منهم من الاسم العام بعض أنواعه على سبيل التمثيل، وتنبيه المستمع على النوع | that each of them mentions, of the general name, some of its kinds, by way of example, and to point the listener to the kind
+@ibntaymiyya مثل سائل أعجمي سأل عن مسمى … فأرى رغيفا، وقيل له: هذا، فالإشارة إلى نوع هذا لا إلى هذا الرغيف وحده | like a non-Arab who asked what a word names … and was shown a loaf, and told: “this”: the pointing is to the kind of this, not to this loaf alone
+> The word was {خُبْز}, “bread”. Nobody thinks only **that** loaf is bread!
+# 35:32 | Answers | What they do
+- “wrongs himself” | delays prayer past its time; or eats usury; or leaves zakāh | samples
+- “takes a middle course” | prays within the time; gives what is due | samples
+- “foremost in good” | prays at its start; gives beyond what is due | samples
+> So before you write “they differed”, ask: **are these samples?**
+* التمثيل | giving an example
+* التنبيه | pointing out
+* الرغيف | a loaf
+* الأعجمي | a non-Arab
+? What does the loaf stand for? | A sample of its kind | The whole of its kind | The best of its kind | The name of its kind | {نَوْع هَٰذَا}.
+? “He who delays prayer” explains which words in 35:32? | “Wrongs himself” | “Foremost in good” | “Middle course” | “Our servants” | One sample of wrong.
+? What should you ask before writing “they differed”? | Whether they gave samples | Whether they had met before | Whether they wrote in verse | Whether they were Makkans | {عَلَىٰ سَبِيل ٱلتَّمْثِيل}.
+ex 35:32
+
+= Near words, not equal words | Refine your translations.
+@ibntaymiyya فإن الترادف في اللغة قليل، وأما في ألفاظ القرآن فإما نادر وإما معدوم | for full synonymy in the language is little; and in the words of the Quran it is either rare or not found at all
+@ibntaymiyya وقل أن يعبر عن لفظ واحد بلفظ واحد يؤدي جميع معناه، بل يكون فيه تقريب لمعناه | and seldom is one word expressed by one word that gives all of its meaning; rather there is in it a **bringing near** of its meaning
+@ibntaymiyya إن المور هو الحركة كان تقريبا؛ إذ المور حركة خفيفة سريعة | that {ٱلْمَوْر} is “movement”: that is an approximation, since {ٱلْمَوْر} is a light, quick movement
+# Word | Near | Nearer
+- 52:9 {تَمُورُ} | moves | sways, light and quick
+- {ٱلْوَحْى} | informing | informing that is quick and hidden
+- 17:4 {قَضَيْنَآ إِلَىٰ} | We informed | We conveyed to them a settled decree
+> The {إِلَىٰ} in the last: {قَضَىٰ} usually governs directly. With {إِلَىٰ} it takes in “conveyed”: that is {تَضْمِين}, one verb carrying another.
+> **For translators**: write the near word, then **one** word of difference.
+* الترادف | synonymy
+* التقريب | approximation
+* المور | swaying, light and quick
+* التضمين | a verb carrying the sense of another
+? What is most tafsīr of single words, for him? | An approximation | An exact equal | A free guess | A legal ruling | {تَقْرِيب}.
+? What does {ٱلْمَوْر} add to “movement”? | Lightness and speed | Weight and noise | Order and rank | Color and shape | {خَفِيفَة سَرِيعَة}.
+? What does {إِلَىٰ} show in 17:4? | The verb carries “conveyed” | The verb is in the passive | The verb has lost its object | The verb is a command | {تَضْمِين}.
+ex 52:9-10
+
+= Two senses in one word | Sort shared and pronoun-based differences.
+@ibntaymiyya ما يكون اللفظ فيه محتملا للأمرين؛ إما لكونه مشتركا في اللفظ كلفظ {قسورة} الذي يراد به الرامي، ويراد به الأسد | where the word can bear both: either because it is shared, like {قَسْوَرَةٍ}, by which is meant the hunter, and by which is meant the lion
+@ibntaymiyya ولفظ {عسعس} الذي يراد به إقبال الليل وإدباره | and {عَسْعَسَ}, by which is meant the coming of the night and its going
+@ibntaymiyya فمثل هذا قد يجوز أن يراد به كل المعاني التي قالها السلف، ووقد لا يجوز ذلك | with the like of this, all the meanings that the early generations gave may possibly be meant; and it may be that this is not possible
+> (The second {و} of {وَوَقَدْ} is a slip in the printed text.)
+# Source of two senses | Example
+- a shared word | 74:51 {قَسْوَرَةٍ}
+- a pronoun | 53:8–9 “then **he** drew near”: Gabriel, by most
+- a quality with no owner | 89:3 “by the even and the odd”
+> Compare Ibn ʿĀshūr’s ninth introduction: he makes the **maybe** of Ibn Taymiyyah into a rule.
+* المشترك | shared by senses
+* إقبال | coming on
+* إدبار | going away
+* الضمير | a pronoun
+? Which two does {قَسْوَرَةٍ} name? | The lion and the hunter | The fire and the smoke | The river and the bridge | The king and the guard | Donkeys flee from both.
+? What is open in 89:3? | To whom the quality belongs | In which month it was sent down | By whom it was written | How it is pronounced | Even and odd **what**?
+? What does he say of taking all the meanings? | At times possible, at times not | Always a duty upon the reader | Never allowed to any reader | Only for those who are Arabs | {قَدْ يَجُوزُ}.
+ex 74:49-51
+
+= The interpreter of the Quran | Learn why some voices weigh more.
+@ibntaymiyya نعم ترجمان القرآن ابن عباس | How good an interpreter of the Quran is Ibn ʿAbbās!
+@ibntaymiyya إذا جاءك التفسير عن مجاهد فحسبك به | When the tafsīr comes to you from Mujāhid, it is enough for you
+> The first is told of Ibn Masʿūd, himself a master, and Ibn ʿAbbās was still young. The second is Sufyān ath-Thawrī’s. Praise by **peers** is how early scholars ranked each other.
+# City | Teacher | Students
+- Makkah | Ibn ʿAbbās | Mujāhid, ʿIkrimah, Saʿīd ibn Jubayr
+- Kūfah | Ibn Masʿūd | ʿAlqamah, Masrūq
+- Madīnah | Ubayy ibn Kaʿb | Abū al-ʿĀliyah, Zayd ibn Aslam
+> **Take care**: because his name is great, much was **put** in his mouth. A small book sold as “the tafsīr of Ibn ʿAbbās” rests on a chain that critics reject. A great name is a reason to check the chain, not to skip it.
+* الترجمان | an interpreter
+* حسبك | it is enough for you
+* الأقران | peers
+* السند | a chain
+? What does {حَسْبُكَ بِهِۦ} say of Mujāhid’s tafsīr? | It is enough | It is too long | It is not known | It is in verse | High trust.
+? Why must one check reports from Ibn ʿAbbās? | Much was falsely put in his name | He never explained any ayah | He had written in another tongue | His students had all disagreed | The greater the name …
+? Which city’s school came from Ibn Masʿūd? | Kūfah | Makkah | Madīnah | Damascus | ʿAlqamah, Masrūq.
+! def 3
+
+= Which report may one trust? | Read his test of transmitted tafsīr.
+@ibntaymiyya العلم إما نقل مصدق وإما استدلال محقق | Knowledge is either a transmission confirmed as true, or a reasoning made sound
+@ibntaymiyya ثلاثة أمور ليس لها إسناد: التفسير، والملاحم، والمغازي | “Three things have no chain: tafsīr, tales of the last wars, and the campaigns”
+@ibntaymiyya لأن الغالب عليها المراسيل | because most of them are reports with a link missing at the top
+@ibntaymiyya فإذا كان الحديث جاء من جهتين أو جهات، وقد علم أن المخبرين لم يتواطئا على اختلاقه | so if the report came from two sides or more, and it is known that the tellers did not agree to invent it …
+> … then its **core** is known to be true, even if each chain alone is weak. (The second line is Aḥmad ibn Ḥanbal’s; most later scholars soften it: many sound chains do exist.)
+> His image: two men who never met tell the same long story, with the same details. Two may invent the same **line**; not the same **poem**.
+* النقل | transmission
+* المرسل | a report with a missing link at the top
+* المغازي | the campaigns
+* تواطأ | agreed secretly
+? What do two independent reports prove? | The core of the event | Every small detail of it | The honor of the tellers | The date of its writing | Details may still differ.
+? What does {مُرْسَل} mean? | The link at the top is missing | The book at the end is missing | The word in the middle is changed | The name of the city is unknown | A Successor says: the Prophet said …
+? What did Aḥmad mean by “no chain”? | Most of it lacks full chains | All of it must be thrown away | None of it was ever written | Each of it is a poet’s work | {ٱلْغَالِب}.
+! number 3
+
+= The firewood gatherer | Learn to rank books by their care.
+@ibntaymiyya وفي التفسير من هذه الموضوعات قطعة كبيرة | and in tafsīr there is a large portion of these forged reports
+@ibntaymiyya والثعلبي هو في نفسه كان فيه خير ودين، وكان حاطب ليل، ينقل ما وجد في كتب التفسير من صحيح وضعيف وموضوع | and ath-Thaʿlabī was in himself a man of good and of religion; and he was a gatherer of firewood by night, passing on what he found in the books of tafsīr, sound, weak and forged
+@ibntaymiyya والبغوي تفسيره مختصر من الثعلبي، لكنه صان تفسيره عن الأحاديث الموضوعة | and al-Baghawī’s tafsīr is shortened from ath-Thaʿlabī’s, but he guarded his tafsīr from forged hadiths
+@ibntaymiyya أما التفاسير التي في أيدي الناس فأصحها (تفسير محمد بن جرير الطبري) | as for the commentaries in people’s hands, the soundest of them is the tafsīr of Muḥammad ibn Jarīr aṭ-Ṭabarī
+> **By night** one cannot see: he picks up a stick, and it may be a **snake**.
+> Mark the manners: first the man’s goodness, then the fault of the **method**.
+* الموضوع | forged
+* حاطب ليل | a gatherer of firewood by night
+* صان | guarded
+* المختصر | a shortened work
+? What does the night gatherer fail to do? | See what he picks up | Carry what he picks up | Sell what he picks up | Count what he picks up | Sound and forged together.
+? What did al-Baghawī change in the book he shortened? | He kept forged hadiths out | He put it all into verse | He added long poems to it | He took out the grammar | {صَانَ تَفْسِيرَهُۥ}.
+? How does he speak of ath-Thaʿlabī himself? | As a good and pious man | As a liar and a cheat | As a man unknown to him | As the best of scholars | Then the fault in method.
+! wroot ajwaf 3
+
+= Reports from earlier peoples | Sort {ٱلْإِسْرَآئِيلِيَّات} in three.
+@ibntaymiyya أحدها: ما علمنا صحته مما بأيدينا مما يشهد له بالصدق فذاك صحيح | One: what we know to be sound from what is in our hands, which bears witness to its truth: that is sound
+@ibntaymiyya والثاني: ما علمنا كذبه بما عندنا مما يخالفه | The second: what we know to be false by what we have that goes against it
+@ibntaymiyya والثالث: ما هو مسكوت عنه … فلا نؤمن به ولا نكذبه وتجوز حكايته | The third: what is passed over in silence … so we neither believe it nor deny it, and it may be told
+@ibntaymiyya وغالب ذلك مما لا فائدة فيه تعود إلى أمر ديني | and most of that is of no benefit that touches a matter of religion
+> His list of idle questions: the names of the People of the Cave; the color of their dog; the wood of Moses’ staff; the kinds of Abraham’s birds; which part of the cow struck the dead man. The Quran left them unnamed **because they do not matter**.
+* الإسرائيليات | reports from the People of the Book
+* مسكوت عنه | passed over in silence
+* حكاية | telling
+* المبهم | what is left unnamed
+? What do we do with the third kind? | Neither believe nor deny it | Believe it until disproved | Deny it until it is proved | Hide it from all students | {لَا نُؤْمِنُ بِهِۦ وَلَا نُكَذِّبُهُۥ}.
+? Why did the Quran leave the dog’s color out? | It has no use for the reader | It was known to every hearer | It was lost with the first copies | It would have made the surah long | {لَا فَآئِدَة فِيهِ}.
+? What makes a report of the first kind sound? | What we have confirms it | A famous man has told it | It is found in three books | It is pleasant to hear | {يَشْهَدُ لَهُۥ بِٱلصِّدْق}.
+ex 18:22
+
+= How to report a dispute: 18:22 | Take manners from an ayah.
+@ibntaymiyya أن تستوعب الأقوال في ذلك المقام، وأن ينبه على الصحيح منها، ويبطل الباطل، وتذكر فائدة الخلاف وثمرته | that the views on that point be gathered in full, that the sound one be pointed out, the false be shown false, and the use and fruit of the disagreement be mentioned
+@ibntaymiyya فأما من حكى خلافا في مسالة ولم يستوعب أقوال الناس فيها فهو ناقص؛ إذ قد يكون الصواب في الذي تركه | as for one who reports a disagreement on a question, and does not gather all that people say on it, he falls short; for the truth may be in what he left out
+> How many were in the Cave? The ayah: (1) gives **all** the views: three, five, seven; (2) marks the first two: {رَجْمًۢا بِٱلْغَيْبِ}, “guessing at the unseen”; (3) is silent on the third: a hint that it is right; (4) says: “My Lord knows best”; (5) says: do not argue much: it has little fruit.
+# Fault in a report | Name for it
+- a view left out | incomplete
+- no word on which is sound | incomplete too
+- a wrong one called right, knowing | lying
+- many wordings of one view, counted as many | wasting time
+* استوعب | gathered in full
+* نبه على | pointed out
+* الثمرة | fruit, result
+* الرجم بالغيب | guessing at the unseen
+? What hints that “seven” is right in 18:22? | It is not called a guess | It is the largest number | It is mentioned the first | It is found in other books | Only the first two are.
+? What does he call many wordings of one view, counted as many? | A waste of time | A gift to readers | A sign of learning | A kind of proof | {ضَيَّعَ ٱلزَّمَان}.
+? What must a good report end with? | The use and fruit of the dispute | The names of the angry scholars | The oldest view and nothing else | A prayer against the other side | {فَآئِدَة ٱلْخِلَاف وَثَمَرَتُهُۥ}.
+! idafa 4
+
+= Rules of preference 1: stay with the plain | Collect aṭ-Ṭabarī’s rules.
+@tabari وغير جائز ترك الظاهر المفهوم من الكلام إلى باطن لا دلالة على صحته | and it is not allowed to leave the plain sense understood from the speech for a hidden one with no proof of its soundness
+@tabari وغير جائز لأحد نقل الكلمة - التي هي الأغلب في استعمال العرب على معنى - إلى غيره، إلا بحجة يجب التسليم لها | and it is not allowed for anyone to move a word, which in the use of the Arabs mostly has one sense, to another, except by a proof that must be accepted
+# Rule | Where he uses it
+- plain over hidden | 2:45 “it is hard”: **it** = prayer, not something unnamed
+- common use over rare | 2:17 {ٱلَّذِى}: a singular, not a plural
+> Every rule has the same shape: a **default**, and “except by proof”. So a rule does not end a debate: it says **who must speak next**.
+* الظاهر | the plain sense
+* الباطن | a hidden sense
+* الأغلب | the most common
+* التسليم | accepting
+? In 2:45, to what does “it” go back for aṭ-Ṭabarī? | Prayer | Patience | The Prophet | The Book | The nearest named thing.
+? What must one bring to leave the common sense of a word? | A binding proof | A better rhyme | A newer dictionary | A second witness | {حُجَّة}.
+? What does a rule of preference tell you? | Who has to bring proof | Who has won for good | Who has spoken first | Who has the longer book | Default, and “except”.
+ex 2:45
+
+= Rules of preference 2: general and context | Add two more tools.
+@tabari لأن الله جل ثناؤه عم وصفهم إذ وصفهم بالإنفاق مما رزقهم | because Allah, great is His praise, made their description general when He described them as spending of what He provided them
+@tabari كان إلحاق معنى بعض ذلك ببعض، أولى، ما دام الكلام متسقة معانيه على سياق واحد | joining the meaning of one part of that to another is worthier, as long as the meanings of the speech run on in one course
+@burhan دلالة السياق فإنها ترشد إلى تبيين المجمل والقطع بعدم احتمال غير المراد وتخصيص العام وتقييد المطلق | the pointing of context: it guides to clearing up what is unclear, to being certain that nothing else is possible, to limiting the general, and to restricting the unrestricted
+@burhan وهو من أعظم القرائن الدالة على مراد المتكلم فمن أهمله غلط في نظيره | and it is among the greatest clues to what a speaker means; whoever neglects it goes wrong
+> The first is on 2:3: zakāh, or family support? **All of it**: no limit was stated. The second on 4:65. Az-Zarkashī’s example of context: 44:49 “Taste! You are the mighty, the noble”: only the context shows that it means the lowest of the low.
+* عم | made general
+* متسق | running on in order
+* السياق | context
+* أهمل | neglected
+? What does aṭ-Ṭabarī do with “they spend” in 2:3? | Keeps it general | Limits it to zakāh | Limits it to family | Calls it abrogated | {عَمَّ وَصْفَهُمْ}.
+? When may you cut an ayah off from what comes before it? | When there is proof of a break | When it opens with a new verb | When it is a very long ayah | When you prefer it that way | {إِلَّا أَن تَأْتِىَ دَلَالَة}.
+? What shows that 44:49 is mockery? | The context | The iʿrāb | The rhyme | The script | He is in the fire.
+ex 44:47-50
+
+= Rules of preference 3: a toolbox | Gather ten rules and test them.
+# Rule | Test
+- the Quran’s own use of a word comes first | {ظُلْم} in 6:82 by 31:13
+- the reading of the many is not dropped for a rare one | month 60
+- a new meaning is better than a repeated one | {تَأْسِيس} over {تَأْكِيد}
+- a pronoun goes to the nearest fit | 2:45
+- pronouns in a row go to one | 48:9
+- keep the order; do not claim “moved” without need | 1:3
+- keep the sentence full; add no word without need | 12:82 needs one
+- what suits the honor of prophets is stronger | 12:24
+- a sound hadith on the ayah ends the search | 1:7
+- what all the early scholars left out needs strong proof | any new view
+@itqan ومن فرق الضمائر فقد أبعد | and whoever parts the pronouns has gone far off
+> The line is az-Zamakhsharī’s, on 48:9: “honor **him**, respect **him**, glorify **Him**”: he sends all to Allah. Others part them: the first two to the Messenger, the third to Allah: the **meaning** of “glorify” gives them proof.
+> So rules can **clash**. Then weigh: which has more, and stronger, support here?
+* التأسيس | giving a new meaning
+* التأكيد | stressing the same meaning
+* توحيد الضمائر | keeping pronouns to one
+* الإضمار | supplying an unsaid word
+? What do we prefer when a phrase may repeat or add? | That it adds | That it repeats | That it ends | That it swears | {ٱلتَّأْسِيس}.
+? What lets others part the pronouns of 48:9? | The sense of the last verb | The length of the ayah | The reading of one man | The name of the surah | Glorifying is for Allah.
+? What do you do when two rules clash? | Weigh the support in this case | Take the rule that is older | Take the rule that is shorter | Leave the ayah unexplained | Rules are aids, not judges.
+ex 48:9
+
+= Two roots of error | Read his diagnosis.
+@ibntaymiyya قوم اعتقدوا معاني، ثم أرادوا حمل ألفاظ القرآن عليها | people who held certain meanings, then wanted to load the words of the Quran upon them
+@ibntaymiyya قوم فسروا القرآن بمجرد ما يسوغ أن يريده بكلامه من كان من الناطقين بلغة العرب، من غير نظر إلى المتكلم بالقرآن، والمنزل عليه والمخاطب به | people who explained the Quran by whatever any speaker of Arabic might mean by such words, without looking to the One who speaks it, the one to whom it was sent down, and those addressed by it
+@ibntaymiyya فالأولون راعوا المعنى الذي رأوه … والآخرون راعوا مجرد اللفظ | so the first minded the meaning they saw … and the others minded the bare word
+# Error | Mark | Cure
+- conclusion first | every ayah ends at his school | read those who disagree
+- dictionary only | “the word **can** mean …” | who speaks, to whom, when?
+> The second is the special danger of **your** training! You can now find five senses for a root. The question is not what the word **can** mean, but what it means **here**.
+* اعتقد | held as a belief
+* يسوغ | is allowable
+* المخاطب | the one addressed
+* راعى | minded, took care of
+? What comes first in the first error? | The conclusion | The question | The grammar | The context | {ٱعْتَقَدُوا۟ ثُمَّ أَرَادُوا۟}.
+? What does the second group forget? | Who is speaking, and to whom | How the root is written | How many senses there are | Which poets used the word | {مِنْ غَيْرِ نَظَر}.
+? Which question cures the second error? | What does it mean here? | What else can it mean? | Who else has said it? | How old is this word? | Here, not anywhere.
+! why adj;prep;idafa 4
+
+= Meaning sound, proof wrong | Separate a true lesson from a false proof.
+@ibntaymiyya كثيرا ما يغلطون في احتمال اللفظ لذلك المعنى في اللغة | they often err on whether the word can bear that meaning in the language
+@ibntaymiyya فمن قال في القرآن برأيه فقد تكلف ما لا علم له به، وسلك غير ما أمر به | so whoever speaks on the Quran by his opinion has taken upon himself what he does not know, and gone a way other than what he was ordered
+@ibntaymiyya لأنه لم يأت الأمر من بابه | because he did not come to the matter by its door
+# Case | Verdict
+- wrong idea, wrong proof | wrong twice
+- **true idea, wrong proof** | the idea stands; the ayah does not say it
+- true idea, right proof | what we seek
+> The middle row is the most common in talks and posts. “Go to Pharaoh” (20:24) as “go against your own pride”: a true counsel. But the ayah is about **Pharaoh**.
+> Such a use may be called {إِشَارَة}, a hint for the heart, on four conditions: it does not cancel the plain sense; it is true in itself; the words give some opening to it; and nobody says “**this** is what the ayah means”.
+* الدليل | the proof
+* المدلول | what is proved
+* تكلف | took on himself
+* الإشارة | here, a hint for the heart
+? What is the verdict on a true idea with a wrong proof? | The idea stands, the proof falls | The proof stands, the idea falls | Both must be taken as sound | Both must be thrown away | The ayah does not say it.
+? What may no one say of a “hint”? | That it is the meaning of the ayah | That it is of use to the heart | That it is a true thought in itself | That it came to him in recitation | Not in place of the tafsīr.
+? “He did not come by its door”: what was missing? | Knowledge of the way | Courage to speak out | Permission of a ruler | Friends who agree | Even if he was right.
+ex 20:24
+
+= A catalog of errors | Spot ten slips in modern talk.
+# Slip | Example | Repair
+- a late sense for an old word | {سَيَّارَة} 12:19 as a car | caravan
+- half an ayah | 4:43 “do not go near prayer” | read on: “while drunk”
+- an ayah out of its setting | 9:5 with no 9:4 and 9:6 | read the passage
+- a number game | counting words until they “match” | count **all** forms, then see
+- a root trick | meaning from letters alone | ask for use
+- a dream or taste as proof | “I felt that …” | no proof for others
+- one hadith, unchecked | virtue of each surah | look up its grade
+- “all scholars say” | with no source | name three
+- “nobody ever noticed” | a new secret | search first
+- translation as text | arguing from an English word | go to the Arabic
+@kashshaf من بدع التفاسير | among the strange novelties of commentaries …
+> With this phrase az-Zamakhsharī opens his remarks on odd views: he names the slip, not the man.
+@burhan وإن سواد الأوراق سواد في القلب | and blackness of pages may be blackness in the heart
+> Az-Zarkashī says this of piling up weak and forged reports: ink is not knowledge.
+* البدع | novelties
+* السيارة | a caravan; today, a car
+* السواد | blackness
+* الضعيف | weak
+? What is {سَيَّارَة} in 12:19? | A caravan | A planet | A vehicle | A river | Those who travel.
+? What repairs “do not go near prayer”? | Reading the rest of the ayah | Reading it in another script | Reading a poem about wine | Reading it out loud in a group | {وَأَنتُمْ سُكَٰرَىٰ}.
+? What is wrong with “all scholars say”? | It names no source | It is said too often | It is too short | It uses a plural | Name three, with books.
+ex 12:19
+
+= “I do not know” | Learn the fear that kept them honest.
+@ibntaymiyya أي أرض تقلني، وأي سماء تظلني، إذا قلت في كتاب الله ما لم أعلم | What earth will carry me, and what sky will shade me, if I say of the Book of Allah what I do not know?
+@ibntaymiyya وجه تعرفه العرب من كلامها. وتفسير لا يعذر أحد بجهالته. وتفسير يعلمه العلماء. وتفسير لا يعلمه إلا الله | a side the Arabs know from their speech; a tafsīr no one is excused for not knowing; a tafsīr the scholars know; and a tafsīr none knows but Allah
+> The first is told of Abū Bakr, asked about {وَأَبًّا} (80:31); the second of Ibn ʿAbbās.
+# Side | Example | You
+- known from Arabic | {ٱلْقَارِعَة} | dictionary and usage
+- no excuse | 112:1; do not kill, 17:33 | everyone
+- for scholars | 5:6 in detail | study, or ask
+- Allah alone | when is the Hour? | stop
+> Fear did not mean silence: Abū Bakr spoke when he knew. Ibn Taymiyyah: they held back from what they did **not** know, and spoke of what they did. **Both are duties**: {لَتُبَيِّنُنَّهُۥ لِلنَّاسِ وَلَا تَكْتُمُونَهُۥ} (3:187).
+* تقلني | carries me
+* تظلني | shades me
+* يعذر | is excused
+* الجهالة | not knowing
+? Which side is a dictionary for? | What Arabs know from speech | What none knows but Allah | What only prophets know | What needs no asking | The first side.
+? What two duties meet here? | Speak what you know; hold back the rest | Speak at all times; ask no one’s view | Write everything; read out nothing | Learn by heart; explain to no one | 3:187.
+? On what word did Abū Bakr hold back? | {أَبًّا} | {حَدَآئِقَ} | {زَيْتُونًا} | {نَخْلًا} | 80:31.
+ex 80:27-32
+
+= A preference, written out | Do a full case: 81:17.
+ex 81:15-21
+> **Question**: does {عَسْعَسَ} mean that the night **comes on** or **departs**?
+> **Views**: departs (ʿAlī, Ibn ʿAbbās in one report); comes on (al-Ḥasan, Mujāhid in one report).
+> **Kind**: a real pair of opposites in one shared word; both can be sworn by.
+> **Evidence for “departs”**: next comes {وَٱلصُّبْحِ إِذَا تَنَفَّسَ}, “and the dawn when it breathes”: the two follow at once. Aṭ-Ṭabarī takes it.
+> **Evidence for “comes on”**: other oaths pair a coming night with a coming day (92:1–2; 93:1–2). Ibn Kathīr leans this way.
+> **Join?** By month 58, both: the edges of the night, where one light yields to another.
+> **Fruit**: a sharper picture; no ruling hangs on it.
+@burhan والكل يؤول إلى معنى واحد غالبا والمراد الجميع فليتفطن لذلك ولا يفهم من اختلاف العبارات اختلاف المرادات | and all goes back to one meaning, mostly, and all of it is meant: let one be alert to that, and not take from differing expressions a differing of what is meant
+> **Your turn**: write these seven lines for {قَسْوَرَةٍ} (74:51), or {ٱلْكَوْثَرَ} (108:1).
+* عسعس | came on; departed
+* تنفس | breathed
+* الترجيح | preferring
+* يؤول | goes back to
+? What favors “departs” in 81:17? | The dawn that follows at once | The oath by the stars before it | The rhyme on the letter sīn | The report of one late poet | {إِذَا تَنَفَّسَ}.
+? What favors “comes on”? | The pattern of other oaths | The root in a dictionary | The number of the ayah | The script of the word | 92:1–2, 93:1–2.
+? What is the last line of a preference? | Its fruit | Its author | Its date | Its length | What changes if you choose?

@@ -1,0 +1,410 @@
+= From reader to researcher | See what changes in the last month.
+> For sixty-three months the questions came from the book. Now they come from **you**. This month you make one small study, from question to defense. We build a model together, on {ٱلْخَشْيَة} and {ٱلْخَوْف}, two words for “fear”; beside it you build your own.
+@ibntaymiyya العلم إما نقل مصدق وإما استدلال محقق | Knowledge is either a transmission confirmed as true, or a reasoning made sound
+> Those two halves are your two duties: report **exactly**, reason **soundly**.
+# Week | Work | You hand in
+- 1 | choose a question | one sentence
+- 2 | gather sources | a table of evidence
+- 3 | write | four to six pages
+- 4 | defend | answers to five objections
+> **What this course can and cannot give.** It has shown you the tools and the books. It was made by a computer and is not accredited; it gives no {إِجَازَة}, no license to teach or give rulings. Those come from people, face to face.
+* البحث | research
+* الاستدلال | reasoning from proof
+* النقل | transmission
+* الإجازة | a license from a teacher
+? What are the two halves of knowledge in the line? | Sound report and sound reasoning | Sharp memory and good handwriting | Old books and new discoveries | Long study and a strong voice | {نَقْل … وَٱسْتِدْلَال}.
+? What will the study end with? | A defense against objections | A poem in praise of teachers | A new translation of a surah | A list of all the prophets | Week four.
+? What can this course not give you? | A license to teach | A list of sources | A way to parse | A way to compare | {إِجَازَة}.
+! root 5
+
+= A question, not a topic | Turn a wide field into one line.
+# Topic (too wide) | Question (can be answered)
+- fear in the Quran | how do {خَشْيَة} and {خَوْف} differ in the Quran’s own use?
+- the story of Moses | what does each telling of the staff add, and why there?
+- rhetoric of al-Baqarah | where does 2:1–39 change its addressee, and what does each change do?
+- az-Zamakhsharī | how does he explain the word order of al-Fātiḥah?
+- readings | what do the readings of 81:24 say of the Prophet together?
+> **Four tests of a question**: (1) can it be answered **no**? (2) is the evidence in your reach? (3) can it be finished in a month? (4) would anyone **do** something with the answer?
+> The first is the hardest. “The Quran is eloquent” cannot fail, so it teaches nothing. “{خَشْيَة} is used of Allah only”: that can fail. Good.
+@itqan ولا يكفي في حقه معرفة اليسير منها فقد يكون اللفظ مشتركا وهو يعلم أحد المعنيين والمراد الآخر | and it is not enough for him to know a little of it: for a word may be shared by meanings, and he knows one of the two while the other is meant
+* السؤال | a question
+* الموضوع | a topic
+* النطاق | scope
+* الفرضية | a claim to be tested
+? Which of these is a question one can answer? | How do two words for fear differ in use? | What does the Quran say about all things? | Why is the Quran the best of all books? | Who were all the scholars of Islam? | Narrow, and testable.
+? What is the hardest test of a question? | That the answer could be “no” | That the answer is well known | That the answer is very long | That the answer pleases people | Else you learn nothing.
+? What is wrong with “fear in the Quran”? | It has no question in it | It has no ayahs about it | It has no Arabic word | It has no reader at all | A field, not a path.
+! idafa 3
+
+= Six kinds of small study | Choose the shape that fits.
+# Kind | You ask | Tools from month
+- one word | what does it mean in **all** its places? | 48
+- two near words | where can one not replace the other? | 49, 62
+- one ayah, many books | how do six scholars read it? | 52–58
+- one rule | does the rule hold in a whole surah? | 38, 41
+- twin ayahs | what does each change do? | 63
+- one author | what is his method, shown on ten pages? | 54–57
+> **Choose by what you love and by what you have.** If you know al-Kahf by heart, work there: you will **notice**.
+> Keep it small. A true thing about two words is worth more than a guess about the whole Book.
+@risala وعليه في ذلك بلوغ غاية جهده، والإنصاف من نفسه | and upon him in that is to reach the end of his effort, and to be fair against himself
+> For our model we take the second kind.
+* المقارنة | comparison
+* الاستقراء | going through all the cases
+* المنهج | method
+* الجهد | effort
+? Which kind is a study of {خَشْيَة} and {خَوْف}? | Two near words | One author | Twin ayahs | One rule | Where does one not replace the other?
+? What is {ٱسْتِقْرَآء}? | Going through all the cases | Choosing the best of cases | Asking the oldest teacher | Reading with a loud voice | None left out.
+? Why work on a surah you know by heart? | You will notice more in it | You will finish it sooner | You need no other books | You may skip its grammar | Memory sees links.
+! kase NOM;ACC;GEN 4
+
+= Has it been done? | Search before you write.
+> Our two words have been compared for a thousand years. Good: we stand on shoulders. The question becomes: **are they right**, and is something left?
+@burhan لا يكاد اللغوي يفرق بينهما ولا شك أن الخشية أعلى من الخوف وهي أشد الخوف | one versed in language hardly tells them apart; and there is no doubt that {ٱلْخَشْيَة} is higher than {ٱلْخَوْف}: it is the strongest of fear
+@itqan وفرق بينهما أيضا بأن الخشية تكون من عظم المختشى وإن كان الخاشي قويا والخوف يكون من ضعف الخائف وإن كان المخوف أمرا يسيرا | and they were also told apart in that {ٱلْخَشْيَة} is from the **greatness of what is feared**, even if the one who fears is strong; and {ٱلْخَوْف} is from the **weakness of the one who fears**, even if the thing feared is slight
+> **Where to look first**: books of differences ({ٱلْفُرُوق}); al-Burhān and al-Itqān; Rāghib; then modern theses and journals. Note author, book, page. If someone has done it well, change the question, or **test his result**.
+> We now have a claim to test, and it can fail.
+* الفروق | differences between near words
+* السابق | one who came before
+* المختشى | what is feared
+* المرجع | a reference work
+? By this view, from what does {خَشْيَة} come? | The greatness of what is feared | The weakness of the one who fears | The nearness of what is feared | The number of those who fear | {عِظَم ٱلْمُخْتَشَىٰ}.
+? What if your question was already answered well? | Test the answer or change the question | Hide the book from your readers | Write the same again in new words | Stop reading older books for good | Say who did it.
+? What must a note always hold? | Author, book and page | Color, size and weight | Day, hour and place | Price, cover and shelf | So that others can check.
+! def 3
+
+= Write the claim down | Set the border and the test.
+> **Our one sentence**: “In the Quran, {خَشْيَة} is fear that comes from the greatness of what is feared, and so belongs above all to Allah; {خَوْف} is the general word.”
+> **Border**: every word of the two roots {خ ش ي} and {خ و ف} in the Quran, in the reading of Ḥafṣ. Not hadith; not poetry, except to explain.
+> **What would prove us wrong?** (1) {خَشْيَة} of small or base things, with no greatness; (2) {خَوْف} of Allah used in the very same way; (3) places where the two swap with nothing lost.
+# Before you search, write | Our answer
+- what do I expect? | nearly all {خَشْيَة} is of Allah
+- what would surprise me? | {خَشْيَة} of money, or of people
+- when do I stop? | when every place is in the table
+> Writing it **first** protects you from yourself: later you will be tempted to call the surprise “not important”.
+@ibntaymiyya قوم اعتقدوا معاني، ثم أرادوا حمل ألفاظ القرآن عليها | people who held certain meanings, then wanted to load the words of the Quran upon them
+* الدعوى | a claim
+* الحد | a border
+* النقض | overturning
+* المعيار | a measure
+? Why write what would prove you wrong before you search? | To guard against your own wishes | To make the study look much longer | To please those who will read it | To save the time of a second search | {ٱعْتَقَدُوا۟ …}.
+? What is the border of our study? | All words of two roots in the Quran | All words for feeling in Arabic | All ayahs about the Last Day | All poems about fear and hope | Clear, and can be finished.
+? When do we stop gathering? | When every place is in the table | When the first proof has come | When a week of work has passed | When the claim looks quite sure | {ٱسْتِقْرَآء}.
+! mood 4
+
+= The map of the library | Know which book answers which question.
+# You ask | Go to
+- where does the word come? | a concordance: {ٱلْمُعْجَم ٱلْمُفَهْرَس}; the Quranic Arabic Corpus
+- root idea | Ibn Fāris, Maqāyīs
+- use in the Quran | ar-Rāghib, Mufradāt
+- everything ever said | Ibn Manẓūr, Lisān
+- iʿrāb | an-Naḥḥās; al-ʿUkbarī’s Tibyān; Abū Ḥayyān
+- reports | aṭ-Ṭabarī; Ibn Kathīr; as-Suyūṭī’s ad-Durr
+- eloquence | az-Zamakhsharī; ar-Rāzī; Ibn ʿĀshūr
+- law | al-Qurṭubī
+- readings | Ibn al-Jazarī; al-Fārisī
+- sciences | az-Zarkashī; as-Suyūṭī
+> **Order of trust for a fact**: the author’s own book, in a checked edition; then one who quotes him with a page; then a website that shows its source. Never a quote with no source, however fine.
+@nashr وليجتهد فيه وفي تصحيحه … على الذى نقل من صحيحه | and let him strive in it and in making it sound, upon what has been handed down of its soundness
+* المعجم | a dictionary
+* المفهرس | indexed
+* الطبعة | an edition
+* المحقق | checked against manuscripts; an editor
+? Where do you look first for every place of a word? | A concordance | A commentary | A book of law | A book of poems | {ٱلْمُعْجَم ٱلْمُفَهْرَس}.
+? Which book gives the one idea of a root? | Maqāyīs | Al-Kashshāf | Al-Itqān | Ar-Risālah | Ibn Fāris.
+? What makes an edition “checked”? | It was compared with manuscripts | It was printed on heavy paper | It was read out by a famous man | It was sold in many cities | {مُحَقَّق}.
+! wroot ajwaf;naqis 4
+
+= Gather every place | Build the evidence table.
+> **Count** (Quranic Arabic Corpus): {خ ش ي}: 48 words in 40 ayahs, of which 8 are the noun {خَشْيَة}. {خ و ف}: 124 words in 112 ayahs. So {خَوْف} is the common word, {خَشْيَة} the rarer.
+> For each place write six things: ayah; form; **who** fears; **what** is feared; mood of the passage; the link.
+# Ayah | Who | What | Note
+- 35:28 | those who know | Allah | “only”
+- 67:12 | believers | their Lord | {بِٱلْغَيْبِ}: unseen
+- 59:21 | a mountain | Allah | {خَشْيَة} breaks it
+- 9:24 | people | slow trade | !
+- 17:31 | parents | poverty | !
+- 20:94 | Aaron | a word of Moses | !
+> See the last three: our **surprises**. Do not hide them; mark them.
+ex 59:21
+* الجدول | a table
+* الشاهد | a piece of evidence
+* المخالف | what goes against
+* الإحصاء | counting
+? How many words of {خ ش ي} are in the Quran, in this count? | 48 | 8 | 124 | 365 | In 40 ayahs.
+? What do you do with a place that goes against you? | Mark it and keep it | Leave it out of the table | Change how it is translated | Put it in a small footnote | Surprises teach.
+? Who fears in 59:21? | A mountain | A king | An angel | A child | “You would have seen it humbled, split.”
+! number 3
+
+= Ask the dictionaries | Take two witnesses on the word.
+@maqayis الخاء والشين والحرف المعتل يدل على خوف وذعر، ثم يحمل عليه المجاز. فالخشية الخوف | {خ}, {ش} and the weak letter point to fear and fright; then the figurative is built on it. So {ٱلْخَشْيَة} is {ٱلْخَوْف}
+@mufradat الخشية: خوف يشوبه تعظيم، وأكثر ما يكون ذلك عن علم بما يخشى منه | {ٱلْخَشْيَة}: a fear mixed with **reverence**, and mostly it comes from **knowledge** of what is feared
+@mufradat الخوف: توقع مكروه عن أمارة مظنونة، أو معلومة | {ٱلْخَوْف}: expecting something disliked, from a sign that is supposed or known
+@mufradat ويضاد الخوف الأمن | and the opposite of {ٱلْخَوْف} is {ٱلْأَمْن}, safety
+> Ibn Fāris gives **one** meaning; ar-Rāghib **two**. Not a clash: the first asks the **root**, the second the **use**.
+> Note “**mostly**” in ar-Rāghib. A careful man leaves the door open for 9:24 and 17:31.
+> A useful tool he hands us: look at the **opposite**. {خَوْف} × {أَمْن} (106:4). Has {خَشْيَة} an opposite in the Quran? Look, and write what you find.
+* يشوبه | is mixed with it
+* التعظيم | reverence
+* الأمارة | a sign
+* الأمن | safety
+? What does ar-Rāghib mix into {خَشْيَة}? | Reverence | Anger | Hope | Doubt | {تَعْظِيم}.
+? How can Ibn Fāris and ar-Rāghib both be right? | One asks the root, one the use | One is older, one is younger | One is a poet, one is a judge | One is brief, one is long | Two questions.
+? What does “mostly” do in his definition? | It leaves room for exceptions | It makes the meaning stronger | It shows that he is quoting | It turns news into command | {أَكْثَر مَا يَكُونُ}.
+ex 106:3-4
+
+= Ask the books of differences | Hear three proposals.
+@furuq أن الخوف يتعلق بالمكروه وبترك المكروه تقول خفت زيدا … وتقول خفت المرض | that {ٱلْخَوْف} attaches to the disliked thing and to leaving it: you say: I feared Zayd … and you say: I feared sickness
+@furuq والخشية تتعلق بمنزل المكروه ولا يسمى الخوف من نفس المكروه خشية | and {ٱلْخَشْيَة} attaches to **him who sends down** the disliked thing; and fear of the disliked thing itself is not called {خَشْيَة}
+@burhan فإنها مأخوذة من قولهم شجرة خشية إذا كانت يابسة وذلك فوات بالكلية والخوف من قولهم ناقة خوفاء إذا كان بها داء وذلك نقص وليس بفوات | for it is taken from their saying “a {خَشِيَّة} tree”, when it is dry, and that is entire loss; and {ٱلْخَوْف} from their saying “a {خَوْفَآء} she-camel”, when there is sickness in her, and that is lack, not entire loss
+# Proposal | Rests on | First test
+- al-ʿAskarī: the **one** who harms / the harm | 13:21 | 17:31 fears **poverty**: a thing
+- az-Zarkashī 1: entire loss / lack | derivation | is the derivation sound?
+- az-Zarkashī 2: greatness / weakness | 13:21; 35:28 | 9:24?
+> Al-ʿAskarī knows the trouble, and answers for 20:94: fear of the word is fear of what it leads to. Weigh: is that an answer, or a patch?
+* يتعلق بـ | attaches to
+* منزل المكروه | the one who sends down harm
+* الفوات | entire loss
+* النقص | lack
+? What attaches to {خَشْيَة}, for al-ʿAskarī? | The one who sends the harm | The harm that has been sent | The place where harm is found | The day on which harm comes | {مُنَزِّل ٱلْمَكْرُوه}.
+? Which ayah troubles his rule? | 17:31 | 13:21 | 35:28 | 98:8 | {خَشْيَةَ إِمْلَٰقٍ}.
+? On what does az-Zarkashī’s first proposal rest? | A dry tree and a sick camel | A long river and a deep well | A dark night and a full moon | A sharp sword and a shield | Derivation.
+! vform 8;10 4
+
+= Ask the commentators | Read five books on one ayah: 35:28.
+ex 35:28
+% 35:28 إِنَّمَا | كافة ومكفوفة، أداة حصر | only: tool of restriction
+% 35:28 يَخْشَى | فعل مضارع مرفوع | fears: verb
+% 35:28 ٱللَّهَ | مفعول به مقدم | Allah: object, put first
+% 35:28 ٱلْعُلَمَٰٓؤُا۟ | فاعل مؤخر مرفوع | those who know: doer, put after
+@zajjaj أي من كان عالما بالله اشتدت خشيته له | that is, whoever knows Allah, his {خَشْيَة} of Him becomes strong
+@baydawi إذ شرط الخشية معرفة المخشي والعلم بصفاته وأفعاله، فمن كان أعلم به كان أخشى منه | since the condition of {ٱلْخَشْيَة} is knowing the one feared, and knowledge of His qualities and acts: so whoever knows Him more, fears Him more
+@baydawi وتقديم المفعول لأن المقصود حصر الفاعلية ولو أخر انعكس الأمر | and the object is put first because what is intended is restricting **who does it**; and had it been put after, the matter would be reversed
+@razi الخشية بقدر معرفة المخشي، والعالم يعرف الله فيخافه ويرجوه | {ٱلْخَشْيَة} is by the measure of knowing the one feared; and the one who knows, knows Allah, so he fears Him and hopes in Him
+@tabari إنما يخاف الله فيتقي عقابه بطاعته العلماء، بقدرته على ما يشاء من شيء | only those who know fear Allah, and guard against His punishment by obeying Him: those who know His power over whatever He wills
+@zajjaj كفى بخشية الله علما، وبالاغترار بالله جهلا | It is enough knowledge to have {خَشْيَة} of Allah, and enough ignorance to be careless about Him
+> **What they add**: {خَشْيَة} here grows from **knowledge**: that supports ar-Rāghib. (Note aṭ-Ṭabarī: he explains it by {يَخَافُ}, with no word on a difference. Write that down too.) And the order, as al-Bayḍāwī says: had the doer come first, the sense would be “the learned fear **only Allah**”; as it stands: “**only the learned** truly fear Allah”.
+> **How to take notes**: one card for one point; the exact words in quotation marks; book, volume, page; and, apart, **your** remark. Never mix his words with yours.
+* الحصر | restriction
+* المقدم | put first
+* المؤخر | put after
+* الاغترار | being careless, deceived
+? Who is the doer of “fears” in 35:28? | Those who know | Allah | The servants | The mountains | {ٱلْعُلَمَٰٓؤُا۟}, with rafʿ.
+? What does the order make the ayah say? | Only those who know truly fear Him | Those who know fear only Him | He fears for those who know | Those who fear come to know | Restriction falls on the last.
+? What must notes keep apart? | His words and your remarks | Old books and new books | Long quotes and short ones | Good views and bad ones | Or you will copy by accident.
+
+= Sort the evidence | Let the table speak.
+> We sorted all 48 words of {خ ش ي} by **what is feared**:
+# What is feared | Words | Such as
+- Allah, named or by a pronoun | 22 | 35:28; 67:12; 98:8
+- nothing named | 7 | 87:10 {مَن يَخْشَىٰ}
+- people | 8 | 2:150; 5:44; 33:37
+- a thing or event | 11 | 9:24; 17:31; 18:80; 31:33
+> Now **read** it. People: look at the mood. 2:150 “**do not** fear them”; 5:3 “do not”; 5:44 “do not”; 9:13 “do you fear them?”; 33:39 “they fear **no one**”. Almost every {خَشْيَة} of people is **forbidden or blamed**: as if people were given what is due to Allah alone. 4:77 says so: “they fear people **as the fear of Allah**, or more”.
+> That is a finding: we did not expect it, and the bare count hid it.
+ex 4:77
+* التصنيف | sorting
+* النتيجة | a result
+* المنهي عنه | what is forbidden
+* الملاحظة | an observation
+? Of the 48 words, how many name Allah as the one feared? | 22 | 40 | 48 | 11 | Less than half!
+? What is common to most {خَشْيَة} of people? | It is forbidden or blamed | It is praised and rewarded | It is told of the prophets | It is found in Makkan oaths | {فَلَا تَخْشَوُا۟ ٱلنَّاسَ}.
+? What did the bare count hide? | The mood of each passage | The number of the ayahs | The spelling of the word | The name of each surah | Read, do not only count.
+! impf 3MP;2MP 4
+
+= Test the claim | Change it when the evidence says so.
+> **Claim**: {خَشْيَة} belongs to Allah only. **Fails**: 9:24, 17:31, 18:80, 20:94.
+> **Weaker claim**: fear where the thing feared looms **great in the eyes of the one who fears**. Test:
+# Ayah | Does it hold?
+- 17:31 poverty | yes: so great that they would kill
+- 17:100 spending | yes: a miser’s terror, even with all of Allah’s treasures
+- 9:24 slow trade | yes: weighed there **against** Allah and His Messenger
+- 20:94 Moses’ word | yes: a prophet’s blame
+- 18:80 the boy’s harm | yes: ruin of his parents’ faith
+@itqan ولذا وردت الخشية غالبا في حق الله تعالى | and hence {ٱلْخَشْيَة} comes **mostly** with regard to Allah, exalted
+> As-Suyūṭī’s “mostly” was right, and stronger wordings too strong.
+> **But be fair**: “great in his eyes” can be said of **any** fear. Is there a test it could fail? Try 28:18 {خَآئِفًا يَتَرَقَّبُ}: Moses in the city, a great fear, yet {خَوْف}. So the line is not sharp: {خَوْف} covers both. We may say: {خَشْيَة} **always** has weight; {خَوْف} **may**.
+* غالبا | mostly
+* التعديل | adjusting
+* الاطراد | holding in every case
+* الاحتراز | guarding against a wrong reading
+? Which word of as-Suyūṭī’s saves his claim? | “Mostly” | “Always” | “Never” | “Perhaps” | {غَالِبًا}.
+? What does 28:18 show? | Great fear may also be {خَوْف} | Moses never felt any fear | The two words are the same | The city was quite safe | One-way difference.
+? What is the danger of “great in his eyes”? | It may fit any fear at all | It is too long to be said | It was said by no one before | It fits only one single ayah | A claim that cannot fail.
+ex 9:24
+
+= The key pair: 13:21 | Study both words in one ayah.
+ex 13:21
+% 13:21 وَيَخْشَوْنَ | فعل مضارع وفاعل | and they fear: with reverence
+% 13:21 رَبَّهُمْ | مفعول به ومضاف إليه | their Lord
+% 13:21 وَيَخَافُونَ | فعل مضارع وفاعل | and they fear: dread
+% 13:21 سُوٓءَ | مفعول به | the evil of
+% 13:21 ٱلْحِسَابِ | مضاف إليه | the reckoning
+@burhan ومن ثمة خصت الخشية بالله تعالى في قوله سبحانه {ويخشون ربهم ويخافون سوء الحساب} | and from there {ٱلْخَشْيَة} was given to Allah, exalted, in His words: “they fear their Lord, and dread the evil of the reckoning”
+> When near words stand **side by side**, the difference is at its strongest. Here: {خَشْيَة} → a **person** revered; {خَوْف} → an **outcome** dreaded.
+> **Counter-test**: 16:50 {يَخَافُونَ رَبَّهُم مِّن فَوْقِهِمْ}: angels, with {خَوْف} of their Lord. As-Suyūṭī: they are mighty, so the word that shows **weakness** is chosen for them. Clever: but note that it is an explanation made **after** the fact.
+> Write in your study: “13:21 supports; 16:50 limits”.
+* الاقتران | standing side by side
+* سوء الحساب | the evil of the reckoning
+* المتعلق | what a word attaches to
+* القيد | a limit
+? Where is the difference of near words strongest? | Where they stand side by side | Where they stand far apart | Where neither is in rafʿ | Where the surah is long | 13:21.
+? What is the object of {خَوْف} in 13:21? | An outcome | A person | A place | A time | {سُوٓءَ ٱلْحِسَابِ}.
+? How should 16:50 be reported? | As a limit on the claim | As an error in the text | As a proof of the claim | As a matter of no use | “Supports … limits”.
+! obj 3
+
+= Quote and cite | Learn the manners of borrowing.
+> **Three ways to use a source**: quote (exact words, in marks, short); paraphrase (your own words, **still** cited); summarize (many pages in a line, cited).
+# Slip | Repair
+- his idea, no name | name him
+- “al-Qurṭubī says”, but you read it in Ibn Kathīr | “al-Qurṭubī, **as quoted by** Ibn Kathīr”
+- three dots that hide “not” | read your cut aloud
+- a hadith with no source | book, number, grade
+- a translation, unnamed | say whose; or “my translation”
+- text from a machine, passed on unchecked | check in the book; say how you used it
+@burhan وإن سواد الأوراق سواد في القلب | and blackness of pages may be blackness in the heart
+> The early masters said: it is part of the **blessing** of knowledge to give each saying to the one who said it.
+> **This course too** is a machine’s work: before you quote a line from it, open the book named beside it.
+* الاقتباس | quoting
+* العزو | giving a saying to its owner
+* التوثيق | documenting
+* الأمانة | trust, honesty
+? You find al-Qurṭubī’s words inside Ibn Kathīr. What do you write? | “As quoted by Ibn Kathīr” | “Al-Qurṭubī says”, and no more | “Ibn Kathīr says”, and no more | “It has been said”, with no name | Name what you truly read.
+? Does a paraphrase need a source? | Yes, always | Only if it is long | Only if it is in Arabic | No, never | The idea is his.
+? What should you do before quoting this course? | Open the book it names | Ask a friend if he likes it | Change a few of the words | Print it on good paper | Check the source.
+! def 3
+
+= Outline and paragraph | Give the study its bones, then its flesh.
+# Part | Length | Holds
+- question, and the result in one line | half a page | why it matters; a puzzle, not a sermon
+- earlier work | one page | four views, with sources
+- method | half a page | border; count; how sorted
+- evidence | two pages | table; three ayahs read closely
+- result and limits | half a page | final wording; what stays open
+> **Opening that works**: “In 13:21 one ayah uses two verbs for fear. Why two?” Not: “Since the dawn of time …”
+> Now one **model paragraph**, line by line:
+> **Claim.** “{خَشْيَة} of people is, in the Quran, almost always blamed.”
+> **Evidence.** “Of eight such places, three are plain prohibitions (2:150; 5:3; 5:44), and two are blame in the form of a question or statement (9:13; 4:77).”
+> **Reading.** “4:77 gives the reason itself: they fear people ‘as the fear of Allah’. The fault is not fear, but giving to people the measure that is His.”
+> **Limit.** “3:173 reports the word from others, and 33:37 is a gentle reminder to the Prophet; 33:39 praises those who fear no one. None of the three is a prohibition.”
+> **Link.** “This fits ar-Rāghib’s ‘fear mixed with reverence’.”
+> Five moves: **claim, evidence, reading, limit, link**. A paragraph without the fourth is a speech; without the third, a list.
+% 5:44 فَلَا | الفاء رابطة ولا ناهية | so do not: fāʾ and prohibition
+% 5:44 تَخْشَوُا۟ | فعل مضارع مجزوم والواو فاعل | fear: jazm verb with its doer
+% 5:44 ٱلنَّاسَ | مفعول به | people: object
+% 5:44 وَٱخْشَوْنِ | فعل أمر وفاعل ونون الوقاية والياء محذوفة | and fear Me: command; the yāʾ is left out
+* الفقرة | a paragraph
+* الدليل | evidence
+* التحليل | analysis
+* الربط | linking
+? What opens a study best? | A puzzle | A sermon | A poem | An apology | “Why two verbs?”
+? What are the five moves? | Claim, evidence, reading, limit, link | Name, date, place, price, page | Praise, story, poem, prayer, end | Noun, verb, letter, vowel, dot | In that order.
+? What is a paragraph with no “reading”? | A list | A speech | A poem | A proof | Evidence must be read.
+? What has been left out at the end of {وَٱخْشَوْنِ}? | A yāʾ | A wāw | An alif | A hāʾ | “Me”.
+ex 5:44
+
+= Raise the objections yourself | Prepare for five hard questions.
+> Az-Zamakhsharī taught you the form: {فَإِن قُلْتَ … قُلْتُ}. Now you write both sides.
+# {فَإِن قُلْتَ}: if you say | {قُلْتُ}: I say
+- “A small count proves nothing” | it is **all** the cases, not a sample
+- “You chose how to sort” | here is my table: sort it again
+- “Ibn Fāris says they are one” | he speaks of the root, I of the use
+- “16:50 breaks your rule” | it limits it; I say “mostly”, and give as-Suyūṭī’s answer and my doubt of it
+- “What use is it?” | in translating: “fear their Lord”, “dread the reckoning”
+@razi ولقائل أن يقول: لا نسلم | and one might say: we do not grant
+> **Three kinds of answer**: “yes, and I have changed it”; “no, because …”; “I do not know yet”. All three are honorable.
+> The best objection is the one you **hoped** nobody would raise. Put it first.
+* الاعتراض | an objection
+* الجواب | an answer
+* التسليم | granting
+* الشك | doubt
+? How do you answer “you chose how to sort”? | Give your table to be sorted again | Say that all scholars sort this way | Ask him to write his own study | Repeat your result more loudly | Open evidence.
+? Which objection should you put first? | The one you hoped no one would raise | The one that is easiest to answer | The one that comes from a friend | The one that takes the most space | Courage.
+? Which is an honorable answer? | “I do not know yet” | “You are too young” | “Everyone knows that” | “It is not your field” | {ٱللَّهُ أَعْلَمُ}.
+! part ف/RSLT;و/CONJ;إِن/COND 4
+
+= Defend it aloud | Practice calm speech.
+@risala ولا يمتنع من الاستماع ممن خالفه، لأنه قد يتنبه بالاستماع لترك الغفلة | and he does not refuse to listen to one who differs with him, for by listening he may wake from carelessness
+ex 16:125
+> **An hour with two friends.** Ten minutes: question, method, result, one table. Then they attack; you answer. Rules:
+# Do | Do not
+- repeat his question in your own words first | answer what he did not ask
+- say “this is evidence”, “this is my reading” | mix the two
+- grant what is right at once | defend every comma
+- say “I will check” and write it down | invent a source
+> 16:125: “argue with them in the way that is **best**”. {أَحْسَنُ}, not {حَسَن}: not a good way only: the **best** one.
+> Afterwards write one page: **what I changed because of them**. If nothing changed, you did not listen; or they were too kind.
+* المناقشة | discussion, defense
+* الجدال | arguing
+* الحكمة | wisdom
+* الموعظة | counsel
+? What should you do before you answer? | Repeat the question in your own words | Remind him of how much you studied | Look for a mistake in his grammar | Ask the others if they agree with you | So you answer what was asked.
+? What does {أَحْسَنُ} ask for in 16:125? | The best way | A good way | A quick way | A loud way | {أَفْعَل} of comparing.
+? What do you write afterwards? | What you changed because of them | What they had failed to understand | Who among them was the cleverest | Why your first draft was perfect | Listening shows.
+! kase NOM;GEN 4
+
+= Check your own work | Run a list before you share.
+# Check | How
+- every ayah: number and wording | open a {مُصْحَف}; do not trust memory
+- every count | count twice, on two days
+- every quote | open the book again
+- every “all”, “never”, “only” | look for **one** exception
+- every translation | read it back: does the Arabic say that?
+- your parsing | mark the governor of each noun you discuss
+- the tone | would the man you criticize accept your summary of him?
+> **A lesson from this very course.** While it was being made, old editions were found to have misprints: a dropped dot, a letter moved. A machine had copied them faithfully. So: even a printed book is a **witness**, not a judge.
+@baydawi إن الله عزيز غفور | truly Allah is Mighty, Forgiving
+> The close of 35:28. {عَزِيز}: so be careful. {غَفُور}: so do not stop writing for fear of a slip.
+% 35:28 إِنَّ | حرف توكيد ونصب | truly: gives naṣb
+% 35:28 عَزِيزٌ | خبر إن مرفوع | Mighty: predicate
+% 35:28 غَفُورٌ | خبر ثانٍ | Forgiving: second predicate
+* المراجعة | reviewing
+* التصحيف | an error of dots or letters
+* الشاهد | here, a witness
+* الزلة | a slip
+? What do you do with the word “never” in your study? | Look for one exception | Write it in thick letters | Put it in the title | Change it to “always” | One case breaks it.
+? What is {تَصْحِيف}? | An error of dots or letters | A page bound out of order | A note in the margin | A copy with no owner | Common in print too.
+? What is the test of a fair summary? | The man himself would accept it | Your own friends would enjoy it | It is shorter than one line | It has none of his own words | Fairness to a critic’s target.
+! pass 3
+
+= Where the road goes on | Plan your next years.
+> You have finished a **map**. The country is larger.
+# Next | What | With whom
+- recitation | read the whole Quran to a teacher | one with a chain; toward an {إِجَازَة}
+- texts | al-Ājurrūmiyyah, Qaṭr, Alfiyyah: **by heart** | a teacher of grammar
+- hadith | the Forty, then a book of principles | a teacher of hadith
+- one tafsīr, whole | al-Jalālayn, then Ibn Kathīr; five pages a week | a study circle
+- one field, deep | readings, law, rhetoric or language | a university or an institute
+- teaching | one beginner, the letters | you will learn them again
+> **Why a teacher?** He hears your {ض}. He sees what you did not know you did not know. He has a chain; a page has none. And he corrects **character**, not only grammar.
+@ibntaymiyya قالوا: فتعلمنا القرآن والعلم والعمل جميعا | They said: so we learned the Quran, knowledge and action, all together
+> **Keep the language alive**: ten ayahs a day with their iʿrāb; one page of a classical book; one line of your own.
+* السلسلة | a chain
+* الحلقة | a study circle
+* الملازمة | staying with a teacher
+* المداومة | keeping on, a little each day
+? What can a teacher do that a page cannot? | Hear and correct you | Give you the text | Show you a table | List the rules | Your {ض}, for one.
+? What did the first students learn together? | Quran, knowledge and action | Quran, poetry and trade | Grammar, logic and law | Reading, writing and travel | {جَمِيعًا}.
+? What keeps the language alive? | A little each day | A lot once a year | A new book each week | A test each month | {مُدَاوَمَة}.
+! wroot naqis;ajwaf 4
+
+= Where you began | Read al-Fātiḥah one last time.
+ex 1:1-7
+% 1:2 ٱلْحَمْدُ | مبتدأ مرفوع | praise: subject
+% 1:2 لِلَّهِ | جار ومجرور متعلق بالخبر | for Allah: tied to the predicate
+% 1:5 إِيَّاكَ | ضمير منفصل مفعول به مقدم | You alone: object, put first
+% 1:5 نَعْبُدُ | فعل مضارع والفاعل نحن | we worship: verb, hidden “we”
+% 1:6 ٱهْدِنَا | فعل دعاء ومفعول به أول | guide us: a request, first object
+% 1:6 ٱلصِّرَٰطَ | مفعول به ثانٍ | the path: second object
+> In your first month you learned where {ض} is born, for the sake of its last word. Then its words; its patterns; its grammar; why {ٱلْحَمْدُ} has rafʿ; why {إِيَّاكَ} stands first; why He turns to “You”; what aṭ-Ṭabarī, az-Zamakhsharī and ar-Rāzī saw; how ten imams recite it. The same seven ayahs.
+> And its center did not move: a **request** to be guided. Knowledge did not make it needless.
+ex 20:114
+> {وَقُل رَّبِّ زِدْنِى عِلْمًا}: “and say: my Lord, **increase me in knowledge**.” Said to the most knowing of men.
+> Hand in your study to a friend, a teacher, or to the wide world. Then choose the next question. {وَفَوْقَ كُلِّ ذِى عِلْمٍ عَلِيمٌ}: above every one who has knowledge is one who knows more (12:76).
+* الهداية | guidance
+* زدني | increase me
+* رب | my Lord (the yāʾ is left out)
+* الخاتمة | the close
+? What is the center of al-Fātiḥah? | A request for guidance | A list of the prophets | A law about prayer times | A story of early nations | {ٱهْدِنَا}.
+? For what is the Prophet told to ask more? | Knowledge | Wealth | Years | Followers | 20:114.
+? What does 12:76 say to one who has finished? | Someone always knows more | Nothing is left to be learned | Knowledge is for the few | It is time to be silent | {عَلِيمٌ}.
+! drills 1:5-7

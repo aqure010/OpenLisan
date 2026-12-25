@@ -1,0 +1,348 @@
+= The book of eighty kinds | Meet as-Suyūṭī and {ٱلْإِتْقَان}.
+> Jalāl ad-Dīn as-Suyūṭī (d. 911 AH), of Cairo, the second of the two Jalāls you read in month 52. He first wrote a smaller book, then found az-Zarkashī’s {ٱلْبُرْهَان} (d. 794 AH), was delighted, and built upon it a book of eighty chapters, each called a {نَوْع}, “kind”.
+@itqan ومن أشهرها كتاب الواحدي على ما فيه من إعواز | and among the most famous of them is the book of al-Wāḥidī, with what it has of gaps
+@itqan وقد ألفت فيه كتابا حافلا موجزا محررا لم يؤلف مثله في هذا النوع | and I have written on it a book that is full, brief and exact: none like it has been written in this kind
+> That is his way: he names the best books on a topic, judges them, then mentions his own … with no false modesty.
+# Group of kinds | What it covers
+- 1–16 | when, where and how it came down
+- 17–27 | its names, gathering, reciters, chains
+- 28–35 | reciting: pauses, assimilation, manners
+- 36–71 | words, grammar, rhetoric, law, inimitability
+- 72–80 | virtues, script, exegetes and their ranks
+* النوع | a kind; here, a chapter
+* الإتقان | mastery, precision
+* البرهان | proof; az-Zarkashī’s book
+* إعواز | lack, gaps
+? What is each chapter of the book called? | {نَوْع} | {سُورَة} | {بَيْت} | {مَجْلِس} | A kind.
+? On which earlier book did he build? | Az-Zarkashī’s al-Burhān | Az-Zamakhsharī’s al-Kashshāf | Sībawayh’s great book of grammar | Al-Bukhārī’s collection of hadith | He says that he was delighted with it.
+? What does he do at the start of a chapter? | He names and judges its books | He prays for the ruler of Cairo | He tells a long story of travel | He sums up the chapter in verse | Then he adds his own.
+! def 3
+
+= Two ways of coming down | Read how revelation came.
+@itqan اختلف في كيفية إنزاله من اللوح المحفوظ على ثلاثة أقوال | There is disagreement about how it was sent down from the Preserved Tablet, in three views
+@itqan أنه نزل إلى سماء الدنيا ليلة القدر جملة واحدة ثم نزل بعد ذلك منجما | that it came down to the lowest heaven on the Night of Decree as one whole, then after that came down in portions
+@itqan في عشرين سنة وثلاث وعشرين أو خمس وعشرين على حسب الخلاف في مدة إقامته بمكة بعد البعثة | over twenty years, or twenty-three, or twenty-five, by the disagreement on how long he stayed in Makkah after his being sent
+> He calls the first view the soundest and best known; it rests on words of Ibn ʿAbbās. Another view: the Night of Decree is when it **began** to come down. Both read 97:1 and 2:185.
+> {مُنَجَّمًا}: in installments, from {نَجْم}, “star”: the Arabs dated payments by the rising of stars.
+* اللوح المحفوظ | the Preserved Tablet
+* جملة واحدة | as one whole
+* منجما | in portions, installments
+* البعثة | the sending of the Prophet
+? What does {مُنَجَّمًا} mean here? | In portions | In secret | In writing | In verse | From payments by the stars.
+? Why do the counts of years differ? | They differ on his years in Makkah | They differ on the length of a month | They differ on the number of surahs | They differ on his age when he died | {مُدَّة إِقَامَتِهِۦ}.
+? How does the other view read 97:1? | It began to come down that night | It was finished on that very night | It was first written on that night | It was heard by all on that night | “We began to send it.”
+ex 97:1-5
+
+= Why in portions? | Read the reason the Quran gives.
+% 25:32 لِنُثَبِّتَ | لام التعليل وفعل مضارع منصوب | so that We make firm: lam of purpose and a naṣb verb
+% 25:32 فُؤَادَكَ | مفعول به ومضاف إليه | your heart: object, and possessor
+@itqan أي لنقوي به قلبك فإن الوحي إذا كان يتجدد في كل حادثة كان أقوى بالقلب وأشد عناية بالمرسل إليه | that is: that We strengthen your heart by it; for when revelation is renewed at each event, it is stronger for the heart, and of greater care for the one sent to
+@itqan فإنه عليه السلام كان أميا لا يقرأ ولا يكتب ففرق عليه ليثبت عنده حفظه | for he, peace be upon him, was unlettered: he did not read or write; so it was spread out for him, that its memorizing be firm with him
+> Two readings of “make firm”: courage, and memory. The first is Abū Shāmah’s, whom as-Suyūṭī quotes.
+> Others add: answers come when asked; laws come step by step (wine: 2:219, 4:43, 5:90); and each part was a fresh challenge.
+* نثبت | We make firm
+* الفؤاد | the heart
+* الحادثة | an event
+* الأمي | one who does not read or write
+? What two things may “make firm” mean? | Courage and memory | Wealth and honor | Speed and beauty | Silence and sleep | {نُقَوِّى} and {حِفْظ}.
+? Which case shows law in steps? | Wine | Ablution | The qiblah | The call to prayer | 2:219, 4:43, 5:90.
+? Who objected to its coming in portions? | Those who denied, in 25:32 | The helpers of Madīnah, in 9:100 | The jinn who listened, in 72:1 | The scribes of the record, in 80:15 | “Why was it not sent down as one whole?”
+ex 25:32
+
+= Makkan and Madinan | Learn three definitions.
+@itqan أن المكي ما نزل قبل الهجرة والمدني ما نزل بعدها | that the Makkan is what came down before the hijrah, and the Madinan what came down after it
+@itqan أن المكي ما نزل بمكة ولو بعد الهجرة والمدني ما نزل بالمدينة | that the Makkan is what came down in Makkah, even after the hijrah, and the Madinan what came down in Madīnah
+# Test | Definition | Weak point
+- time (best known) | before or after the hijrah | none: it sorts all
+- place | in Makkah or in Madīnah | what came on journeys?
+- hearer | addressed to Makkans or Madinans | many address no one by name
+> **Test case**: 5:3 “Today I have perfected your religion” came at ʿArafah, near Makkah, in 10 AH. By time it is **Madinan**. By place it is neither, strictly.
+> Why it matters: he says that knowing it gives {ٱلْعِلْم بِٱلْمُتَأَخِّر}, “knowledge of the later”, which may abrogate or specify.
+* المكي | Makkan
+* المدني | Madinan
+* الهجرة | the emigration
+* المتأخر | the later
+? By the best-known test, what is 5:3? | Madinan | Makkan | Both of them | Neither one | After the hijrah.
+? What is weak in the test by place? | It leaves out what came on journeys | It takes too long to learn by heart | It was made by grammarians only | It puts all the surahs in Makkah | A third class is left.
+? What is one use of the topic? | To know what came later | To know who wrote it down | To know its longest word | To know its rarest letter | For abrogation.
+! kase NOM;ACC 4
+
+= Signs of the two | Learn rules, and their exceptions.
+@itqan كل شيء نزل من القرآن فيه ذكر الأمم والقرون فإنما نزل بمكة وما كان من الفرائض والسنن فإنما نزل بالمدينة | everything that came down of the Quran in which nations and generations are mentioned came down only in Makkah; and what there is of duties and practices came down only in Madīnah
+@itqan لمعرفة المكي والمدني طريقان: سماعي وقياسي | For knowing the Makkan and Madinan there are two ways: by hearing and by analogy
+@itqan وكل سورة فيها فريضة أو حد فهي مدنية | and every surah in which there is a duty of inheritance or a fixed penalty is Madinan
+# Sign | Points to | But
+- {كَلَّا} | Makkan | in 15 surahs, all in the second half
+- {يَٰٓأَيُّهَا ٱلنَّاسُ} alone | Makkan | 2:21 and 4:1 are Madinan
+- {يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟} | Madinan | 22:77, if al-Ḥajj is Makkan
+- the hypocrites | Madinan | 29:11 is debated
+- Adam and Iblīs | Makkan | al-Baqarah
+> The first line is ʿUrwah’s, the next two al-Jaʿbarī’s.
+* سماعي | known by hearing, report
+* قياسي | known by analogy, rule
+* القرون | generations
+* الحد | a fixed penalty
+? Which sign is only found in the later half? | {كَلَّا} | {يَٰٓأَيُّهَا} | {ٱلَّذِينَ} | {إِنَّمَا} | Thirty-three times, in fifteen surahs.
+? What are the two ways of knowing? | Report and rule | Dream and guess | Taste and vote | Verse and prose | {سَمَاعِىّ وَقِيَاسِىّ}.
+? What do penalties point to? | A Madinan surah | A Makkan surah | An abrogated surah | A very short surah | A community with law.
+! root 5
+
+= The first and the last | Weigh reports against each other.
+@itqan أول ما بدئ به رسول الله صلى الله عليه وسلم من الوحي الرؤيا الصادقة في النوم | the first of revelation with which the Messenger of Allah, peace be upon him, began was the true dream in sleep
+ex 96:1-5
+# Question | Views | How they are joined
+- first? | 96:1–5 (ʿĀʾishah); 74:1 (Jābir); al-Fātiḥah | 96 first of all; 74 first **after the pause**, or first with a command to warn
+- last? | 2:281; 4:176; 5:3; surah 110; 9:128 | each told the last **he** had heard, or last on a **topic**
+> 5:3 “Today I have perfected your religion” is often **thought** to be the last. But it came about eighty-one days before he died, and 2:281 is reported after it.
+> **Method**: before you choose between reports, ask: the first of **what**? the last in **what**?
+* أول ما نزل | the first to come down
+* آخر ما نزل | the last to come down
+* الرؤيا | a dream, vision
+* الفترة | the pause in revelation
+? How is 74:1 “first”? | First after the pause | First in the written page | First in the longest surah | First to be learned by all | Or first to command warning.
+? Why do Companions name different last ayahs? | Each told the last he had heard | Each wished to honor his tribe | Each had a different copy of it | Each spoke of another prophet | Join before you choose.
+? What do the reports say about 5:3? | It was not the very last | It was the very first one | It came down in Makkah early | It was put in by a later scribe | About eighty-one days before.
+! tense 3
+
+= How it was gathered: Abū Bakr | Read Zayd’s own account.
+@itqan إن القتل قد استحر بقراء القرآن وإني أخشى أن يستحر القتل بالقراء في المواطن فيذهب كثير من القرآن | Killing has become fierce among the reciters of the Quran, and I fear that killing may be fierce among the reciters in other places, and much of the Quran be lost
+@itqan كيف تفعل شيئا لم يفعله رسول الله صلى الله عليه وسلم | how do you do a thing that the Messenger of Allah, peace be upon him, did not do?
+@itqan فوالله لو كلفوني نقل جبل من الجبال ما كان أثقل علي مما أمرني به من جمع القرآن | by Allah, had they charged me with moving a mountain, it would not have been heavier on me than what he ordered me, of gathering the Quran
+@itqan فتتبعت القرآن أجمعه من العسب واللخاف وصدور الرجال | so I traced the Quran, gathering it from palm stalks, thin stones, and the breasts of men
+> ʿUmar speaks to Abū Bakr after the battle of al-Yamāmah (12 AH). Zayd ibn Thābit is chosen: young, sharp, trusted, a scribe of the revelation.
+> Note **two** sources: writing **and** memory. He knew it by heart, and still asked for it in writing.
+* استحر | became fierce
+* العسب | palm stalks
+* اللخاف | thin white stones
+* تتبع | he traced, followed up
+? What did ʿUmar fear? | The loss of those who knew it by heart | The coming of poets who would copy it | The anger of the tribes at one reading | The price of paper and ink in the city | {قُرَّآء ٱلْقُرْءَان}.
+? On what two kinds of source did Zayd rely? | Writing and memory | Dreams and signs | Poems and songs | Letters and coins | Stalks and stones; breasts of men.
+? How heavy did he find the task? | Heavier than moving a mountain | Lighter than writing one letter | Equal to a journey to Syria | Less than what he had asked for | {نَقْل جَبَل}.
+! perf 3MP;3MS 4
+
+= ʿUthmān’s copies | Compare two gatherings.
+@itqan إذا اختلفتم أنتم وزيد بن ثابت في شيء من القرآن فاكتبوه بلسان قريش فإنه إنما نزل بلسانهم | If you and Zayd ibn Thābit differ on something of the Quran, write it in the tongue of Quraysh, for it came down only in their tongue
+@itqan أن جمع أبي بكر كان لخشية أن يذهب من القرآن شيء بذهاب جملته | that Abū Bakr’s gathering was for fear that some of the Quran be lost by the loss of those who carried it
+@itqan وجمع عثمان كان لما كثر الاختلاف في وجوه القراءة | and ʿUthmān’s gathering was when differing over the ways of reading had become much
+# Point | Abū Bakr | ʿUthmān
+- when | 12 AH | about 25 AH
+- danger | loss | quarrel
+- result | one set of sheets | several copies, sent to the cities
+- order of surahs | not fixed in the sheets | fixed
+> The sheets passed from Abū Bakr to ʿUmar, then to his daughter Ḥafṣah; from them ʿUthmān’s four scribes copied.
+* نسخ | he copied
+* الأفق | a region
+* الصحف | sheets
+* المصحف | a bound copy
+? What danger moved ʿUthmān? | Quarrel over ways of reading | Loss of the reciters in war | A shortage of written copies | A new language in the court | Ḥudhayfah had warned him.
+? With whom were the first sheets kept in the end? | Ḥafṣah | Khadījah | Fāṭimah | Asmāʾ | Daughter of ʿUmar.
+? What was done if the scribes differed? | They wrote in the tongue of Quraysh | They left the place on the page empty | They asked the oldest man among them | They wrote both forms on the page | “It came down in their tongue.”
+! vform 2;3 4
+
+= The order of ayahs and surahs | Separate what is agreed from what is not.
+@itqan ترتيب الآيات في سورها واقع بتوقيفه صلى الله عليه وسلم وأمره من غير خلاف في هذا بين المسلمين | the order of the ayahs in their surahs came by his instruction, peace be upon him, and his command, with no disagreement in this among the Muslims
+@itqan كنا عند النبي صلى الله عليه وسلم نؤلف القرآن من الرقاع | we were with the Prophet, peace be upon him, putting the Quran together from pieces of skin
+@itqan كان جبريل يعارض النبي صلى الله عليه وسلم كل سنة في شهر رمضان | Gabriel used to go through it with the Prophet, peace be upon him, each year in the month of Ramadan
+# Question | Answer
+- ayahs inside a surah | instruction: agreed
+- surahs one after another | three views: instruction; the Companions’ judgment; most by instruction, some by judgment
+> Evidence for the second view: some Companions’ own copies had another order. For the first: he recited long surahs in groups, and the last review was complete.
+* الرقاع | pieces of skin or leather
+* نؤلف | we put together
+* يعارض | goes through with, reviews
+* العرضة الأخيرة | the last review
+? On which order is there agreement? | That of ayahs in a surah | That of surahs in the copy | That of copies in the cities | That of readers in a chain | {مِنْ غَيْرِ خِلَاف}.
+? What happened each Ramadan? | Gabriel reviewed the Quran with him | The scribes made a new clean copy | The tribes sent their poets to him | A new surah was chosen for prayer | Twice in the last year.
+? What supports “the Companions’ judgment” on surahs? | Some of their copies had another order | Some of their copies had fewer letters | Some of their copies were in verse | Some of their copies were never read | Ibn Masʿūd’s, for one.
+! obj 3
+
+= Occasions: what they give | Read the uses, then a rescue.
+@itqan زعم زاعم أنه لا طائل تحت هذا الفن لجريانه مجرى التاريخ وأخطأ في ذلك بل له فوائد | Someone claimed that there is no use in this art, since it runs the way of history; and he erred: rather it has uses
+@itqan وقال ابن دقيق العيد: بيان سبب النزول طريق قوي في فهم معاني القرآن | and Ibn Daqīq al-ʿĪd said: showing the occasion is a strong road to understanding the meanings of the Quran
+> **A rescue.** Marwān was troubled by 3:188: if everyone who is glad at what he did, and loves to be praised for what he did **not** do, is punished, “we shall all be punished”. Ibn ʿAbbās told him the occasion: some were asked a thing, hid it, gave another answer, and then wanted **thanks** for it.
+ex 3:188
+> **Another.** Some argued from 5:93 “no sin on those who believe … for what they ate” that wine is allowed! The occasion: people asked about those who died **before** the ban.
+* طائل | use, benefit
+* الفن | an art, field
+* الفوائد | uses
+* يستحمدون | they seek thanks
+? What did Marwān miss in 3:188? | The deceit behind the wish for praise | The plural of the first verb in it | The name of the surah it is found in | The reading of the people of Kūfah | They hid the answer.
+? Whom does 5:93 clear? | Those who died before the ban | Those who drink in secret | Those who sell but do not drink | Those who live far from cities | A question about the dead.
+? What did the critic say of this art? | It is only history | It is only grammar | It is only poetry | It is only law | “It runs the way of history.”
+! why adj;prep;idafa 4
+
+= General words, special cause | Learn the great rule.
+@itqan هل العبرة بعموم اللفظ أو بخصوص السبب؟ والأصح عندنا الأول | Is what counts the generality of the wording, or the particularity of the cause? The sounder with us is the first
+@itqan وقد نزلت آيات في أسباب واتفقوا على تعديتها إلى غير أسبابها | and ayahs came down on certain causes, and they agreed on extending them beyond their causes
+@itqan يجوز أن يكون السبب خاصا والوعيد عاما | it may be that the cause is particular and the threat general
+> The third is az-Zamakhsharī on 104:1 {وَيْلٌ لِّكُلِّ هُمَزَةٍ}. Someone mocked; but the ayah says {كُلِّ}.
+# Ayah | Cause | Reach
+- 58:1–4 | the wife of Aws; in another report, of Salamah | every {ظِهَار}
+- 24:6–9 | Hilāl ibn Umayyah | every {لِعَان}
+- 24:4 | the slander against ʿĀʾishah | every slander
+> **Also certain**: the case that caused it can never be taken **out** of the ruling by reasoning.
+> Special is special when the **wording** is: 33:50 {خَالِصَةً لَّكَ}, “for you alone”.
+* العبرة | what counts
+* عموم | generality
+* خصوص | particularity
+* التعدية | extending to other cases
+? What counts, by the sounder view? | The general wording | The special cause | The first reader | The latest book | {عُمُوم ٱللَّفْظ}.
+? What can never be excluded from the ruling? | The case that caused it | The case that a judge dislikes | The case that came centuries later | The case that no one has asked of | {دُخُول صُورَة ٱلسَّبَب قَطْعِىّ}.
+? What makes 33:50 special to the Prophet? | Its own words say so | Its place in the surah | Its story in the reports | Its long final vowel | “For you alone.”
+ex 104:1-4
+
+= “It came down about …” | Read a report’s wording with care.
+@itqan قول الصحابي: نزلت هذه الآية في كذا هل يجري مجرى المسند | the Companion’s saying “this ayah came down about such”: does it run as a linked report
+@itqan بخلاف ما إذا ذكر سببا نزلت عقبه فإنهم كلهم يدخلون مثل هذا في المسند | unlike when he mentions a cause after which it came: for all of them enter the like of this among linked reports
+# Wording | Strength
+- “This happened, **so** Allah sent down …” | a clear occasion
+- “He was asked, **so** it came down …” | a clear occasion
+- “It came down **about** …” | maybe an occasion, maybe an example of who is included
+> **When two reports clash**: (1) is one weak? drop it; (2) is one clear and one “about”? take the clear; (3) are both clear and sound? prefer the one who was present; (4) could both events come close together before the ayah? join them; (5) else some say that it came down twice.
+* المسند | a report linked to the Prophet
+* عقبه | right after it
+* الصيغة | the wording, formula
+* الترجيح | preferring one over another
+? What may “it came down about” mean? | That the case is included | That the report is forged | That the ayah is abrogated | That the surah is Makkan | Not always the cause.
+? Which wording is clear? | “This happened, so it was sent down” | “It came down about such a man” | “I think that it means such a man” | “Such a man used to recite it” | The {فَ} of cause.
+? Two sound reports, one from a witness: which first? | The witness’s | The shorter | The later written | The one in verse | He was present.
+! part ف/RSLT;و/CONJ 4
+
+= Clear and ambiguous: 3:7 | Read the ayah that names them.
+ex 3:7
+@itqan المحكم ما عرف المراد منه إما بالظهور وإما بالتأويل والمتشابه ما استأثر الله بعلمه | {ٱلْمُحْكَم} is that whose meaning is known, whether plainly or by interpreting; and {ٱلْمُتَشَابِه} is what Allah has kept for His own knowledge
+@itqan المحكم ما لا يحتمل من التأويل إلا وجها واحدا والمتشابه ما احتمل أوجها | {ٱلْمُحْكَم} is what bears only one way of interpreting, and {ٱلْمُتَشَابِه} what bears several
+@itqan وأخبر عن المحكمات أنها أم الكتاب لأن إليها ترد المتشابهات | and He told of the clear ayahs that they are the mother of the Book: for to them the ambiguous are brought back
+> He lists many definitions. They fall in two families: **known to Allah alone** (the Hour, the letters at the heads of surahs) and **open to several meanings** (most scholars of law).
+> Note also: all of it is {مُحْكَم} in the sense “made firm” (11:1), and all {مُتَشَٰبِه} in the sense “alike in beauty” (39:23). Three ayahs, three senses.
+* المحكم | clear, made firm
+* المتشابه | ambiguous; alike
+* استأثر | kept for himself
+* أم الكتاب | the mother of the Book
+? Why are the clear ayahs called “mother”? | The others are brought back to them | They came down before all the others | They are the longest in the Book | They speak about mothers and children | {إِلَيْهَا تُرَدّ}.
+? What does {مُتَشَٰبِهًا} mean in 39:23? | Alike in beauty and truth | Known to Allah and no other | Open to two opposed meanings | Hidden from the common people | Parts resemble parts.
+? Which belongs to “known to Allah alone”? | The time of the Hour | The time of prayer | The share of a daughter | The names of the months | {قِيَام ٱلسَّاعَة}.
+! def 3
+
+= One pause, two meanings | Return to {وَٱلرَّٰسِخُونَ}.
+@itqan هل هو معطوف و: {يقولون} حال أو مبتدأ خبره: {يقولون} والواو للاستئناف | is it coupled, with “they say” a state; or a subject whose predicate is “they say”, the wāw opening a new sentence?
+@itqan عن ابن عباس في قوله: {وما يعلم تأويله إلا الله والراسخون في العلم} قال: أنا ممن يعلم تأويله | from Ibn ʿAbbās on His words “and none knows its interpretation but Allah and those firm in knowledge”: he said: I am of those who know its interpretation
+# Pause after | Parsing of {ٱلرَّٰسِخُونَ} | {تَأْوِيل} is
+- {إِلَّا ٱللَّهُ} | new subject; “they say” its predicate | the reality of the thing: when, how
+- {ٱلْعِلْمِ} | coupled to Allah’s name; “they say” a ḥāl | the explaining of the words
+> So the two pauses need not clash: each takes a different sense of {تَأْوِيل}. This is how Ibn Taymiyyah joins them.
+> Most of the Companions and early scholars, he says, chose the first pause.
+* الراسخون | those firmly rooted
+* الاستئناف | opening a new sentence
+* الحال | a state
+* الوقف | a pause
+? If you stop at {ٱللَّهُ}, what is {ٱلرَّٰسِخُونَ}? | The subject of a new sentence | A noun coupled to Allah’s name | The object of the verb “knows” | A description of the Book | Its predicate: “they say”.
+? How can both pauses be right? | {تَأْوِيل} has two senses | The ayah came down twice | One is for men who pray alone | One is a slip of the copyists | Reality, or explanation.
+? What did Ibn ʿAbbās say of himself? | That he knew its interpretation | That he had never been asked it | That he wrote it down for Zayd | That he stopped at every word | {أَنَا مِمَّن يَعْلَمُ تَأْوِيلَهُۥ}.
+ex 3:7
+
+= Words about Allah: how scholars read | Learn the positions without quarrel.
+@itqan الكيف غير معقول والاستواء غير مجهول والإيمان به واجب والسؤال عنه بدعة | The “how” is not grasped by reason, the {ٱسْتِوَآء} is not unknown, believing in it is a duty, and asking about it is an innovation
+@itqan الاستواء غير مجهول والكيف غير معقول ومن الله الرسالة وعلى الرسول البلاغ المبين وعلينا التصديق | The {ٱسْتِوَآء} is not unknown, and the “how” is not grasped by reason; from Allah is the message, upon the Messenger the clear delivery, and upon us to accept it as true
+> The first is Mālik’s answer on 20:5, the second that of his teacher Rabīʿah.
+# Position | What it says
+- affirm, no “how” | the words are taken as they came; their manner unknown; no likeness
+- leave the meaning to Allah ({تَفْوِيض}) | recite, believe, do not explain
+- interpret ({تَأْوِيل}) | read by a figure Arabic knows, to keep likeness away
+> All three hold to 42:11: “There is nothing like Him.” You will meet all three in the commentaries. **Report each in its own words**; do not make a school say what it denies.
+* الكيف | the “how”
+* التفويض | leaving the meaning to Allah
+* التنزيه | declaring Him above likeness
+* التصديق | accepting as true
+? What does Mālik say is not grasped? | The “how” | The verb | The surah | The duty | {ٱلْكَيْف}.
+? On which ayah do all three stand? | 42:11 | 2:282 | 12:4 | 105:1 | “Nothing like Him.”
+? What is the reader’s duty when reporting a school? | To give it in its own words | To give it in his school’s words | To leave out what he dislikes | To mix it with its opposite | Fairness first.
+ex 42:11
+
+= Why any ambiguity at all? | Read the wisdom of it.
+@kashshaf لو كان كله محكما لتعلق الناس به لسهولة مأخذه، ولأعرضوا عما يحتاجون فيه إلى الفحص والتأمل | Were all of it clear, people would hold to it for the ease of taking from it, and would turn from what needs search and thought
+@itqan منها أنه يوجب المشقة في الوصول إلى المراد وزيادة المشقة توجب مزيد الثواب | among them: that it makes reaching the meaning hard, and more hardship brings more reward
+@itqan وافتقر في تعلم ذلك إلى تحصيل علوم كثيرة من علم اللغة والنحو | and to learn this one needs to gain many sciences: of language and syntax
+> So your sixty months of study are one of its fruits! Ambiguity made grammar, rhetoric and the principles of law grow.
+> And a **test**: 3:7 names two kinds of people before one text. Those with a leaning in the heart run to the unclear, seeking trouble; the firm say: “We believe in it; all is from our Lord.”
+* الفحص | search
+* التأمل | thinking deeply
+* المشقة | hardship
+* الثواب | reward
+? What would people lose if all were plain? | Search and thought | Prayer and fasting | Trade and travel | Verse and song | {ٱلْفَحْص وَٱلتَّأَمُّل}.
+? Which sciences grew from this need? | Language and grammar | Farming and trade | Sailing and maps | Music and dance | He names them.
+? What do the firm in knowledge say? | “All is from our Lord” | “None of it is for us” | “Some of it is a mistake” | “Leave it to the crowd” | 3:7.
+! mood 4
+
+= Abrogation: the word | Define before you count.
+ex 2:106
+@tabari ما ننقل من حكم آية، إلى غيره فنبدله ونغيره | what We transfer of an ayah’s ruling to another, so that We replace it and change it
+@tabari فأما الأخبار، فلا يكون فيها ناسخ ولا منسوخ | as for statements of fact, there is in them no abrogating and no abrogated
+@itqan يرد النسخ بمعنى الإزالة … وبمعنى التبديل … وبمعنى التحويل | {نَسْخ} comes in the sense of removing … and of replacing … and of transferring
+> Its place: {ٱلْأَمْر وَٱلنَّهْى}, command and prohibition. Not news, not promise, not belief.
+> **A trap of words**: early scholars used {نَسْخ} widely: for an exception, a condition, a detail added. Later jurists narrowed it to **lifting a ruling by a later one**. So “Ibn ʿAbbās said it is abrogated” may only mean “it is specified”.
+* النسخ | abrogation; copying
+* الإزالة | removing
+* التبديل | replacing
+* الأخبار | statements of fact
+? Where can abrogation not enter? | Statements of fact | Commands to act | Prohibitions of food | Rules of waiting | {ٱلْأَخْبَار}.
+? How did early scholars use the word? | More widely than later jurists | More narrowly than later jurists | Only for the copying of books | Only for laws of past nations | Even for an exception.
+? What is the image inside the word? | Copying from one page to another | Cutting a rope with a sharp knife | Closing a door in someone’s face | Pouring water out of a full cup | {نَسَخْتُ ٱلْكِتَاب}.
+! mood 3
+
+= Is that the same as changing one’s mind? | Answer an old objection.
+@itqan وأنكره اليهود ظنا منهم أنه بداء كالذي يرى الرأي ثم يبدو له وهو باطل | and some of the Jews denied it, thinking that it is a change of mind, like one who holds a view, then another appears to him; and that is false
+@itqan لأنه بيان مدة الحكم كالإحياء بعد الإماتة وعكسه والمرض بعد الصحة وعكسه | for it is showing the **term** of the ruling: like giving life after death and the reverse, sickness after health and the reverse
+> A doctor gives one medicine for a week, then another. He did not learn something new; he knew from the start. The **patient** learns that the first has ended.
+# Kinds he lists | Example
+- ruling lifted before it was acted on | charity before private talk, 58:12–13
+- what was law for those before us | facing Jerusalem
+- a command for a cause, and the cause passed | patience in weakness; strictly, **not** abrogation: a ruling delayed until its time
+> The last is an important idea: when the cause returns, so does the ruling.
+* البداء | a change of mind
+* المدة | a term, period
+* الإحياء | giving life
+* الإماتة | giving death
+? What does abrogation show, in his answer? | The term of a ruling | The error of a ruling | The author of a ruling | The language of a ruling | {بَيَان مُدَّة ٱلْحُكْم}.
+? To what does he compare it? | Health and sickness by turns | A judge who corrects a slip | A trader who raises a price | A poet who edits a line | Both were known from the start.
+? What of a ruling tied to a cause? | It returns with its cause | It is lifted for all time | It was never a true ruling | It is only for the Prophet | Delayed, not lifted.
+ex 58:12-13
+
+= How many are abrogated? | Watch a number shrink.
+@itqan وهو على الحقيقة قليل جدا وإن أكثر الناس من تعداد الآيات فيه | and it is in truth very few, even if people have counted many ayahs in it
+@itqan فهذه إحدى وعشرون آية منسوخة على خلاف في بعضها لا يصح دعوى النسخ في غيرها | so these are twenty-one abrogated ayahs, with disagreement on some; the claim of abrogation is not sound for others
+@itqan قسم هو من قسم المخصوص لا من قسم المنسوخ | a part that belongs to the specified, not the abrogated
+# Claim | His answer
+- 2:3 “they spend” lifted by zakāh | no: praise for spending still stands
+- 103:2 lifted by 103:3 | no: an **exception** is not abrogation
+- 26:224 the poets, lifted by 227 | no: again an exception
+- 2:240 a year’s keep, by 2:234 four months and ten days | yes, by most
+> Older lists had over two hundred. As-Suyūṭī: about **twenty**. Shāh Walī Allāh of Delhi (d. 1176 AH) went through these and left **five**.
+* قليل جدا | very few
+* المخصوص | what is specified
+* الدعوى | a claim
+* التعداد | counting
+? Why is 103:3 not an abrogation of 103:2? | It is an exception | It is an earlier ayah | It is in another surah | It is a report, not a text | {إِلَّا}.
+? How many did as-Suyūṭī accept? | About twenty | About two hundred | About six hundred | Only a single one | “Twenty-one”, some of them debated.
+? What made older lists so long? | They counted exceptions and details | They counted every ayah two times | They counted the words of hadith | They counted laws of later kings | A wide use of the word.
+ex 26:224-227
+
+= Who may say “abrogated”? | Learn the proof it needs.
+@itqan إنما يرجع في النسخ إلى نقل صريح عن رسول الله صلى الله عليه وسلم أو عن صحابي يقول آية كذا نسخت كذا | In abrogation one goes back only to a clear report from the Messenger of Allah, peace be upon him, or from a Companion who says: such an ayah abrogated such
+@itqan والمعتمد فيه النقل والتاريخ دون الرأي والاجتهاد | and what is relied on in it is transmission and dates, not opinion and personal reasoning
+@itqan أتعرف الناسخ من المنسوخ قال: لا قال هلكت وأهلكت | “Do you know the abrogating from the abrogated?” He said: No. He said: You have perished and made others perish
+> The first two are Ibn al-Ḥaṣṣār’s; the last is ʿAlī’s to a judge.
+# Before you say it | Ask
+- Do they truly clash? | can both be acted on?
+- Is one general, the other special? | then it is specifying
+- Is the date known? | without it, no claim
+- Is it a command at all? | news is not lifted
+> **Capstone for the month**: take 2:180 (a will for parents) and 4:11 (their fixed shares). Write the views: abrogated by 4:11; by the hadith “no will for an heir”; or not lifted, but meant for parents who do **not** inherit. Give each its proof in one line.
+* النقل | transmission
+* التاريخ | date, history
+* الاجتهاد | personal reasoning
+* أهلكت | you made others perish
+? What must be known besides the clash? | Which one came later | Which one is longer | Which one is recited more | Which one rhymes better | {ٱلتَّارِيخ}.
+? What should you try first with two texts? | To act on both | To drop the shorter | To ask for a vote | To prefer the Makkan | Joining comes first.
+? What did ʿAlī tell the judge who did not know? | “You have perished and made others perish” | “You have judged well in spite of that” | “You must write it for me in a book” | “You are excused, for it is a hard field” | {هَلَكْتَ وَأَهْلَكْتَ}.
+ex 2:180
