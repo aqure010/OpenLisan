@@ -1,0 +1,396 @@
+= Four questions for every word | Learn the order in which a scholar parses.
+> To parse a word is to answer four questions, always in this order.
+# Question | Arabic | Answer for {ٱلْحَمْدُ} in 1:2
+- What role has it? | {مَوْقِعُهُ} | subject
+- What state? | {حُكْمُهُ} | rafʿ
+- What sign shows it? | {عَلَامَتُهُ} | ḍammah
+- Heard or not? | {ظَاهِر أَوْ مُقَدَّر} | heard at its end
+> Joined together, that gives one formula: {مُبْتَدَأٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ ٱلضَّمَّةُ ٱلظَّاهِرَةُ عَلَىٰ آخِرِهِ}. Learn it once and you can parse half the nouns of the Quran.
+> **Before parsing, understand.** Ibn Hishām opens his advice to parsers in the {مُغْنِى} by saying that the first duty is to understand the meaning of what one parses, single words and whole.
+% 1:2 الحمد | مبتدأ مرفوع وعلامة رفعه الضمة الظاهرة على آخره | a subject in rafʿ, its sign the ḍammah heard at its end
+% 1:2 لله | جار ومجرور متعلق بمحذوف خبر | preposition and noun, attached to a dropped word that is the predicate
+% 1:2 رب | نعت للفظ الجلالة مجرور وعلامة جره الكسرة وهو مضاف | an adjective of the Name, in jarr with kasrah, and first part of an iḍāfah
+% 1:2 العالمين | مضاف إليه مجرور وعلامة جره الياء لأنه ملحق بجمع المذكر السالم | second part of an iḍāfah, in jarr with yāʾ, as it is attached to the sound masculine plural
+* الموقع | the role a word plays
+* لفظ الجلالة | the Name “Allah”, as parsers respectfully call it
+* مرفوع | in the state of rafʿ
+* علامة رفعه | the sign of its rafʿ
+? What comes first, before any parsing? | Understanding the meaning | Finding the root | Knowing the surah’s name | Counting the letters | Ibn Hishām’s first rule.
+? Why {ٱلْعَٰلَمِينَ} “attached to” the sound plural? | {عَالَم} is not a name or trait of a person | {عَالَم} has no singular in the language | {عَالَم} is a feminine noun in origin | {عَالَم} takes ḍammah in the plural | {مُلْحَق}.
+? How do parsers refer to the word “Allah”? | {لَفْظُ ٱلْجَلَالَةِ} | {ٱسْمُ ٱلْعَلَمِ} | {ضَمِيرُ ٱلشَّأْنِ} | {ٱسْمُ كَانَ} | Out of respect.
+! sign Ḍammah;Fatḥah;Kasrah 5
+
+= The wording for nouns | Parse nouns of every role.
+> The formula stays the same. Only the first word changes: {فَاعِل}, {مَفْعُول بِهِ}, {خَبَر}, {نَعْت}, {حَال}, {تَمْيِيز} …
+% 2:102 الشياطين | فاعل مرفوع وعلامة رفعه الضمة الظاهرة | a doer in rafʿ, its sign the ḍammah
+% 85:4 أصحاب | نائب فاعل مرفوع بالضمة وهو مضاف | deputy of the doer, in rafʿ, first part of an iḍāfah
+% 91:9 أفلح من زكاها | من: اسم موصول في محل رفع فاعل | “who” is a relative noun in the place of rafʿ, as doer
+% 71:13 وقارا | مفعول به منصوب وعلامة نصبه الفتحة الظاهرة | a direct object in naṣb, its sign the fatḥah
+% 19:4 شيبا | تمييز منصوب محول عن الفاعل | a specification in naṣb, turned from the doer
+% 12:16 عشاء | ظرف زمان منصوب متعلق بجاءوا | an adverb of time in naṣb, attached to “they came”
+* وهو مضاف | “and it is the first part of an iḍāfah”
+* مضاف إليه | the second part of an iḍāfah
+* محول عن | turned from (another role)
+* متعلق بـ | attached to
+? What must you add when a noun opens an iḍāfah? | {وَهُوَ مُضَاف} | {وَهُوَ مَبْنِىّ} | {وَهُوَ مُنَوَّن} | {وَهُوَ مُقَدَّر} | Then parse the second part.
+? What must follow every adverb of time or place? | What it is attached to | What it is derived from | What it is plural of | What it is opposite to | {مُتَعَلِّق بِـ}.
+? How is a relative noun like {مَن} parsed? | “In the place of” a state | “With an estimated vowel” | “With a sign of ḍammah” | “It has no place at all” | Fixed words.
+! kase NOM;ACC;GEN 6
+
+= The wording for verbs | Parse past, present and command.
+# Kind | Formula
+- past | {فِعْلٌ مَاضٍ مَبْنِىٌّ عَلَى ٱلْفَتْحِ}
+- present | {فِعْلٌ مُضَارِعٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ …}
+- command | {فِعْلُ أَمْرٍ مَبْنِىٌّ عَلَى …}
+> Then always the doer: seen, attached or hidden: {وَٱلْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ هُوَ}.
+> A past verb is **fixed**, so never write “in the state of rafʿ” after it. A present verb is inflected, so never leave its state out.
+% 1:5 نعبد | فعل مضارع مرفوع بالضمة والفاعل ضمير مستتر وجوبا تقديره نحن | a present verb in rafʿ; the doer is a pronoun hidden of necessity, “we”
+% 1:6 اهدنا | فعل أمر مبني على حذف حرف العلة ونا ضمير في محل نصب مفعول به | a command fixed on dropping the weak letter; “us” is a pronoun in the place of naṣb, an object
+% 112:3 لم يلد | يلد: فعل مضارع مجزوم بلم وعلامة جزمه السكون | a present verb in jazm by “lam”, its sign sukūn
+% 2:24 تفعلوا | مجزوم وعلامة جزمه حذف النون والواو فاعل | in jazm by dropping the nūn, with the wāw as doer
+% 104:4 لينبذن | فعل مضارع مبني على الفتح لاتصاله بنون التوكيد وهو مبني للمجهول | a present verb fixed on fatḥah, for the emphatic nūn touches it; it is passive
+* فعل ماض | a past verb
+* فعل أمر | a command
+* مستتر تقديره | hidden, and estimated as
+* حرف العلة | the weak letter
+? What is wrong with “{قَالَ}: a past verb in rafʿ”? | A past verb is fixed and has no state | A past verb is always in naṣb by fatḥah | It should be called a present verb in fact | Nothing: that is the usual formula | {مَبْنِىّ}.
+? On what is {ٱهْدِ} fixed? | Dropping its weak letter | Sukūn on its last letter | Kasrah on its last letter | Dropping of the nūn | From {هَدَىٰ يَهْدِى}.
+? When is a doer “hidden of necessity”? | When no noun could replace it | When the verb is a past one | When the listener is not there | When the verb has an object | {نَحْنُ} in {نَعْبُدُ}.
+! sign v:Ḍammah;v:Sukūn;v:The nūn has fallen;v:The weak last letter has fallen 8
+
+= The wording for particles | Say what a particle is, and what it does.
+> A particle has **no place** in iʿrāb. But you must say three things: its kind, its effect, and what it is fixed on.
+% 1:7 غير | بدل من الذين أو نعت له مجرور بالكسرة | a substitute for “those”, or an adjective of it, in jarr
+% 1:7 ولا | الواو حرف عطف ولا زائدة لتأكيد النفي | the wāw joins, and “lā” is extra, to stress the denial
+% 2:6 إن | حرف توكيد ونصب مبني على الفتح لا محل له من الإعراب | a particle of emphasis and naṣb, fixed on fatḥah, with no place in iʿrāb
+% 90:7 أن | مخففة من الثقيلة واسمها ضمير الشأن محذوف | the lightened “anna”, whose noun, the pronoun of the matter, is dropped
+% 95:8 بأحكم | الباء حرف جر زائد وأحكم خبر ليس مجرور لفظا منصوب محلا | the bāʾ is extra; the word is the predicate of “laysa”, in jarr in wording, in naṣb by place
+% 93:9 فأما | الفاء استئنافية وأما حرف شرط وتفصيل | the fāʾ opens a new sentence, and “ammā” is a particle of condition and detail
+* لا محل له من الإعراب | it has no place in iʿrāb
+* حرف توكيد ونصب | a particle of emphasis and naṣb: {إِنَّ}
+* زائد | extra, for emphasis
+* مجرور لفظا منصوب محلا | jarr in wording, naṣb by place
+? What do careful scholars mean by calling a Quranic word “extra” ({زَآئِد})? | It adds emphasis but is not needed by grammar | It adds nothing and could just be taken away | It was added by a scribe at a later time | It belongs to the ayah that comes before | Some prefer to say {صِلَة}.
+? Which three things do you say about a particle? | Kind, effect, and what it is fixed on | Root, pattern, and plural | Subject, object, and state | Place, time, and manner | No place in iʿrāb.
+? What is {لَا} in {وَلَا ٱلضَّآلِّينَ}? | Extra, to stress the denial in “not” | A prohibition of going astray | The denial of a whole kind | An answer to a question | {غَيْرِ} already denies.
+! part لا/NEG;لا/PRO;ما/PREV;أَن/INT 8
+
+= Fixed nouns and the word “place” | Parse pronouns, demonstratives and relatives.
+> The formula: {ضَمِيرٌ مُتَّصِلٌ مَبْنِىٌّ عَلَىٰ … فِى مَحَلِّ …}. The ending never moves, so you name the **place** ({مَحَلّ}).
+> Three places for one pronoun: {رَبَّنَآ إِنَّنَا سَمِعْنَا} (3:193). Jarr, naṣb, rafʿ.
+% 3:193 ربنا | منادى مضاف منصوب ونا ضمير في محل جر مضاف إليه | one called, in iḍāfah, in naṣb; “us” is in the place of jarr
+% 3:193 إننا | نا ضمير متصل في محل نصب اسم إن | “nā” is an attached pronoun in the place of naṣb, the noun of “inna”
+% 3:193 سمعنا | نا ضمير متصل في محل رفع فاعل | “nā” is an attached pronoun in the place of rafʿ, a doer
+% 2:2 ذلك | ذا اسم إشارة في محل رفع مبتدأ واللام للبعد والكاف للخطاب | “dhā” is a demonstrative in the place of rafʿ, a subject; the lām is for distance, the kāf for address
+% 2:5 أولئك هم المفلحون | هم ضمير فصل لا محل له أو مبتدأ ثان | “hum” is a pronoun of separation with no place, or a second subject
+* في محل رفع | in the place of rafʿ
+* ضمير فصل | a pronoun of separation
+* للبعد | for distance
+* للخطاب | for address
+? What is the {كَ} in {ذَٰلِكَ}? | A particle of address, with no place | A pronoun in the place of jarr | A pronoun in the place of naṣb | A letter of the word’s own root | Not “your”.
+? Which two parsings has {هُمُ} in {وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ}? | Separation, or a second subject | Object, or a second object | Emphasis, or a doer | State, or a specification | Both are given.
+? Why do we say “in the place of” for {مَن}? | Its ending never changes | Its meaning is not clear | It is always at the front | It has only two letters | {مَبْنِىّ}.
+! pron noun 4
+! pron prep 4
+
+= Al-Fātiḥah in full 1 | Parse 1:1–4.
+> Begin with the basmalah. {بِسْمِ}: attached to what? Something is dropped. Kufans supply a verb: “**I begin** by the name”. Basrans a noun: “**my beginning is** by the name”. Az-Zamakhsharī supplies a verb **after** it, fitted to the act: “By the name of Allah **I recite**”. Delaying it puts the Name first and restricts.
+% 1:1 بسم | الباء حرف جر واسم مجرور بها والجار والمجرور متعلقان بمحذوف | the bāʾ is a preposition with “name” in jarr by it; both attached to something dropped
+% 1:1 الله | لفظ الجلالة مضاف إليه مجرور بالكسرة | the Name, second part of an iḍāfah, in jarr
+% 1:1 الرحمن | نعت أول مجرور | a first adjective, in jarr
+% 1:3 الرحمن الرحيم | نعتان للفظ الجلالة مجروران | two adjectives of the Name, in jarr
+% 1:4 مالك | نعت أو بدل مجرور وهو مضاف | an adjective or substitute, in jarr, first part of an iḍāfah
+% 1:4 يوم الدين | يوم مضاف إليه وهو مضاف والدين مضاف إليه | “day” is second part, and itself first part, and “judgment” its second
+> {مَٰلِكِ} is an active participle in iḍāfah to a word of **time**. Is the iḍāfah one of wording or of meaning? If of wording, it would stay indefinite and could not describe “Allah”. Az-Zamakhsharī: it is of meaning, since what is meant is lasting ownership, not an act.
+* متعلقان بمحذوف | both attached to something dropped
+* نعت أول | a first adjective
+* البسملة | the phrase “in the name of Allah …”
+* تقدير المحذوف | supplying what was dropped
+? Where does az-Zamakhsharī place the dropped word of the basmalah? | After it, so that the Name comes first | Before it, so that the act comes first | Between “name” and the word “Allah” | He says that nothing has been dropped | For restriction.
+? Why does the kind of iḍāfah in {مَٰلِكِ يَوْمِ ٱلدِّينِ} matter? | Only a definite word can describe “Allah” | Only a verb can be followed by a time | Only a plural can come after “worlds” | Only a noun of place accepts an iḍāfah | Agreement in definiteness.
+? What are {ٱلرَّحْمَٰنِ ٱلرَّحِيمِ}? | Adjectives | Second objects | Predicates | States | In jarr like the Name.
+! idafa 6
+
+= Al-Fātiḥah in full 2 | Parse 1:5–7.
+% 1:5 إياك | ضمير منفصل في محل نصب مفعول به مقدم | a separate pronoun in the place of naṣb, an object placed first
+% 1:5 وإياك نستعين | الواو عاطفة والجملة معطوفة على جملة نعبد | the wāw joins, and the sentence is joined to “we worship”
+% 1:6 الصراط | مفعول به ثان منصوب أو منصوب بنزع الخافض | a second object in naṣb, or in naṣb because a preposition was removed
+% 1:6 المستقيم | نعت منصوب بالفتحة | an adjective in naṣb
+% 1:7 صراط | بدل من الصراط منصوب وهو مضاف | a substitute for “the path”, in naṣb, first part of an iḍāfah
+% 1:7 الذين | اسم موصول في محل جر مضاف إليه | a relative noun in the place of jarr, second part of an iḍāfah
+% 1:7 أنعمت عليهم | صلة الموصول لا محل لها من الإعراب | the relative clause, with no place in iʿrāb
+% 1:7 المغضوب عليهم | المغضوب مضاف إليه وعليهم في محل رفع نائب فاعل | “those with whom … anger” is second part; “upon them” is in the place of rafʿ, deputy of the doer
+> {هَدَىٰ} takes its second object with {إِلَىٰ} (42:52), with {لِـ} (7:43), or directly, as here. The direct way asks for more than being shown the road: being **brought along** it, say some.
+> “{عَلَيْهِمْ}: deputy doer”: {مَغْضُوب} is a passive participle and works like {غُضِبَ عَلَيْهِمْ}.
+* مفعول به مقدم | an object placed first
+* مفعول به ثان | a second object
+* منصوب بنزع الخافض | in naṣb because a preposition was removed
+* صلة الموصول | the relative clause
+? What is {عَلَيْهِمْ} in {ٱلْمَغْضُوبِ عَلَيْهِمْ}? | The deputy doer of a passive participle | The predicate of a subject that is dropped | The object of the verb “You have blessed” | A state of those who are led astray | Like {غُضِبَ عَلَيْهِمْ}.
+? What place has a relative clause? | None | Rafʿ | Naṣb | Jarr | {لَا مَحَلَّ لَهَا}.
+? Why is {ٱلصِّرَٰطَ} a second object? | The first object is “us” | The first object is “straight” | The verb is in the passive | The first object comes later | {ٱهْدِنَا}.
+! obj 4
+! kase ACC;GEN 4
+
+= One word, many jobs: {مَا} | Parse every kind of {مَا}.
+# Kind | Test | Ayah
+- relative | “that which” | {مَا عِندَكُمْ يَنفَدُ} (16:96)
+- denial | “not” | {مَا هَٰذَا بَشَرًا} (12:31)
+- question | “what?” | {وَمَا تِلْكَ بِيَمِينِكَ} (20:17)
+- condition | “whatever … then” | {وَمَا تَفْعَلُوا۟ مِنْ خَيْرٍ يَعْلَمْهُ ٱللَّهُ} (2:197)
+- verbal noun | “the … -ing” | {وَدُّوا۟ مَا عَنِتُّمْ} (3:118)
+- stopper | after {إِنَّ} and sisters | {إِنَّمَا ٱللَّهُ إِلَٰهٌ وَٰحِدٌ} (4:171)
+- wonder | “how …!” | {فَمَآ أَصْبَرَهُمْ} (2:175)
+- extra | could be left out | {فَبِمَا رَحْمَةٍ} (3:159)
+% 16:96 ما عندكم | ما اسم موصول في محل رفع مبتدأ | “mā” is a relative noun in the place of rafʿ, a subject
+% 2:197 وما تفعلوا | ما اسم شرط جازم في محل نصب مفعول به مقدم | “mā” is a noun of condition causing jazm, in the place of naṣb, an object placed first
+% 3:159 فبما رحمة | ما زائدة ورحمة مجرور بالباء | “mā” is extra, and “mercy” is in jarr by the bāʾ
+% 2:175 فما أصبرهم | ما تعجبية في محل رفع مبتدأ | “mā” is of wonder, in the place of rafʿ, a subject
+* اسم شرط جازم | a noun of condition that causes jazm
+* كافة ومكفوفة | {إِنَّمَا}: “stopping, and stopped”
+* تعجبية | of wonder
+* مصدرية | making a verbal noun
+? Why is {مَا} in 2:197 an object? | The verb after it has no other object | It comes after a letter of joining | It is always an object in conditions | The verb after it is in the passive | {تَفْعَلُوا۟} needs one.
+? What effect has {مَا} on {إِنَّ} in {إِنَّمَا}? | It stops it from governing | It makes it govern verbs | It turns it to a question | It changes it to denial | {كَآفَّة}.
+? How do we know {مَا} is extra in {فَبِمَا رَحْمَةٍ}? | The bāʾ still governs {رَحْمَةٍ} | The word {رَحْمَةٍ} is feminine | The fāʾ has no meaning there | The verb comes after both words | The preposition reaches over it.
+! part ما/REL;ما/NEG;ما/INTG;ما/PREV;ما/SUB 9
+
+= Nouns that must stand first | Parse {مَن}, {أَىّ}, {كَمْ}, {كَيْفَ}.
+> Question and condition words must stand first ({ٱلصَّدَارَة}). Their role is found by looking at what comes **after** them. A trick: answer the question, and parse the answer.
+# Question | Answer | So the question word is
+- {مَن رَّبُّكُمَا} (20:49) | “**Our Lord** is …” | subject or predicate
+- {مَاذَا يُنفِقُونَ} (2:219) | “**What is spare**” | object
+- {كَيْفَ كَانَ عَٰقِبَةُ} (3:137) | “It was **bad**” | predicate of {كَانَ}
+- {كَيْفَ تَكْفُرُونَ} (2:28) | “**wrongfully**” | state
+- {كَمْ لَبِثْتَ} (2:259) | “**A hundred years**” | adverb of time
+% 2:28 كيف | اسم استفهام مبني على الفتح في محل نصب حال | a question noun, fixed on fatḥah, in the place of naṣb, a state
+% 3:137 كيف | اسم استفهام في محل نصب خبر كان مقدم | a question noun in the place of naṣb, predicate of “kāna” placed first
+% 2:259 كم لبثت | كم اسم استفهام في محل نصب ظرف زمان | “kam” is a question noun in the place of naṣb, an adverb of time
+% 4:123 من يعمل | من اسم شرط جازم في محل رفع مبتدأ | “man” is a noun of condition causing jazm, in the place of rafʿ, a subject
+% 26:227 أي منقلب | أي مفعول مطلق منصوب مقدم وهو مضاف | “ayy” is an absolute object in naṣb, placed first, first part of an iḍāfah
+* اسم استفهام | a question noun
+* خبر كان مقدم | the predicate of “kāna”, placed first
+* مفعول مطلق | an absolute object
+* الصدارة | the right to stand first
+? What trick finds the role of a question word? | Answer it, and parse the answer | Turn it into a past-tense verb | Look up its root in a dictionary | Remove it, and read the rest | Try {كَمْ لَبِثْتَ}.
+? What is {كَيْفَ} in {كَيْفَ كَانَ عَٰقِبَةُ}? | The predicate of {كَانَ} | A state of the outcome | The noun of {كَانَ} | An adverb of place | {كَانَ} needs one.
+? What is {أَىَّ} in {أَىَّ مُنقَلَبٍ يَنقَلِبُونَ} (26:227)? | An absolute object | A direct object | A subject | A state | Same root: “what a turning they will turn”.
+! part ما/INTG;ما/REL 5
+! kase NOM;ACC 4
+
+= {إِذْ}, {إِذَا} and their families | Parse words of time.
+> {إِذْ}: “a noun for past time, fixed on sukūn”. In stories it is in the place of naṣb, object of a dropped {ٱذْكُرْ}.
+> {إِذَا}: “a noun for future time, holding the sense of a condition, **putting its condition in jarr** and itself put in naṣb by its **answer**”. The school formula is worth learning: {خَافِضٌ لِشَرْطِهِ مَنصُوبٌ بِجَوَابِهِ}.
+% 2:30 وإذ قال ربك | إذ ظرف في محل نصب مفعول به لفعل محذوف تقديره اذكر | “idh” is in the place of naṣb, object of a dropped verb, “remember”
+% 110:1 إذا جاء | إذا ظرف لما يستقبل من الزمان خافض لشرطه منصوب بجوابه | “idhā” is an adverb of future time, putting its condition in jarr, in naṣb by its answer
+% 110:1 جاء نصر | جملة جاء نصر في محل جر مضاف إليه | the sentence “the help came” is in the place of jarr, second part of an iḍāfah
+% 20:20 فإذا هي حية | إذا فجائية لا محل لها | “idhā” of surprise, with no place
+% 89:23 يومئذ | يوم ظرف منصوب وإذ مضاف إليه والتنوين عوض عن جملة | “yawma” is an adverb in naṣb; “idh” is second part; the tanwīn replaces a sentence
+* خافض لشرطه | putting its condition in jarr
+* منصوب بجوابه | in naṣb by its answer
+* فجائية | of surprise
+* عوض عن جملة | in place of a sentence
+? What does “putting its condition in jarr” mean? | The sentence after {إِذَا} is second part of an iḍāfah | The noun after {إِذَا} has a kasrah that is heard | The verb after {إِذَا} takes a sign of the jarr state | The answer to {إِذَا} must begin with a preposition | {جَآءَ نَصْرُ ٱللَّهِ}.
+? What governs {إِذَا} itself? | The verb of its answer | The verb of its condition | A preposition before it | Nothing at all | {فَسَبِّحْ}, by the school formula.
+? What does the tanwīn in {يَوْمَئِذٍ} stand for? | A dropped sentence | A dropped letter | An indefinite noun | A plural form | {تَنوِين ٱلْعِوَض}.
+! zarf 8
+
+= Sentences with a place 1 | Parse sentences as predicate, state and object.
+> **The test:** can a single word stand there? If yes, the sentence has that word’s place.
+# Place | Ayah | One word in its stead
+- rafʿ, predicate | {ٱللَّهُ يَتَوَفَّى ٱلْأَنفُسَ} (39:42) | {مُتَوَفٍّ}
+- naṣb, predicate of {كَانَ} | {وَأَنفُسَهُمْ كَانُوا۟ يَظْلِمُونَ} (7:177) | {ظَالِمِينَ}
+- naṣb, state | {وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ} (12:16) | {بَاكِينَ}
+- naṣb, what was said | {قَالَ إِنِّى عَبْدُ ٱللَّهِ} (19:30) | {قَوْلًا}
+% 39:42 يتوفى الأنفس | جملة فعلية في محل رفع خبر المبتدأ | a verbal sentence in the place of rafʿ, predicate of the subject
+% 7:177 يظلمون | جملة فعلية في محل نصب خبر كانوا | a verbal sentence in the place of naṣb, predicate of “they were”
+% 12:16 يبكون | جملة فعلية في محل نصب حال من الواو | a verbal sentence in the place of naṣb, a state of the wāw
+% 19:30 إني عبد الله | جملة اسمية في محل نصب مقول القول | a nominal sentence in the place of naṣb, the words said
+* مقول القول | the words that are said
+* جملة فعلية | a verbal sentence
+* جملة اسمية | a nominal sentence
+* تأويل بمفرد | replacing by a single word
+? How do you test whether a sentence has a place? | See if one word can stand there | See if it has a verb in it | See if it is at the start | See if it ends the ayah | {تَأْوِيل بِمُفْرَد}.
+? What place has {يَبْكُونَ} in 12:16? | Naṣb, as a state | Rafʿ, as a predicate | Jarr, by iḍāfah | None at all | {بَاكِينَ}.
+? What is all of {إِنِّى عَبْدُ ٱللَّهِ} to the verb {قَالَ}? | Its object | Its doer | Its state | Its time | {مَقُول ٱلْقَوْل}.
+! mood 6
+
+= Sentences with a place 2 | Parse iḍāfah, answers and followers.
+# Place | Ayah
+- jarr, after a word of time | {هَٰذَا يَوْمُ يَنفَعُ ٱلصَّٰدِقِينَ صِدْقُهُمْ} (5:119)
+- jazm, answer of a jazm condition, with fāʾ | {مَن يُضْلِلِ ٱللَّهُ فَلَا هَادِىَ لَهُۥ} (7:186)
+- as its noun, an adjective | {وَٱتَّقُوا۟ يَوْمًا تُرْجَعُونَ فِيهِ} (2:281)
+- as what it follows, joined | {زَيْدٌ قَامَ أَبُوهُ وَقَعَدَ أَخُوهُ}
+> 7:186 proves its own rule. {فَلَا هَادِىَ لَهُۥ وَيَذَرُهُمْ}: for the last word some canonical readers have {وَيَذَرْهُمْ} in **jazm** (Ḥamzah and al-Kisāʾī). Jazm joined to what? To the **place** of the sentence {فَلَا هَادِىَ لَهُ}. So that sentence does stand in the place of jazm.
+% 5:119 ينفع الصادقين | الجملة في محل جر مضاف إليه | the sentence is in the place of jarr, second part of an iḍāfah
+% 7:186 فلا هادي له | الجملة في محل جزم جواب الشرط | the sentence is in the place of jazm, answer of the condition
+% 2:281 ترجعون فيه | الجملة في محل نصب نعت ليوما | the sentence is in the place of naṣb, an adjective of “a day”
+% 36:20 يسعى | الجملة في محل رفع نعت لرجل | the sentence is in the place of rafʿ, an adjective of “a man”
+* جواب الشرط | the answer of the condition
+* العطف على المحل | joining to the place, not the wording
+* تابع | a follower
+* في محل جزم | in the place of jazm
+? What does the reading {وَيَذَرْهُمْ} in jazm prove? | The answer sentence is in the place of jazm | The verb {يَذَر} is always in the jazm state | The condition word {مَن} is not a noun there | The sentence before it has no place at all | Joining to the place.
+? What place has {تُرْجَعُونَ فِيهِ} in 2:281? | Naṣb, describing “a day” | Rafʿ, as its predicate | Jarr, by iḍāfah to “day” | None, as a new sentence | {يَوْمًا} is indefinite.
+? Which sentences are in the place of jarr? | Those after a word of time in iḍāfah | Those after a verb of saying | Those after a noun of {إِنَّ} | Those after a relative noun | 5:119.
+! mood 4
+! why idafa;adj 4
+
+= Sentences without a place | Learn the seven.
+> **No single word could stand there**, so there is no place.
+# Kind | Ayah
+- opening ({ٱبْتِدَآئِيَّة}) | {إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ} (108:1)
+- new start ({ٱسْتِئْنَافِيَّة}) | {وَلَا يَحْزُنكَ قَوْلُهُمْ إِنَّ ٱلْعِزَّةَ لِلَّهِ} (10:65)
+- set between ({ٱعْتِرَاضِيَّة}) | {وَلَن تَفْعَلُوا۟} (2:24)
+- explaining ({تَفْسِيرِيَّة}) | {خَلَقَهُۥ مِن تُرَابٍ} (3:59)
+- answer of an oath | {إِنَّكَ لَمِنَ ٱلْمُرْسَلِينَ} (36:3)
+- answer of a condition without jazm | {لَفَسَدَتِ ٱلْأَرْضُ} (2:251)
+- relative clause | {أَنْعَمْتَ عَلَيْهِمْ} (1:7)
+> **10:65 shows why it matters.** {إِنَّ ٱلْعِزَّةَ لِلَّهِ جَمِيعًا} is a new start. If you took it as “their saying”, they would be the ones to say “All might is Allah’s”, and why would that sadden him? Stop after {قَوْلُهُمْ}.
+> A sentence that **follows** one without a place also has none. Some count it as an eighth.
+% 10:65 إن العزة لله | جملة استئنافية لا محل لها من الإعراب | a new sentence, with no place in iʿrāb
+% 36:3 إنك لمن المرسلين | جواب القسم لا محل له | the answer of the oath, with no place
+% 3:59 خلقه من تراب | جملة تفسيرية لا محل لها | an explaining sentence, with no place
+% 2:24 ولن تفعلوا | جملة اعتراضية لا محل لها | a sentence set between, with no place
+* استئنافية | starting anew
+* اعتراضية | set between two parts of a sentence
+* تفسيرية | explaining what came before
+* جواب القسم | the answer of the oath
+? Why must a reader stop after {قَوْلُهُمْ} in 10:65? | What follows is not what they said | What follows is the end of the ayah | What follows is a question to them | What follows is in another surah | {ٱسْتِئْنَاف}.
+? What does {خَلَقَهُۥ مِن تُرَابٍ} explain in 3:59? | In what way Jesus is like Adam | In what way Adam knew the names | In what way people argue with him | In what way the earth was formed | {إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ}.
+? Which kind is {أَنْعَمْتَ عَلَيْهِمْ}? | A relative clause | An oath’s answer | A new start | An explanation | After {ٱلَّذِينَ}.
+! part إِن/COND;ف/RSLT 5
+
+= Al-ʿAlaq 1–5, words and sentences | Parse on two levels.
+> From now on parse twice: **words** first, then **sentences** ({إِعْرَاب ٱلْجُمَل}).
+% 96:1 اقرأ | فعل أمر مبني على السكون والفاعل أنت والجملة ابتدائية | a command fixed on sukūn, its doer “you”; the sentence is an opening
+% 96:1 باسم ربك | متعلق بحال محذوفة أي مستعينا أو باقرأ | attached to a dropped state, “seeking help”, or to “read”
+% 96:1 الذي | اسم موصول في محل جر نعت لرب | a relative noun in the place of jarr, an adjective of “Lord”
+% 96:2 خلق الإنسان | بدل من خلق الأولى أو تفسير لها فلا محل لها | a substitute for the first “created”, or an explanation; so no place
+% 96:3 وربك الأكرم | الواو حالية والجملة في محل نصب حال أو استئنافية | the wāw is of state and the sentence is in the place of naṣb; or it is a new start
+% 96:5 ما لم يعلم | ما اسم موصول في محل نصب مفعول به ثان والعائد محذوف | “mā” is a relative noun in the place of naṣb, a second object; its returner is dropped
+> {بِٱسْمِ رَبِّكَ}: compare with the basmalah. There the verb is dropped. Here it is spoken: {ٱقْرَأْ}. This ayah is the main support for those who supply “I recite” there.
+* حالية | of state
+* العائد محذوف | its returning pronoun is dropped
+* إعراب الجمل | the parsing of sentences
+* مستعينا | seeking help
+? What is dropped at the end of {مَا لَمْ يَعْلَمْ}? | The pronoun “it” | The noun “thing” | The verb “was” | The word “before” | {يَعْلَمْهُ}.
+? Which two parsings has {وَرَبُّكَ ٱلْأَكْرَمُ}? | A state, or a new sentence | An object, or a subject | An oath, or its answer | A substitute, or an adjective | Two wāws.
+? What support does 96:1 give about the basmalah? | The verb supplied there is one of reciting | The noun supplied there is one of beginning | Nothing at all needs to be supplied there | The basmalah is an answer to an oath | {ٱقْرَأْ بِٱسْمِ}.
+! drills 96:1-19
+
+= Practice: a page of the Prostration | Parse with less help.
+> Try each word on paper before you open the answer. Write in Arabic, with the exact formulas. Speed comes from fixed wording.
+ex 32:15-17
+% 32:15 إنما | كافة ومكفوفة لا عمل لها | “stopped”: “inna” no longer governs
+% 32:15 الذين | اسم موصول في محل رفع فاعل يؤمن | a relative noun in the place of rafʿ, doer of “believes”
+% 32:15 سجدا | حال منصوبة من الواو | a state in naṣb, of the wāw
+% 32:16 جنوبهم | فاعل تتجافى مرفوع وهو مضاف | the doer of “draw away”, in rafʿ, first part of an iḍāfah
+% 32:16 خوفا | مفعول لأجله منصوب أو حال | an object of reason in naṣb, or a state
+% 32:17 ما أخفي | ما اسم موصول في محل نصب مفعول تعلم أو استفهامية مبتدأ | “mā” is a relative noun, object of “knows”; or a question word, a subject
+% 32:17 جزاء | مفعول مطلق لفعل محذوف أو مفعول لأجله | an absolute object of a dropped verb, or an object of reason
+* مفعول لأجله | an object of reason
+* إعراب محتمل | a possible parsing
+* وجه | a way of parsing (plural: {أَوْجُه})
+* الأرجح | the more likely
+? What are the two parsings of {خَوْفًا وَطَمَعًا} in 32:16? | Reason, or state | Object, or doer | Time, or place | Adjective, or substitute | “Out of fear”, or “fearing”.
+? If {مَّآ} in 32:17 is a question word, what happens to “knows”? | It is suspended from governing the wording | It takes only one object and no other | It becomes a verb in the jazm state | It loses its doer and turns passive | {تَعْلِيق}.
+? Whose state is {سُجَّدًا} in 32:15? | Those who fall down | Those who remind | The signs recited | The Lord they praise | The wāw of {خَرُّوا۟}.
+! drills 32:15-17
+
+= Al-Ikhlāṣ in full | Parse a surah completely.
+% 112:1 هو | ضمير الشأن في محل رفع مبتدأ أول | the pronoun of the matter, in the place of rafʿ, a first subject
+% 112:1 الله أحد | مبتدأ ثان وخبره والجملة في محل رفع خبر الأول | a second subject and its predicate; the sentence is in the place of rafʿ, predicate of the first
+% 112:2 الله الصمد | مبتدأ وخبر والجملة استئنافية أو خبر ثان | subject and predicate; the sentence is a new start, or a second predicate
+% 112:3 ولم يولد | الواو عاطفة ويولد مضارع مبني للمجهول مجزوم ونائب الفاعل هو | joined; a passive present verb in jazm, its deputy doer “he”
+% 112:4 يكن | مضارع ناقص مجزوم وعلامة جزمه السكون | an incomplete present verb in jazm, its sign sukūn
+% 112:4 له | متعلق بكفوا | attached to “equal”
+% 112:4 كفوا | خبر يكن مقدم منصوب | the predicate of “be”, placed first, in naṣb
+% 112:4 أحد | اسم يكن مؤخر مرفوع | the noun of “be”, placed last, in rafʿ
+> An alternative for 112:1: {هُوَ} refers to the One they asked about (“Describe your Lord to us”, says a report). Then {هُوَ} is subject, {ٱللَّهُ} its predicate, and {أَحَدٌ} a second predicate or a substitute.
+> Why {أَحَد} and not {وَاحِد}? {وَاحِد} begins a count. {أَحَد}, in an affirmative sentence, is used so of Allah alone.
+* مبتدأ أول | a first subject
+* مضارع ناقص | an incomplete present verb: from {كَانَ}
+* مقدم | placed first
+* مؤخر | placed last
+? If {هُوَ} answers “Describe your Lord”, what is {ٱللَّهُ}? | Its predicate | A second subject | A substitute only | An adjective | “He is Allah.”
+? To what is {لَّهُۥ} attached in 112:4? | {كُفُوًا} | {يَكُن} | {أَحَدٌ} | {ٱلصَّمَدُ} | “An equal **to Him**.”
+? What kind of verb is {يَكُن} here? | An incomplete one | A complete one | An extra one | A passive one | It has noun and predicate.
+! drills 112:1-4,111:1-5
+
+= Al-Falaq and an-Nās in full | Parse two surahs.
+% 113:1 أعوذ | مضارع مرفوع والفاعل أنا والجملة في محل نصب مقول القول | a present verb in rafʿ, its doer “I”; the sentence is in the place of naṣb, the words said
+% 113:1 برب الفلق | متعلقان بأعوذ والفلق مضاف إليه | attached to “I seek refuge”; “daybreak” is second part of an iḍāfah
+% 113:2 ما خلق | ما موصولة في محل جر مضاف إليه أو مصدرية | “mā” is relative, in the place of jarr, second part of an iḍāfah; or it makes a verbal noun
+% 113:3 إذا وقب | إذا ظرف مجرد عن الشرط متعلق بشر أو بغاسق | “idhā” is a bare adverb without condition, attached to “evil” or to “darkness”
+% 114:2 ملك | بدل من رب أو عطف بيان مجرور | a substitute for “Lord”, or an explaining follower, in jarr
+% 114:5 الذي | اسم موصول في محل جر نعت أو في محل نصب على الذم | a relative noun in the place of jarr, an adjective; or in naṣb, for blame
+% 114:6 من الجنة | متعلقان بحال من ضمير يوسوس أو بيان للناس | attached to a state of the doer of “whispers”, or explaining “people”
+> {مَلِكِ ٱلنَّاسِ}: az-Zamakhsharī calls it {عَطْف بَيَان}: each title makes the one before it clearer. A lord may not be king. A king may not be god. The third settles it.
+* مجرد عن الشرط | bare of any condition
+* منصوب على الذم | in naṣb, for blame
+* بيان | an explanation
+* مصدرية | making a verbal noun
+? How do the three titles in an-Nās relate? | Each makes the one before it clearer | Each names a different being | Each answers a question before it | Each is joined to it by “and” | {عَطْف بَيَان}.
+? Why is {إِذَا} in 113:3 “bare of condition”? | It has no answer, it only gives a time | It has two answers, one after the other | It has a verb in the state of jazm | It has an oath that comes before it | “When it settles”.
+? What two senses can {مَا خَلَقَ} give? | “What He created”, or “His creating” | “Who created”, or “He did not create” | “Whenever He creates”, or “until He creates” | “How He creates”, or “why He creates” | The first is preferred.
+! drills 113:1-5,114:1-6
+
+= Al-Kawthar and an-Naṣr in full | Parse two surahs.
+% 108:1 أعطيناك الكوثر | الجملة في محل رفع خبر إن والكاف مفعول أول والكوثر مفعول ثان | the sentence is in the place of rafʿ, predicate of “inna”; “you” is a first object, “abundance” a second
+% 108:2 فصل | الفاء فصيحة أو سببية وصل أمر مبني على حذف حرف العلة | the fāʾ gives the consequence; a command fixed on dropping the weak letter
+% 108:3 هو الأبتر | هو ضمير فصل والأبتر خبر إن أو هو مبتدأ والجملة خبر إن | “huwa” separates and “the cut off” is predicate of “inna”; or it is a subject, and the sentence the predicate
+% 110:2 ورأيت | معطوفة على جاء في محل جر | joined to “came”, in the place of jarr
+% 110:2 يدخلون | الجملة في محل نصب حال أو مفعول ثان لرأيت | the sentence is in the place of naṣb, a state, or a second object of “you saw”
+% 110:2 أفواجا | حال منصوبة من الواو | a state in naṣb, of the wāw
+% 110:3 بحمد | متعلقان بحال محذوفة أي ملتبسا بحمد | attached to a dropped state, “while joined with praise”
+% 110:3 إنه كان توابا | جملة تعليلية لا محل لها | a sentence giving the reason, with no place
+> {يَدْخُلُونَ} depends on which “seeing” is meant. With the eye: one object, and so a state. With the heart, knowing: two objects.
+* فصيحة | “speaking out”: a fāʾ that implies what is unsaid
+* ملتبسا | being joined with
+* تعليلية | giving the reason
+* رأى البصرية | “saw” with the eye
+? On what does the parsing of {يَدْخُلُونَ} in 110:2 turn? | Whether “seeing” is with eye or heart | Whether the people are few or many | Whether the verb is past or present | Whether the surah is Meccan or not | One or two objects.
+? To what is {بِحَمْدِ رَبِّكَ} attached? | A dropped state of the one who glorifies | The noun “crowds” in the ayah before | The verb “came” in the first ayah | The predicate of a dropped subject | {مُلْتَبِسًا}.
+? How many objects has {أَعْطَيْنَٰكَ}? | Two | One | Three | None | “You” and “abundance”.
+! drills 108:1-3,110:1-3
+
+= Al-Fīl and al-ʿAṣr in full | Parse two surahs.
+% 103:1 والعصر | الواو حرف جر وقسم والعصر مجرور متعلقان بأقسم محذوفا | the wāw is a particle of jarr and oath; attached to a dropped “I swear”
+% 103:2 لفي خسر | اللام المزحلقة والجار والمجرور متعلقان بخبر إن | the “slid” lām; the phrase is attached to the predicate of “inna”
+% 103:3 إلا الذين | إلا أداة استثناء والذين في محل نصب مستثنى متصل | “illā” excepts; “those who” is in the place of naṣb, a joined exception
+% 105:1 كيف فعل | كيف في محل نصب مفعول مطلق أو حال والجملة سدت مسد مفعولي تر | “kayfa” is in the place of naṣb, an absolute object or a state; the sentence fills the place of the two objects of “see”
+% 105:3 أبابيل | نعت لطيرا منصوب ممنوع من الصرف | an adjective of “birds”, in naṣb, a diptote
+% 105:4 ترميهم | الجملة في محل نصب نعت ثان أو حال | the sentence is in the place of naṣb, a second adjective, or a state
+% 105:5 كعصف مأكول | الكاف اسم بمعنى مثل مفعول ثان أو متعلق به | the kāf means “like”, a second object; or it is attached to one
+> {كَيْفَ} in 105:1 is **not** an object of {تَرَ}: a question word cannot be governed by what comes before it. It is governed by {فَعَلَ}. The verb {تَرَ} is “suspended”.
+> The exception in 103:3 is joined, so {ٱلْإِنسَٰن} must include them. Parsing proves the general sense.
+* سد مسد مفعولين | filled the place of two objects
+* ممنوع من الصرف | a diptote
+* أداة استثناء | a tool of exception
+* حرف قسم | a particle of oath
+? Why can {كَيْفَ} not be the object of {تَرَ}? | A question word is not governed by what precedes | A question word is always the doer of its verb | The verb {تَرَ} is one that takes no objects | The verb {تَرَ} is a verb in the passive voice | {ٱلصَّدَارَة}.
+? What does a “joined” exception prove in 103? | {ٱلْإِنسَٰن} covers all people | {ٱلْإِنسَٰن} means one man | {خُسْر} is only for a time | {ٱلْعَصْر} is the afternoon | They are taken out of it.
+? How many objects has {جَعَلَهُمْ} in 105:5? | Two | One | Three | None | “Them”, and “like eaten stalks”.
+! drills 103:1-3,105:1-5
+
+= Az-Zalzalah in full | Finish with a surah of conditions.
+% 99:1 إذا زلزلت | إذا ظرف متضمن معنى الشرط وجوابه تحدث | “idhā” is an adverb holding the sense of a condition; its answer is “it will tell”
+% 99:1 زلزالها | مفعول مطلق منصوب وها مضاف إليه | an absolute object in naṣb; “hā” is second part of an iḍāfah
+% 99:3 ما لها | ما اسم استفهام مبتدأ ولها متعلقان بالخبر | “mā” is a question noun, a subject; “for it” is attached to the predicate
+% 99:4 يومئذ | بدل من إذا أو ظرف متعلق بتحدث | a substitute for “when”, or an adverb attached to “it will tell”
+% 99:4 أخبارها | مفعول به ثان والأول محذوف أي الناس | a second object; the first, “people”, is dropped
+% 99:6 أشتاتا | حال منصوبة من الناس | a state in naṣb, of “people”
+% 99:6 ليروا | اللام للتعليل ويروا مضارع منصوب بأن مضمرة مبني للمجهول | the lām gives a reason; a passive present verb in naṣb by a hidden “an”
+% 99:7 مثقال | مفعول به منصوب وهو مضاف | a direct object in naṣb, first part of an iḍāfah
+% 99:7 خيرا | تمييز أو بدل من مثقال منصوب | a specification, or a substitute for “weight”, in naṣb
+% 99:7 يره | مضارع مجزوم جواب الشرط وعلامة جزمه حذف حرف العلة | a present verb in jazm, the answer, its sign the fallen weak letter
+> You can now parse a whole surah. **Homework for life:** one short surah a week, in writing, with words and sentences. Then compare with a book of iʿrāb.
+* متضمن معنى الشرط | holding the sense of a condition
+* بأن مضمرة | by a hidden “an”
+* للتعليل | giving a reason
+* فتحة مقدرة | an estimated fatḥah
+? What is the first object of {تُحَدِّثُ} in 99:4? | “people”, dropped | “the earth”, hidden | “its news”, stated | “that Day”, placed first | {تُحَدِّثُ ٱلنَّاسَ أَخْبَارَهَا}.
+? What is {لِّيُرَوْا۟}? | Passive, in naṣb, “to be shown” | Active, in rafʿ, “they see” | A command, “let them see” | Past, “they were shown” | A hidden {أَن}.
+? What two parsings has {خَيْرًا} in 99:7? | Specification, or substitute | Object, or subject | State, or adverb | Predicate, or adjective | “An atom’s weight **of good**”.
+! drills 99:1-8,100:1-11

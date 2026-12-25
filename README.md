@@ -17,7 +17,8 @@ A free, open-source site for learning languages. The home page lists every langu
 | Stage 4, Sentence grammar or naḥw (categories 16–23): 160 lessons, 320 more words | Ready |
 | Stage 5, Reading whole surahs (categories 24–31): 160 lessons, Juz ʿAmma, Juz Tabārak, Yūsuf, al-Kahf, Maryam, al-Baqarah and unseen passages, with a meaning and grammar note on every word | Ready |
 | Stage 6, The classical grammar texts (categories 32–37): 120 lessons on al-Ājurrūmiyyah, Qaṭr an-Nadā and the Alfiyyah with Ibn ʿAqīl, read in Arabic | Ready |
-| Stages 7–11 (categories 38–64) | Planned week by week in `content/plan.mjs`, lessons not written |
+| Stage 7, Complete iʿrāb (categories 38–41): 80 lessons on parsing whole surahs and long ayahs, Mughnī al-Labīb, and disputed parsings | Ready |
+| Stages 8–11 (categories 42–64) | Planned week by week in `content/plan.mjs`, lessons not written |
 
 Nothing after category 3 opens until the reading fluency gate is passed.
 

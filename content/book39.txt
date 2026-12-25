@@ -1,0 +1,391 @@
+= What does it hang on? | Attach a phrase to the right word.
+> Every prepositional phrase and every adverb hangs ({يَتَعَلَّق}) on something with the sense of an event: a verb, a participle, a verbal noun, or a word like it. Change the hook, and you change the meaning.
+# Hook | Ayah
+- a verb | {خَتَمَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ} (2:7)
+- a participle | {وَٱللَّهُ خَبِيرٌۢ بِمَا تَعْمَلُونَ} (3:153)
+- a verbal noun | {وَٱبْتِغَآؤُكُم مِّن فَضْلِهِۦ} (30:23)
+- a noun with a verb’s sense | {وَهُوَ ٱللَّهُ فِى ٱلسَّمَٰوَٰتِ} (6:3)
+> 6:3: how can a phrase hang on the Name? Az-Zamakhsharī: on its sense, “the one **worshiped** in the heavens and on earth”.
+% 2:7 على قلوبهم | متعلقان بختم | attached to “has sealed”
+% 2:7 وعلى أبصارهم | متعلقان بمحذوف خبر مقدم | attached to a dropped predicate, placed first
+% 2:7 غشاوة | مبتدأ مؤخر مرفوع | a subject placed last, in rafʿ
+> So in 2:7 the seal is on hearts **and hearing**, while sight has a **covering**. The new sentence begins at {وَعَلَىٰٓ أَبْصَٰرِهِمْ}. How do we know? {غِشَٰوَةٌ} is in rafʿ. And 45:23 says it openly: {وَخَتَمَ عَلَىٰ سَمْعِهِۦ وَقَلْبِهِۦ وَجَعَلَ عَلَىٰ بَصَرِهِۦ غِشَٰوَةً}.
+* التعلق | a phrase’s hanging on a word
+* المتعلق به | the word a phrase hangs on
+* رائحة الفعل | “the scent of a verb”: enough to hook on
+* خبر مقدم | a predicate placed first
+? What has the seal on it in 2:7? | Hearts and hearing | Hearts, hearing and sight | Hearing and sight only | Hearts only | Sight has a covering.
+? What proves the break before {وَعَلَىٰٓ أَبْصَٰرِهِمْ}? | {غِشَٰوَةٌ} in rafʿ, and the wording of 45:23 | The plural of “sight”, and the sense of 6:3 | The verb “sealed” being in the past tense | The rhyme, and the length of the sentence | Two proofs.
+? On what can a phrase NOT hang? | A frozen noun with no sense of an event | A participle in the state of naṣb | A verbal noun with an object of its own | A verb in the state of jazm | It needs “the scent of a verb”.
+! why prep 5
+
+= When the hook is dropped | Supply {كَآئِن} or {ٱسْتَقَرَّ}.
+> The hook **must** be dropped when it is a general “be”, and the phrase is one of four: predicate, adjective, state, or relative clause.
+# The phrase is | Ayah | Supply
+- a predicate | {ٱلْحَمْدُ لِلَّهِ} | “is settled”
+- an adjective, after an indefinite | {كَصَيِّبٍ مِّنَ ٱلسَّمَآءِ} (2:19) | “[coming] from”
+- a state, after a definite | {فَخَرَجَ عَلَىٰ قَوْمِهِۦ فِى زِينَتِهِۦ} (28:79) | “[dressed] in”
+- a relative clause | {وَلَهُۥ مَن فِى ٱلسَّمَٰوَٰتِ} (21:19) | “[who are] in”
+> For a relative clause you must supply a **verb** ({ٱسْتَقَرَّ}), since the clause has to be a sentence.
+% 2:19 من السماء | متعلقان بمحذوف نعت لصيب | attached to a dropped adjective of “rainstorm”
+% 28:79 في زينته | متعلقان بمحذوف حال من فاعل خرج | attached to a dropped state of the doer of “went out”
+% 21:19 في السماوات | متعلقان بمحذوف صلة الموصول تقديره استقر | attached to a dropped relative clause, supplied as “has settled”
+% 2:177 على حبه | متعلقان بحال محذوفة أي محبا له | attached to a dropped state: “while loving it”
+* الكون العام | a general “being”, always dropped
+* الكون الخاص | a particular act, dropped only with a clue
+* شبه الجملة | an adverb or prepositional phrase
+* بعد المعارف أحوال | “after definites, states”: a saying of parsers
+? After an indefinite noun, what is a phrase usually? | An adjective | A state | A predicate | An object | “After indefinites, adjectives; after definites, states.”
+? Why supply a verb and not a noun in a relative clause? | A relative clause must be a sentence | A relative clause must be in the past | A relative clause must have an object | A relative clause must be a question | {ٱسْتَقَرَّ}.
+? In which four roles must the hook be dropped? | Predicate, adjective, state, relative clause | Subject, doer, object, and specification | Verb, noun, particle, and also pronoun | Question, command, wish, and an oath | General being.
+! why prep;adj 6
+
+= One phrase, two hooks | See meaning turn on attachment.
+> {وَقَالَ رَجُلٌ مُّؤْمِنٌ مِّنْ ءَالِ فِرْعَوْنَ يَكْتُمُ إِيمَٰنَهُۥٓ} (40:28). Hook {مِّنْ ءَالِ فِرْعَوْنَ} on a dropped adjective: “a believing man **from** Pharaoh’s family, who hid his faith”. Hook it on {يَكْتُمُ}: “a believing man who hid his faith **from** Pharaoh’s family”: then he may be an Israelite. Most take the first.
+> {وَلَا تَسْـَٔمُوٓا۟ أَن تَكْتُبُوهُ صَغِيرًا أَوْ كَبِيرًا إِلَىٰٓ أَجَلِهِۦ} (2:282). On {تَكْتُبُوهُ}? Writing would last until the due date! So on a dropped state: “settled as due **at** its term”.
+% 40:28 من آل فرعون | متعلقان بنعت لرجل أو بيكتم | attached to an adjective of “man”, or to “hides”
+% 2:282 إلى أجله | متعلقان بحال محذوفة لا بتكتبوه | attached to a dropped state, not to “write it”
+% 7:2 منه | متعلقان بحرج أو بنعت له | attached to “tightness”, or to an adjective of it
+% 7:2 لتنذر به | متعلقان بأنزل | attached to “was sent down”
+> 7:2: “A Book sent down to you, so let there be no tightness in your heart from it, **to warn** by it.” The last phrase hangs on a verb seven words back. Between them stands a whole sentence.
+* الاعتراض | a sentence set between two linked parts
+* الفساد | a parsing that ruins the meaning
+* احتمال | a possibility
+* البعد | distance between hook and phrase
+? What follows if 40:28’s phrase hangs on {يَكْتُمُ}? | The man need not be of Pharaoh’s family | The man no longer hides anything at all | The man becomes the doer of “said” | The man is no longer called a believer | He hid it from them.
+? Why can {إِلَىٰٓ أَجَلِهِۦ} not hang on “write it”? | Writing does not go on until the term | Writing is a verb without any object | The phrase comes too far from the verb | The preposition {إِلَىٰ} needs a noun | The meaning collapses.
+? What hides the link in 7:2? | A sentence set in between | A change of the speaker | A dropped preposition | A plural of rare form | {ٱعْتِرَاض}.
+! why prep 6
+
+= Fronting and restriction | Read phrases that moved forward.
+> When a phrase that hangs on a word comes before it, ask why: restriction, care, or rhyme.
+# Ayah | Why
+- {وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ} (2:210) | restriction: to none else
+- {لَهُ ٱلْمُلْكُ وَلَهُ ٱلْحَمْدُ} (64:1) | restriction
+- {لَا فِيهَا غَوْلٌ} (37:47) | restriction in denial: not in **this** wine, unlike that of the world
+- {لَا رَيْبَ فِيهِ} (2:2) | **not** fronted, on purpose
+> The last two are a famous pair. Az-Zamakhsharī: had 2:2 said {لَا فِيهِ رَيْبٌ}, it would hint that some **other** heavenly book has doubt in it. So the usual order is kept.
+% 64:1 له الملك | متعلقان بخبر مقدم والملك مبتدأ مؤخر | attached to a predicate placed first; “dominion” is a subject placed last
+% 2:210 وإلى الله | متعلقان بترجع | attached to “are returned”
+% 37:47 فيها | متعلقان بخبر مقدم | attached to a predicate placed first
+% 2:2 فيه | متعلقان بخبر لا | attached to the predicate of “lā”
+* الحصر | restriction
+* الاهتمام | giving attention, care
+* الفاصلة | the ending word of an ayah
+* مبتدأ مؤخر | a subject placed last
+? Why is {فِيهِ} not placed first in 2:2? | It would hint at doubt in other scriptures | It would break the rhyme of the surah | It would make the sentence into a question | It would need a different preposition | Compare 37:47.
+? What does {لَا فِيهَا غَوْلٌ} suggest about the wine of this world? | That it does have harm in it | That it is much the same | That it was never made | That it has no taste | The restriction.
+? What is {ٱلْمُلْكُ} in {لَهُ ٱلْمُلْكُ}? | A subject placed last | A predicate placed first | A doer of a dropped verb | An object of owning | {مُبْتَدَأ مُؤَخَّر}.
+! kase NOM;GEN 5
+! why prep 3
+
+= Practice: hooks in the Throne Verse | Attach every phrase in one ayah.
+ex 2:255
+% 2:255 له ما في السماوات | له متعلقان بخبر مقدم وما مبتدأ مؤخر | “to Him” hangs on a predicate placed first; “mā” is a subject placed last
+% 2:255 في السماوات | متعلقان بصلة الموصول المحذوفة | attached to the dropped relative clause
+% 2:255 عنده | ظرف متعلق بيشفع أو بحال | an adverb attached to “intercedes”, or to a state
+% 2:255 إلا بإذنه | إلا أداة حصر والجار متعلق بحال أي مأذونا له | “illā” restricts; the phrase is attached to a state, “while permitted”
+% 2:255 بشيء | متعلقان بيحيطون | attached to “they encompass”
+% 2:255 من علمه | متعلقان بنعت لشيء | attached to an adjective of “anything”
+% 2:255 إلا بما شاء | بدل من بشيء بإعادة الجار | a substitute for “anything”, with the preposition repeated
+> Eight phrases, eight hooks. Do this with one long ayah each day for a week.
+* بإعادة الجار | with the preposition repeated
+* أداة حصر | a tool of restriction
+* الذي | “who” as a second predicate or an adjective
+* مأذونا له | given permission
+? What is {إِلَّا بِمَا شَآءَ} to {بِشَىْءٍ}? | A substitute, with the bāʾ repeated | An adjective, with the wāw dropped | A cut-off exception in naṣb | An object of the verb “willed” | After a denial.
+? On what does {مِّنْ عِلْمِهِۦٓ} hang? | An adjective of {شَىْء} | The verb {يُحِيطُونَ} | The verb {شَآءَ} | A state of “they” | After an indefinite.
+? What does {إِلَّا} do after the question “who is it that …?” | It shows the question is a denial | It shows the question is a real one | It shows the answer is “everyone” | It shows the sentence has ended | “No one … except”.
+! drills 2:255-257
+
+= Omission: the rule of the clue | Learn how scholars justify a dropped word.
+> **Two conditions** for supplying a word. A **clue** ({قَرِينَة}): in the wording, in the situation, or in reason. And **need**: supply as little as you can. Ibn Hishām warns against supplying what the sentence does not ask for.
+# Clue | Ayah | Dropped
+- wording | {مَاذَآ أَنزَلَ رَبُّكُمْ قَالُوا۟ خَيْرًا} (16:30) | “He sent down”
+- situation | {سَلَٰمٌ قَوْمٌ مُّنكَرُونَ} (51:25) | “you are”
+- reason | {وَسْـَٔلِ ٱلْقَرْيَةَ} (12:82) | “the people of”
+> **One vowel, two worlds.** Asked the same question, the arrogant said {أَسَٰطِيرُ ٱلْأَوَّلِينَ} (16:24), in rafʿ: “[**it is**] tales of the ancients”: they denied that anything was sent. The mindful said {خَيْرًا}, in naṣb: “[**He sent down**] good”: they affirmed it.
+% 16:24 أساطير | خبر لمبتدأ محذوف تقديره هو | the predicate of a dropped subject, “it is”
+% 16:30 خيرا | مفعول به لفعل محذوف تقديره أنزل | an object of a dropped verb, “He sent down”
+% 12:82 القرية | مفعول به على حذف مضاف أي أهل القرية | an object, with a dropped first part of the iḍāfah: “the people of”
+* القرينة | the clue
+* التقدير | supplying what was dropped
+* قرينة لفظية | a clue in the wording
+* قرينة عقلية | a clue in reason
+? What does rafʿ in 16:24 reveal about the speakers? | They deny that it was sent down | They accept that it was sent down | They ask who had sent it down | They have not heard the question | “It is tales.”
+? What does naṣb in 16:30 reveal? | They affirm that He sent it down | They doubt that He sent it down | They want something better than it | They repeat what others had said | “He sent down good.”
+? What is the rule for how much to supply? | As little as the meaning needs | As much as the rules allow | Always a whole sentence | Never more than one letter | {أَقَلّ مَا يُمْكِنُ}.
+! kase NOM;ACC 6
+
+= Dropped answers | Fill silences after “if” and “when”.
+> The answer of a condition is often dropped when it is too great to describe.
+# Ayah | What is dropped
+- {وَلَوْ تَرَىٰٓ إِذْ وُقِفُوا۟ عَلَى ٱلنَّارِ} (6:27) | “you would see something terrible”
+- {وَلَوْ أَنَّ قُرْءَانًا سُيِّرَتْ بِهِ ٱلْجِبَالُ} (13:31) | “it would be this Quran”
+- {كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ} (102:5) | “it would not have distracted you”
+- {حَتَّىٰٓ إِذَا جَآءُوهَا وَفُتِحَتْ أَبْوَٰبُهَا} (39:73) | “they reach what no words tell”
+> 39:71 says of Hell {فُتِحَتْ أَبْوَٰبُهَا} with no wāw: the gates open **when** they arrive. 39:73, of Paradise, has a wāw: {وَفُتِحَتْ أَبْوَٰبُهَا}, “its gates **already** open”, as for awaited guests. So the wāw is one of state, and the answer is dropped.
+% 6:27 ولو ترى | جواب لو محذوف للتهويل | the answer of “if” is dropped, to inspire awe
+% 39:73 وفتحت أبوابها | الواو حالية بتقدير قد وجواب إذا محذوف | the wāw is of state, with “already” supplied; the answer of “when” is dropped
+% 102:5 لو تعلمون | لو شرطية وجوابها محذوف | “if” is of condition, and its answer is dropped
+* التهويل | inspiring awe
+* الجواب المحذوف | a dropped answer
+* الذهن | the mind, which fills the gap
+* واو الثمانية | “the wāw of eight”: an old label for 39:73, rejected by many
+? What does the wāw in 39:73 suggest? | The gates are already open for them | The gates open only after they knock | The gates are eight, and one is closed | The gates open and then close behind | {وَاو ٱلْحَال}.
+? Why is the answer dropped in {وَلَوْ تَرَىٰٓ}? | So the mind may imagine the worst | So the ayah may end with its rhyme | So the Prophet may ask about it | So the sentence turns to a wish | {لِلتَّهْوِيل}.
+? What is the answer of {لَوْ} in 102:5? | It is not the ayah after it | It is {لَتَرَوُنَّ ٱلْجَحِيمَ} | It is {ثُمَّ لَتُسْـَٔلُنَّ} | It is {أَلْهَىٰكُمُ} | {لَتَرَوُنَّ} will surely happen, so it cannot hang on “if”.
+! part إِن/COND;لَوْلا/COND;ف/RSLT 5
+
+= Dropped verbs and dropped objects | Read what verbs leave out.
+> **The object is dropped** for generality ({وَٱللَّهُ يَدْعُوٓا۟ إِلَىٰ دَارِ ٱلسَّلَٰمِ}, 10:25: calls **everyone**), for rhyme and courtesy ({وَمَا قَلَىٰ}), or because only the act matters: {هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ} (39:9): “those who **have knowledge**”.
+> In 28:23–24 four objects are dropped: {يَسْقُونَ}, {تَذُودَانِ}, {لَا نَسْقِى}, {فَسَقَىٰ}. Watering **what**? Al-Jurjānī: it does not matter whether it was sheep or camels. What matters is that two women were holding back, and he helped.
+% 28:23 يسقون | فعل وفاعل والمفعول محذوف لأن الغرض الفعل | verb and doer; the object is dropped, since the act alone is the point
+% 28:23 تذودان | فعل وفاعل والمفعول محذوف | verb and doer; the object is dropped
+% 10:25 يدعو | المفعول محذوف للتعميم | the object is dropped, for generality
+% 91:13 ناقة الله | مفعول به لفعل محذوف وجوبا على التحذير | an object of a verb that must be dropped, by way of warning
+* التعميم | making general
+* الغرض | the aim, the point
+* تنزيل المتعدي منزلة اللازم | treating a transitive verb as intransitive
+* وجوبا | of necessity
+? Why, for al-Jurjānī, are the objects dropped in 28:23–24? | The act is the point, not the animals | The animals were not known to anyone | The verbs in the passage have no object | The rhyme leaves no place for them | A celebrated analysis.
+? What does {يَعْلَمُونَ} mean in 39:9 with no object? | “have knowledge” | “know something about it” | “know each other” | “are known by all” | The act in itself.
+? What does the missing object do in 10:25? | It makes the call open to all | It makes the call a secret one | It makes the call a command | It makes the call a past event | {لِلتَّعْمِيم}.
+! obj 5
+! perf 3MP;3MS 4
+
+= Two readings of one gap | Weigh competing supplements.
+> {فَصَبْرٌ جَمِيلٌ} (12:18): “**my affair is** beautiful patience”, or “beautiful patience **is best**”. Ibn Hishām records two views on which to prefer.
+@mughni إذا دار الأمر بين كون المحذوف مبتدأ وكونه خبرا فأيهما أولى | When the matter turns between the dropped word being a subject and its being a predicate, which has more right?
+@mughni الأولى كون المحذوف المبتدأ لأن الخبر محط الفائدة | It is better that the dropped one be the subject, since the predicate is where the information lies
+@mughni ومثال المسألة {فصبر جميل} | An example of the question is “so beautiful patience”
+> Another case: {وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَهُمْ لَيَقُولُنَّ ٱللَّهُ} (43:87). “Allah **[created us]**” or “**[our creator is]** Allah”? Elsewhere the verb is spoken: {لَيَقُولُنَّ خَلَقَهُنَّ ٱلْعَزِيزُ ٱلْعَلِيمُ} (43:9). So supply the verb. **The Quran supplies its own gaps.**
+% 12:18 فصبر جميل | خبر لمبتدأ محذوف أو مبتدأ حذف خبره | the predicate of a dropped subject, or a subject whose predicate was dropped
+% 43:87 الله | فاعل لفعل محذوف تقديره خلقنا بدليل الآية الأخرى | the doer of a dropped verb, “created us”, by the proof of the other ayah
+* محط الفائدة | where the information lies
+* النظير | a parallel ayah
+* الترجيح | giving weight to one view
+* أيهما أولى | which of the two has more right
+? What is the argument for dropping the subject, not the predicate? | The predicate carries the information | The predicate is always the longer one | The subject comes at the end anyway | The subject is never truly needed | {مَحَطّ ٱلْفَآئِدَة}.
+? What settles the gap in 43:87? | A parallel ayah where the verb is spoken | A line of verse by an early poet | A report about how it was revealed | A rule about names in the state of rafʿ | 43:9.
+? What name is given to such a parallel ayah? | {نَظِير} | {شَاهِد} | {قَيْد} | {تَضْمِين} | An equal.
+! kase NOM 5
+! why adj 4
+
+= Practice: reading gaps | Supply what is dropped in seven ayahs.
+> Name the dropped word **and** the clue.
+% 2:93 العجل | مفعول به على حذف مضاف أي حب العجل | an object, with a dropped word: “love of” the calf
+% 4:127 أن تنكحوهن | على نزع الخافض أي في أن أو عن أن | with a preposition removed: “to wish to”, or “to be unwilling to”
+% 13:35 تجري من تحتها الأنهار | الجملة حال أو خبر لمبتدأ | the sentence is a state, or the predicate of a subject
+% 38:32 توارت | الفاعل ضمير الشمس لدلالة العشي | the doer is a pronoun for the sun, shown by “evening”
+% 56:83 بلغت | الفاعل ضمير الروح لدلالة المقام | the doer is a pronoun for the soul, shown by the situation
+% 47:4 فضرب | مفعول مطلق لفعل محذوف وجوبا | an absolute object of a verb that must be dropped
+> **4:127 is deliberate.** {وَتَرْغَبُونَ أَن تَنكِحُوهُنَّ}: without the preposition it means both: you **desire** to marry the orphan girls (for beauty and wealth), and you **do not desire** to (for want of them). Guardians did both. One gap covers two wrongs.
+* دلالة المقام | what the situation shows
+* الإجمال | leaving a word open to two senses
+* مرجع الضمير | that to which a pronoun returns
+* الروح | the soul
+? What does the missing preposition do in 4:127? | It covers two opposite wrongs at once | It makes the verb a command to marry | It shows that the verb has no object | It turns the statement into a promise | {فِى} or {عَن}.
+? What is hidden in {حَتَّىٰ تَوَارَتْ بِٱلْحِجَابِ} (38:32)? | The sun | The horses | The king | The night | “Evening” is the clue; some say the horses.
+? How do we know {بَلَغَتِ ٱلْحُلْقُومَ} is about the soul? | From the scene of death | From the word before it | From a line of poetry | From the name of the surah | {دَلَالَة ٱلْمَقَام}.
+! mutlaq 5
+
+= Long ayahs 1: find the frame | Read al-Baqarah 2:164 as a parser.
+> **Method for long ayahs.** (1) Mark the main governor: {إِنَّ}, a verb, a condition. (2) Find what it needs. (3) Bracket everything else. (4) Only then parse the details.
+ex 2:164
+% 2:164 إن في خلق | في خلق متعلقان بخبر إن المقدم | “in the creation of” hangs on the predicate of “inna”, placed first
+% 2:164 لآيات | اللام المزحلقة وآيات اسم إن مؤخر منصوب بالكسرة | the slid lām; “signs” is the noun of “inna”, placed last, in naṣb with kasrah
+% 2:164 التي تجري | نعت للفلك وتجري صلة الموصول | an adjective of “ships”, and “run” is its relative clause
+% 2:164 وما أنزل | ما اسم موصول معطوف على خلق في محل جر | “mā” is a relative noun joined to “creation”, in the place of jarr
+% 2:164 بعد موتها | ظرف متعلق بأحيا | an adverb attached to “gave life”
+% 2:164 المسخر | نعت للسحاب مجرور | an adjective of “clouds”, in jarr
+% 2:164 يعقلون | جملة في محل جر نعت لقوم | a sentence in the place of jarr, an adjective of “a people”
+* العامل الرئيس | the main governor
+* الأقواس | brackets around what is not the frame
+* المعطوفات | the items joined in a list
+* اسم إن مؤخر | the noun of “inna”, placed last
+? What is the frame of 2:164? | {إِنَّ فِى … لَءَايَٰتٍ} | {وَمَآ أَنزَلَ ٱللَّهُ} | {فَأَحْيَا بِهِ ٱلْأَرْضَ} | {ٱلَّتِى تَجْرِى فِى ٱلْبَحْرِ} | All else is in between.
+? Why has {لَءَايَٰتٍ} a kasrah in naṣb? | It is a sound feminine plural | It comes after the lām of jarr | It is an adjective of “rain” | It is a diptote in the plural | {ٱسْم إِنَّ}.
+? What is joined to {خَلْقِ} in 2:164? | Night and day, ships, water, winds, clouds | Only the ships that run upon the sea | Only the heavens and the earth itself | The people who use their reason | All in jarr.
+! drills 2:164
+
+= Long ayahs 2: the ayah of goodness | Parse 2:177.
+ex 2:177
+% 2:177 ليس البر | خبر ليس مقدم منصوب | the predicate of “laysa”, placed first, in naṣb
+% 2:177 أن تولوا | مصدر مؤول في محل رفع اسم ليس | a clause equal to a verbal noun, in the place of rafʿ, the noun of “laysa”
+% 2:177 ولكن البر من آمن | البر اسم لكن ومن خبرها على حذف مضاف | “goodness” is the noun of “lākinna”, and “who” its predicate, with a dropped word
+% 2:177 على حبه | متعلقان بحال من فاعل آتى | attached to a state of the doer of “gives”
+% 2:177 ذوي القربى | مفعول به ثان لآتى منصوب بالياء | a second object of “gives”, in naṣb with yāʾ
+% 2:177 والموفون | معطوف على من آمن أو خبر لمبتدأ محذوف | joined to “who believes”, or the predicate of a dropped subject
+% 2:177 والصابرين | منصوب على المدح بفعل محذوف تقديره أمدح | in naṣb, for praise, by a dropped verb, “I praise”
+> {ذَوِى} is the plural of {ذُو} in naṣb. Order: {ءَاتَى ٱلْمَالَ} (first object) … {ذَوِى ٱلْقُرْبَىٰ} (second). “Gives **wealth** to **relatives**”.
+* مصدر مؤول | a clause equal to a verbal noun
+* منصوب على المدح | in naṣb, for praise
+* ذوو | owners of: plural of {ذُو}
+* على حذف مضاف | with a dropped first part of an iḍāfah
+? Why is {وَٱلْمُوفُونَ} in rafʿ but {وَٱلصَّٰبِرِينَ} in naṣb? | The second is cut off for praise | The second is joined to “relatives” | The first is the noun of “lākinna” | The first is a mistake in copying | {ٱلْقَطْع}.
+? What is the second object of {ءَاتَى}? | {ذَوِى ٱلْقُرْبَىٰ} | {ٱلْمَالَ} | {حُبِّهِۦ} | {ٱلصَّلَوٰةَ} | After wealth.
+? What is the noun of {لَّيْسَ} in Ḥafṣ’s reading? | The clause “that you turn” | The word {ٱلْبِرَّ} | The word {وُجُوهَكُمْ} | A pronoun that is hidden | {ٱلْبِرَّ} is in naṣb.
+! drills 2:177
+
+= Long ayahs 3: light upon light | Parse 24:35.
+ex 24:35
+% 24:35 الله نور | مبتدأ وخبر والجملة ابتدائية | subject and predicate; an opening sentence
+% 24:35 كمشكوة | متعلقان بخبر مثل نوره | attached to the predicate of “the likeness of His light”
+% 24:35 فيها مصباح | جملة في محل جر نعت لمشكاة | a sentence in the place of jarr, an adjective of “niche”
+% 24:35 كأنها كوكب | جملة في محل رفع خبر الزجاجة | a sentence in the place of rafʿ, predicate of “the glass”
+% 24:35 يوقد من شجرة | خبر ثان أو حال من الزجاجة أو المصباح | a second predicate, or a state of the glass or the lamp
+% 24:35 زيتونة | بدل من شجرة مجرور | a substitute for “tree”, in jarr
+% 24:35 لا شرقية | نعت مجرور ولا لا عمل لها | an adjective in jarr; “lā” does not govern
+% 24:35 ولو لم تمسسه | الواو حالية ولو وصلية | the wāw is of state, and “even if” needs no answer
+% 24:35 نور على نور | خبر لمبتدأ محذوف تقديره هو | the predicate of a dropped subject, “it is”
+> {يُوقَدُ} has four canonical forms. With yāʾ, passive ({يُوقَدُ}): the **lamp** is lit. With tāʾ ({تُوقَدُ}): the **glass**. As a past Form V ({تَوَقَّدَ}): the lamp glowed.
+* لو وصلية | “even if”, with no answer needed
+* خبر ثان | a second predicate
+* نعت بعد نعت | adjective upon adjective
+* التشبيه المركب | a composite simile
+? What does {وَلَوْ} mean in {وَلَوْ لَمْ تَمْسَسْهُ نَارٌ}? | Even if | If only | Unless | Since | {وَصْلِيَّة}.
+? What is {نُّورٌ عَلَىٰ نُورٍ}? | The predicate of a dropped subject | The subject of the sentence after it | An object of the verb “almost gives” | A state of the oil of the olive tree | “**It is** light upon light.”
+? What does the reading {تُوقَدُ} refer to? | The glass | The niche | The oil | The star | Feminine.
+! drills 24:35
+
+= Long ayahs 4: the ayah of debt | Parse the frame of 2:282.
+> The ayah has over a hundred words, but its frame is a chain of commands: {فَٱكْتُبُوهُ}, {وَلْيَكْتُب}, {وَلَا يَأْبَ}, {فَلْيَكْتُبْ}, {وَلْيُمْلِلِ}, {وَٱسْتَشْهِدُوا۟}, {وَلَا تَسْـَٔمُوٓا۟}, {وَأَشْهِدُوٓا۟}, {وَٱتَّقُوا۟}.
+% 2:282 إذا تداينتم | ظرف متضمن معنى الشرط وجوابه فاكتبوه | an adverb with the sense of a condition; its answer is “write it”
+% 2:282 كما علمه الله | الكاف نعت لمصدر محذوف وما مصدرية | the kāf is an adjective of a dropped verbal noun, and “mā” makes a verbal noun
+% 2:282 فرجل وامرأتان | خبر لمبتدأ محذوف أو فاعل لفعل محذوف | the predicate of a dropped subject, or doer of a dropped verb
+% 2:282 أن تضل | مفعول لأجله بتقدير إرادة أن تذكر إن ضلت | an object of reason: “wanting that she remind, should the other err”
+% 2:282 ذلكم أقسط | مبتدأ وخبر وأقسط اسم تفضيل | subject and predicate; “more just” is a comparative
+% 2:282 تجارة | خبر تكون واسمها محذوف | the predicate of “be”, whose noun is dropped
+> {أَن تَضِلَّ إِحْدَىٰهُمَا فَتُذَكِّرَ}: surely the aim is not that one **errs**! Sībawayh explains: you prepare a prop **“lest** the wall lean, and I hold it up”. The cause is put in the place of what it leads to.
+* اسم تفضيل | a comparative
+* علة | a cause, a reason
+* نعت لمصدر محذوف | an adjective of a dropped verbal noun
+* سلسلة الأوامر | the chain of commands
+? How does Sībawayh explain “that one of them errs”? | The cause stands for what it calls for | The verb has a passive sense in it | The word “not” has been dropped there | The two women are only an example | Remind, if one errs.
+? What is {تِجَٰرَةً} in Ḥafṣ’s reading? | The predicate of {تَكُونَ} | The doer of {تَكُونَ} | An object of {أَن} | A state of the debt | Others read rafʿ: a complete {كَانَ}.
+? What is the frame of the ayah? | A chain of commands | A row of oaths | A list of adjectives | A single condition | Nine or more.
+! drills 2:282
+
+= Long ayahs 5: the prayer in 33:35 | Parse a list of ten pairs.
+ex 33:35
+% 33:35 المسلمين | اسم إن منصوب وعلامة نصبه الياء | the noun of “inna”, in naṣb with yāʾ
+% 33:35 والمسلمات | معطوف منصوب وعلامة نصبه الكسرة نيابة عن الفتحة | joined, in naṣb with kasrah in place of fatḥah
+% 33:35 فروجهم | مفعول به لاسم الفاعل الحافظين | a direct object of the participle “those who guard”
+% 33:35 والحافظات | معطوف وحذف مفعوله لدلالة ما قبله | joined; its object is dropped, shown by what came before
+% 33:35 كثيرا | نعت لمصدر محذوف أي ذكرا كثيرا | an adjective of a dropped verbal noun: “much remembrance”
+% 33:35 أعد الله | الجملة في محل رفع خبر إن | the sentence is in the place of rafʿ, predicate of “inna”
+> Twenty nouns stand between {إِنَّ} and its predicate {أَعَدَّ}. The reader waits, and the reward arrives at the end: {مَّغْفِرَةً وَأَجْرًا عَظِيمًا}.
+> {وَٱلْحَٰفِظَٰتِ} and {وَٱلذَّٰكِرَٰتِ} drop their objects: the first of each pair has said it.
+* نيابة عن | in place of
+* التقابل | standing in pairs
+* حذف من الثاني لدلالة الأول | dropped from the second, as the first shows it
+* المعطوف عليه | the word to which others are joined
+? What is the predicate of {إِنَّ} in 33:35? | The sentence {أَعَدَّ ٱللَّهُ لَهُم} | The word {وَٱلْمُسْلِمَٰتِ} | The word {كَثِيرًا} | The word {مَّغْفِرَةً} | After ten pairs.
+? What is dropped after {وَٱلْحَٰفِظَٰتِ}? | “their private parts” | “their homes” | “their Lord” | “their promise” | Said with the first of the pair.
+? What is {كَثِيرًا}? | An adjective of a dropped verbal noun | An adjective of “Allah” in the ayah | A state of the men and the women | A specification of the reward | {ذِكْرًا كَثِيرًا}.
+! drills 33:35
+
+= Timed parsing 1: five minutes | Parse al-Aʿlā 14–19 under time.
+> **Set a timer for five minutes.** On paper, parse the passage below. Then open the answers. Give one point for the role, one for the state, one for the sign. Aim for four of five.
+ex 87:14-19
+% 87:14 من | اسم موصول في محل رفع فاعل أفلح | a relative noun in the place of rafʿ, doer of “has succeeded”
+% 87:15 اسم ربه | مفعول به منصوب وهو مضاف | a direct object in naṣb, first part of an iḍāfah
+% 87:16 الحياة | مفعول به لتؤثرون منصوب | a direct object of “you prefer”, in naṣb
+% 87:17 خير وأبقى | خبر مرفوع وأبقى معطوف بضمة مقدرة | a predicate in rafʿ, and “more lasting” joined, with an estimated ḍammah
+% 87:18 لفي الصحف | اللام المزحلقة متعلقان بخبر إن | the slid lām; attached to the predicate of “inna”
+% 87:19 صحف | بدل من الصحف مجرور وهو مضاف | a substitute for “the scriptures”, in jarr, first part of an iḍāfah
+% 87:19 إبراهيم | مضاف إليه مجرور بالفتحة لأنه ممنوع من الصرف | second part of an iḍāfah, in jarr with fatḥah, as it is a diptote
+* الإتقان | doing it with precision
+* التدريب | training
+* ضمة مقدرة | an estimated ḍammah
+* الوقت | the time allowed
+? Why does {إِبْرَٰهِيمَ} have fatḥah in 87:19? | It is a diptote in jarr | It is an object in naṣb | It is fixed on fatḥah | It is called upon | Name and foreign.
+? What is {بَلْ} in 87:16? | A particle of turning away from what went before | A particle of joining two equal nouns | A noun of question in the place of naṣb | A verb of the past that never changes | {إِضْرَاب}.
+? What is {وَأَبْقَىٰٓ}? | A comparative, joined to {خَيْرٌ} | A past verb, with a hidden doer | A noun of place, in the state of naṣb | A command, to one person only | “More lasting.”
+! drills 87:14-19
+
+= Timed parsing 2: a story | Parse 28:23–24.
+> **Seven minutes.** Words first, then the sentences.
+ex 28:23-24
+% 28:23 ولما ورد | لما ظرف بمعنى حين متضمن معنى الشرط | “lammā” is an adverb meaning “when”, with the sense of a condition
+% 28:23 وجد عليه أمة | جواب لما لا محل له وأمة مفعول به | the answer of “lammā”, with no place; “a group” is an object
+% 28:23 يسقون | جملة في محل نصب نعت لأمة | a sentence in the place of naṣb, an adjective of “a group”
+% 28:23 امرأتين | مفعول به منصوب بالياء لأنه مثنى | a direct object in naṣb with yāʾ, as it is dual
+% 28:23 ما خطبكما | ما اسم استفهام مبتدأ وخطب خبر | “mā” is a question noun, a subject, and “matter” its predicate
+% 28:23 حتى يصدر | مضارع منصوب بأن مضمرة بعد حتى | a present verb in naṣb by a hidden “an” after “ḥattā”
+% 28:24 رب | منادى مضاف حذفت منه ياء المتكلم والأداة | one called, in iḍāfah, with “my” and the calling word dropped
+% 28:24 فقير | خبر إن مرفوع | the predicate of “inna”, in rafʿ
+* لما الحينية | the {لَمَّا} that means “when”
+* منصوب بالياء | in naṣb with yāʾ
+* حذفت الأداة | the calling word was dropped
+* مثنى | dual
+? How does {لَمَّا} in 28:23 differ from that of {لَمَّا يَقْضِ}? | It means “when”, not “not yet” | It means “not yet”, not “when” | It means “except”, not “not yet” | It means “until”, not “when” | A past verb follows.
+? What is {لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ} attached to in 28:24? | {فَقِيرٌ} | {أَنزَلْتَ} | {رَبِّ} | {تَوَلَّىٰٓ} | “In need **of** whatever good You send down”.
+? What is dropped from {رَبِّ}? | “O” and “my” | “O” only | “my” only | Nothing at all | {يَا رَبِّى}.
+! drills 28:23-24
+
+= Timed parsing 3: law | Parse 5:6.
+> **Seven minutes.** A legal ayah, where a single vowel is a ruling.
+ex 5:6
+% 5:6 إذا قمتم | ظرف شرطي وجوابه فاغسلوا بتقدير أردتم القيام | an adverb of condition; its answer is “wash”; the sense is “when you intend to rise”
+% 5:6 وجوهكم | مفعول به منصوب | a direct object in naṣb
+% 5:6 إلى المرافق | متعلقان باغسلوا أو بحال | attached to “wash”, or to a state
+% 5:6 برءوسكم | الباء للإلصاق أو للتبعيض متعلقان بامسحوا | the bāʾ is for touching, or for a part; attached to “wipe”
+% 5:6 وأرجلكم | معطوف على وجوهكم منصوب | joined to “your faces”, in naṣb
+% 5:6 جنبا | خبر كان منصوب يستوي فيه الواحد والجمع | the predicate of “kāna”, in naṣb, the same for one and many
+% 5:6 ليجعل | منصوب بأن مضمرة بعد لام زائدة أو للتعليل | in naṣb by a hidden “an” after a lām, extra or of reason
+> “When you **rise** to pray” = when you **intend** to. An act stands for the intention, as in {فَإِذَا قَرَأْتَ ٱلْقُرْءَانَ فَٱسْتَعِذْ} (16:98).
+> {وَأَرْجُلَكُمْ} has two canonical readings, and you will study them in the category after next.
+* باء الإلصاق | the bāʾ of touching
+* باء التبعيض | the bāʾ of “a part of”
+* إرادة الفعل | intending the act
+* يستوي فيه الواحد والجمع | the same for one and many
+? What legal question hangs on the bāʾ of {بِرُءُوسِكُمْ}? | How much of the head to wipe | How many times to wipe the head | Whether to use cold water or warm | Whether to wipe before the hands | Touching, or a part.
+? What does “when you rise to pray” mean here? | When you intend to pray | After you have finished praying | While you stand in prayer | Each time that you stand up | The act for the intention.
+? To what is {وَأَرْجُلَكُمْ} joined in Ḥafṣ’s reading? | “Your faces” | “Your heads” | “The elbows” | “The ankles” | Naṣb.
+! drills 5:6
+
+= Timed parsing 4: prayer | Parse 3:26–27.
+> **Five minutes.**
+ex 3:26-27
+% 3:26 اللهم | منادى مبني على الضم والميم عوض عن حرف النداء | one called, fixed on ḍammah; the mīm replaces the calling word
+% 3:26 مالك الملك | منادى ثان مضاف منصوب أو نعت | a second one called, in iḍāfah, in naṣb; or an adjective
+% 3:26 من تشاء | مفعول به أول لتؤتي والملك مفعول ثان مقدم | a first object of “You give”; “dominion” is a second, placed first
+% 3:26 بيدك الخير | خبر مقدم ومبتدأ مؤخر | a predicate placed first and a subject placed last
+% 3:27 في النهار | متعلقان بتولج | attached to “You make enter”
+% 3:27 بغير حساب | متعلقان بحال من الفاعل أو المفعول | attached to a state of the doer, or of the one provided for
+> {مَٰلِكَ ٱلْمُلْكِ} in naṣb is a small dispute. Sībawayh would not allow an adjective of {ٱللَّهُمَّ}, since the mīm closes the word. So he took it as a **second call**. Az-Zajjāj allowed the adjective.
+* منادى ثان | a second one called
+* عوض | a replacement
+* المفعول الأول | the one who receives
+* تولج | You make enter
+? Why does Sībawayh take {مَٰلِكَ} as a second call? | {ٱللَّهُمَّ} cannot be given an adjective | {مَٰلِكَ} is a verb and not a noun | {ٱلْمُلْكِ} stands between the two | {قُلْ} needs two objects after it | The mīm.
+? What are the two objects of {تُؤْتِى} in order of sense? | “Whom You will”, then “dominion” | “Dominion”, then “whom You will” | “You”, then “whom You will” | “All good”, then “dominion” | The receiver is first.
+? What does {بِغَيْرِ حِسَابٍ} describe? | The One who gives, or the one given to | The night, or the day that follows it | The living, or the dead that come out | The dominion, or the honor given | Two possible owners of the state.
+! drills 3:26-27
+
+= Timed parsing 5: your own page | Parse with no help, then check yourself.
+> Choose any half page. Use this checklist, and mark yourself.
+# Step | Done?
+- I read the passage and can say its meaning | 1 point
+- I found the main governor of each sentence | 1 point
+- Every noun has role, state and sign | 3 points
+- Every verb has its kind, state or fixed ending, and doer | 2 points
+- Every phrase has a hook | 2 points
+- Every sentence has a place, or none | 1 point
+> Below eight of ten, repeat with another passage next week. Then compare with {ٱلتِّبْيَان} of al-ʿUkbarī.
+@tibyan قوله تعالى: (والصابئون) | His word, exalted: “and the Sabians”
+@tibyan وفيها أقوال أحدها: قول سيبويه | and on it there are views, one of them that of Sībawayh
+@tibyan وهذا خطأ | and this is a mistake
+@tibyan ويقرأ بالجر | and it is read with jarr
+> These four phrases open most entries of that book: the word, the views, the verdict, the readings.
+* التبيان | al-ʿUkbarī’s book on parsing the Quran
+* أقوال | views, positions
+* يقرأ بـ | it is read with
+* وجهان | two ways
+? What does {وَيُقْرَأُ بِٱلْجَرِّ} introduce? | Another reading of the word | A mistake of a copyist | A verse of poetry as proof | A rule from Sībawayh’s book | {ٱلْقِرَآءَات}.
+? What is the first point on the checklist? | Understanding the meaning | Finding every hook | Naming every sign | Comparing with a book | As Ibn Hishām insisted.
+? What must every verb have in your parse? | A kind, a state or fixed ending, and a doer | A root, a plural form, and a specification | A place, a time, and a second object | A pattern, a rhyme, and a tāʾ of feminine | Three things.
+! sign Ḍammah;Fatḥah;Kasrah;Yāʾ;Wāw;Alif 6
+! mood 4

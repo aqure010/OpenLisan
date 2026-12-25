@@ -66,3 +66,4 @@ ol.steps,ul.list{padding-left:1.35em;margin-bottom:0;max-width:66ch}ol.steps li,
 @media(max-width:600px){.ayah[data-g]{flex-wrap:wrap;justify-content:space-between}.ayah[data-g] .txt{order:3;flex-basis:100%}}
 .src{padding:14px 0;border-bottom:1px solid var(--line)}.src:last-child{border:0}.src .txt{font-family:var(--ar);font-size:1.6rem;line-height:2.1;text-align:right;margin:0 0 6px}.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:0}.terms div{background:var(--soft);border-radius:12px;padding:10px 14px}.terms dt{font-size:1.5rem;line-height:1.9}.terms dd{margin:0}
 .lesson .terms{margin:18px 0}
+.irab .word{display:block;margin:0 0 8px auto}.irab .txt{font-size:1.35rem;line-height:2}

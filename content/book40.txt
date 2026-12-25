@@ -1,0 +1,369 @@
+= The book that suffices the clever | Read how and why the Mughnī was written.
+> {مُغْنِى ٱللَّبِيب عَن كُتُب ٱلْأَعَارِيب}: “what makes the intelligent man able to do without the books of iʿrāb”. Ibn Hishām wrote it in Mecca, lost it on the way to Egypt, and wrote it again on his second stay.
+@mughni فإن أولى ما تقترحه القرائح | The worthiest thing that gifted minds can propose
+@mughni ما يتيسر به فهم كتاب الله المنزل ويتضح به معنى حديث نبيه المرسل | is that by which understanding the Book that Allah sent down is made easy, and the meaning of the speech of His Prophet is made clear
+@mughni وأصل ذلك علم الإعراب الهادي إلى صوب الصواب | and the root of that is the science of iʿrāb, which guides toward what is right
+@mughni واعلم أنني تأملت كتب الإعراب فإذا السبب الذي اقتضى طولها ثلاثة أمور | Know that I looked closely at the books of iʿrāb, and the cause of their length was three things
+> **Why were they long?** Repetition, matters that do not belong (such as the derivation of {ٱسْم}), and parsing what is obvious. So he turned the books around: not surah by surah, but **rule by rule**. Part one: the particles. Part two: sentences and everything that follows from them.
+* القرائح | gifts of mind
+* المغني | that which makes one free of need
+* اللبيب | the intelligent one
+* الأعاريب | books of iʿrāb
+? How is the Mughnī arranged? | By particles and rules | By the order of surahs | By the names of scholars | By the lines of a poem | A great change.
+? What, for him, made the older books long? | Repetition and side matters | Too many poems and stories | Large writing and wide margins | Disputes over the readings | Three causes.
+? What does he call the root of understanding the Quran? | The science of iʿrāb | The science of history | The art of poetry | The study of law | In his opening lines.
+! part أَن/SUB;أَن/INT;إِن/COND;إِن/NEG 6
+
+= The hamzah and {هَلْ} | Read the difference between two question words.
+@mughni هل حرف موضوع لطلب التصديق الإيجابي دون التصور | “Hal” is a particle made for asking about a positive judgment, not about a single idea
+@mughni وأعم من الجميع الهمزة فإنها مشتركة بين | more general than them all is the hamzah, for it is shared between
+> {تَصْدِيق}: asking whether something **is so**. Answer: yes or no. {تَصَوُّر}: asking **which**. Answer: a name. {أَزَيْدٌ عِندَكَ أَمْ عَمْرٌو}: only the hamzah can do this.
+# | Hamzah | {هَلْ}
+- “which of the two?” | yes | no
+- with a denial | {أَلَمْ نَشْرَحْ} | never
+- before joining particles | {أَوَلَمْ}, {أَفَلَا} | after: {فَهَلْ}
+> **Beyond asking:** denial ({أَغَيْرَ ٱللَّهِ تَدْعُونَ}, 6:40), confirmation ({أَلَيْسَ ٱللَّهُ بِكَافٍ عَبْدَهُۥ}, 39:36), rebuke ({أَتَعْبُدُونَ مَا تَنْحِتُونَ}, 37:95), wonder ({أَلَمْ تَرَ إِلَىٰ رَبِّكَ}, 25:45).
+* التصديق | asking whether something is so
+* التصور | asking which one
+* الإنكار | denial in question form
+* التقرير | making someone confirm
+? What can the hamzah ask that {هَلْ} cannot? | “Which of the two?” | “Is it so?” | “Did it happen?” | “Will he come?” | {ٱلتَّصَوُّر}.
+? Why is it {أَوَلَمْ} and not {وَأَلَمْ}? | The hamzah has the stronger right to be first | The wāw there is one of an oath and not of joining | The hamzah there belongs to the root | The wāw there takes the place of a yāʾ | {ٱلصَّدَارَة}.
+? What is the hamzah in {أَلَيْسَ ٱللَّهُ بِكَافٍ عَبْدَهُۥ}? | Of confirmation | Of true asking | Of choosing one | Of calling | “Certainly He is.”
+! part ما/INTG;لَوْلا/EXH 5
+
+= {إِن} and {أَن} | Read the four of one and the four of the other.
+@mughni إن المكسورة الخفيفة ترد على أربعة أوجه أحدها أن تكون شرطية | The light “in” with kasrah comes in four ways, one of them being of condition
+@mughni وقد تقترن بلا النافية فيظن من لا معرفة له أنها إلا الاستثنائية | It may be joined to the “lā” of denial, and one without knowledge thinks it is “illā” of exception
+@mughni {إلا تنصروه فقد نصره الله} | “If you do not help him, Allah has already helped him”
+# {إِن} | Ayah
+- if | {إِن يَنتَهُوا۟ يُغْفَرْ لَهُم} (8:38)
+- not | {إِنِ ٱلْكَٰفِرُونَ إِلَّا فِى غُرُورٍ} (67:20)
+- lightened “indeed” | {وَإِن كُلٌّ لَّمَّا جَمِيعٌ لَّدَيْنَا مُحْضَرُونَ} (36:32), in one view
+- extra | after {مَا}, in verse
+# {أَن} | Ayah
+- of the verbal noun | {وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ} (2:184)
+- lightened | {عَلِمَ أَن سَيَكُونُ} (73:20)
+- explaining | {فَأَوْحَيْنَآ إِلَيْهِ أَنِ ٱصْنَعِ ٱلْفُلْكَ} (23:27)
+- extra | {فَلَمَّآ أَن جَآءَ ٱلْبَشِيرُ} (12:96)
+* ترد على أوجه | comes in several ways
+* المفسرة | the explaining {أَن}: “namely”
+* المخففة | the lightened one
+* تقترن | is joined to
+? What is {إِلَّا} in {إِلَّا تَنصُرُوهُ} (9:40)? | {إِنْ} + {لَا}: “if you do not” | A particle of exception | {إِنَّ} + {لَا}: “indeed not” | A particle of calling | A classic trap.
+? What must come before the explaining {أَن}? | Something with the sense of saying | Something with the sense of owning | A noun in the state of jarr | A verb in the state of jazm | “We revealed”.
+? How do you tell {إِن} “not” in 67:20? | {إِلَّا} follows | A verb follows | It begins the ayah | It has a fatḥah | Denial and exception.
+! part إِن/COND;إِن/NEG;أَن/INT;أَن/SUB 10
+
+= Bāʾ and its fourteen senses | Read Sībawayh’s one sense and the later list.
+@mughni الباء المفردة حرف جر لأربعة عشر معنى أولها الإلصاق | The single bāʾ is a particle of jarr with fourteen meanings, the first of them attaching
+@mughni قيل وهو معنى لا يفارقها فلهذا اقتصر عليه سيبويه | It is said that this meaning never leaves it, and therefore Sībawayh mentioned it alone
+# Sense | Ayah
+- attaching | {وَإِذَا مَرُّوا۟ بِهِمْ} (83:30)
+- a tool | {عَلَّمَ بِٱلْقَلَمِ} (96:4)
+- cause | {فَكُلًّا أَخَذْنَا بِذَنۢبِهِۦ} (29:40)
+- company | {ٱهْبِطْ بِسَلَٰمٍ} (11:48)
+- in | {نَّجَّيْنَٰهُم بِسَحَرٍ} (54:34)
+- exchange | {ٱدْخُلُوا۟ ٱلْجَنَّةَ بِمَا كُنتُمْ تَعْمَلُونَ} (16:32)
+- making transitive | {ذَهَبَ ٱللَّهُ بِنُورِهِمْ} (2:17)
+- emphasis (extra) | {وَكَفَىٰ بِٱللَّهِ شَهِيدًا} (4:79)
+> On 16:32: a hadith says no one enters Paradise **by** his deeds. Ibn Hishām: the bāʾ in the ayah is of **exchange**, not of **cause**. One who gives in exchange may give freely, but an effect must follow its cause. So the two texts do not clash. **One preposition, and a question of creed is answered.**
+* الإلصاق | attaching, touching
+* المقابلة | exchange
+* السببية | cause
+* المصاحبة | company
+? How does Ibn Hishām reconcile 16:32 with the hadith? | The bāʾ is of exchange, not of cause | The hadith came first and the ayah later | The ayah is about deeds, the hadith is not | The bāʾ in the ayah is only extra there | Two different bāʾs.
+? What did Sībawayh hold about the bāʾ? | It has one core sense: attaching | It has fourteen separate senses | It is never used for a tool | It is always an extra letter | The rest are shades of it.
+? What does the bāʾ do in {ذَهَبَ ٱللَّهُ بِنُورِهِمْ}? | It makes the verb transitive | It shows the tool that was used | It marks an oath by the light | It gives the cause of the going | “Took away”.
+! why prep 7
+
+= Fāʾ and wāw | Read what joins, answers and explains.
+@mughni الواو المفردة انتهى مجموع ما ذكر من أقسامها إلى خمسة عشر | The single wāw: the total of its kinds that have been mentioned reaches fifteen
+@mughni الأول العاطفة ومعناها مطلق الجمع | The first is the one that joins, and its meaning is joining with no order
+@mughni الفاء المفردة حرف مهمل خلافا لبعض الكوفيين | The single fāʾ is a particle that does not govern, against some of the Kufans
+> **{مُطْلَق ٱلْجَمْع}, not {ٱلْجَمْع ٱلْمُطْلَق}.** He insists on the order of these two words. “Joining, with no condition” is not the same as “the joining that is with no condition”: the second would limit it to one kind.
+> The wāw joins an earlier to a later ({وَلَقَدْ أَرْسَلْنَا نُوحًا وَإِبْرَٰهِيمَ}, 57:26), a later to an earlier ({يُوحِىٓ إِلَيْكَ وَإِلَى ٱلَّذِينَ مِن قَبْلِكَ}, 42:3), or two at one time ({فَأَنجَيْنَٰهُ وَأَصْحَٰبَ ٱلسَّفِينَةِ}, 29:15).
+> The fāʾ of order can be order **of mention**: {وَنَادَىٰ نُوحٌ رَّبَّهُۥ فَقَالَ رَبِّ} (11:45): the detail after the summary, not a later event.
+* مطلق الجمع | joining, with no order implied
+* مهمل | not governing
+* الترتيب الذكري | order of mention only
+* التعقيب | following at once
+? What does the wāw in 42:3 join? | A later to an earlier | An earlier to a later | Two at the same time | A cause to its effect | “You, and those before you.”
+? What is the fāʾ in {فَقَالَ رَبِّ} (11:45)? | Detail after a summary | A later event in time | The answer to a condition | A cause of the call | {ٱلتَّرْتِيب ٱلذِّكْرِىّ}.
+? What do some Kufans say of the fāʾ after a request? | That it gives naṣb by itself | That it gives jarr by itself | That it has no meaning at all | That it is really a noun | Others: a hidden {أَن}.
+! part و/CONJ;و/CIRC;و/P;ف/CONJ;ف/RSLT;ف/CAUS 10
+
+= {لَوْ} and {لَوْلَا} | Read a correction to a famous phrase.
+@mughni وهذه تفيد ثلاثة أمور أحدها الشرطية أعني عقد السببية والمسببية بين الجملتين بعدها | This gives three things: one of them condition, I mean tying cause and effect between the two sentences after it
+@mughni والثاني تقييد الشرطية بالزمن الماضي | and the second is limiting the condition to past time
+@mughni لولا على أربعة أوجه أحدها أن تدخل على جملتين اسمية ففعلية لربط امتناع الثانية بوجود الأولى | “Lawlā” is of four kinds, one being that it enters two sentences, nominal then verbal, to tie the impossibility of the second to the existence of the first
+> Teachers say {لَوْ} is {حَرْفُ ٱمْتِنَاعٍ لِٱمْتِنَاعٍ}: the second did not happen **because** the first did not. Ibn Hishām lists this among the common errors. Look at 31:27: {وَلَوْ أَنَّمَا فِى ٱلْأَرْضِ مِن شَجَرَةٍ أَقْلَٰمٌ … مَّا نَفِدَتْ كَلِمَٰتُ ٱللَّهِ}. By that phrase, since the trees are **not** pens, His words **did** run out! Absurd.
+> His correction: {لَوْ} says only that the **first** did not happen. About the second it says nothing by itself. It is denied when the first was its only cause.
+* السببية | being a cause
+* المسببية | being an effect
+* امتناع | not happening, impossibility
+* التحضيض | urging: another use of {لَوْلَا}
+? Which ayah disproves “impossibility because of impossibility”? | {وَلَوْ أَنَّمَا فِى ٱلْأَرْضِ مِن شَجَرَةٍ أَقْلَٰمٌ} | {لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا} | {وَلَوْ شَآءَ ٱللَّهُ لَذَهَبَ بِسَمْعِهِمْ} | {لَوْ نَشَآءُ لَجَعَلْنَٰهُ حُطَٰمًا} | 31:27.
+? What does {لَوْ} always say, for Ibn Hishām? | That the first did not happen | That the second did not happen | That both of them did happen | That neither of them could be | The second depends.
+? In 21:22, why is the second truly denied? | More than one god is its cause | The verb there is in the past tense | The exception comes in the middle | The heavens are named before it | {لَفَسَدَتَا}.
+! part لَوْلا/COND;لَوْلا/EXH 6
+ex 21:22
+
+= {مَا}, {مَن} and {مِن} | Read the fifteen of {مِن}.
+@mughni من تأتي على خمسة عشر وجها أحدها ابتداء الغاية وهو الغالب عليها | “Min” comes in fifteen ways, one of them the beginning of an extent, which is most common for it
+@mughni حتى ادعى جماعة أن سائر معانيها راجعة إليه | so much so that some claimed that all its other meanings go back to it
+> A rule of testing. {مِن} for **part**: “some of” can replace it: {مِّنْهُم مَّن كَلَّمَ ٱللَّهُ} (2:253). {مِن} for **making clear**: “that is” can replace it: {أَسَاوِرَ مِن ذَهَبٍ} (18:31).
+> The same phrase, two {مِن}s: {يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِن ذَهَبٍ}. First a part, or a beginning. Then what they are made of.
+> **A dispute with weight:** {وَعَدَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ مِنْهُم مَّغْفِرَةً} (48:29), about the Prophet’s companions. Some said {مِنْهُم} means “**some** of them”. Ibn Hishām, with most: it makes clear **who**: “that is, them”, for all of them are described so.
+* ابتداء الغاية | the beginning of an extent
+* التبعيض | “some of”
+* بيان الجنس | “that is, of the kind”
+* راجعة إليه | going back to it
+? How do you test for {مِن} of part? | Put “some of” in its place | Put “instead of” in its place | Leave it out and read again | Look for a denial before it | {بَعْض}.
+? What is {مِنْهُم} in 48:29, for Ibn Hishām? | Making clear who is meant | Limiting it to some of them | Beginning from them | An extra word for emphasis | All of them.
+? What did some scholars claim about all senses of {مِن}? | They all go back to “beginning” | They all go back to “part” | They have nothing in common | They were made by later poets | {ٱبْتِدَآء}.
+! part ما/REL;ما/SUB;ما/NEG;ما/INTG;ما/PREV 7
+! why prep 3
+
+= {كَلَّا}, {بَلَىٰ} and {بَلْ} | Read particles of reply.
+@mughni حرف معناه الردع والزجر لا معنى لها عندهم إلا ذلك | a particle whose meaning is checking and rebuking; it has for them no meaning but that
+@mughni حتى إنهم يجيزون أبدا الوقف عليها والابتداء بما بعدها | so that they always allow stopping on it and beginning with what is after it
+@mughni بلى حرف جواب أصلي الألف | “Balā” is a particle of answer, its alif original
+@mughni وتختص بالنفي وتفيد إبطاله | it is special to denial, and it cancels it
+> **{كَلَّا}**: Sībawayh, al-Khalīl and most Basrans: only “No! Stop that!” Others: it can also mean “surely”, since in {كَلَّآ إِنَّ ٱلْإِنسَٰنَ لَيَطْغَىٰٓ} (96:6) nothing was said that needs rebuke.
+> A saying: “When you hear {كَلَّا} in a surah, judge it Meccan.” Ibn Hishām examines the claim and does not accept the reasoning.
+> **{بَلَىٰ} against {نَعَمْ}.** {أَلَسْتُ بِرَبِّكُمْ قَالُوا۟ بَلَىٰ} (7:172). Ibn ʿAbbās is reported to have said: had they answered {نَعَمْ}, they would have disbelieved: “yes, You are not”.
+* الردع | checking, stopping someone
+* الزجر | rebuke
+* إبطال النفي | cancelling the denial
+* حرف جواب | a particle of answer
+? What would {نَعَمْ} have meant in 7:172? | Agreement with the denial | A stronger form of {بَلَىٰ} | A refusal to give an answer | A question in return | “Yes, You are not.”
+? What is the sense of {كَلَّا} for Sībawayh? | Rebuke only | Surely | Perhaps | Not yet | {ٱلرَّدْع وَٱلزَّجْر}.
+? Why do others add “surely” for {كَلَّا}? | In places nothing before it needs rebuke | It is found only at the end of surahs | It is written with an alif at its end | It is followed by a verb in the past | As in 96:6.
+! negp 6
+
+= {قَدْ}, {كُلّ} and {حَتَّىٰ} | Read three words you see on every page.
+@mughni الثاني تقريب الماضي من الحال تقول قام زيد فيحتمل الماضي القريب والماضي البعيد | The second is bringing the past near to the present: you say “Zayd stood”, and it may be the near past or the far past
+@mughni فإن قلت قد قام اختص بالقريب | and if you say “he has stood”, it is special to the near one
+@mughni كل اسم موضوع لاستغراق أفراد المنكر نحو {كل نفس ذائقة الموت} | “Kull” is a noun made to take in every member of an indefinite, as in “every soul will taste death”
+@mughni حتى حرف يأتي لأحد ثلاثة معان انتهاء الغاية وهو الغالب والتعليل وبمعنى إلا في الاستثناء | “Ḥattā” is a particle that comes for one of three meanings: the end of an extent, which is most common, reason, and in the sense of “except”
+> **{كُلّ} and denial.** {لَمْ آخُذْ كُلَّ ٱلدَّرَاهِمِ}: “I did not take **all**”: perhaps some. {كُلُّ ٱلدَّرَاهِمِ لَمْ آخُذْ}: “I took **none**”. What comes first covers the other.
+> But the rule bends: {وَٱللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ} (57:23). By the rule: “not **every** boaster”, so perhaps some! The meaning is: **none**. A clue overrides a tendency.
+* تقريب الماضي | bringing the past near
+* استغراق الأفراد | taking in every member
+* انتهاء الغاية | the end of an extent
+* سلب العموم | denying “all” (some may remain)
+? What does the denial before {كُلّ} usually leave open? | That some may still be so | That none can ever be so | That all of them are so | That one is not enough | {سَلْب ٱلْعُمُوم}.
+? Why does 57:23 not follow that tendency? | The sense shows that none is meant | The verb there is in the past tense | The noun after {كُلّ} is definite | The denial there is made with {لَمْ} | A clue from outside.
+? What does {قَدْ} do to {قَامَ}? | It brings it near to now | It moves it to the future | It makes it a denial | It makes it a command | “Has stood.”
+! part حَتَّى/P;حَتَّى/INC 6
+! tense 4
+
+= Particles in one ayah | Practice telling twins apart.
+> Take {وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُ} (2:143) and {وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ}, in the same ayah. Name each particle, its kind and its effect.
+ex 2:143
+% 2:143 لتكونوا | لام التعليل والمضارع منصوب بأن مضمرة جوازا | the lām of reason; the verb is in naṣb by an “an” hidden by choice
+% 2:143 إلا لنعلم | إلا أداة حصر واللام للتعليل | “illā” restricts, and the lām gives the reason
+% 2:143 ممن ينقلب | من بمعنى الفصل والتمييز | “min” is for telling apart
+% 2:143 وإن كانت | إن مخففة من الثقيلة | “in” is the lightened “inna”
+% 2:143 لكبيرة | اللام الفارقة وكبيرة خبر كان | the dividing lām; “hard” is the predicate of “kāna”
+% 2:143 وما كان الله ليضيع | لام الجحود والمضارع منصوب بأن مضمرة وجوبا | the lām of denial; the verb is in naṣb by an “an” that must be hidden
+> Three lāms in one ayah: of reason, of dividing, of denial. The same shape, three jobs.
+* لام التعليل | the lām of reason
+* مضمرة جوازا | hidden by choice
+* الفصل والتمييز | telling two things apart
+* النظائر | similar cases
+? What kind of lām is in {لِيُضِيعَ}? | Of denial, after {مَا كَانَ} | Of reason, “in order to” | Dividing, after a light {إِن} | Of command, “let him” | {لَام ٱلْجُحُود}.
+? What does {مِن} do in {مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ}? | It tells one group from another | It shows a part of one group | It gives a starting point in time | It is extra, for emphasis | {ٱلْفَصْل}.
+? What does {إِن} mean in {وَإِن كَانَتْ لَكَبِيرَةً}? | Indeed | If | Not | Even if | With {لَـ}.
+! part ل/PRP;ل/P;ل/IMPV 8
+
+= Kinds of sentences | Read his definition and three divisions.
+@mughni والجملة عبارة عن الفعل وفاعله ك قام زيد والمبتدأ وخبره ك زيد قائم | “Sentence” is a name for the verb with its doer, as “Zayd stood”, and the subject with its predicate, as “Zayd is standing”
+@mughni وبهذا يظهر لك أنهما ليسا مترادفين | and by this it becomes clear to you that the two are not the same in meaning
+@mughni فالاسمية هي التي صدرها اسم | The nominal is the one that has a noun at its head
+@mughni الكبرى هي الاسمية التي خبرها جملة نحو زيد قام أبوه | The major one is a nominal sentence whose predicate is a sentence, as “Zayd, his father stood”
+> **Speech ({كَلَام}) or sentence ({جُمْلَة})?** Az-Zamakhsharī used them as one. Ibn Hishām parts them: a sentence need not be complete in sense. “If Zayd stands” is a {جُمْلَة}, not {كَلَام}.
+> **“At its head”** by origin, not by sight: {فَرِيقًا هَدَىٰ} and {كَيْفَ جَآءَ} are **verbal**, though a noun stands first.
+* صدر الجملة | the head of a sentence
+* مترادف | the same in meaning
+* الجملة الكبرى | the major sentence, holding another
+* الجملة الصغرى | the minor sentence, inside another
+? Why is {كَيْفَ جَآءَ زَيْدٌ} a verbal sentence? | Its noun is first only by position | Its noun has no iʿrāb of its own | It asks about a verb and its time | It has more verbs than nouns | {صَدْر} by origin.
+? Which is a {جُمْلَة} but not {كَلَام}? | “If Zayd stands” | “Zayd stood” | “Stand!” | “Zayd is standing” | Not complete in sense.
+? What is {قَامَ أَبُوهُ} in {زَيْدٌ قَامَ أَبُوهُ}? | The minor sentence | The major sentence | A relative clause | An oath’s answer | Inside another.
+! why inna;idafa 4
+! kase NOM 4
+
+= Sentences that begin anew | Read why the “new start” matters.
+@mughni لأنها لم تحل محل المفرد وذلك هو الأصل في الجمل | because they did not take the place of a single word, and that is the origin in sentences
+@mughni فالاولى الابتدائية وتسمى أيضا المستأنفة وهو أوضح | The first is the opening one, and it is also called the one that starts anew, which is clearer
+# Must be a new start | Why
+- {إِنَّ ٱلْعِزَّةَ لِلَّهِ} (10:65) | they did not say it
+- {لَّا يَسَّمَّعُونَ إِلَى ٱلْمَلَإِ ٱلْأَعْلَىٰ} (37:8) | no sense in guarding heaven from devils who do not listen
+- {يَٰمُوسَىٰ …} after a break | a new address
+> 37:7–8: “and a guard against every rebellious devil. **They cannot listen** …”. If the second were an adjective, it would say: a guard against devils “who do not listen”. But those need no guard. So it is a new start, reporting their state after the guarding. A lovely example of thinking before parsing.
+* المستأنفة | the sentence that starts anew
+* الاستئناف البياني | a new start answering an unasked question
+* الأصل | the origin, the default
+* حل محل | took the place of
+? Why is {لَّا يَسَّمَّعُونَ} not an adjective in 37:8? | Devils who do not listen need no guard | Adjectives cannot be verbs in a denial | The noun before it is a definite one | The ayah before it has already ended | The meaning would fail.
+? What is the origin in sentences? | To have no place in iʿrāb | To stand in the place of rafʿ | To begin with a verb | To hold a hidden pronoun | They do not replace a word.
+? What does a {ٱسْتِئْنَاف بَيَانِىّ} do? | It answers a question the listener would ask | It repeats the sentence for more emphasis | It gives another reading of the same word | It ends a story and opens a new surah | As if asked “why?”
+! part ف/RSLT;إِن/COND 4
+ex 37:6-10
+
+= The sentence set between | Read {ٱلِٱعْتِرَاض}.
+> A sentence set between two linked parts adds strength, beauty or a warning. It has no place. Ibn Hishām lists many places where it can stand.
+# Between | Ayah
+- condition and answer | {فَإِن لَّمْ تَفْعَلُوا۟ وَلَن تَفْعَلُوا۟ فَٱتَّقُوا۟} (2:24)
+- noun and adjective | {وَإِنَّهُۥ لَقَسَمٌ لَّوْ تَعْلَمُونَ عَظِيمٌ} (56:76)
+- oath and answer | {فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ … إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ} (56:75–77)
+- two linked sentences | {رَبِّ إِنِّى وَضَعْتُهَآ أُنثَىٰ وَٱللَّهُ أَعْلَمُ بِمَا وَضَعَتْ} (3:36)
+> **56:75–77 has one set-between inside another.** Oath: “I swear by the setting of the stars”. Set between: “and it is an oath, **if you knew**, great”. Inside that, “if you knew”. Then the answer: “it is a noble Quran”.
+> 3:36: two readings. {وَضَعَتْ}, “she bore”: Allah’s words, set in between. {وَضَعْتُ}, “**I** bore” (Ibn ʿĀmir and Shuʿbah): her own words, going on.
+% 56:76 وإنه لقسم | جملة اعتراضية بين القسم وجوابه | a sentence set between the oath and its answer
+% 56:76 لو تعلمون | جملة اعتراضية بين الموصوف وصفته | a sentence set between a noun and its adjective
+% 56:77 إنه لقرآن | جواب القسم لا محل له | the answer of the oath, with no place
+* الاعتراض | setting a sentence in between
+* الموصوف | the noun described
+* تقوية الكلام | strengthening the speech
+* موضع | a place, a position
+? What stands between {قَسَمٌ} and {عَظِيمٌ}? | {لَّوْ تَعْلَمُونَ} | {فَلَآ أُقْسِمُ} | {إِنَّهُۥ لَقُرْءَانٌ} | {بِمَوَٰقِعِ ٱلنُّجُومِ} | Noun and adjective are parted.
+? How does the reading {وَضَعْتُ} change 3:36? | The words become hers, not set between | The words become those of the angel | The words turn into a question to her | The words become the answer of an oath | “What I bore.”
+? How many sentences are set between in 56:75–77? | Two, one inside the other | One, at the very end of it | Three, all of equal rank | None: all are joined by “and” | A nest.
+ex 56:75-77
+
+= Explaining, answering, relating | Read the rest of the seven without a place.
+@mughni الجمل التي لا محل لها من الاعراب وهي سبع | The sentences that have no place in iʿrāb, and they are seven
+# | Kind | Ayah
+- 1 | the opening one | {قُلْ هُوَ ٱللَّهُ أَحَدٌ}
+- 2 | the one set between | {وَلَن تَفْعَلُوا۟} (2:24)
+- 3 | the explaining one | {خَلَقَهُۥ مِن تُرَابٍ} (3:59)
+- 4 | the answer of an oath | {إِنَّكَ لَمِنَ ٱلْمُرْسَلِينَ} (36:3)
+- 5 | the answer of a condition with no jazm | after {لَوْ}, {لَوْلَا}, {إِذَا}
+- 6 | the relative clause | after {ٱلَّذِى}, {مَنْ}, {مَا}
+- 7 | the follower of one with no place | joined to any of these
+% 3:59 خلقه من تراب | جملة تفسيرية لا محل لها من الإعراب | an explaining sentence, with no place
+% 36:3 إنك لمن المرسلين | جواب القسم لا محل له | the answer of the oath, with no place
+% 61:11 تؤمنون بالله | جملة تفسيرية أو مستأنفة لا محل لها | explaining, or a new start; with no place
+> **61:10–11 is a prize case.** “Shall I show you a trade …? **You believe** in Allah …”. The verbs look like news, but {يَغْفِرْ لَكُمْ} (61:12) is in **jazm**, as after a command. So “you believe” has the sense of “**believe!**”. The jazm three words later explains the sentence before it.
+* الجملة التفسيرية | the explaining sentence
+* جواب القسم | the answer of an oath
+* الصلة | the relative clause
+* خبر بمعنى الأمر | news with the sense of a command
+? What shows that “you believe” in 61:11 is really a command? | {يَغْفِرْ} after it is in jazm | {تُؤْمِنُونَ} is in the plural | {بِٱللَّهِ} comes after the verb | {هَلْ} comes before it in 61:10 | Jazm in 61:12.
+? What does {خَلَقَهُۥ مِن تُرَابٍ} explain in 3:59? | How Jesus is like Adam | Who had asked the question | When the word “Be” was said | Why the angels bowed down | The likeness is explained.
+? How many kinds of sentence have no place? | Seven | Five | Nine | Three | And seven have a place.
+! mood 5
+! part ف/RSLT;إِن/COND 4
+
+= Sentences with a place | Read his seven.
+@mughni الجمل التي لها محل من الإعراب وهي أيضا سبع | The sentences that have a place in iʿrāb: and they too are seven
+@mughni الجملة الأولى الواقعة خبرا وموضعها رفع في بابي المبتدأ وإن ونصب في بابي كان وكاد | The first is the one that is a predicate; its place is rafʿ in the chapters of the subject and “inna”, and naṣb in those of “kāna” and “kāda”
+# | Kind | Place
+- 1 | predicate | rafʿ or naṣb
+- 2 | state | naṣb
+- 3 | object | naṣb
+- 4 | second part of an iḍāfah | jarr
+- 5 | answer of a jazm condition, with fāʾ or {إِذَا} | jazm
+- 6 | follower of a single word | as that word
+- 7 | follower of a sentence that has a place | as that sentence
+> **A trap in kind 3.** {قَالَ مُوسَىٰ} … words said have the place of naṣb. But {دَعْوَىٰهُمْ فِيهَا سُبْحَٰنَكَ ٱللَّهُمَّ} (10:10): the words are the **predicate** of “their call”.
+> {وَنَادَىٰ نُوحٌ ٱبْنَهُۥ … يَٰبُنَىَّ ٱرْكَب مَّعَنَا} (11:42): after a verb **like** “say”. Basrans supply “saying”. Kufans let the verb itself govern.
+* الواقعة خبرا | that serves as a predicate
+* مرادف القول | a verb with the sense of saying
+* التابعة لمفرد | that follows a single word
+* أيضا سبع | “also seven”
+? What place has a sentence that is predicate of {كَانَ}? | Naṣb | Rafʿ | Jarr | None | Unlike that of {إِنَّ}.
+? What do Basrans supply in 11:42? | A dropped “saying” | A dropped “O” | A dropped “if” | A dropped “not” | {قَآئِلًا}.
+? What is the place of a joined sentence? | That of the one it is joined to | Always the place of rafʿ | Always none at all | That of the nearest noun | Kind 7.
+! why idafa;adj 5
+! mood 4
+
+= Ways to go wrong 1 | Read the first errors of parsers.
+@mughni أن يراعي ما يقتضيه ظاهر الصناعة ولا يراعي المعنى وكثيرا ما تزل الاقدام بسبب ذلك | that he regards what the outward craft requires, and does not regard the meaning; and feet often slip because of that
+@mughni أن يفهم معنى ما يعربه مفردا أو مركبا | to understand the meaning of what he parses, single or composed
+@mughni أن يراعي المعرب معنى صحيحا ولا ينظر في صحته في الصناعة | that the parser regards a sound meaning, and does not look at whether it is sound in the craft
+@mughni أن يخرج على ما لم يثبت في العربية وذلك إنما يقع عن جهل أو غفلة | that he explains by what is not established in Arabic; and that comes only from ignorance or carelessness
+> **Error one: craft without meaning.** 11:87: {أَصَلَوٰتُكَ تَأْمُرُكَ أَن نَّتْرُكَ مَا يَعْبُدُ ءَابَآؤُنَآ أَوْ أَن نَّفْعَلَ فِىٓ أَمْوَٰلِنَا مَا نَشَٰٓؤُا۟}. At first sight {أَن نَّفْعَلَ} is joined to {أَن نَّتْرُكَ}: “commands you … that we **do** with our wealth as we like”! The opposite of what Shuʿayb taught. It is joined to {مَا}: “that we leave what our fathers worship, **or [leave] doing** as we like”.
+> **Error two: meaning without craft.** {وَثَمُودَا۟ فَمَآ أَبْقَىٰ} (53:51). “He left not Thamūd”: fine in sense. But {مَا} of denial must stand first, so nothing after it can govern what is before it. So {ثَمُود} is joined to {عَادًا}, or has a dropped verb.
+* الصناعة | the craft, the technical rules
+* تزل الأقدام | feet slip
+* التخريج | explaining a form by a rule
+* الغفلة | carelessness
+? To what is {أَن نَّفْعَلَ} joined in 11:87? | {مَا يَعْبُدُ}, as something to be left | {أَن نَّتْرُكَ}, as something commanded | {ءَابَآؤُنَآ}, as a second doer | {تَأْمُرُكَ}, as a second verb | Else the sense is reversed.
+? Why is {ثَمُودَا۟} not the object of {أَبْقَىٰ}? | {مَا} of denial must stand first in its clause | {ثَمُود} is a name and cannot be an object | {أَبْقَىٰ} is a verb with no object at all | {فَـ} stands between the verb and its doer | {ٱلصَّدَارَة}.
+? What are the first two errors? | Craft without meaning, and meaning without craft | Speed without care, and care without speed | Reading without books, and books without a teacher | Verse without prose, and prose without verse | Both feet are needed.
+! kase ACC;NOM 6
+
+= Ways to go wrong 2 | Read four more errors.
+@mughni أن يخرج على الأمور البعيدة والأوجه الضعيفة ويترك الوجه القريب والقوي | that he explains by what is remote and by weak ways, and leaves the near and strong way
+@mughni إلا في ألفاظ التنزيل فلا يجوز أن يخرج إلا على ما يغلب على الظن إرادته | except in the words of revelation, for it is not allowed to explain them except by what is most likely meant
+@mughni أن يحمل كلاما على شيء ويشهد استعمال آخر في نظير ذلك الموضع بخلافه | that he takes speech in one way, while another usage in a like place testifies against it
+@mughni ألا يراعي الشروط المختلفة بحسب الأبواب | that he does not regard the conditions that differ from chapter to chapter
+> **The second line is a rule of tafsīr.** For a line of verse you may list every possible parsing, to train students. For the Quran you may not: only what is **likely to be meant**.
+> Its companion is the third: let the Quran’s own parallels judge. {ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى}: is it “no doubt” [stop] “in it is guidance”? 32:2 says {تَنزِيلُ ٱلْكِتَٰبِ لَا رَيْبَ فِيهِ مِن رَّبِّ ٱلْعَٰلَمِينَ}. There {فِيهِ} can only belong to “no doubt”. So he prefers that here too.
+* الوجه القريب | the near explanation
+* الأوجه الضعيفة | weak explanations
+* ألفاظ التنزيل | the words of revelation
+* يشهد بخلافه | testifies against it
+? What may you do with poetry but not with the Quran? | List every parsing that is possible | Read it aloud with a set melody | Supply a word that was dropped | Quote it to prove a rule of grammar | Only the likely meaning.
+? How does 32:2 help with 2:2? | It shows that {فِيهِ} goes with “no doubt” | It shows that {هُدًى} is an object | It shows that “the Book” is the Torah | It shows that no stop is ever allowed | {نَظِير}.
+? What is the danger of ignoring “conditions by chapter”? | What one chapter requires, another forbids | What one scholar says, another repeats | What one dialect has, another may lack | What one surah tells, another completes | Ḥāl indefinite, attributive adjective agreeing.
+! why adj;prep 5
+
+= Common phrases to correct | Read from his chapter on errors that spread.
+@mughni في التحذير من أمور اشتهرت بين المعربين والصواب خلافها | on warning against matters that are well known among parsers, while what is right is other than them
+@mughni ينبغي للمعرب أن يتخير من العبارات أوجزها وأجمعها للمعنى المراد | The parser should choose, of expressions, the shortest and the one that best gathers the intended meaning
+@mughni ولا يقول مبني لما لم يسم فاعله لطول ذلك وخفائه | and he should not say “built for what its doer is not named”, for its length and obscurity
+@mughni وأن يقول في المرفوع به نائب عن الفاعل | and that he say, of what is in rafʿ by it, “deputy of the doer”
+# They say | He says
+- {لَوْ}: impossibility because of impossibility | only the first is denied
+- {إِذَا}: always “an adverb of future time” | not always: {وَإِذَا رَأَوْا۟ تِجَٰرَةً} (62:11) is past
+- {قَدْ} with a present: “for fewness” | in the Quran it often confirms
+- the indefinite repeated is another, the definite the same | a tendency, not a law
+> On the last: {وَهُوَ ٱلَّذِى فِى ٱلسَّمَآءِ إِلَٰهٌ وَفِى ٱلْأَرْضِ إِلَٰهٌ} (43:84): “god” twice, indefinite, and He is **one**.
+* العبارات | expressions, wordings
+* أوجزها | the shortest of them
+* اشتهر | became well known
+* الصواب خلافه | what is right is otherwise
+? Which ayah shows {إِذَا} for the past? | {وَإِذَا رَأَوْا۟ تِجَٰرَةً} | {إِذَا زُلْزِلَتِ ٱلْأَرْضُ} | {وَإِذَا مَرِضْتُ} | {إِذَا جَآءَ نَصْرُ ٱللَّهِ} | 62:11, about something that happened.
+? What does 43:84 show about a repeated indefinite? | It may still be the same one | It must always be another one | It must become definite later | It may not be repeated at all | One God.
+? Which wording does he recommend for the passive’s noun? | {نَآئِب عَنِ ٱلْفَاعِلِ} | {مَفْعُول مَا لَمْ يُسَمَّ فَاعِلُهُ} | {فَاعِل مَجْهُول} | {ٱسْم مَرْفُوع} | Shorter and exact.
+! pass 6
+! zarf 4
+
+= Great rules 1: likeness and implication | Read general laws of Arabic.
+@mughni قد يعطى الشيء حكم ما أشبهه في معناه أو في لفظه أو فيهما | A thing may be given the rule of what resembles it, in meaning, in wording, or in both
+@mughni قد يشربون لفظا معنى لفظ فيعطونه حكمه ويسمى ذلك تضمينا | They may let one word drink the meaning of another, and give it its rule, and that is called taḍmīn
+@mughni وفائدته أن تؤدي كلمة مؤدى كلمتين | and its benefit is that one word does the work of two
+> **Rule one.** {أَوَلَمْ يَرَوْا۟ أَنَّ ٱللَّهَ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ … بِقَٰدِرٍ} (46:33). Why a bāʾ on the predicate of {أَنَّ}? Because the whole has the sense of “**Is not** Allah able?”, and {لَيْسَ} takes that bāʾ.
+> **Rule two, {تَضْمِين}.** {وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَهُمْ إِلَىٰٓ أَمْوَٰلِكُمْ} (4:2): “do not eat their wealth **to** yours”: eat, **by joining it** to yours. {وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ} (18:28): let your eyes not pass over, **turning away from** them. {أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ} (2:187).
+> When a verb has a **strange preposition**, look for the second verb hiding in it.
+* أشرب | was made to drink, to absorb
+* التضمين | one verb carrying a second meaning
+* مؤدى | what is conveyed
+* حمل على المعنى | treating a word by its meaning
+? What is the sign of {تَضْمِين}? | A verb with an unusual preposition | A verb with two different doers | A noun with an unusual plural | A particle that is repeated | Look for the second verb.
+? What second sense is in {تَأْكُلُوٓا۟ أَمْوَٰلَهُمْ إِلَىٰٓ أَمْوَٰلِكُمْ}? | Joining | Selling | Hiding | Counting | {تَضُمُّوهَآ}.
+? Why is there a bāʾ in {بِقَٰدِرٍ} (46:33)? | The sentence has the sense of {لَيْسَ} | The predicate is an indefinite noun | The verb “created” needs a tool | The word is part of an oath | Likeness in meaning.
+! why prep 5
+! part ما/PREV;أَن/SUB 3
+
+= Great rules 2: what is forgiven, and review | Finish the Mughnī.
+@mughni كثيرا ما يغتفر في الثواني ما لا يغتفر في الأوائل | Often what is not forgiven in first things is forgiven in second things
+@mughni في ذكر أمور كلية يتخرج عليها ما لا ينحصر من الصور الجزئية | on general matters by which countless particular cases are explained
+> {إِن نَّشَأْ نُنَزِّلْ عَلَيْهِم مِّنَ ٱلسَّمَآءِ ءَايَةً فَظَلَّتْ أَعْنَٰقُهُمْ لَهَا خَٰضِعِينَ} (26:4). The answer {نُنَزِّلْ} is in jazm, and a **past** verb is joined to it. As a first answer after a present condition that would hardly do. As a **second**, it is forgiven.
+> And {خَٰضِعِينَ} describes {أَعْنَٰق}, “necks”! One expects {خَاضِعَة}. Explained: the necks stand for their owners, or {أَعْنَٰق} means “leaders”.
+> **The gift of this book** is a habit of mind: meaning first, craft second, the Quran’s own parallels as judge, and few, large rules instead of many small ones.
+* يغتفر | is forgiven, allowed
+* الأوائل | first items
+* الثواني | second items
+* أمور كلية | general matters
+? What is “forgiven” in {فَظَلَّتْ} (26:4)? | A past verb joined to one in jazm | A feminine verb with a masculine noun | A verb that has no doer of its own | A verb that has been left without a place | As a second item.
+? How is {خَٰضِعِينَ} explained? | The necks stand for the people | The necks are many in number | The word is a mistake of the ear | The word is an adjective of “sign” | Sense over form.
+? What order of work does the Mughnī teach? | Meaning, craft, parallels | Craft, meaning, poetry | Poetry, craft, guessing | Parallels, rhyme, craft | A habit of mind.
+! part ما/PREV;ف/CAUS;أَن/INT;إِن/NEG 6
+! mood 4
+ex 26:3-4

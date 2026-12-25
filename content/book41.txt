@@ -1,0 +1,353 @@
+= Two cities, two methods | Meet Basra and Kufa.
+> Basra built on **analogy** ({قِيَاس}): take the commonest usage, make it the rule, and explain what breaks it. Kufa gave more room to **what was heard** ({سَمَاع}): even a single good witness can open a door. Later scholars, called the Baghdadis, chose from both.
+# | Basra | Kufa
+- Leading names | al-Khalīl, Sībawayh, al-Mubarrad | al-Kisāʾī, al-Farrāʾ, Thaʿlab
+- Rare usage | explained away, or kept as an exception | may found a rule
+- Source of derivation | the verbal noun | the verb
+- Term for jarr | {جَرّ} | {خَفْض}
+- Term for adjective | {صِفَة} | {نَعْت}
+> **Most differences do not change how you speak.** Why is {زَيْدٌ} in rafʿ in {زَيْدٌ قَآئِمٌ}? Beginning, or its predicate? You say it the same way. A few differences do change meaning, and those are the theme of this month.
+* القياس | analogy: reasoning from common usage
+* السماع | what was heard from the Arabs
+* البصريون | the Basrans
+* الكوفيون | the Kufans
+? What marks the method of Basra? | Rules built on the commonest usage | Rules built on any single witness | Rules taken from books of logic | Rules made for writing poetry | {ٱلْقِيَاس}.
+? Who among these was a Kufan? | Al-Farrāʾ | Sībawayh | Al-Khalīl | Al-Mubarrad | With al-Kisāʾī.
+? What do most disputes of the two schools affect? | The explanation, not the wording | The wording, not the explanation | The number of the surahs | The spelling of the Quran | As with the subject’s rafʿ.
+! kase NOM;GEN 6
+
+= Where the schools differ | Read ten questions you have already met.
+# Question | Basra | Kufa
+- May the doer come before its verb? | no: it is then a subject | yes
+- The command verb | fixed | in jazm by a hidden lām
+- {نِعْمَ} and {بِئْسَ} | verbs | nouns
+- Two verbs, one noun | the nearer governs | the first governs
+- Naṣb after {حَتَّىٰ}, lām, fāʾ | a hidden {أَن} | the particle itself
+- Joining to a pronoun in jarr without repeating the preposition | no | yes
+- {إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ} | a verb is dropped | the noun is a doer placed first
+- Iḍāfah of a word to its like in sense | something is dropped | allowed
+> For each, a commentator will write {خِلَافًا لِلْكُوفِيِّينَ}, “against the Kufans”, or {وَأَجَازَهُ ٱلْكُوفِيُّونَ}, “and the Kufans allowed it”. Now you know what stands behind those two words.
+* خلافا لـ | against the view of
+* أجازه | allowed it
+* منعه | forbade it
+* الراجح | the view with more weight
+? What does Kufa say about {ٱلسَّمَآءُ} in {إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ}? | A doer placed before its verb | A doer of a verb left out | A subject with no predicate | An object of the word “when” | They allow it.
+? What does {خِلَافًا لِلْكُوفِيِّينَ} tell you? | The writer has just given the Basran view | The writer has just given the Kufan view | The two schools agree on this one | The matter has never been discussed | “Against the Kufans.”
+? On joining to a pronoun in jarr, whose view did Ibn Mālik follow? | The Kufans’ | The Basrans’ | His own, against both | Neither: he was silent | {وَلَيْسَ عِندِى لَازِمًا}.
+! part حَتَّى/P;ل/PRP;ف/CAUS 7
+
+= {وَٱلْأَرْحَامِ}: a reading on trial | Read 4:1 in four books.
+> Most read {وَٱلْأَرْحَامَ} in naṣb: “and [beware of cutting] the ties of kinship”. Ḥamzah, one of the seven, reads {وَٱلْأَرْحَامِ} in jarr: “by whom you ask one another, **and by** the ties of kinship”. That joins a noun to a pronoun in jarr with no second preposition.
+@zajjaj القراءة الجيدة نصب الأرحام. المعنى واتقوا الأرحام أن تقطعوها | The good reading is naṣb of “the ties”. The meaning: and beware of cutting the ties
+@nahhas فأما البصريون فقال رؤساؤهم: هو لحن لا تحل القراءة به، وأما الكوفيون فقالوا: هو قبيح | As for the Basrans, their leaders said: it is a mistake, reading by it is not lawful; and as for the Kufans, they said: it is ugly
+@tibyan وهذا لا يجوز عند البصريين، وإنما جاء في الشعر على قبحه، وأجازه الكوفيون على ضعف | and this is not allowed with the Basrans; it came only in verse, ugly as it is; and the Kufans allowed it, as weak
+> **Stop and weigh this.** These are great grammarians, and they judged a reading that is transmitted by a chain of masters back to the Prophet. Later scholars answered them firmly. Abū Ḥayyān wrote that we are not bound to follow the grammarians of Basra. Ibn Mālik made the reading itself a proof. That is the position on which the science settled: **a canonical reading corrects the rule, and not the other way around.**
+* لحن | a mistake in language
+* قراءة سبعية | a reading of one of the seven masters
+* صلة الرحم | keeping the ties of kinship
+* الشاذ | an irregular reading, outside the canon
+? How did later scholars settle such cases? | A canonical reading corrects the grammarian’s rule | A grammarian’s rule corrects a canonical reading | Each student may choose the one he likes better | The reading of the majority cancels all the others | {ٱلْقِرَآءَة حُجَّة}.
+? What does Ḥamzah’s reading mean? | You ask one another by Allah and by kinship | Beware of Allah, and of cutting the kinship | Kinship is the thing that watches over you | Fear those who are your relatives by blood | Jarr.
+? What exactly is the grammatical objection? | The preposition is not repeated before the noun | The noun is a plural and the pronoun is singular | The verb “ask” does not take any preposition | The noun is definite while the pronoun is not | {بِهِۦ وَبِٱلْأَرْحَامِ} is expected.
+ex 4:1
+
+= {إِنْ هَٰذَٰنِ لَسَٰحِرَٰنِ} | Read the most debated words in the Quran’s grammar.
+> 20:63. After {إِنَّ} one expects {هَٰذَيْنِ}. Three canonical readings:
+# Reader | Reading | Explanation
+- Abū ʿAmr | {إِنَّ هَٰذَيْنِ لَسَٰحِرَٰنِ} | as the rule expects
+- Ḥafṣ, Ibn Kathīr | {إِنْ هَٰذَٰنِ لَسَٰحِرَٰنِ} | light {إِن}, and so {هَٰذَانِ} in rafʿ
+- Nāfiʿ, Ḥamzah, al-Kisāʾī and others | {إِنَّ هَٰذَانِ لَسَٰحِرَٰنِ} | see below
+@zajjaj وهذا الحرف من كتاب الله عز وجل مشكل على أهل اللغة، وقد كثر اختلافهم في تفسيره | These words from the Book of Allah are difficult for the people of language, and they have differed much in explaining them
+@tibyan أحدها: أنها بمعنى نعم، وما بعدها مبتدأ وخبر | One of them: that it means “yes”, and what follows is subject and predicate
+@tibyan والثالث: أن الألف هنا علامة التثنية في كل حال. وهي لغة لبني الحارث | And the third: that the alif here is the sign of the dual in every state, and that is a dialect of Banū al-Ḥārith
+> The third is now the favorite: some tribes said {ٱلزَّيْدَانِ} in all three states. The Quran came down in the speech of the Arabs, and this was one way they spoke.
+* مشكل | difficult, raising a problem
+* لغة | a dialect (in these books)
+* علامة التثنية | the sign of the dual
+* بلا خلاف | without dispute
+? What does {لُغَة} mean in a book of iʿrāb? | A dialect of some tribe | A whole language | A long speech | A rare meaning | {لُغَة لِبَنِى ٱلْحَارِث}.
+? How is Ḥafṣ’s reading explained? | Light {إِن} does not govern, so rafʿ is right | Light {إِن} means “not”, so naṣb is right | {هَٰذَٰنِ} is a singular noun there | The lām is one that gives a command | “These two are indeed magicians.”
+? Which explanation makes {إِنَّ} mean “yes”? | Then “these two” is simply a subject | Then “these two” is simply an object | Then “these two” is an adverb of place | Then “these two” is a pronoun of the matter | An answer to what was whispered.
+ex 20:62-63
+
+= {وَٱلصَّٰبِـُٔونَ}: rafʿ in the middle of naṣb | Read 5:69.
+> {إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلصَّٰبِـُٔونَ وَٱلنَّصَٰرَىٰ}. In 2:62 the same list has {وَٱلصَّٰبِـِٔينَ}, as the rule expects. Why rafʿ here?
+@tibyan قول سيبويه: وهو أن النية به التأخير بعد خبر إن | the view of Sībawayh: that it is intended to be after the predicate of “inna”
+@tibyan وتقديره: ولا هم يحزنون، والصابئون كذلك، فهو مبتدأ، والخبر محذوف | Its estimation: “nor will they grieve, and the Sabians likewise”. So it is a subject, and the predicate is dropped
+@farra فإن رفع (الصابئين) على أنه عطف على (الذين) | The rafʿ of “the Sabians” is because it is joined to “those who”
+@farra وكان نصب (إن) نصبا ضعيفا | and the naṣb of “inna” is a weak naṣb
+> **Al-Farrāʾ’s argument:** {ٱلَّذِينَ} shows no ending, so the ear does not feel the naṣb, and {إِنَّ} governs only the noun, not the predicate. Hence rafʿ is possible here, but he does not like {إِنَّ عَبْدَ ٱللَّهِ وَزَيْدٌ}, where the ending is heard.
+> **What does the odd case say?** Az-Zamakhsharī: the Sabians were thought the furthest astray of these. Putting them apart, “**and even the Sabians**”, says that forgiveness is open even to them. Grammar becomes meaning.
+* النية به التأخير | meant to come later
+* التقدير | how it is to be understood in full
+* عطف على المحل | joining to the place
+* كذلك | likewise
+? What does Sībawayh take {وَٱلصَّٰبِـُٔونَ} to be? | A subject whose predicate is dropped | The noun of a second {إِنَّ} | An adjective of the ones before | An object of a verb of praise | “And the Sabians likewise.”
+? What does the rafʿ add, for az-Zamakhsharī? | “Even they” may be forgiven | “Only they” are to be blamed | “First they” will be judged | “Not they”, but the others | Set apart.
+? On what does al-Farrāʾ rest his view? | {ٱلَّذِينَ} has no ending that is heard | {ٱلنَّصَٰرَىٰ} comes before it in order | {إِنَّ} governs the verb and the noun | {ٱلصَّٰبِـُٔونَ} is a word from Syriac | Weak naṣb.
+ex 5:69
+
+= Al-Farrāʾ: meaning and usage | Meet the earliest of the four books.
+> Yaḥyā ibn Ziyād al-Farrāʾ (d. 207 AH) dictated his {مَعَانِى ٱلْقُرْآن} from memory in the mosques of Baghdad. He explains only what needs explaining, listens to what “the Arabs say”, and often says what he likes and does not like.
+@farra تفسير مشكل إعراب القرآن ومعانيه | The explanation of what is difficult in the iʿrāb of the Quran and its meanings
+@farra والعرب تنصب بالذم وبالمدح | and the Arabs put in naṣb for blame and for praise
+@farra رفع وهو وجه الكلام لأنه مستأنف خبر | in rafʿ, and that is the normal way of speech, for it is a new piece of news
+@farra ولست أشتهيه | and I do not care for it
+> **His phrases:** {وَٱلْعَرَبُ تَقُولُ}, “the Arabs say”; {وَهُوَ وَجْهُ ٱلْكَلَامِ}, “that is the normal way”; {وَلَسْتُ أَشْتَهِيهِ}, “I do not care for it”; {كُلٌّ صَوَابٌ}, “each is right”.
+> On {صُمٌّۢ بُكْمٌ عُمْىٌ} (2:18): rafʿ is a new start, “**they are** deaf”. And he adds that naṣb would also be good Arabic: naṣb of blame. He distinguishes what is **possible** from what is **read**.
+* وجه الكلام | the normal way of speech
+* مستأنف | starting anew
+* أشتهي | I like, I care for
+* مردود على | joined back to (his term for coordination)
+? How does al-Farrāʾ choose what to explain? | Only what is difficult | Every single word | Only the legal ayahs | Only the short surahs | {مُشْكِل}.
+? What does {وَجْهُ ٱلْكَلَامِ} mean? | The normal, best way to say it | The first word of a sentence | The outer meaning of a story | The face of the one speaking | High praise from him.
+? How does he explain the rafʿ in 2:18? | A new sentence: “they are deaf” | A doer of the verb before it | A follower of “their light” | An answer to a condition | {مُسْتَأْنَف}.
+! kase NOM;ACC 6
+
+= Al-Farrāʾ on guidance | Read his four ways for one word.
+@farra وأما قوله تعالى: هدى للمتقين (2) فإنه رفع من وجهين ونصب من وجهين | As for His word “a guidance for the mindful”, it is in rafʿ in two ways, and in naṣb in two ways
+@farra كان الهدى في موضع رفع لأنه خبر ل «ذلك» كأنك قلت: ذلك هدى لا شك فيه | “guidance” is in the place of rafʿ, for it is the predicate of “that”, as if you said: That is a guidance, no doubt in it
+@farra وفيه وجه ثالث من الرفع: إن شئت رفعته على الاستئناف | and in it there is a third way of rafʿ: if you wish, you put it in rafʿ as a new start
+> {هُدًى} shows no vowel, so its case is open. Count the possibilities.
+# If {هُدًى} is | Then the sense is
+- predicate of {ذَٰلِكَ} | “That Book … **is** guidance”
+- a second predicate, after “no doubt” | “… no doubt in it, **and** guidance”
+- a new start | “**[It is]** guidance”
+- a state | “… **as** guidance”
+> Note his small slip of a smile: he says “two ways” and then finds a third. The mind of a teacher thinking aloud.
+* في موضع رفع | in the place of rafʿ
+* كأنك قلت | as if you said
+* وجه ثالث | a third way
+* على الاستئناف | as a new start
+? Why is the case of {هُدًى} open to debate? | Its ending cannot be heard | It is a verb in its origin | It is a borrowed noun | Its reading is not known | Fixed alif.
+? What does {كَأَنَّكَ قُلْتَ} introduce? | A rewording that shows the parsing | A quotation from another surah | An objection made by an opponent | A verse of poetry as evidence | “As if you said …”.
+? As a state, what does {هُدًى} mean? | “guiding” | “was guided” | “must guide” | “the guide” | “As a guidance”.
+ex 2:1-2
+
+= Az-Zajjāj: balance and transmission | Read his voice.
+> Abū Isḥāq az-Zajjāj (d. 311 AH) polished glass for a living, and paid al-Mubarrad a dirham a day to teach him. His book pairs iʿrāb with meaning and derivation.
+@zajjaj هذا كتاب مختصر في إعراب القرآن ومعانيه | This is a short book on the iʿrāb of the Quran and its meanings
+@zajjaj والقراءة سنة لا تخالف | and reading is a practice handed down; it is not opposed
+@zajjaj ولا يجوز أن بقرأ قارئ بما لم يقرأ به الصحابة أو التابعون | and no reader may read with what the Companions or the Successors did not read
+@zajjaj وكل ما وجدته إلى موافقة المصحف أقرب لم أجز مخالفته، لأن اتباعه سنة | whatever I found nearer to agreeing with the written text, I did not allow opposing it, for following it is the practice
+> {ٱلْقِرَآءَةُ سُنَّةٌ}: he writes this more than twenty times. After showing that grammar **would allow** another ending, he adds: but do not recite it. **Possible Arabic is not Quran.** Only what was transmitted is.
+* القراءة سنة | reading is a transmitted practice
+* المصحف | the written text of the Quran
+* التابعون | the Successors: those who met the Companions
+* الإجماع | agreement of the scholars
+? What does {ٱلْقِرَآءَةُ سُنَّةٌ} mean? | Recite only as it was handed down | Recite every day without missing | Recite with a good and clear voice | Recite in the way that is easiest | A golden rule.
+? If grammar allows an ending that no one transmitted, may it be recited? | No, it is good Arabic but not Quran | Yes, whenever the meaning is not changed | Yes, but only in the short surahs | No, because it must be bad Arabic | His constant point.
+? Under whom did az-Zajjāj study? | Al-Mubarrad | Al-Farrāʾ | Sībawayh | Ibn Hishām | The Basran of Baghdad.
+! root 5
+! kase NOM;GEN 4
+
+= Az-Zajjāj: from root to ruling | Read his treatment of {قُرْء}.
+@zajjaj والذي عندي أن القرء في اللغة الجمع | and what I hold is that “qurʾ”, in the language, is gathering
+@zajjaj وقولك قرأت القرآن أي لفظت به مجموعا | and your words “I read the Quran” mean: I uttered it, gathered together
+@zajjaj فإنما القرء اجتماع الدم في البدن، وذلك إنما يكون في الطهر | “qurʾ” is only the gathering of the blood in the body, and that is only in the clean time
+@zajjaj وكلاهما حسن وليس بخارج عن مذاهب الفقهاء | and both are good, and not outside the views of the jurists
+> 2:228: “divorced women shall wait three {قُرُوٓء}”. The word is used of the period and of the clean time. He goes to the **root**: {قَرَأَ} is to gather. From there he supports “the clean time”, and still leaves room: the gathering can be in the womb.
+> **Watch the method:** usage → root meaning → application → fairness to the other view. That is how a linguist serves a jurist without taking his place.
+* والذي عندي | “and what I hold is …”
+* الأصل اللغوي | the root sense
+* الطهر | the clean time between periods
+* الفقهاء | the jurists
+? What root sense does he give {قُرْء}? | Gathering | Waiting | Bleeding | Reading aloud | Then he applies it.
+? Which sense does he support from the root? | The clean time | The period | The whole month | The time of divorce | Gathering in the body.
+? How does he treat the other view? | As also good and held by jurists | As a mistake in the language | As unknown to the Companions | As right only in poetry | {وَكِلَاهُمَا حَسَنٌ}.
+! root 8
+ex 2:228
+
+= Comparing the two | Weigh al-Farrāʾ and az-Zajjāj side by side.
+# | Al-Farrāʾ | Az-Zajjāj
+- School | Kufan | Basran
+- Style | dictated, lively | written, ordered
+- Leans on | what the Arabs say | analogy and derivation
+- On readings | “each is right”, or his taste | {ٱلْقِرَآءَة سُنَّة}
+- Best for | early usage, dialects | meaning joined to parsing
+@farra ثم استأنف «والراسخون» فرفعهم ب «يقولون» | then He began anew with “those firm in knowledge”, putting them in rafʿ by “they say”
+> 3:7 through his eyes: a **stop** after {إِلَّا ٱللَّهُ}. “None knows its interpretation but Allah. **And those firm in knowledge say** …”. His explanation of the rafʿ is Kufan: the predicate gives the subject its rafʿ.
+> Az-Zajjāj takes “its interpretation” there as the **time of the raising**, which none knows but Allah. So the two agree on the stop, by different roads.
+> **When you open a book, ask first:** which school, which century, which purpose? The answer explains half of what follows.
+* استأنف | He began a new sentence
+* رفعهم بـ | put them in rafʿ by
+* الوقف | the stop
+* التأويل | interpretation; what a thing comes to
+? Where does al-Farrāʾ stop in 3:7? | After “but Allah” | After “in knowledge” | After “we believe in it” | He makes no stop at all | Then a new sentence.
+? What makes his explanation of the rafʿ Kufan? | The predicate governs the subject | Beginning governs the subject | A hidden verb governs both | Nothing governs the subject | {بِـ«يَقُولُونَ»}.
+? What three questions should you ask of an old book? | School, century, purpose | Length, price, language | Author’s city, ink, title | Rhyme, meter, chapters | Then read.
+ex 3:7
+
+= An-Naḥḥās: gathering the voices | Read his plan and his care.
+> Abū Jaʿfar an-Naḥḥās of Egypt (d. 338 AH) studied in Baghdad with az-Zajjāj. By a sad report he was sitting by the Nile, scanning verse under his breath, when a man thought he was casting a spell on the river and kicked him in.
+@nahhas هذا كتاب أذكر فيه إن شاء الله إعراب القرآن، والقراءات التي تحتاج أن يبين إعرابها والعلل فيها | This is a book in which I mention, if Allah wills, the iʿrāb of the Quran, and the readings whose iʿrāb needs to be made clear, and the reasons in them
+@nahhas ولا أخليه من اختلاف النحويين وما يحتاج إليه من المعاني | and I do not leave it without the differences of the grammarians, and the meanings that are needed
+@nahhas ومذهبنا الإيجاز والمجيء بالنكتة في موضعها من غير إطالة | our way is brevity, and to bring the fine point in its place without length
+> He is the great **collector**: for one word he will give Sībawayh, al-Kisāʾī, al-Farrāʾ, al-Akhfash, Abū ʿUbaydah, al-Mubarrad. For many lost books, his pages are all we have.
+* العلل | reasons, explanations
+* النكتة | a fine point
+* الإيجاز | brevity
+* النقل | passing on the words of others
+? What is an-Naḥḥās especially valued for? | Gathering the views of early grammarians | Composing the longest book of rhetoric | Being the first to speak about iʿrāb | Writing a grammar in a thousand lines | A collector.
+? What does he promise in his preface? | Brevity, with fine points in place | A chapter on each of the prophets | A proof verse for every rule | A complete dictionary of roots | {ٱلْإِيجَاز}.
+? What are {ٱلْعِلَل} in his book? | The reasons behind an ending | The weak letters in a root | The mistakes of some readers | The illnesses of the poets | {عِلَّة}: cause.
+! kase NOM;ACC;GEN 6
+
+= An-Naḥḥās on 4:162 and 3:7 | Read six views and a preference.
+@nahhas والمقيمين الصلاة، في نصبه ستة أقوال فسيبويه ينصبه على المدح أي وأعني المقيمين | “and those who establish prayer”: on its naṣb there are six views. Sībawayh puts it in naṣb for praise, that is: “and I mean those who establish”
+@nahhas والراسخون عطف على الله جل وعز. هذا أحسن ما قيل فيه | “and those firm” is joined to “Allah”. This is the best that has been said on it
+@nahhas لأن الله جل وعز مدحهم بالرسوخ في العلم فكيف يمدحهم وهم جهال | for Allah praised them for being firm in knowledge; so how would He praise them while they are ignorant?
+> **4:162:** {لَّٰكِنِ ٱلرَّٰسِخُونَ … وَٱلْمُؤْمِنُونَ … وَٱلْمُقِيمِينَ ٱلصَّلَوٰةَ وَٱلْمُؤْتُونَ ٱلزَّكَوٰةَ}. One word in naṣb among nominatives: prayer is singled out for praise. The same turn as {وَٱلصَّٰبِرِينَ} in 2:177.
+> Some books pass on a report that this was “a mistake of the scribe”. Scholars such as aṭ-Ṭabarī rejected that: had it been a mistake, the Companions who recited it to others would have corrected it. And the usage is sound Arabic.
+> **3:7:** he **joins**: “none knows its interpretation but Allah **and** those firm in knowledge”. Then {يَقُولُونَ} is a state: “saying: we believe”.
+* على المدح | for praise
+* ستة أقوال | six views
+* أحسن ما قيل فيه | the best that has been said on it
+* الرسوخ | being firmly rooted
+? Why is {وَٱلْمُقِيمِينَ} in naṣb, for Sībawayh? | Prayer is singled out for praise | It is joined to a word in naṣb | It is a mistake made by a scribe | It is an object of “believe” | {أَعْنِى}.
+? What reason does an-Naḥḥās give for joining in 3:7? | They are praised for knowledge, so they know | They are named after Allah, so they are lower | They say “we believe”, so they do not know | They are many, so one of them must know | A question as argument.
+? How do scholars answer the “scribe’s mistake” report? | The reciting Companions would have corrected it | The scribe was known for his good handwriting | The word was changed again at a later time | The report is about another surah entirely | And the usage is known.
+ex 4:162
+
+= Al-ʿUkbarī: the parser’s handbook | Learn to use the {تِبْيَان}.
+> Abū al-Baqāʾ al-ʿUkbarī (d. 616 AH) went blind as a child. Books were read to him, and he dictated his own. His {تِبْيَان} goes ayah by ayah, brief and complete. It is the best place to **check** your parsing.
+@tibyan فأول مبدوء به من ذلك تلقف ألفاظه عن حفاظه ثم تلقى معانيه ممن يعانيه | The first thing to begin with is to receive its words from those who have memorized it, then to take its meanings from those who labor in it
+@tibyan وأقوم طريق يسلك في الوقوف على معناه | and the straightest road to take in arriving at its meaning
+@tibyan معرفة إعرابه واشتقاق مقاصده من أنحاء خطابه والنظر في وجوه القراءات المنقولة | is knowing its iʿrāb, drawing its aims from the turns of its address, and looking into the readings that have been transmitted
+# His phrase | Means
+- {فِيهِ وَجْهَانِ} | two parsings follow
+- {وَٱلْأَوَّلُ أَقْوَىٰ} | he prefers the first
+- {وَهَٰذَا ضَعِيفٌ} | he rejects it, and a reason follows
+- {وَيُقْرَأُ فِى ٱلشُّذُوذِ} | a reading outside the canon
+* تلقف | receiving eagerly by ear
+* الحفاظ | those who have memorized
+* مقاصد | aims, purposes
+* الأقوى | the stronger
+? What order of study does he set out? | Words, then meanings, then iʿrāb | Iʿrāb, then words, then poetry | Meanings, then writing, then law | Readings, then grammar, then words | His preface.
+? What is the {تِبْيَان} best used for? | Checking a parse, ayah by ayah | Learning grammar from the beginning | Finding out when an ayah came down | Reading the lives of the readers | Brief and complete.
+? What does {وَيُقْرَأُ فِى ٱلشُّذُوذِ} warn you of? | The reading is outside the canon | The reading is the most common one | The reading is found only in verse | The reading has two parsings | {شَاذّ}.
+! kase ACC;GEN 6
+
+= Al-ʿUkbarī on “your feet” | Read a parsing that is a ruling.
+> 5:6: {فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ}. Naṣb: Nāfiʿ, Ibn ʿĀmir, al-Kisāʾī, Ḥafṣ. Jarr: Ibn Kathīr, Abū ʿAmr, Ḥamzah, Shuʿbah.
+@tibyan يقرأ بالنصب، وفيه وجهان: أحدهما: هو معطوف على الوجوه والأيدي | It is read with naṣb, and there are two ways: one, that it is joined to “the faces” and “the hands”
+@tibyan والأول أقوى؛ لأن العطف على اللفظ أقوى من العطف على الموضع | and the first is stronger, for joining to the wording is stronger than joining to the place
+@tibyan ويقرأ بالجر، وهو مشهور أيضا كشهرة النصب | and it is read with jarr, and that is as well known as naṣb
+@nahhas ومن أحسن ما قيل أن المسح والغسل واجبان جميعا | and among the best that has been said is that wiping and washing are both required
+> **How is jarr explained** by those who wash the feet, which is the view of the four Sunni schools?
+> (1) {ٱلْجِوَار}: jarr by nearness to {رُءُوسِكُمْ}, with the sense still “wash”. An-Naḥḥās calls this “a great mistake” as a rule for speech. (2) “Wiping” can mean light washing. (3) Jarr speaks of wiping over **leather socks**, and naṣb of bare feet: two readings, two situations. The Twelver Shia take jarr at face value: wiping. The dispute is old, and each side has its proofs in sunnah and language.
+* العطف على اللفظ | joining to the wording
+* الجوار | jarr by nearness only
+* مشهور | well known
+* المسح على الخفين | wiping over leather socks
+? Why does al-ʿUkbarī prefer joining to “faces”, for naṣb? | Joining to wording is stronger than to place | The faces are mentioned first in the ayah | The word “feet” is a feminine plural noun | The verb “wipe” takes no object at all | His own rule.
+? What does an-Naḥḥās think of {ٱلْجِوَار}? | It is a mistake to build on it | It is the best explanation there is | It is found only in this one ayah | It is the view of all Basrans | {غَلَط عَظِيم}.
+? How do some give both readings a role? | Bare feet, and feet in leather socks | The right foot, and the left foot | At home, and also on a journey | In summer, and also in winter | Two situations.
+ex 5:6
+
+= Al-ʿUkbarī on 6:137 | Read a reading that divided grammarians.
+> Most read {زَيَّنَ … قَتْلَ أَوْلَٰدِهِمْ شُرَكَآؤُهُمْ}: “their partners made the killing of their children seem good”. Ibn ʿĀmir of Damascus, the earliest of the seven, reads {زُيِّنَ … قَتْلُ أَوْلَٰدَهُمْ شُرَكَآئِهِمْ}: “was made to seem good, their partners’ killing **of their children**”. Between the two parts of an iḍāfah stands an **object**.
+@tibyan وقد فصل بينهما بالمفعول، وهو بعيد، وإنما يجيء في ضرورة الشعر | and the two have been separated by the object; and that is far-fetched, and comes only in the necessity of verse
+> Az-Zamakhsharī was harsher still. The reply of Ibn Mālik is in the Alfiyyah, from Stage 6: {فَصْلَ مُضَافٍ شِبْهِ فِعْلٍ مَا نَصَبْ … مَفْعُولًا أَوْ ظَرْفًا أَجِزْ}. “**Allow** separating, from one like a verb in iḍāfah, what it puts in naṣb, an object or adverb.” Elsewhere he says that his proof is the reading of Ibn ʿĀmir, and how many supporters it has!
+> The copies of the Quran sent to Syria have {شُرَكَآئِهِمْ} with yāʾ. The script supports the reading, and the chain carries it.
+* الفصل | separating two linked words
+* ضرورة الشعر | the necessity of verse
+* رسم المصحف الشامي | the spelling of the Syrian copy
+* عمدتي | my main support
+? What is unusual in Ibn ʿĀmir’s reading? | An object stands inside the iḍāfah | A verb stands before its own object | A plural noun has a singular verb | A name is used with the article | {قَتْلُ أَوْلَٰدَهُمْ شُرَكَآئِهِمْ}.
+? How did Ibn Mālik respond to the critics? | He made the reading a proof for the rule | He called the reading an irregular one | He left the matter without any comment | He changed the wording of the verse | {أَجِزْ}: allow it.
+? What else supports Ibn ʿĀmir’s reading? | The spelling of the Syrian copy | A verse in the Muʿallaqāt | The view of al-Mubarrad | The rhyme of the surah | Yāʾ, not wāw.
+ex 6:137
+
+= Case study: the stop in 3:7 | Bring four books to one question.
+> **The question:** do those firm in knowledge know the interpretation of the ambiguous?
+# Stop after {إِلَّا ٱللَّهُ} | No stop
+- wāw starts a sentence | wāw joins
+- {ٱلرَّٰسِخُونَ} is a subject | it is joined to {ٱللَّهُ}
+- {يَقُولُونَ} is its predicate | {يَقُولُونَ} is a state
+- they do not know, and believe | they know, and believe
+- Al-Farrāʾ, az-Zajjāj, most early authorities | An-Naḥḥās, Mujāhid by report
+@farra وفي قراءة أبي (ويقول الراسخون) | and in the reading of Ubayy: “and those firm in knowledge say”
+@nahhas وإن صحت فليس فيها حجة لمن قال الراسخون في العلم | and if it is sound, there is no proof in it for one who says …
+> Al-Farrāʾ’s evidence is a **variant** that acts as an explanation. An-Naḥḥās examines the evidence and answers it. So does a scholar work: not “I feel”, but “the proof is … and the reply is …”.
+> **Can both be right?** Many say yes: it depends on what {تَأْوِيل} means. If it is the **reality** of things unseen (the Hour, the nature of the next life), only Allah knows. If it is **explanation**, the learned know. One word, two senses, two stops.
+* حجة | a proof
+* المتشابه | the ambiguous ayahs
+* الحقيقة | the reality of a thing
+* المحتمل | what may be read in more than one way
+? How can both stops be right? | {تَأْوِيل} can mean reality, or explanation | {ٱلرَّٰسِخُونَ} can mean angels, or men | {إِلَّا} can mean “except”, or “and” | {ٱللَّهُ} can be subject, or an object | Two senses.
+? If there is no stop, what is {يَقُولُونَ}? | A state: “saying …” | A predicate of “those firm” | A relative clause | An answer to an oath | {حَال}.
+? What kind of evidence does al-Farrāʾ use? | A variant reading that explains | A verse of an early poet | A saying of the Prophet | A rule of the Basrans | From Ubayy.
+ex 3:7
+
+= Case study: {أَنَّهُۥ لَآ إِلَٰهَ إِلَّا هُوَ} | Parse a testimony.
+> 3:18: {شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا هُوَ وَٱلْمَلَٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ}.
+% 3:18 شهد الله | فعل ماض وفاعله | a past verb and its doer
+% 3:18 أنه لا إله | المصدر المؤول منصوب بنزع الخافض أي بأنه | the clause is in naṣb because a preposition was removed: “to the fact that”
+% 3:18 والملائكة | معطوف على لفظ الجلالة مرفوع | joined to the Name, in rafʿ
+% 3:18 قائما | حال من هو أو من لفظ الجلالة أو منصوب على المدح | a state of “He”, or of the Name, or in naṣb for praise
+> **Whose state is {قَآئِمًۢا}?** If of “He” in “no god but **He**”, justice is part of what is testified to. If of “Allah” in “Allah testifies”, He testifies **while** upholding justice. Why singular, after angels and scholars? Because it is His alone.
+> {لَآ إِلَٰهَ إِلَّا هُوَ}: {هُوَ} is a substitute for the **place** of {لَا إِلَٰهَ}, or for the pronoun hidden in the dropped predicate: “no god **[is truly worshiped]** but He”. Supply “truly”, not only “exists”, for false gods do exist as objects of worship.
+> The second {لَآ إِلَٰهَ إِلَّا هُوَ}: said once as a testimony, then once as a teaching: “**you** say it now”.
+* نزع الخافض | removal of the preposition
+* حال مؤكدة | a state that confirms
+* بدل من الموضع | a substitute for the place
+* الشهادة | testimony
+? Why is it better to supply “truly” with {لَآ إِلَٰهَ}? | False gods do exist as things worshiped | The word fills the meter of the line | The predicate must be a word in naṣb | The pronoun needs a noun before it | “None is **truly** worshiped.”
+? What hangs on the owner of {قَآئِمًۢا}? | Whether justice is part of the testimony | Whether the angels are many or few | Whether the scholars are among the people | Whether the ayah is a command or not | Two parsings, two shades.
+? Why may the last phrase be repeated? | First as testimony, then as teaching | First as question, then as answer | First for angels, then for people | First in Mecca, then in Medina | Not mere repetition.
+! drills 3:18
+
+= Case study: {وَرَسُولُهُۥ} in 9:3 | See why grammar was born.
+> A well-known story tells of a desert Arab who heard a reader say {أَنَّ ٱللَّهَ بَرِىٓءٌ مِّنَ ٱلْمُشْرِكِينَ وَرَسُولِهِ}, in **jarr**: “Allah is free of the idolaters **and of His messenger**”! He was horrified. By some reports this moved the authorities to have the rules of Arabic written down. Whatever its exact history, it shows what one vowel can do.
+@tibyan (ورسوله) : يقرأ بالرفع، وفيه ثلاثة أوجه | “and His messenger”: it is read with rafʿ, and there are three ways
+@tibyan أحدها: هو معطوف على الضمير في بريء | one of them: it is joined to the pronoun in “free”
+> The three: joined to the hidden “He” in {بَرِىٓءٌ}; a subject with a dropped predicate, “and His messenger **[is free of them too]**”; joined to the place of {أَنَّ} with its noun.
+> Joining to a hidden pronoun normally needs a separator. Here {مِّنَ ٱلْمُشْرِكِينَ} stands between and does the job.
+* بريء | free of, having nothing to do with
+* الضمير المستتر | the hidden pronoun
+* الفصل المسوغ | a separation that allows joining
+* اللحن الجلي | a plain mistake that changes meaning
+? What would jarr mean in 9:3? | A terrible false statement | A slightly weaker emphasis | The same thing in a dialect | A question and not a report | One vowel.
+? What allows joining to the hidden pronoun here? | {مِّنَ ٱلْمُشْرِكِينَ} stands between | {بَرِىٓءٌ} is an indefinite noun | {أَنَّ} comes before the Name | {رَسُولُهُۥ} has a pronoun in it | A separator.
+? What does {رَسُولُهُۥ} mean as a subject? | “and His messenger is free of them too” | “and His messenger is one of them” | “and His messenger was sent to them” | “and to His messenger they return” | The predicate is dropped.
+ex 9:3
+
+= Case study: {حَمَّالَةَ ٱلْحَطَبِ} | Bring three books to one word.
+> 111:4. ʿĀṣim alone of the seven reads naṣb: {حَمَّالَةَ}. The rest read rafʿ: {حَمَّالَةُ}.
+@zajjaj وامرأته رفع من وجهين: أحدهما العطف على ما في " سيصلى " | “and his wife” is in rafʿ in two ways, one of them joining to what is in “he will burn”
+@zajjaj ومن نصب فعلى الذم، والمعنى: أعني | and whoever puts it in naṣb, it is for blame, and the meaning is: I mean
+@farra ترفع الحمالة وتنصب، فمن رفعها فعلى جهتين | “carrier” is put in rafʿ and in naṣb; and one who puts it in rafʿ has two ways
+@tibyan والجيد أن ينتصب على الذم؛ أي أذم أو أعني | and the good way is that it is in naṣb for blame, that is, “I blame” or “I mean”
+> With rafʿ: “his wife **is** the carrier of firewood”, or “and his wife, the carrier …”. With naṣb the sentence is **cut**: “and his wife — **that carrier of firewood!**” The voice turns to face her.
+> “Carrying firewood” is taken both ways: she laid thorns in the Prophet’s path; or, as the Arabs said of a tale-bearer, she carried fuel from house to house.
+* على الذم | for blame
+* نعت لما قبله | an adjective of what is before it
+* حمالة | one who carries much or often
+* النميمة | carrying tales
+? Who among the seven reads {حَمَّالَةَ} in naṣb? | ʿĀṣim | Nāfiʿ | Ḥamzah | Abū ʿAmr | So Ḥafṣ too.
+? What does the naṣb add to the sense? | A cut that turns to blame her | A time when she carried it | A second person who helped her | A denial that she carried it | {عَلَى ٱلذَّمِّ}.
+? What did “carrying firewood” mean as an idiom? | Spreading tales between people | Keeping a fire for one’s guests | Working hard for one’s family | Preparing for a long journey | Fuel for quarrels.
+ex 111:1-5
+
+= Case study: write your own entry | Join everything from Stage 7.
+> Choose one of these ayahs and write a one-page entry, in the style of the {تِبْيَان}: {وَيَسْـَٔلُونَكَ مَاذَا يُنفِقُونَ قُلِ ٱلْعَفْوَ} (2:219), {سَوَآءً مَّحْيَاهُمْ وَمَمَاتُهُمْ} (45:21), {وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ} (2:189).
+# Part of the entry | Ask
+- The readings | Who reads what?
+- The parsings | Which roles are possible for each reading?
+- The meaning | What does each parsing say?
+- The evidence | A parallel ayah, usage, a rule
+- The verdict | Which is stronger, and why?
+> **A model, 2:219.** Abū ʿAmr reads {ٱلْعَفْوُ} (rafʿ), the rest {ٱلْعَفْوَ} (naṣb). Rafʿ goes with {مَا} + {ذَا}, two words: “what is it that they spend?” “**It is** the surplus.” Naṣb goes with {مَاذَا} as one: “what do they spend?” “[**Spend**] the surplus.” An answer should match its question. Both are transmitted, and the sense is one.
+@zajjaj ونخبر بما نظن أنه الصواب والله أعلم | and we tell what we think is right; and Allah knows best
+@nahhas فمن أحسن ما قيل فيه | and among the best that has been said on it
+> End your entry as they did: {وَٱللَّهُ أَعْلَمُ}.
+* التوجيه | explaining a reading by grammar
+* الترجيح | preferring one view with a reason
+* المطابقة | matching, as answer to question
+* والله أعلم | and Allah knows best
+? What does the rafʿ in {ٱلْعَفْوُ} imply about {مَاذَا}? | It is two words: “what is it that …” | It is one word: “what …” as object | It is not a question word at all here | It is a word taken from another dialect | Answers match questions.
+? What is {تَوْجِيه ٱلْقِرَآءَات}? | Explaining readings through grammar | Choosing one reading for all people | Teaching the rules of recitation | Counting the readers of a city | A science of its own.
+? How do the masters end a disputed entry? | {وَٱللَّهُ أَعْلَمُ} | {وَهَٰذَا بَاطِلٌ} | {بِلَا خِلَافٍ} | {إِلَىٰ آخِرِهِ} | With humility.
+! kase NOM;ACC;GEN 6
+! mood 4
