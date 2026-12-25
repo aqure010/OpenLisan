@@ -17,7 +17,7 @@ export const per = x => x.main[0].A.find(t => /^[123][MF]?[SDP]$/.test(t));
 
 // ---- vocabulary ----
 export const gloss = rd('../content/glossary.txt').trim().split('\n').map(l => { return entry(l.split('|')); });
-const extra = rd('../content/glossary3.txt').trim().split('\n').map(l => { const [c, ...r] = l.split('|'); return { ...entry(r), c: +c }; });
+const extra = ['glossary3.txt', 'glossary4.txt'].map(f => rd('../content/' + f).trim()).join('\n').split('\n').map(l => { const [c, ...r] = l.split('|'); return { ...entry(r), c: +c }; });
 function entry([k, d, g]) { const [lem, p] = nfc(k).split('/'); return { id: nfc(k), lem, p, d: d || lem, g, n: 0, ex: [] }; }
 const all = [...gloss, ...extra], byId = Object.fromEntries(all.map(g => [g.id, g]));
 let total = 0;
@@ -32,7 +32,7 @@ const close = (a, b) => { const A = sense(a), B = sense(b); return A.some(w => B
 export const coverage = all.reduce((s, g) => s + g.n, 0) / total;
 const nouns = gloss.filter(g => g.p !== 'V'), verbs = gloss.filter(g => g.p === 'V');
 export const vocabFor = (cat, i) => { if (cat > 8) { const p = extra.filter(g => g.c === cat); return p.slice(Math.round(i * p.length / 20), Math.round((i + 1) * p.length / 20)); } const [pool, first] = cat <= 6 ? [nouns, 4] : [verbs, 7], slots = cat <= 6 ? 60 : 40, k = (cat - first) * 20 + i; return pool.slice(Math.round(k * pool.length / slots), Math.round((k + 1) * pool.length / slots)); };
-export const known = (cat, i) => { const out = []; for (let c = 4; c <= Math.min(cat, 15); c++) for (let l = 0; l < 20; l++) if (c < cat || l <= i) out.push(...vocabFor(c, l)); return out; };
+export const known = (cat, i) => { const out = []; for (let c = 4; c <= cat; c++) for (let l = 0; l < 20; l++) if (c < cat || l <= i) out.push(...vocabFor(c, l)); return out; };
 export const vocabItem = g => ({ d: g.d, g: g.g, n: g.n, ex: g.ex[0].w, au: Q.clip(g.ex[0].y, g.ex[0].i), r: Q.ref(g.ex[0].y) });
 
 // ---- phrases ----

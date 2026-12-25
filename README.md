@@ -14,7 +14,8 @@ A free, open-source site for learning languages. The home page lists every langu
 | Placement exam, lesson tests, weekly checkpoints, category exams, fluency gate | Ready |
 | Grade book with strengths and weak spots, practice from missed questions | Ready |
 | Google sign-in, terms, privacy, data download, account deletion | Ready once a client ID is added |
-| Stages 4–11 (categories 16–64) | Planned week by week in `content/plan.mjs`, lessons not written |
+| Stage 4, Sentence grammar or naḥw (categories 16–23): 160 lessons, 320 more words | Ready |
+| Stages 5–11 (categories 24–64) | Planned week by week in `content/plan.mjs`, lessons not written |
 
 Nothing after category 3 opens until the reading fluency gate is passed.
 

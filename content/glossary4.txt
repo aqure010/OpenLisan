@@ -1,0 +1,320 @@
+16|بِئْسَ/V||how evil is …!
+16|نِعْمَ/V||how excellent is …!
+16|آل/N|ءَال|family, followers (of a leader)
+16|أَجْمَع/N|أَجْمَعُون|all, without exception
+16|سَبْع/N||seven
+16|لَدُن/N||from the presence of, near
+16|آمِن/N|ءَامِن|safe, secure
+16|طَيِّب/N||pure, wholesome
+16|كُلَّما/N|كُلَّمَا|every time that
+16|عَدْل/N||justice; an equivalent
+16|والِد/N|وَالِد|parent, father
+16|لَعْنَة/N||a curse
+16|أَلْف/N||a thousand
+16|مَقام/N|مَقَام|standing place, position
+16|أُخْت/N||sister
+16|أَثَر/N|ءَاثَار|traces, footsteps
+16|أَمِين/N||trustworthy; secure
+16|حَرْث/N||crops, tilled field
+16|حُسْن/N||beauty, goodness
+16|ثَلاثَة/N|ثَلَاثَة|three
+16|قِتال/N|قِتَال|fighting (noun)
+16|رِضْوان/N|رِضْوَان|good pleasure, approval
+16|مَثْوًى/N||dwelling, final abode
+16|جَمْع/N||gathering, multitude
+16|اثْنَيْن/N|ٱثْنَيْن|two
+16|بَغْتَة/N||suddenly
+16|أَصَمّ/N|صُمّ|deaf
+16|أَدْنَى/N|أَدْنَىٰ|nearer, lower
+16|حَنِيف/N||turning to pure faith
+16|أَرْحام/N|أَرْحَام|wombs, blood relations
+16|حَفِيظ/N||watchful keeper
+16|بَرِيء/N|بَرِىٓء|innocent, free of
+16|فَتْح/N||opening, victory
+16|سِنِين/N||years
+16|مَسْكَن/N|مَسَاكِن|homes
+16|هُزُو/N|هُزُوًا|an object of mockery
+16|خِزْى/N||shame, humiliation
+16|بَغْي/N|بَغْى|aggression, envy
+16|مَشْرِق/N||place of sunrise, east
+16|رَءُوف/N||most kind, tender
+17|عِدَّة/N||a number, waiting period
+17|فَساد/N|فَسَاد|corruption (noun)
+17|عِزَّة/N||honor, might
+17|حَسْب/N||sufficient for
+17|نَفْع/N||benefit
+17|سِرّ/N||a secret
+17|قَدَر/N||measure, decree
+17|ضِعْف/N||double, multiple
+17|عَلِيّ/N|عَلِىّ|most high
+17|شَراب/N|شَرَاب|a drink
+17|عِنَب/N|أَعْنَاب|grapes
+17|إِحْدَى/N|إِحْدَىٰ|one of (feminine)
+17|أَوْلَى/N|أَوْلَىٰ|closer, more entitled
+17|نَجْوَى/N|نَجْوَىٰ|private talk, whispering
+17|شِيعَة/N|شِيَع|sects, factions
+17|نَخْل/N||date palms
+17|قَوِيّ/N|قَوِىّ|strong
+17|فاكِهَة/N|فَاكِهَة|fruit (for pleasure)
+17|سُورَة/N||a surah
+17|حِجارَة/N|حِجَارَة|stones
+17|دَم/N||blood
+17|عِجْل/N||calf
+17|خَطِيئَة/N|خَطِيٓـَٔة|misdeed, fault
+17|عَصا/N|عَصَا|staff
+17|طُور/N||mount (Sinai)
+17|مَغْرِب/N||place of sunset, west
+17|مَرِيض/N||sick
+17|لِباس/N|لِبَاس|clothing
+17|سَرِيع/N||swift
+17|أَحَقّ/N||having more right
+17|طَلَّقَ/V||to divorce
+17|فِئَة/N||a company, band
+17|مِائَة/N|مِا۟ئَة|a hundred
+17|سَعْي/N|سَعْى|effort, striving
+17|يُولِجُ/V|أَوْلَجَ|to insert, merge into
+17|مُحْضَر/N||brought forward (to account)
+17|عَشِيّ/N|عَشِىّ|evening
+17|أَمَدَّ/V||to supply, reinforce
+17|صاحِب/N|صَاحِب|companion
+17|جَبّار/N|جَبَّار|compeller, tyrant
+18|رِسالَة/N|رِسَالَة|a message
+18|رِجْس/N||filth, abomination
+18|لَهْو/N||amusement, distraction
+18|صَرَّفْ/V|صَرَّفَ|to vary, explain in many ways
+18|شَفِيع/N||intercessor
+18|صُور/N||the Horn (blown at the end)
+18|زَرْع/N||sown crops
+18|كَيْل/N||measure (of grain)
+18|جِنَّة/N||jinn; madness
+18|أَعْراب/N|أَعْرَاب|desert Arabs
+18|شَكُور/N||very thankful
+18|صَدَّقَ/V||to confirm, believe
+18|ضَلالَة/N|ضَلَالَة|wrong path
+18|تِجارَة/N|تِجَارَة|trade
+18|خَلِيفَة/N||successor, steward
+18|مَوْعِظَة/N||admonition, good counsel
+18|أَيَّدَ/V||to support, strengthen
+18|فَرَّقُ/V|فَرَّقَ|to separate, divide
+18|بَشِير/N||one who gives good news
+18|حُبّ/N||love
+18|سَبَب/N||means, way to something
+18|رَقَبَة/N||neck; a slave to be freed
+18|ضَرّاء/N|ضَرَّآء|adversity
+18|صِيام/N|صِيَام|fasting
+18|حَجّ/N||pilgrimage
+18|أَذًى/N||hurt, annoyance
+18|يُؤاخِذُ/V|ءَاخَذَ|to take to task
+18|لَغْو/N||idle talk
+18|أَرْبَعَة/N||four
+18|عام/N|عَام|a year
+18|اطْمَأَنَّ/V|ٱطْمَأَنَّ|to be at rest, assured
+18|خَبِيث/N||foul, corrupt
+18|مَآب/N|مَـَٔاب|place of return
+18|نَبات/N|نَبَات|vegetation
+18|عِوَج/N||crookedness
+18|غَلِيظ/N||harsh, thick
+18|غُرُور/N||delusion
+18|جُلُود/N||skins
+18|عِبادَت/N|عِبَادَة|worship
+18|أَضَلّ/N||further astray
+19|أَساطِير/N|أَسَاطِير|legends, tales
+19|غِلّ/N||rancor; shackle
+19|آوَى/V|ءَاوَىٰ|to give shelter
+19|أَقْبَلَ/V||to come forward
+19|قَرار/N|قَرَار|a firm, settled place
+19|أَعْلَى/N|أَعْلَىٰ|highest
+19|جانِب/N|جَانِب|side
+19|إِفْك/N||a grave lie
+19|فَصْل/N||decision, separation
+19|صاعِقَة/N|صَاعِقَة|thunderbolt
+19|راكِع/N|رَاكِع|one who bows
+19|بِرّ/N||righteousness, true piety
+19|لَيْلَة/N||a night
+19|خَشْيَة/N||awe, reverent fear
+19|عُدْوان/N|عُدْوَان|hostility
+19|خَفَّفَ/V||to lighten
+19|بُرْهان/N|بُرْهَان|decisive proof
+19|قانِت/N|قَانِت|devoutly obedient
+19|عَقِب/N|أَعْقَاب|heels
+19|وَصِيَّة/N||a will, bequest
+19|أُجِيبَت/V|أَجَابَ|to reply to
+19|أَبْيَض/N||white
+19|مِيقات/N|مِيقَات|appointed time
+19|مَنافِع/N|مَنَافِع|benefits, uses
+19|قَدَم/N||foot
+19|طاغُوت/N|طَـٰغُوت|false gods, tyrants
+19|ضَعِيف/N||weak
+19|ذَهَب/N||gold (metal)
+19|سَمَّى/V|سَمَّىٰ|to name
+19|طَهَّرَ/V||to make pure
+19|جَنب/N||side (of the body)
+19|نُزُل/N||lodging, welcome
+19|قَرِين/N||constant companion
+19|مِثْقال/N|مِثْقَال|the weight of
+19|مَوَدَّة/N||affection
+19|يَقِين/N||certainty
+19|لَعِب/N||play (noun)
+19|خَزائِن/N|خَزَآئِن|treasuries
+19|أَشُدّ/N||full strength, maturity
+19|يَمّ/N||the sea, river
+20|بارَكَ/V|بَارَكَ|to bless with increase
+20|دَمَّرَ/V||to destroy utterly
+20|أَعْطَى/V|أَعْطَىٰ|to bestow
+20|أَظْهَرَ/V||to make prevail, reveal
+20|ثِياب/N|ثِيَاب|garments
+20|راوَدُ/V|رَاوَدَ|to try to seduce, coax
+20|جَدِيد/N||new
+20|أَسْقَيْ/V|أَسْقَىٰ|to supply with drink
+20|صَوْت/N||voice, sound
+20|شِمال/N|شِمَال|left hand, left side
+20|مُتَّكِئ/N|مُتَّكِـِٔين|reclining
+20|مُشْفِق/N||anxious, fearful
+20|صُحُف/N||scrolls, written pages
+20|سَفِيه/N||foolish
+20|فُرْقان/N|فُرْقَان|what separates truth and falsehood
+20|ذِلَّة/N||disgrace, abasement
+20|سَنَة/N||one year
+20|أَنسَى/V|أَنسَىٰ|to make forget
+20|قِبْلَة/N||direction of prayer
+20|حُجَّة/N||argument
+20|حَسْرَة/N||bitter regret
+20|فَحْشاء/N|فَحْشَآء|shameless conduct
+20|سَفَر/N||journey
+20|يُسْر/N||ease
+20|أَفاضَ/V|أَفَاضَ|to pour, rush onward
+20|أَشْهَدَ/V||to call to witness
+20|مِهاد/N|مِهَاد|resting place, bed
+20|يُكَلِّفُ/V|كَلَّفَ|to burden with a duty
+20|نِصْف/N||half
+20|بَيْع/N||selling
+20|أُكُل/N||produce, food
+20|رِبا/N|رِبَوٰا۟|usury
+20|أَثِيم/N||deeply sinful
+20|تَوْبَة/N||repentance
+20|حَبْل/N||rope
+20|حَظّ/N||a share, fortune
+20|إِخْوَة/N||brothers
+20|أَهْدَى/N|أَهْدَىٰ|better guided
+20|مَطَر/N||rain
+20|جَهْر/N||what is said aloud
+21|جَناح/N|جَنَاح|wing
+21|حَبّ/N||grain
+21|لَطِيف/N||subtle, gentle
+21|حِجاب/N|حِجَاب|screen, veil
+21|ناقَة/N|نَاقَة|she-camel
+21|أُمْطِرَتْ/V|أَمْطَرَ|to rain down on
+21|حَمْل/N||a burden, pregnancy
+21|بُنْيان/N|بُنْيَان|a building
+21|عُمُر/N||lifetime
+21|تَبْدِيل/N||alteration
+21|مُرِيب/N||disquieting
+21|مُنِيب/N||one who turns back to Allah
+21|رُءْيا/N|رُءْيَا|a dream, vision
+21|جَمِيل/N||gracious, beautiful
+21|واد/N|وَاد|valley
+21|شَجَر/N||trees
+21|صَفّ/N||a row, rank
+21|بُكْرَة/N||early morning
+21|كُبْرَى/N|كُبْرَىٰ|greatest (feminine)
+21|أَبْقَى/N|أَبْقَىٰ|more lasting
+21|أَنداد/N|أَندَاد|rivals set up beside Allah
+21|بَلاء/N|بَلَآء|a trial
+21|مَنّ/N||manna; reminders of a favor
+21|سَبْت/N||the Sabbath
+21|بَقَرَة/N||cow
+21|أُمِّيّ/N|أُمِّىّ|unlettered
+21|إِخْراج/N|إِخْرَاج|expulsion
+21|خَلاق/N|خَلَاق|a share (of good)
+21|سُجُود/N||prostration
+21|كَرَّة/N||another turn, return
+21|حَلال/N|حَلَال|lawful
+21|دَعْوَة/N||a call
+21|فَجْر/N||dawn
+21|بَعْل/N||husband
+21|سَلَّمَ/V||to submit fully; to greet
+21|فَرِيضَة/N||an obligation, fixed share
+21|أَقْرَضُ/V|أَقْرَضَ|to lend
+21|سَعَة/N||abundance, means
+21|سَكِينَة/N||tranquility from Allah
+21|رُشْد/N||right judgment
+22|كِبَر/N||old age
+22|كاتِب/N|كَاتِب|scribe, writer
+22|مِيعاد/N|مِيعَاد|promised time
+22|عِبْرَة/N||a lesson to learn from
+22|فِضَّة/N||silver
+22|رَجِيم/N||accursed, cast out
+22|قَصَص/N||narrative, stories
+22|غَيْظ/N||rage
+22|بَوَّأَ/V||to settle, lodge
+22|غَمّ/N||distress
+22|مُنِير/N||giving light
+22|ثُلُث/N||a third
+22|بُهْتان/N|بُهْتَان|slander
+22|مَقْت/N||hateful thing
+22|ذَرَّة/N||an atom, speck
+22|أَدْرَكَ/V||to reach, overtake
+22|تَحِيَّة/N||greeting
+22|عَرَض/N||passing gains
+22|أَسْفَل/N||lowest
+22|أَخْذ/N||a seizing
+22|عَداوَة/N|عَدَاوَة|enmity
+22|خِلاف/N|خِلَاف|opposite sides; behind
+22|بَلَّغْ/V|بَلَّغَ|to deliver (a message)
+22|فاطِر/N|فَاطِر|originator
+22|وَقْر/N||heaviness (in the ears)
+22|قَلَّبُ/V|قَلَّبَ|to turn over and over
+22|أَسْرَفَ/V||to overstep, be wasteful
+22|ناصِح/N|نَاصِح|sincere adviser
+22|وَحْد/N|وَحْدَهُۥ|alone, by Himself
+22|ضُحًى/N||forenoon brightness
+22|خِيفَة/N||fear (felt within)
+22|يُجِيرُ/V|أَجَارَ|to give protection
+22|قَبْر/N||grave
+22|بايَعْ/V|بَايَعَ|to pledge allegiance
+22|عَدَد/N||number, count
+22|مَوْج/N||waves
+22|خُلْد/N||eternity
+22|كَنز/N||treasure
+22|وَحْى/N||revelation, inspiration
+22|أَسْرَى/V|أَسْرَىٰ|to travel by night
+23|قَمِيص/N||shirt
+23|حُلُم/N|أَحْلَام|dreams; reason
+23|عُقْبَى/N|عُقْبَىٰ|final outcome
+23|وَعِيد/N||threat, warning
+23|طَرْف/N||glance
+23|سُرُر/N||couches
+23|عاقَبَ/V|عَاقَبَ|to punish in return
+23|أَوّاب/N|أَوَّاب|one who keeps turning back
+23|حَدِيد/N||iron; sharp
+23|فُجِّرَتْ/V|فَجَّرَ|to make gush forth
+23|كَهْف/N||cave
+23|لُؤْلُؤ/N||pearls
+23|لَقَّى/V|لَقَّىٰ|to make meet, give
+23|كَأْس/N||cup
+23|بَرْق/N||lightning
+23|أَثارُ/V|أَثَارَ|to stir up
+23|خالِصَة/N|خَالِصَة|exclusively for
+23|أَمْن/N||security
+23|تَقَلُّب/N||moving about
+23|شَطْر/N||direction, towards
+23|مُطَهَّرَة/N||purified (feminine)
+23|صالِحَة/N|صَالِحَات|good deeds
+23|طَيِّبَة/N|طَيِّبَات|good, wholesome things
+23|خِلال/N|خِلَال|in the midst of
+23|مُنتَظِر/N||one who waits
+23|سِيما/N|سِيمَا|a distinguishing mark
+23|رازِق/N|رَازِق|provider
+23|خَبِيثَة/N|خَبَآئِث|foul things
+23|واقِع/N|وَاقِع|about to fall, sure to happen
+23|غاوي/N|غَاوِين|those who go astray
+23|مَرَدّ/N||turning back, averting
+23|مُسْتَكْبِر/N||arrogant
+23|ظَهِير/N||backer, supporter
+23|مُدَّكِر/N||one who takes heed
+23|مُصْلِح/N||one who sets right
+23|يُعَمَّرُ/V|عَمَّرَ|to grant long life
+23|سِتَّة/N||six
+23|عَشْر/N||ten
+23|نَخِيل/N||palm groves
+23|مُتَكَبِّر/N||proud, haughty

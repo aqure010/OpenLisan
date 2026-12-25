@@ -7,6 +7,7 @@ import { stages, planned, skills } from '../content/plan.mjs';
 import { existsSync } from 'node:fs';
 import { LAST_WRITTEN } from '../public/js/rules.js';
 import { makeSarf } from './sarf.mjs';
+import { makeNahw } from './nahw.mjs';
 import { makeGrammar, vocabFor, vocabItem, coverage, words as allWords, W, has, per } from './grammar.mjs';
 const OUT = new URL('../public/courses/quranic-arabic/', import.meta.url);
 const V = { a: Q.F, i: Q.K, u: Q.D };
@@ -178,7 +179,7 @@ function block(b) {
 
 // ---- assemble ----
 const M = makeGrammar({ shuffle, ar, uniq }); Object.assign(G, Object.fromEntries(['pos', 'def', 'gender', 'number', 'kase', 'pron', 'obj', 'perf', 'impf', 'tense', 'pass', 'root', 'idafa', 'negp'].map(k => [k, M[k]])));
-Object.assign(G, makeSarf({ shuffle, ar, uniq, W, has, per }));
+Object.assign(G, makeSarf({ shuffle, ar, uniq, W, has, per }), makeNahw({ shuffle, ar, uniq, has, per }));
 const cats = []; for (let n = 1; existsSync(new URL(`../content/cat${n}.mjs`, import.meta.url)); n++) cats.push((await import(`../content/cat${n}.mjs`)).default); let total = 0; const credits = {};
 const meta = { id: 'quranic-arabic', language: 'Quranic Arabic', dir: 'rtl', pass: 80, skills, stages, categories: [] };
 for (const c of cats) {
@@ -188,9 +189,9 @@ for (const c of cats) {
     for (const [q, ok, ...r0] of l.qs) { const r = [...r0], s = c.stage > 1 && !skills[r[r.length - 1]] ? c.stage === 3 ? 'sarf' : 'nahw' : r.pop(), why = r.pop(); qs.push({ f: 'concept', s, q, o: [ok, ...r], why, oa: [ok, ...r].every(x => /^\{[^}]*\}$/.test(x)) ? 1 : 0 }); }
     for (const [g, ...a] of l.gen) qs.push(...G[g](...a));
     const intro = [], outro = [];
-    if (c.stage === 2 || c.stage === 3) {
+    if (c.stage > 1) {
       qs.push(...M.vocab(c.id, i), ...M.phrase(c.id, i));
-      intro.push({ t: 'vocab', x: vocabFor(c.id, i).map(vocabItem) });
+      const vw = vocabFor(c.id, i); if (vw.length) intro.push({ t: 'vocab', x: vw.map(vocabItem) });
       const ph = M.phraseBlock(c.id, i); if (ph.length) outro.push({ t: 'phrases', x: ph.map(({ w, g, au, r }) => ({ w, g, au, r })) });
     }
     const seen = new Set();
